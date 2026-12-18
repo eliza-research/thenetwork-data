@@ -1,46 +1,37 @@
-# The Network · fictional people
+# The Network · synthetic people
 
-This repository holds **500 fictional people** in New York City and San Francisco, 250 per city. The snapshot represents 12 October 2026 at 17:00 UTC. Names, occupations, accounts, phone numbers, events and relationships are invented. Never use these records to contact anyone, verify identity or make live decisions.
+[Browse all 500 people](v1/people) or open [one complete record](v1/people/ny-0001.json). Each file represents one fictional person. Read the JSON files in ID order to obtain an array of records. The [manifest](v1/manifest.json) records the snapshot clock and totals.
 
-## Data for the simulator
+The population contains 250 people in New York and 250 in San Francisco. The snapshot time is 12 October 2026 at 17:00 UTC. These people, contacts, activities, conversations and relationships are invented. Do not use the data to contact anyone or to verify identity.
 
-[Version 1](v1) preserves the original records and historical reports from The Network. [Version 2](v2) uses the same member IDs, effective date and social graph. Join on `members.id` and `memberId`. [File hashes and source counts](v2/manifest.json) distinguish original model generation from the new enrichment. [Changes](v2/changes.json) lists every offer whose tags changed and counts edits by field.
+## Reading a record
 
-| File in v2 | Rows | Use |
-| --- | ---: | --- |
-| [members.jsonl](v2/members.jsonl) | 500 | Membership, conversational profile, first-person scene, personality, interview references and stated birth chart |
-| [facets.jsonl](v2/facets.jsonl) | 6,006 | Original observations and 780 new interview answers. Source, confirmation and privacy scope travel with each observation. |
-| [intents.jsonl](v2/intents.jsonl) | 659 | Stated goals with timing and status |
-| [presence.jsonl](v2/presence.jsonl) | 549 | Home, routines and announced trips |
-| [edges.jsonl](v2/edges.jsonl) | 2,092 | Directed social links, including blocks |
-| [dating.jsonl](v2/dating.jsonl) | 119 | Separate scripted adult dating opt-ins for the optional replay |
-| [hidden_truth.jsonl](v2/hidden_truth.jsonl) | 500 | Simulator and evaluation only. Includes adversarial behavior and intentionally inaccurate observations. |
-| [birth_truth.jsonl](v2/birth_truth.jsonl) | 500 | Offline chart verification and art assignment only |
+| Field | Contents |
+| --- | --- |
+| `id`, `synthetic` | Stable ID and a marker for fictional data |
+| `member` | Participation, preferences, source permissions and the full conversational profile. See `profile.bio`, `profile.voice`, `profile.detail` and `profile.birth`. |
+| `location` | Home neighborhood, city, borough if applicable, state, country, ZIP code as a five-digit string and time zone. ZIP codes approximate neighborhoods. Birthplace is separate. |
+| `facets` | The person’s observations, including offers and interview answers. Preserve each observation’s privacy scope, source, confidence and time. |
+| `intents`, `presence` | Recorded requests, status, availability, routines and travel |
+| `edges` | All incoming and outgoing links, including blocks. To rebuild the graph, take only edges whose `from` equals the file’s `id`. |
+| `dating` | Separate scripted dating registration for 119 fictional adults. Otherwise null. |
+| `truth`, `birthTruth` | Evaluation only. The complete simulation persona, adversarial cases, hidden truth and reference birth. Four characters report an adult age that differs from their simulated age. |
+| `images` | One to five 512 × 512 JPEGs. Resolve `path` relative to the JSON file. Each entry includes type, intended foreground subject count and position, dimensions, byte length and SHA-256. |
 
-A character's stated birth is consistent with the age they claim. Four characters deliberately misstate their ages. The simulator retains the original age discrepancies. Fictional motivations and first impressions guide the choice of Sun and rising sign. These are creative associations. The matching engine receives neither birth charts nor image paths. A generated profile supplies no evidence of verification, review approval or real consent.
+## Image and chart notes
 
-## Character art
+The 500 records link to 911 JPEGs. There are 446 headshots, 126 full-body views, 123 activity photos, 130 group photos, 32 candid shots and 54 illustrations.
 
-[The image index](art/index.json) maps each ID to one 512 × 512 JPEG, SHA-256, sheet and tile. Codex CLI generated 446 fictional adult portraits and 54 separate illustrations for younger characters. The art uses simulated true ages. Reading its directory names in a matching feature would reveal protected evaluation data. Keep the entire collection offline and separate from member photos, uploads, dating scores and judge inputs.
+| Images per person | People |
+| ---: | ---: |
+| 1 | 258 |
+| 2 | 135 |
+| 3 | 62 |
+| 4 | 28 |
+| 5 | 17 |
 
-The [prompts](tools/prompts.json) record the requested tile order. The CLI used its built-in image generator with `gpt-6-luna` as the orchestrator. The generator returned contact sheets. The cropper locates grid seams, trims the edges, resizes each tile to 512 pixels, strips metadata and checks hashes. Many source tiles are smaller than 512 pixels. Visual details can vary from a written prompt. Image generation is stochastic. Use the stored files to reproduce a test.
+The first image is a generated headshot or an illustration. Additional adult images include full-body, activity, candid and group photos based on the first image. Codex CLI generated contact sheets using its image tool. The tiles were cropped, resized and stripped of metadata. Some are upscaled. Small differences in appearance, scenery, pose and background bystanders are expected. People in group shots are fictional extras. A group photo does not create a recorded relationship.
 
-## Reproduce and verify
+The 54 younger fictional characters have illustrations only. Treat the art and its metadata as offline research material. Image type can reveal hidden age information. Exclude these assets from live member photos, scoring and automated review. The Sun and rising signs correspond to the fictional birth date, place and time. Their relationship to personality is a writing choice.
 
-See [profile methods](tools/README.md) for birth calculations, optional independent checks and interview controls. Use Python 3.12 or later, Node 26 and ImageMagick 7. The application reads the version pinned in its own repository through `pnpm run data:sync`. Its default install skips all art and offline birth truth.
-
-```sh
-python3 tools/enrich.py --check
-node tools/portraits.mjs --check
-```
-
-To rebuild structured files in a clean working copy, keep v1 fixed. The [offer map](offer-tags.json) comes from the application's `scripts/synthetic/offer.ts`. The dating script takes stated preferences, interests and known available evenings. It fills missing slots and chooses goals and travel limits using a deterministic per-person seed.
-
-```sh
-python3 tools/enrich.py
-python3 tools/dating.py
-python3 tools/manifest.py
-git diff --exit-code -- v2
-```
-
-To create a new art edition, pass each prompt to Codex CLI using its built-in image generation. Inspect each result before saving it as `sheets/<sheet number>/original.png`. In a fresh output directory without old JPEGs, run `node tools/portraits.mjs --sheets sheets` followed by the check above. Original grids, logs, credentials and caches stay out of Git.
+**Never send an entire person file to the engine or a model.** The Network’s data installer separates the evaluation records from public inputs before simulation. The matcher uses scoped evidence and explicit permissions. A birth record, image or self-report cannot establish verified age or consent.

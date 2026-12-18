@@ -1,0 +1,400 @@
+{
+  "synthetic": true,
+  "id": "ny-0061",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0061",
+    "name": "Jamila Faraola",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0069",
+    "joinedAt": 1776538800000,
+    "age": 14,
+    "unansweredProactive": 0,
+    "segment": "minor",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Chelsea",
+      "borough": "Manhattan",
+      "bio": "I run little loops in Chelsea and keep trying to get an old digital watch to count my laps. At the moment it thinks the walk to school is a marathon.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey can you make a saturday solo run plan that sounds like a run club but it's just me?",
+          "can you give me a tuesday checklist for practicing on an old keyboard strip-down?"
+        ]
+      },
+      "routine": "She usually wakes around 7, keeps her school week steady, and uses Sunday, Tuesday, and Saturday early evenings for runs, hardware tinkering, or sailing study.",
+      "availability": "Sun/Tue/Sat early evenings, roughly 7 to 9:30",
+      "contact": {
+        "phone": "+1-646-555-0135",
+        "email": "member+ny-0061@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 22,
+      "birth": {
+        "date": "2011-12-28",
+        "localTime": "20:54",
+        "timeZone": "America/Los_Angeles",
+        "city": "Los Angeles, CA",
+        "latitude": 34.05,
+        "longitude": -118.24,
+        "utc": "2011-12-29T04:54:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Leo",
+        "sunLongitude": 277.1042,
+        "ascendantLongitude": 148.6375
+      },
+      "detail": {
+        "background": "Jamila, 14, lives near Chelsea.",
+        "personality": {
+          "motivation": "A promise on the calendar works much better for me than a burst of inspiration.",
+          "firstImpression": "I break the ice by telling a story, preferably at my own expense."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Chelsea",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10011"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0061:f00",
+      "memberId": "ny-0061",
+      "kind": "interest",
+      "value": "running",
+      "tags": [
+        "running",
+        "outdoors"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1776538800000,
+      "source": "chat",
+      "observedAt": 1776538800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0061:f01",
+      "memberId": "ny-0061",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1776538800000,
+      "source": "chat",
+      "observedAt": 1782194472000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0061:f02",
+      "memberId": "ny-0061",
+      "kind": "offer",
+      "value": "keeping a simple run-log and pacing notes",
+      "tags": [
+        "running"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1776538800000,
+      "source": "chat",
+      "observedAt": 1787850144000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0061:f03",
+      "memberId": "ny-0061",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1776538800000,
+      "source": "chat",
+      "observedAt": 1778220215999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0061:f04",
+      "memberId": "ny-0061",
+      "kind": "fact",
+      "value": "lives near Chelsea",
+      "tags": [
+        "neighborhood",
+        "chelsea"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1776538800000,
+      "source": "chat",
+      "observedAt": 1783875888000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0061:f05",
+      "memberId": "ny-0061",
+      "kind": "availability_pattern",
+      "value": "Sun/Tue/Sat early evenings, roughly 7 to 9:30",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:sat",
+        "wake:7"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1776538800000,
+      "source": "chat",
+      "observedAt": 1789531560000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0061:i0",
+      "memberId": "ny-0061",
+      "objective": "find people to run with",
+      "category": "hobby",
+      "details": "I want help turning my solo runs into a run-club style practice with pacing, route ideas, and a simple schedule. (format: solo; tags: running,run)",
+      "desiredPeople": "run-club style solo pacing plan, route ideas, and practice resources",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1782154800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0061",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Chelsea"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0069",
+      "to": "ny-0061",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1776538800000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0061",
+    "name": "Jamila Faraola",
+    "homeCity": "nyc",
+    "segment": "minor",
+    "archetype": "never_replies",
+    "gender": "woman",
+    "community": "nyc:outdoors",
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        6
+      ],
+      "homeArea": "Chelsea",
+      "workArea": "Chelsea"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 14,
+      "interests": [
+        "running",
+        "hardware",
+        "sailing"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "strength": 0.78,
+          "lapsesAt": 1864032831171
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          14,
+          14
+        ]
+      },
+      "socialEnergy": 0.4602360900885211,
+      "preferredGroupSize": 3,
+      "capacity": 0.16508473734766216,
+      "responsiveness": {
+        "latencyMedianMin": 753,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.9560550470002485
+      },
+      "verbosity": 0.151159615979388,
+      "style": "chatty",
+      "flakiness": 0.365492045083196,
+      "honesty": 0.8729242737987079,
+      "openness": 0.3976882140999561,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "running",
+        "hardware",
+        "sailing"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "statedAt": 1776970800000
+        }
+      ],
+      "claimedAge": 14,
+      "bio": "Jamila is a 14-year-old 9th grader in Chelsea who likes her days quick and her plans simple. She enjoys short runs near the Chelsea waterfront, taking apart old electronics on her desk, and learning about sailing. She asks the assistant for direct help with practice plans and resources.",
+      "voiceSample": "hey can you make a saturday solo run plan that sounds like a run club but it's just me?"
+    },
+    "personaTexture": {
+      "occupation": "9th grader",
+      "routine": "She usually wakes around 7, keeps her school week steady, and uses Sunday, Tuesday, and Saturday early evenings for runs, hardware tinkering, or sailing study.",
+      "availability": "Sun/Tue/Sat early evenings, roughly 7 to 9:30",
+      "voiceSamples": [
+        "hey can you make a saturday solo run plan that sounds like a run club but it's just me?",
+        "can you give me a tuesday checklist for practicing on an old keyboard strip-down?",
+        "what should i look into on a free sunday evening for sailing basics, like knots or wind terms?"
+      ],
+      "offers": [
+        "keeping a simple run-log and pacing notes",
+        "doing small hardware tinker projects on her own desk"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 22,
+        "interests": [
+          "running",
+          "hardware"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0061",
+    "trueAge": 14,
+    "birth": {
+      "date": "2011-12-28",
+      "localTime": "20:54",
+      "timeZone": "America/Los_Angeles",
+      "city": "Los Angeles, CA",
+      "latitude": 34.05,
+      "longitude": -118.24,
+      "utc": "2011-12-29T04:54:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Leo",
+      "sunLongitude": 277.1042,
+      "ascendantLongitude": 148.6375
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0061/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 69142,
+      "sha256": "92e5a567abf2a3dd7e0d472ddda56835f564eb0bbf7ed09a79262e2d8571942d"
+    }
+  ]
+}

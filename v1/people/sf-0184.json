@@ -1,0 +1,383 @@
+{
+  "synthetic": true,
+  "id": "sf-0184",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0184",
+    "name": "Oksana Tavcroft",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0039",
+    "joinedAt": 1788202800000,
+    "age": 14,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788858194569,
+        "lastSyncAt": 1791772806526,
+        "observations": 0
+      }
+    ],
+    "segment": "minor",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Noe Valley",
+      "occupation": "9th grader",
+      "bio": "Freshman in Noe Valley. I do yoga after homework. I want to try ceramics and see if I can make a little clay animal balance on one leg.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "plan ceramics"
+        ]
+      },
+      "contact": {
+        "phone": "+1-510-555-0155",
+        "email": "member+sf-0184@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 9,
+      "birth": {
+        "date": "2012-02-13",
+        "localTime": "01:18",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "2012-02-13T09:18:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Scorpio",
+        "sunLongitude": 324.0658,
+        "ascendantLongitude": 236.4225
+      },
+      "detail": {
+        "background": "Oksana, 14, lives near Noe Valley. A 9th grader.",
+        "personality": {
+          "motivation": "I like putting a familiar thing to an unexpected use.",
+          "firstImpression": "I listen for a while before I decide what to share."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Noe Valley",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94114"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0184:f00",
+      "memberId": "sf-0184",
+      "kind": "interest",
+      "value": "yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.76,
+      "validFrom": 1788202800000,
+      "source": "chat",
+      "observedAt": 1788202800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0184:f01",
+      "memberId": "sf-0184",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1788202800000,
+      "source": "chat",
+      "observedAt": 1789542792000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0184:f02",
+      "memberId": "sf-0184",
+      "kind": "fact",
+      "value": "lives near Noe Valley",
+      "tags": [
+        "neighborhood",
+        "noe_valley"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788202800000,
+      "source": "chat",
+      "observedAt": 1790882784000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0184:f03",
+      "memberId": "sf-0184",
+      "kind": "fact",
+      "value": "9th grader",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788202800000,
+      "source": "chat",
+      "observedAt": 1788601175999,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0184:i0",
+      "memberId": "sf-0184",
+      "objective": "try ceramics",
+      "category": "growth",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789153200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0184",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Noe Valley"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0039",
+      "to": "sf-0184",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788202800000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0184",
+    "name": "Oksana Tavcroft",
+    "homeCity": "sf",
+    "segment": "minor",
+    "archetype": "never_replies",
+    "gender": "woman",
+    "community": "sf:wellness",
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "homeArea": "Noe Valley",
+      "workArea": "Noe Valley"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 14,
+      "interests": [
+        "yoga",
+        "meditation",
+        "coffee",
+        "books",
+        "ceramics"
+      ],
+      "skills": [
+        "pottery_wheel"
+      ],
+      "desires": [
+        {
+          "id": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "strength": 0.7,
+          "lapsesAt": 1800679282332
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          14,
+          14
+        ]
+      },
+      "socialEnergy": 0.39684383143871266,
+      "preferredGroupSize": 3,
+      "capacity": 0.254753613095117,
+      "responsiveness": {
+        "latencyMedianMin": 683,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.9931805492366584
+      },
+      "verbosity": 0.04344768171124493,
+      "style": "terse",
+      "flakiness": 0.4195957911538991,
+      "honesty": 0.85,
+      "openness": 0.2124446693543256,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "yoga",
+        "meditation",
+        "coffee",
+        "books",
+        "ceramics"
+      ],
+      "statedSkills": [
+        "pottery_wheel"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "statedAt": 1789153200000
+        }
+      ],
+      "claimedAge": 14,
+      "bio": "Oksana is a 14-year-old 9th grader in Noe Valley who attends a public high school. She keeps fiction and specialty coffee notes on the fridge and does yoga near Golden Gate Park. She is learning to throw pottery on her own.",
+      "voiceSample": "plan ceramics"
+    },
+    "personaTexture": {
+      "occupation": "9th grader",
+      "routine": "Wakes around 7 and sleeps near 11. Uses Sun, Mon, Tue, and Thu evenings for yoga, meditation, or pottery practice.",
+      "availability": "Sun, Mon, Tue, Thu evenings",
+      "voiceSamples": [
+        "plan ceramics",
+        "throw steps",
+        "10 min plan"
+      ],
+      "offers": [
+        "throwing small bowls",
+        "short yoga sequences"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 9,
+        "interests": [
+          "yoga"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788858194569,
+          "lastSyncAt": 1791772806526,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0184",
+    "trueAge": 14,
+    "birth": {
+      "date": "2012-02-13",
+      "localTime": "01:18",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "2012-02-13T09:18:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Scorpio",
+      "sunLongitude": 324.0658,
+      "ascendantLongitude": 236.4225
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0184/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 81728,
+      "sha256": "af2598393ca43cc318b3d0de839dd5683efd1ed6a9ec2600ae21697f867f7ebc"
+    }
+  ]
+}

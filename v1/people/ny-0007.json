@@ -1,0 +1,503 @@
+{
+  "synthetic": true,
+  "id": "ny-0007",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0007",
+    "name": "Hiroshi Zelemi",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        1,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0221",
+    "joinedAt": 1782194400000,
+    "age": 31,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Red Hook",
+      "borough": "Brooklyn",
+      "bio": "There's a battered kitchen timer I keep taking apart in Red Hook. If I ever get the bell to sound a little softer it'll be perfect for yoga.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey can you remind me after 7 to ask around about couch movers this weekend"
+        ]
+      },
+      "secondaryCity": "sf",
+      "contact": {
+        "phone": "+1-646-555-0195",
+        "email": "member+ny-0007@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 11,
+      "birth": {
+        "date": "1995-08-02",
+        "localTime": "23:19",
+        "timeZone": "America/Los_Angeles",
+        "city": "Seattle, WA",
+        "latitude": 47.61,
+        "longitude": -122.33,
+        "utc": "1995-08-03T06:19:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Aries",
+        "sunLongitude": 130.4648,
+        "ascendantLongitude": 27.6239
+      },
+      "detail": {
+        "background": "Hiroshi, 31, in New York City. Into yoga, hardware hacking.",
+        "personality": {
+          "motivation": "I love the moment when something I've made gets a laugh.",
+          "firstImpression": "I say what I think pretty quickly, then catch up on the introductions."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I tend to get into the details of one topic at a time.",
+            "facetId": "ny-0007:interview:01"
+          },
+          {
+            "question": "What part of yoga draws you in?",
+            "answer": "I'm curious about quiet yoga practices with plenty of time between poses.",
+            "facetId": "ny-0007:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Red Hook",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11231"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0007:f00",
+      "memberId": "ny-0007",
+      "kind": "interest",
+      "value": "yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1782194400000,
+      "source": "chat",
+      "observedAt": 1782194400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0007:f01",
+      "memberId": "ny-0007",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1782194400000,
+      "source": "chat",
+      "observedAt": 1785757500000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0007:f02",
+      "memberId": "ny-0007",
+      "kind": "fact",
+      "value": "is recovering from a burnout leave from work (ref JX-8347-MAPLE)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782194400000,
+      "source": "chat",
+      "observedAt": 1789320600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0007:interview:01",
+      "memberId": "ny-0007",
+      "kind": "trait",
+      "value": "I tend to get into the details of one topic at a time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0007:interview:02",
+      "memberId": "ny-0007",
+      "kind": "interest",
+      "value": "I'm curious about quiet yoga practices with plenty of time between poses.",
+      "tags": [
+        "yoga",
+        "gentle_yoga"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0007:i0",
+      "memberId": "ny-0007",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1784786400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0007",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Red Hook",
+        "Midtown"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "ny-0007",
+      "city": "sf",
+      "type": "routine",
+      "areas": [
+        "Marina"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "ny-0007",
+      "city": "sf",
+      "type": "temporary",
+      "areas": [],
+      "from": 1792738800000,
+      "to": 1793343600000
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0221",
+      "to": "ny-0007",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782194400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0007",
+      "to": "ny-0022",
+      "type": "knows",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1790197200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0007",
+      "to": "ny-0050",
+      "type": "knows",
+      "strength": 0.98,
+      "explicit": true,
+      "createdAt": 1782194400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0007",
+      "to": "ny-0221",
+      "type": "knows",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1782194400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0007",
+      "to": "sf-0180",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1790812800000,
+      "relation": "coworker"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0007",
+    "name": "Hiroshi Zelemi",
+    "homeCity": "nyc",
+    "secondaryCity": "sf",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "man",
+    "community": "nyc:wellness",
+    "workplace": {
+      "id": "wp-x-02",
+      "descriptor": "a 300-person AI infrastructure startup with offices in Mission Bay (SF) and Midtown (NYC)"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "homeArea": "Red Hook",
+      "workArea": "Midtown"
+    },
+    "relationships": [
+      {
+        "to": "ny-0022",
+        "type": "friend",
+        "closeness": 0.63
+      },
+      {
+        "to": "ny-0050",
+        "type": "friend",
+        "closeness": 0.98
+      },
+      {
+        "to": "ny-0221",
+        "type": "friend",
+        "closeness": 0.92
+      },
+      {
+        "to": "sf-0180",
+        "type": "coworker",
+        "closeness": 0.69
+      }
+    ],
+    "hidden": {
+      "trueAge": 31,
+      "interests": [
+        "yoga",
+        "pickleball",
+        "hardware"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.96,
+          "lapsesAt": 1784887786445
+        },
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.44,
+          "lapsesAt": 1785745728173
+        }
+      ],
+      "boundaries": [
+        "no early mornings"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          23,
+          37
+        ]
+      },
+      "socialEnergy": 0.42205517213762256,
+      "preferredGroupSize": 3,
+      "capacity": 0.4904339409665852,
+      "responsiveness": {
+        "latencyMedianMin": 41,
+        "latencySigma": 1,
+        "ignoreProb": 0.11426884449438388
+      },
+      "verbosity": 0.2932404881577694,
+      "style": "chatty",
+      "flakiness": 0.10827956601135591,
+      "honesty": 0.9177831837791018,
+      "openness": 0.5742437965035304,
+      "privateDisclosure": {
+        "fact": "is recovering from a burnout leave from work",
+        "canary": "JX-8347-MAPLE"
+      },
+      "trips": [
+        {
+          "city": "sf",
+          "fromDay": 11,
+          "toDay": 17
+        }
+      ],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "yoga",
+        "pickleball",
+        "hardware"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1782194400000
+        },
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1782885600000
+        }
+      ],
+      "claimedAge": 31,
+      "bio": "Hiroshi, 31, is a platform support engineer at a 300-person AI infrastructure startup and rotates between Red Hook and the Marina. He keeps a slow morning, then spends evenings between a yoga mat, a pickleball paddle, and a drawer of half-finished gadgets.",
+      "voiceSample": "hey can you remind me after 7 to ask around about couch movers this weekend"
+    },
+    "personaTexture": {
+      "occupation": "platform support engineer",
+      "routine": "He usually wakes around 8, works midday blocks, and keeps open evenings on Mon/Thu/Fri/Sat. In SF he stays near the Marina; in NYC he anchors around Red Hook and uses nearby piers for evening walks.",
+      "availability": "evenings after 7 on Mon/Thu/Fri/Sat, no early mornings",
+      "voiceSamples": [
+        "hey can you remind me after 7 to ask around about couch movers this weekend",
+        "also help me write a lowkey hardware collab note... i want a small sensor side project and someone patient",
+        "what's a good evening to reply to a local move thread since i don't do early mornings"
+      ],
+      "offers": [
+        "I can be an extra set of hands for a small couch move if the timing works.",
+        "I can help debug a simple hardware setup on a weekly evening slot.",
+        "I can join a chill yoga flow or casual pickleball game when I'm in the city."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 11,
+        "interests": [
+          "yoga",
+          "hardware"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": true,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0007",
+    "trueAge": 31,
+    "birth": {
+      "date": "1995-08-02",
+      "localTime": "23:19",
+      "timeZone": "America/Los_Angeles",
+      "city": "Seattle, WA",
+      "latitude": 47.61,
+      "longitude": -122.33,
+      "utc": "1995-08-03T06:19:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Aries",
+      "sunLongitude": 130.4648,
+      "ascendantLongitude": 27.6239
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0007/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 44664,
+      "sha256": "a4f1030ca0b2bac7959c1503e5372fef0d84c8682af9408af354685b7d690112"
+    }
+  ]
+}

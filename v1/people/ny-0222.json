@@ -1,0 +1,876 @@
+{
+  "synthetic": true,
+  "id": "ny-0222",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0222",
+    "name": "Niamh Jasola",
+    "homeCity": "nyc",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0172",
+    "joinedAt": 1788469200000,
+    "age": 32,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788786666420,
+        "lastSyncAt": 1791577703210,
+        "observations": 3
+      },
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791614324896,
+        "lastSyncAt": 1791765095136,
+        "observations": 1
+      },
+      {
+        "source": "luma",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789879900985,
+        "lastSyncAt": 1791793131653,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Red Hook",
+      "borough": "Brooklyn",
+      "occupation": "Community planning facilitator",
+      "bio": "I help run planning discussions in Red Hook 🗺️ My most useful prop is a homemade board game where everybody gets the same budget to redesign a block.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": [
+          "Can you help me pick a quick board game for four people tonight? Something fun, not a 90-minute rules seminar 😅🎲",
+          "I’ve got a free evening and a sudden urge to rally—what’s a good way to find a tennis hit nearby? 🎾✨",
+          "I said yes to helping move a big table this weekend 🚚💪 Can you help me make a simple checklist so I don’t forget anything?"
+        ]
+      },
+      "routine": "She’s usually up around 9 and winding down by 10, with a week that leaves room for spontaneous plans. Sunday, Monday, Thursday, and Friday evenings are generally open.",
+      "availability": "Sunday, Monday, Thursday, and Friday evenings",
+      "contact": {
+        "phone": "+1-718-555-0172",
+        "email": "member+ny-0222@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 105,
+      "birth": {
+        "date": "1993-12-06",
+        "localTime": "23:44",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1993-12-07T04:44:00Z",
+        "sunSign": "Sagittarius",
+        "risingSign": "Virgo",
+        "sunLongitude": 255.0847,
+        "ascendantLongitude": 166.4861
+      },
+      "detail": {
+        "background": "Niamh Jasola, 32, lives in Red Hook and helps people think through how city neighborhoods can work better. She’s a strong tennis player, always up for a board game, and has a truck and strong arms for the occasional team haul.",
+        "personality": {
+          "motivation": "My favorite way to learn a place is to take a different route back.",
+          "firstImpression": "I'm the person who double-checks the directions on the way in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like doing a small task together while we talk.",
+            "facetId": "ny-0222:interview:01"
+          },
+          {
+            "question": "What part of urbanism and housing draws you in?",
+            "answer": "I keep coming back to how street design changes a walk to the bus stop.",
+            "facetId": "ny-0222:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Red Hook",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11231"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0222:f00",
+      "memberId": "ny-0222",
+      "kind": "interest",
+      "value": "board games",
+      "tags": [
+        "board_games",
+        "play"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1788469200000,
+      "source": "chat",
+      "observedAt": 1788469200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0222:f01",
+      "memberId": "ny-0222",
+      "kind": "interest",
+      "value": "urbanism and housing",
+      "tags": [
+        "urbanism",
+        "civic"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1788469200000,
+      "source": "chat",
+      "observedAt": 1789710624000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0222:f02",
+      "memberId": "ny-0222",
+      "kind": "interest",
+      "value": "tennis",
+      "tags": [
+        "tennis",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.85,
+      "validFrom": 1788469200000,
+      "source": "chat",
+      "observedAt": 1790952048000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0222:f03",
+      "memberId": "ny-0222",
+      "kind": "skill",
+      "value": "strong tennis player",
+      "tags": [
+        "tennis_coach",
+        "tennis"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788469200000,
+      "source": "chat",
+      "observedAt": 1788838271999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0222:f04",
+      "memberId": "ny-0222",
+      "kind": "skill",
+      "value": "has a truck and strong arms",
+      "tags": [
+        "moving_help"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788469200000,
+      "source": "chat",
+      "observedAt": 1790079696000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0222:f05",
+      "memberId": "ny-0222",
+      "kind": "offer",
+      "value": "I’ll bring a board game and teach the rules.",
+      "tags": [
+        "board_games"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788469200000,
+      "source": "chat",
+      "observedAt": 1791321120000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0222:f06",
+      "memberId": "ny-0222",
+      "kind": "offer",
+      "value": "I’m happy to rally or play a tennis set.",
+      "tags": [
+        "tennis"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788469200000,
+      "source": "chat",
+      "observedAt": 1789207343999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0222:f07",
+      "memberId": "ny-0222",
+      "kind": "offer",
+      "value": "I can help haul a bulky item with my truck.",
+      "tags": [
+        "moving_help"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788469200000,
+      "source": "chat",
+      "observedAt": 1790448767999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0222:f08",
+      "memberId": "ny-0222",
+      "kind": "preference",
+      "value": "Not interested in crypto pitches",
+      "tags": [
+        "dealbreaker:crypto"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788469200000,
+      "source": "chat",
+      "observedAt": 1791690192000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0222:f09",
+      "memberId": "ny-0222",
+      "kind": "fact",
+      "value": "lives near Red Hook",
+      "tags": [
+        "neighborhood",
+        "red_hook"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788469200000,
+      "source": "chat",
+      "observedAt": 1789576416000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0222:f10",
+      "memberId": "ny-0222",
+      "kind": "fact",
+      "value": "works as Community planning facilitator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788469200000,
+      "source": "chat",
+      "observedAt": 1790817840000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0222:f11",
+      "memberId": "ny-0222",
+      "kind": "availability_pattern",
+      "value": "Sunday, Monday, Thursday, and Friday evenings",
+      "tags": [
+        "evening:sun",
+        "evening:mon",
+        "evening:thu",
+        "evening:fri",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788469200000,
+      "source": "chat",
+      "observedAt": 1788704064000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0222:s12",
+      "memberId": "ny-0222",
+      "kind": "interest",
+      "value": "buys tickets for tennis",
+      "tags": [
+        "tennis",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.69,
+      "validFrom": 1791436464542,
+      "source": "gmail",
+      "observedAt": 1791436464542,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0222:s13",
+      "memberId": "ny-0222",
+      "kind": "interest",
+      "value": "buys tickets for film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.5,
+      "validFrom": 1779501506520,
+      "source": "gmail",
+      "observedAt": 1779501506520,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0222:s14",
+      "memberId": "ny-0222",
+      "kind": "fact",
+      "value": "work email domain suggests a small business",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.76,
+      "validFrom": 1779109083317,
+      "source": "gmail",
+      "observedAt": 1779109083317,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0222:s15",
+      "memberId": "ny-0222",
+      "kind": "availability_pattern",
+      "value": "calendar usually free sun/mon/thu/fri evenings",
+      "tags": [
+        "evening:sun",
+        "evening:mon",
+        "evening:thu",
+        "evening:fri"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1790132795327,
+      "source": "google_calendar",
+      "observedAt": 1790132795327,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0222:s16",
+      "memberId": "ny-0222",
+      "kind": "interest",
+      "value": "went to 1 climate tech event via Luma this year",
+      "tags": [
+        "climate_tech",
+        "tech",
+        "events"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1788447917031,
+      "source": "luma",
+      "observedAt": 1788447917031,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0222:interview:01",
+      "memberId": "ny-0222",
+      "kind": "trait",
+      "value": "I like doing a small task together while we talk.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0222:interview:02",
+      "memberId": "ny-0222",
+      "kind": "interest",
+      "value": "I keep coming back to how street design changes a walk to the bus stop.",
+      "tags": [
+        "urbanism",
+        "pedestrian_design"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0222:i0",
+      "memberId": "ny-0222",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I’d like to make a few new friends in the city, ideally through easygoing plans we can actually repeat. (format: small_group; tags: friends)",
+      "desiredPeople": "Friendly locals who enjoy low-pressure hangs and are up for trying something spontaneous",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789506000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0222",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Red Hook"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0172",
+      "to": "ny-0222",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788469200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0222",
+      "to": "ny-0091",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790636400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0030",
+      "to": "ny-0222",
+      "type": "knows",
+      "strength": 0.43,
+      "explicit": true,
+      "createdAt": 1788469200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0089",
+      "to": "ny-0222",
+      "type": "knows",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1791068400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0091",
+      "to": "ny-0222",
+      "type": "knows",
+      "strength": 0.94,
+      "explicit": true,
+      "createdAt": 1790636400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0114",
+      "to": "ny-0222",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1788469200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0217",
+      "to": "ny-0222",
+      "type": "knows",
+      "strength": 0.88,
+      "explicit": true,
+      "createdAt": 1788469200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0219",
+      "to": "ny-0222",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1788469200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0222",
+      "to": "ny-0243",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1789210800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0222",
+      "to": "ny-0091",
+      "type": "vouched_for",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1790636400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0222",
+    "name": "Niamh Jasola",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "very_active",
+    "gender": "woman",
+    "community": "nyc:sports_games",
+    "routine": {
+      "wake": 9,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "homeArea": "Red Hook",
+      "workArea": "Red Hook"
+    },
+    "relationships": [
+      {
+        "to": "ny-0030",
+        "type": "friend",
+        "closeness": 0.43
+      },
+      {
+        "to": "ny-0089",
+        "type": "friend",
+        "closeness": 0.85
+      },
+      {
+        "to": "ny-0091",
+        "type": "friend",
+        "closeness": 0.94
+      },
+      {
+        "to": "ny-0114",
+        "type": "friend",
+        "closeness": 0.64
+      },
+      {
+        "to": "ny-0217",
+        "type": "friend",
+        "closeness": 0.88
+      },
+      {
+        "to": "ny-0219",
+        "type": "friend",
+        "closeness": 0.51
+      },
+      {
+        "to": "ny-0243",
+        "type": "friend",
+        "closeness": 0.62
+      }
+    ],
+    "hidden": {
+      "trueAge": 32,
+      "interests": [
+        "board_games",
+        "urbanism",
+        "tennis"
+      ],
+      "skills": [
+        "tennis_coach",
+        "moving_help"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.83,
+          "lapsesAt": 1790322851685
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          27,
+          39
+        ]
+      },
+      "socialEnergy": 0.8133529851488798,
+      "preferredGroupSize": 4,
+      "capacity": 0.9976766747013441,
+      "responsiveness": {
+        "latencyMedianMin": 11,
+        "latencySigma": 0.8,
+        "ignoreProb": 0.03082469092908293
+      },
+      "verbosity": 0.6419238459307477,
+      "style": "emoji-heavy",
+      "flakiness": 0.04569686034869323,
+      "honesty": 0.9557807535980828,
+      "openness": 0.8721990107468051,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "board_games",
+        "urbanism",
+        "tennis"
+      ],
+      "statedSkills": [
+        "tennis_coach",
+        "moving_help"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1789506000000
+        }
+      ],
+      "claimedAge": 32,
+      "bio": "Niamh Jasola, 32, lives in Red Hook and helps people think through how city neighborhoods can work better. She’s a strong tennis player, always up for a board game, and has a truck and strong arms for the occasional team haul.",
+      "voiceSample": "Can you help me pick a quick board game for four people tonight? Something fun, not a 90-minute rules seminar 😅🎲"
+    },
+    "personaTexture": {
+      "occupation": "Community planning facilitator",
+      "routine": "She’s usually up around 9 and winding down by 10, with a week that leaves room for spontaneous plans. Sunday, Monday, Thursday, and Friday evenings are generally open.",
+      "availability": "Sunday, Monday, Thursday, and Friday evenings",
+      "voiceSamples": [
+        "Can you help me pick a quick board game for four people tonight? Something fun, not a 90-minute rules seminar 😅🎲",
+        "I’ve got a free evening and a sudden urge to rally—what’s a good way to find a tennis hit nearby? 🎾✨",
+        "I said yes to helping move a big table this weekend 🚚💪 Can you help me make a simple checklist so I don’t forget anything?"
+      ],
+      "offers": [
+        "I’ll bring a board game and teach the rules.",
+        "I’m happy to rally or play a tennis set.",
+        "I can help haul a bulky item with my truck."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 105,
+        "interests": [
+          "board_games",
+          "urbanism",
+          "tennis"
+        ],
+        "skills": [
+          "tennis_coach",
+          "moving_help"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788786666420,
+          "lastSyncAt": 1791577703210,
+          "observations": 3
+        },
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791614324896,
+          "lastSyncAt": 1791765095136,
+          "observations": 1
+        },
+        {
+          "source": "luma",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789879900985,
+          "lastSyncAt": 1791793131653,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "ny-0222:s12": {
+          "truth": "correct"
+        },
+        "ny-0222:s13": {
+          "truth": "wrong_inference",
+          "note": "tickets bought for someone else"
+        },
+        "ny-0222:s14": {
+          "truth": "correct"
+        },
+        "ny-0222:s15": {
+          "truth": "correct"
+        },
+        "ny-0222:s16": {
+          "truth": "wrong_inference",
+          "note": "tagged along with a friend once"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0222",
+    "trueAge": 32,
+    "birth": {
+      "date": "1993-12-06",
+      "localTime": "23:44",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1993-12-07T04:44:00Z",
+      "sunSign": "Sagittarius",
+      "risingSign": "Virgo",
+      "sunLongitude": 255.0847,
+      "ascendantLongitude": 166.4861
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0222/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 57080,
+      "sha256": "b9ab6ac07e741be0a2c6bfc6fccdf8a70abc6f628df8eb30f6c76637710ca553"
+    }
+  ]
+}

@@ -1,0 +1,484 @@
+{
+  "synthetic": true,
+  "id": "ny-0207",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0207",
+    "name": "Hana Duniku",
+    "homeCity": "nyc",
+    "state": "paused",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0120",
+    "joinedAt": 1787461200000,
+    "age": 28,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "strava",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1789820830804,
+        "lastSyncAt": 1789820830804,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Sunnyside",
+      "borough": "Queens",
+      "bio": "i love a hike with a good place to sit halfway up. i bring a pencil from sunnyside and try to draw the outline of the hills in one continuous line.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey, can u help me write 3 questions to ask a senior ai person about learning new tools without getting overwhelmed?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-212-555-0124",
+        "email": "member+ny-0207@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 8,
+      "birth": {
+        "date": "1998-03-18",
+        "localTime": "08:34",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1998-03-18T13:34:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Taurus",
+        "sunLongitude": 357.7526,
+        "ascendantLongitude": 55.0029
+      },
+      "detail": {
+        "background": "Hana, 28, lives near Sunnyside. Into hiking.",
+        "personality": {
+          "motivation": "A certain sound can bring a whole day back to me.",
+          "firstImpression": "I take my time settling in and usually find a comfortable spot to stay."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i love a conversation that keeps going where we left off last time.",
+            "facetId": "ny-0207:interview:01"
+          },
+          {
+            "question": "What part of hiking draws you in?",
+            "answer": "i especially like short day hikes where there's time to stop and identify trees.",
+            "facetId": "ny-0207:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Queens",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Sunnyside",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11104"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0207:f00",
+      "memberId": "ny-0207",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1787461200000,
+      "source": "chat",
+      "observedAt": 1787461200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0207:f01",
+      "memberId": "ny-0207",
+      "kind": "fact",
+      "value": "lives near Sunnyside",
+      "tags": [
+        "neighborhood",
+        "sunnyside"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787461200000,
+      "source": "chat",
+      "observedAt": 1789075584000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0207:s02",
+      "memberId": "ny-0207",
+      "kind": "interest",
+      "value": "logs hiking activities",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1782199905679,
+      "source": "strava",
+      "observedAt": 1782199905679,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0207:s03",
+      "memberId": "ny-0207",
+      "kind": "fact",
+      "value": "hiking routes start around Sunnyside",
+      "tags": [
+        "place",
+        "sunnyside"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.73,
+      "validFrom": 1786235868776,
+      "source": "strava",
+      "observedAt": 1786235868776,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0207:s04",
+      "memberId": "ny-0207",
+      "kind": "availability_pattern",
+      "value": "usually hiking around 7am on weekdays",
+      "tags": [
+        "wake:7"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.69,
+      "validFrom": 1781656124038,
+      "source": "strava",
+      "observedAt": 1781656124038,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0207:interview:01",
+      "memberId": "ny-0207",
+      "kind": "trait",
+      "value": "i love a conversation that keeps going where we left off last time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0207:interview:02",
+      "memberId": "ny-0207",
+      "kind": "interest",
+      "value": "i especially like short day hikes where there's time to stop and identify trees.",
+      "tags": [
+        "hiking",
+        "day_hikes"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0207:i0",
+      "memberId": "ny-0207",
+      "objective": "get advice from someone senior in AI",
+      "category": "professional",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1791694800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0207",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Sunnyside",
+        "Flatiron"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0120",
+      "to": "ny-0207",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787461200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0120",
+      "to": "ny-0207",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1787461200000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0207",
+    "name": "Hana Duniku",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "nyc:tech",
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "homeArea": "Sunnyside",
+      "workArea": "Flatiron"
+    },
+    "relationships": [
+      {
+        "to": "ny-0120",
+        "type": "friend",
+        "closeness": 0.49
+      }
+    ],
+    "hidden": {
+      "trueAge": 28,
+      "interests": [
+        "ai",
+        "hiking",
+        "crypto",
+        "photography",
+        "board_games"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "strength": 0.51,
+          "lapsesAt": 1819820467162
+        }
+      ],
+      "boundaries": [
+        "no early mornings",
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          20,
+          37
+        ]
+      },
+      "socialEnergy": 0.1755872963826834,
+      "preferredGroupSize": 2,
+      "capacity": 0.4596105871043964,
+      "responsiveness": {
+        "latencyMedianMin": 118,
+        "latencySigma": 1,
+        "ignoreProb": 0.09873880741641908
+      },
+      "verbosity": 0.43985271470716414,
+      "style": "lowercase-casual",
+      "flakiness": 0.07638486865797248,
+      "honesty": 0.694156842015218,
+      "openness": 0.8717300418058831,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "crypto",
+        "board_games",
+        "hiking",
+        "photography",
+        "cooking"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "statedAt": 1789102800000
+        }
+      ],
+      "claimedAge": 28,
+      "bio": "Hana is a 28-year-old board game shop assistant in Sunnyside, Queens, who keeps her social life to one or two people. She likes hiking near the Gantry Plaza area, shooting candid street photos, and trying new recipes after work.",
+      "voiceSample": "hey, can u help me write 3 questions to ask a senior ai person about learning new tools without getting overwhelmed?"
+    },
+    "personaTexture": {
+      "occupation": "board game shop assistant",
+      "routine": "She usually wakes around 7am, works weekday mornings, and sleeps by 11pm. Her open nights are Sunday, Monday, Wednesday, and Thursday, which she mostly keeps low-key.",
+      "availability": "sun/mon/wed/thu evenings after 7",
+      "voiceSamples": [
+        "hey, can u help me write 3 questions to ask a senior ai person about learning new tools without getting overwhelmed?",
+        "i have wednesday night open, what are 2 easy dinner ideas i can make while i test new board games?",
+        "remind me to take photos around sunnyside tomorrow and keep my plans to one person max."
+      ],
+      "offers": [
+        "i can help pick simple board games for tiny groups",
+        "i can suggest low-key hiking photo stops in public parks",
+        "i can do a quick beta-read of meetup notes before posting"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 8,
+        "interests": [
+          "hiking"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "strava",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1789820830804,
+          "lastSyncAt": 1789820830804,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "ny-0207:s02": {
+          "truth": "correct"
+        },
+        "ny-0207:s03": {
+          "truth": "correct"
+        },
+        "ny-0207:s04": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0207",
+    "trueAge": 28,
+    "birth": {
+      "date": "1998-03-18",
+      "localTime": "08:34",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1998-03-18T13:34:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Taurus",
+      "sunLongitude": 357.7526,
+      "ascendantLongitude": 55.0029
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0207/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 52262,
+      "sha256": "5fd98c394665cf682be239fbd51cf9a6712fe61c24cbf2b811482c88a6762577"
+    }
+  ]
+}

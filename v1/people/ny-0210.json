@@ -1,0 +1,732 @@
+{
+  "synthetic": true,
+  "id": "ny-0210",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0210",
+    "name": "Kit Haramba",
+    "homeCity": "nyc",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        21,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0184",
+    "joinedAt": 1790776800000,
+    "age": 32,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791145205646,
+        "lastSyncAt": 1791696367380,
+        "observations": 7
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "they/them",
+      "neighborhood": "Bushwick",
+      "borough": "Brooklyn",
+      "bio": "i've been practicing a few quiet minutes at the window in bushwick. the dogs going past make it pretty hard to keep a straight face. i'd love to compare morning routines with other parents.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "parent meetups after 7"
+        ]
+      },
+      "contact": {
+        "phone": "+1-718-555-0144",
+        "email": "member+ny-0210@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 5,
+      "birth": {
+        "date": "1993-11-10",
+        "localTime": "16:17",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1993-11-10T21:17:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Taurus",
+        "sunLongitude": 228.4888,
+        "ascendantLongitude": 41.2195
+      },
+      "detail": {
+        "background": "Kit, 32, in New York City. Into dogs, meditation.",
+        "personality": {
+          "motivation": "I like getting past the easy answer, even on a tiny question.",
+          "firstImpression": "People tell me I sound calm even when I'm a little nervous."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i need a few minutes to get comfortable around new people.",
+            "facetId": "ny-0210:interview:01"
+          },
+          {
+            "question": "What part of meditation draws you in?",
+            "answer": "i'm curious about short walking meditations that fit around ordinary errands.",
+            "facetId": "ny-0210:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Bushwick",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11237"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0210:f00",
+      "memberId": "ny-0210",
+      "kind": "interest",
+      "value": "dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1790776800000,
+      "source": "chat",
+      "observedAt": 1790776800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0210:f01",
+      "memberId": "ny-0210",
+      "kind": "interest",
+      "value": "meditation",
+      "tags": [
+        "meditation",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.85,
+      "validFrom": 1790776800000,
+      "source": "chat",
+      "observedAt": 1791164412000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0210:f02",
+      "memberId": "ny-0210",
+      "kind": "skill",
+      "value": "works in climate policy",
+      "tags": [
+        "climate_policy",
+        "climate_tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790776800000,
+      "source": "chat",
+      "observedAt": 1791552024000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0210:s03",
+      "memberId": "ny-0210",
+      "kind": "interest",
+      "value": "subscribes to newsletters about photography",
+      "tags": [
+        "photography",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.77,
+      "validFrom": 1785952983650,
+      "source": "gmail",
+      "observedAt": 1785952983650,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0210:s04",
+      "memberId": "ny-0210",
+      "kind": "interest",
+      "value": "subscribes to newsletters about parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.61,
+      "validFrom": 1783552332192,
+      "source": "gmail",
+      "observedAt": 1783552332192,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0210:s05",
+      "memberId": "ny-0210",
+      "kind": "interest",
+      "value": "subscribes to newsletters about film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.47,
+      "validFrom": 1781472669315,
+      "source": "gmail",
+      "observedAt": 1781472669315,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0210:s06",
+      "memberId": "ny-0210",
+      "kind": "interest",
+      "value": "receipts suggest a natural wine habit",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.7,
+      "validFrom": 1789848571357,
+      "source": "gmail",
+      "observedAt": 1789848571357,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0210:s07",
+      "memberId": "ny-0210",
+      "kind": "fact",
+      "value": "work email domain suggests a 12-person pediatric dental practice",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.82,
+      "validFrom": 1788328135424,
+      "source": "gmail",
+      "observedAt": 1788328135424,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0210:s08",
+      "memberId": "ny-0210",
+      "kind": "fact",
+      "value": "newsletters from LGBTQ+ community organizations",
+      "tags": [
+        "sensitive",
+        "sensitive:sexuality"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.69,
+      "validFrom": 1780424979229,
+      "source": "gmail",
+      "observedAt": 1780424979229,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "sexuality"
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0210:s09",
+      "memberId": "ny-0210",
+      "kind": "fact",
+      "value": "receives a child's school newsletters (school withheld)",
+      "tags": [
+        "sensitive",
+        "sensitive:children"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.6,
+      "validFrom": 1787716452549,
+      "source": "gmail",
+      "observedAt": 1787716452549,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "children"
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0210:interview:01",
+      "memberId": "ny-0210",
+      "kind": "trait",
+      "value": "i need a few minutes to get comfortable around new people.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0210:interview:02",
+      "memberId": "ny-0210",
+      "kind": "interest",
+      "value": "i'm curious about short walking meditations that fit around ordinary errands.",
+      "tags": [
+        "meditation",
+        "walking_meditation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0210:i0",
+      "memberId": "ny-0210",
+      "objective": "meet other parents nearby",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791036000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0210",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Bushwick",
+        "Chinatown"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0184",
+      "to": "ny-0210",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790776800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0018",
+      "to": "ny-0210",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1790776800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0035",
+      "to": "ny-0210",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1790776800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0038",
+      "to": "ny-0210",
+      "type": "knows",
+      "strength": 0.31,
+      "explicit": true,
+      "createdAt": 1790776800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0064",
+      "to": "ny-0210",
+      "type": "knows",
+      "strength": 0.37,
+      "explicit": true,
+      "createdAt": 1790776800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0087",
+      "to": "ny-0210",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1790776800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0210",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1790776800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0184",
+      "to": "ny-0210",
+      "type": "knows",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1790776800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0210",
+      "to": "ny-0240",
+      "type": "knows",
+      "strength": 0.38,
+      "explicit": true,
+      "createdAt": 1790971200000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0210",
+    "name": "Kit Haramba",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "nonbinary",
+    "community": "nyc:family",
+    "workplace": {
+      "id": "wp-nyc-20",
+      "descriptor": "a 12-person pediatric dental practice in Chinatown"
+    },
+    "routine": {
+      "wake": 5,
+      "sleep": 21,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        4
+      ],
+      "homeArea": "Bushwick",
+      "workArea": "Chinatown"
+    },
+    "relationships": [
+      {
+        "to": "ny-0018",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "ny-0035",
+        "type": "coworker",
+        "closeness": 0.59
+      },
+      {
+        "to": "ny-0038",
+        "type": "coworker",
+        "closeness": 0.31
+      },
+      {
+        "to": "ny-0064",
+        "type": "coworker",
+        "closeness": 0.37
+      },
+      {
+        "to": "ny-0087",
+        "type": "coworker",
+        "closeness": 0.44
+      },
+      {
+        "to": "ny-0100",
+        "type": "coworker",
+        "closeness": 0.68
+      },
+      {
+        "to": "ny-0184",
+        "type": "friend",
+        "closeness": 0.95
+      },
+      {
+        "to": "ny-0240",
+        "type": "friend",
+        "closeness": 0.38
+      }
+    ],
+    "hidden": {
+      "trueAge": 32,
+      "interests": [
+        "ai",
+        "wine",
+        "photography",
+        "dogs",
+        "ceramics",
+        "parenting"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.99,
+          "lapsesAt": 1859566331234
+        }
+      ],
+      "boundaries": [
+        "no early mornings"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          25,
+          36
+        ]
+      },
+      "socialEnergy": 0.6061761788334608,
+      "preferredGroupSize": 3,
+      "capacity": 0.03455290792727944,
+      "responsiveness": {
+        "latencyMedianMin": 198,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.2114481550289258
+      },
+      "verbosity": 0.08028031764758586,
+      "style": "lowercase-casual",
+      "flakiness": 0.10724644852794818,
+      "honesty": 0.5892476927489043,
+      "openness": 0.5653538229875932,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "dogs",
+        "parenting",
+        "ai",
+        "photography",
+        "ceramics",
+        "meditation",
+        "dancing"
+      ],
+      "statedSkills": [
+        "climate_policy"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1791036000000
+        }
+      ],
+      "claimedAge": 32,
+      "bio": "Kit is a 32-year-old they/them parent in Bushwick who runs the front office for a 12-person pediatric dental practice in Chinatown. They balance climate policy research, dog walks, and late-night ceramics while aiming to be asleep by 9. Kit is looking for a few nearby parents for low-key evening ideas.",
+      "voiceSample": "parent meetups after 7"
+    },
+    "personaTexture": {
+      "occupation": "practice operations manager",
+      "routine": "Kit wakes around 5 for a short meditation before the kids, works long hours in Chinatown, and keeps Thursday evenings free for a quick dance class, park walk, or parent meetup. By 9 they are usually asleep.",
+      "availability": "Thursday evenings after 7",
+      "voiceSamples": [
+        "parent meetups after 7",
+        "thu 7 dance remind",
+        "ai tools for busy parents"
+      ],
+      "offers": [
+        "i can share quick ai tools that save busy parents time",
+        "i can bring a camera to a park meetup and send a few photos",
+        "i can help organize a short after-hours walk or coffee"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 5,
+        "interests": [
+          "dogs",
+          "meditation"
+        ],
+        "skills": [
+          "climate_policy"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791145205646,
+          "lastSyncAt": 1791696367380,
+          "observations": 7
+        }
+      ],
+      "observationTruth": {
+        "ny-0210:s03": {
+          "truth": "correct"
+        },
+        "ny-0210:s04": {
+          "truth": "correct"
+        },
+        "ny-0210:s05": {
+          "truth": "wrong_inference",
+          "note": "newsletter they never open"
+        },
+        "ny-0210:s06": {
+          "truth": "correct"
+        },
+        "ny-0210:s07": {
+          "truth": "correct"
+        },
+        "ny-0210:s08": {
+          "truth": "correct"
+        },
+        "ny-0210:s09": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0210",
+    "trueAge": 32,
+    "birth": {
+      "date": "1993-11-10",
+      "localTime": "16:17",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1993-11-10T21:17:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Taurus",
+      "sunLongitude": 228.4888,
+      "ascendantLongitude": 41.2195
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0210/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 60118,
+      "sha256": "0556eebe6a5ae343ea311f219584a5a32fa4bf8580e1d3e5531b037ef47a98cb"
+    },
+    {
+      "path": "../images/ny-0210/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 70092,
+      "sha256": "88c6a9a6caa61867f4abe6b5c3dc2a992ccc5635a9783524b542aa3a8456cd44"
+    },
+    {
+      "path": "../images/ny-0210/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 82882,
+      "sha256": "1b928ffff7eca7234baaa5e26de5770e2f6da47dd0fb01e687a681d05f15d5ed"
+    }
+  ]
+}

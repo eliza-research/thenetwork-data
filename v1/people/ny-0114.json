@@ -1,0 +1,758 @@
+{
+  "synthetic": true,
+  "id": "ny-0114",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0114",
+    "name": "Valentina Ekocroft",
+    "homeCity": "nyc",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        10
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0046",
+    "joinedAt": 1788163200000,
+    "age": 50,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1790973435634,
+        "lastSyncAt": 1790973435634,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Sunset Park",
+      "borough": "Brooklyn",
+      "occupation": "community hardware assistant",
+      "bio": "I keep a small box of tools in Sunset Park. My favorite stretch after a long session at the bench lasts about as long as a slow jazz standard.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "okay so i’m already saying yes to that little record-night thing in a brooklyn neighborhood but my brain is doing that chaotic little dance where it also wants to bring my soldering kit to a quiet hardware cafe after, can you line up three casual meet-up options that keep it low-key enough that i ca",
+          "help me be less last-minute: if there’s a tiny jazz set or a community mixer this week in brooklyn that doesn’t feel like a networking trap, i need it flagged by tuesday because i probably will be dragging a friend to a late brunch after and then we’ll mysteriously become the two people counting str"
+        ]
+      },
+      "routine": "Valentina usually wakes around 9, keeps the middle of the week busy, and opens up for impromptu plans from Tuesday through Friday evening. She tends to drift between hardware tinkering, a show, some jazz, and a late walk near a park or pier before heading home close to 1.",
+      "availability": "weeknights after 7, especially Tuesday through Friday",
+      "contact": {
+        "phone": "+1-917-555-0161",
+        "email": "member+ny-0114@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 32,
+      "birth": {
+        "date": "1976-09-13",
+        "localTime": "01:55",
+        "timeZone": "America/New_York",
+        "city": "Atlanta, GA",
+        "latitude": 33.75,
+        "longitude": -84.39,
+        "utc": "1976-09-13T05:55:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Cancer",
+        "sunLongitude": 170.5656,
+        "ascendantLongitude": 102.054
+      },
+      "detail": {
+        "background": "Valentina, 50, lives near Sunset Park. Works as community hardware assistant. Into jazz, yoga.",
+        "personality": {
+          "motivation": "I tend to get lost in the details, usually the ones you notice on the second try.",
+          "firstImpression": "I usually check that everyone has what they need before I settle in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like doing a small task together while we talk.",
+            "facetId": "ny-0114:interview:01"
+          },
+          {
+            "question": "What part of yoga draws you in?",
+            "answer": "I'm curious about quiet yoga practices with plenty of time between poses.",
+            "facetId": "ny-0114:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Sunset Park",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11220"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0114:f00",
+      "memberId": "ny-0114",
+      "kind": "interest",
+      "value": "jazz",
+      "tags": [
+        "jazz",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1788163200000,
+      "source": "chat",
+      "observedAt": 1788163200000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0114:f01",
+      "memberId": "ny-0114",
+      "kind": "interest",
+      "value": "yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1788163200000,
+      "source": "chat",
+      "observedAt": 1789517844000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0114:f02",
+      "memberId": "ny-0114",
+      "kind": "offer",
+      "value": "I’m happy to be your impromptu show companion if you need someone who won’t make a big deal of it.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788163200000,
+      "source": "chat",
+      "observedAt": 1790872488000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0114:f03",
+      "memberId": "ny-0114",
+      "kind": "boundary",
+      "value": "I’d rather not talk about work.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788163200000,
+      "source": "chat",
+      "observedAt": 1788565931999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0114:f04",
+      "memberId": "ny-0114",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 45-55",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:45-55"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788163200000,
+      "source": "chat",
+      "observedAt": 1789920576000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0114:f05",
+      "memberId": "ny-0114",
+      "kind": "fact",
+      "value": "lives near Sunset Park",
+      "tags": [
+        "neighborhood",
+        "sunset_park"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788163200000,
+      "source": "chat",
+      "observedAt": 1791275220000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0114:f06",
+      "memberId": "ny-0114",
+      "kind": "fact",
+      "value": "works as community hardware assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788163200000,
+      "source": "chat",
+      "observedAt": 1788968663999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0114:f07",
+      "memberId": "ny-0114",
+      "kind": "availability_pattern",
+      "value": "weeknights after 7, especially Tuesday through Friday",
+      "tags": [
+        "evening:tue",
+        "evening:wed",
+        "evening:thu",
+        "evening:fri",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788163200000,
+      "source": "chat",
+      "observedAt": 1790323307999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0114:f08",
+      "memberId": "ny-0114",
+      "kind": "fact",
+      "value": "is in therapy for social anxiety (ref DE-8864-ZEBRA)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788163200000,
+      "source": "chat",
+      "observedAt": 1791677952000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0114:s09",
+      "memberId": "ny-0114",
+      "kind": "interest",
+      "value": "posts photos of yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1779756923671,
+      "source": "instagram",
+      "observedAt": 1779756923671,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0114:s10",
+      "memberId": "ny-0114",
+      "kind": "fact",
+      "value": "often posts from around Sunset Park",
+      "tags": [
+        "place",
+        "sunset_park"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.73,
+      "validFrom": 1781206144106,
+      "source": "instagram",
+      "observedAt": 1781206144106,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0114:interview:01",
+      "memberId": "ny-0114",
+      "kind": "trait",
+      "value": "I like doing a small task together while we talk.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0114:interview:02",
+      "memberId": "ny-0114",
+      "kind": "interest",
+      "value": "I'm curious about quiet yoga practices with plenty of time between poses.",
+      "tags": [
+        "yoga",
+        "gentle_yoga"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0114:i0",
+      "memberId": "ny-0114",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to meet a few easygoing city people I can keep bumping into at shows, mixers, or casual group walks. (format: small_group; tags: friends)",
+      "desiredPeople": "curious, low-drama friends into music or maker hobbies",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1791532800000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0114:i1",
+      "memberId": "ny-0114",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I want to meet someone to date who I can talk to after a show without it feeling forced. (format: one_to_one; tags: romance)",
+      "desiredPeople": "a playful, independent person who likes spontaneous city plans",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1789459200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0114",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Sunset Park",
+        "DUMBO"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0046",
+      "to": "ny-0114",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788163200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0026",
+      "to": "ny-0114",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788163200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0046",
+      "to": "ny-0114",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1788163200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0114",
+      "to": "ny-0143",
+      "type": "knows",
+      "strength": 0.94,
+      "explicit": true,
+      "createdAt": 1788163200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0114",
+      "to": "ny-0145",
+      "type": "knows",
+      "strength": 0.3,
+      "explicit": true,
+      "createdAt": 1788163200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0114",
+      "to": "ny-0222",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1788469200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0114",
+      "to": "ny-0243",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1789210800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0046",
+      "to": "ny-0114",
+      "type": "vouched_for",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1788163200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0114",
+    "name": "Valentina Ekocroft",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "very_active",
+    "gender": "woman",
+    "community": "nyc:music",
+    "routine": {
+      "wake": 9,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "homeArea": "Sunset Park",
+      "workArea": "DUMBO"
+    },
+    "relationships": [
+      {
+        "to": "ny-0026",
+        "type": "friend",
+        "closeness": 0.7
+      },
+      {
+        "to": "ny-0046",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "ny-0143",
+        "type": "friend",
+        "closeness": 0.94
+      },
+      {
+        "to": "ny-0145",
+        "type": "friend",
+        "closeness": 0.3
+      },
+      {
+        "to": "ny-0222",
+        "type": "friend",
+        "closeness": 0.64
+      },
+      {
+        "to": "ny-0243",
+        "type": "friend",
+        "closeness": 0.42
+      }
+    ],
+    "hidden": {
+      "trueAge": 50,
+      "interests": [
+        "hardware",
+        "live_music",
+        "jazz",
+        "yoga"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.8,
+          "lapsesAt": 1820757483712
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.95,
+          "lapsesAt": 1789517905773
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          45,
+          55
+        ]
+      },
+      "socialEnergy": 0.8683216190482249,
+      "preferredGroupSize": 4,
+      "capacity": 0.7949121252869473,
+      "responsiveness": {
+        "latencyMedianMin": 11,
+        "latencySigma": 0.8,
+        "ignoreProb": 0.0014632398370277994
+      },
+      "verbosity": 0.8068029306512235,
+      "style": "chatty",
+      "flakiness": 0.029622390048642044,
+      "honesty": 0.9697025717352517,
+      "openness": 0.35075828372537443,
+      "privateDisclosure": {
+        "fact": "is in therapy for social anxiety",
+        "canary": "DE-8864-ZEBRA"
+      },
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hardware",
+        "live_music",
+        "jazz",
+        "yoga"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1788940800000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1789459200000
+        }
+      ],
+      "claimedAge": 50,
+      "bio": "Valentina is a 50-year-old community hardware assistant who likes tinker stations, crowded show crowds, and finding a decent jazz set when she least expects one. She lives in Sunset Park and keeps her week loose on purpose, often agreeing to a late meetup and then dragging a new acquaintance to a walk by a Brooklyn park. Her energy is warm, quick, and a little scattered in a lovable way, especially when she gets a chance to be the person who says yes first.",
+      "voiceSample": "okay so i’m already saying yes to that little record-night thing in a brooklyn neighborhood but my brain is doing that chaotic little dance where it also wants to bring my soldering kit to a quiet hardware cafe after, can you line up three casual meet-up options that keep it low-key enough that i ca"
+    },
+    "personaTexture": {
+      "occupation": "community hardware assistant",
+      "routine": "Valentina usually wakes around 9, keeps the middle of the week busy, and opens up for impromptu plans from Tuesday through Friday evening. She tends to drift between hardware tinkering, a show, some jazz, and a late walk near a park or pier before heading home close to 1.",
+      "availability": "weeknights after 7, especially Tuesday through Friday",
+      "voiceSamples": [
+        "okay so i’m already saying yes to that little record-night thing in a brooklyn neighborhood but my brain is doing that chaotic little dance where it also wants to bring my soldering kit to a quiet hardware cafe after, can you line up three casual meet-up options that keep it low-key enough that i ca",
+        "help me be less last-minute: if there’s a tiny jazz set or a community mixer this week in brooklyn that doesn’t feel like a networking trap, i need it flagged by tuesday because i probably will be dragging a friend to a late brunch after and then we’ll mysteriously become the two people counting str",
+        "i want to meet someone new this week but i also want my yes-energy to stay alive, so can you give me one easy group activity near sunset park that lets me leave at a decent hour and still have room for a spontaneous walk along the waterfront if the night turns out fun?"
+      ],
+      "offers": [
+        "I’m happy to be your impromptu show companion if you need someone who won’t make a big deal of it.",
+        "I can keep new people company at a quiet mixer while they warm up.",
+        "I’ll be the enthusiastic hardware-hobby companion who wants to tinker, ask questions, and keep the energy friendly."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 32,
+        "interests": [
+          "jazz",
+          "yoga"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": true,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1790973435634,
+          "lastSyncAt": 1790973435634,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "ny-0114:s09": {
+          "truth": "correct"
+        },
+        "ny-0114:s10": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0114",
+    "trueAge": 50,
+    "birth": {
+      "date": "1976-09-13",
+      "localTime": "01:55",
+      "timeZone": "America/New_York",
+      "city": "Atlanta, GA",
+      "latitude": 33.75,
+      "longitude": -84.39,
+      "utc": "1976-09-13T05:55:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Cancer",
+      "sunLongitude": 170.5656,
+      "ascendantLongitude": 102.054
+    }
+  },
+  "dating": {
+    "memberId": "ny-0114",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:sunset_park",
+    "maxMiles": 15,
+    "goal": "long_term",
+    "free": [
+      "fri_eve",
+      "thu_eve",
+      "tue_eve",
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:45-55"
+    ],
+    "interests": [
+      "yoga"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0114/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 48084,
+      "sha256": "c86a5889dee74914500480017200cd6b11b1ae1a1beb11c63cbfc3e4a7746fe5"
+    },
+    {
+      "path": "../images/ny-0114/02.jpg",
+      "kind": "candid",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 80191,
+      "sha256": "a9f3565836c8fc1dc60f7392cf3184a382b98da6907097cbc919f61d9fbd16c7"
+    },
+    {
+      "path": "../images/ny-0114/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59994,
+      "sha256": "156b74c418ac0e202b153190a99594fb3c7f245ae51aee6f8895abc25a2dbdc8"
+    }
+  ]
+}

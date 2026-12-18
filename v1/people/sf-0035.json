@@ -1,0 +1,872 @@
+{
+  "synthetic": true,
+  "id": "sf-0035",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0035",
+    "name": "Javier Tavesco",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0019",
+    "joinedAt": 1787832000000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "github",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788157817458,
+        "lastSyncAt": 1791717101571,
+        "observations": 1
+      },
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789658691913,
+        "lastSyncAt": 1791682825866,
+        "observations": 5
+      },
+      {
+        "source": "linkedin",
+        "link": "found_profile",
+        "status": "rejected",
+        "subject": "self",
+        "connectedAt": 1790576996905,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Bernal Heights",
+      "occupation": "Embedded Hardware Engineer",
+      "bio": "Embedded hardware engineer in Bernal Heights. I'm trying to build a basketball counter that ignores the neighborhood dog chasing its own ball under the hoop. It needs another round of testing.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "remind me fri 6:45 pickup hoops, then dog walk at Lake Merced",
+          "list 3 hall sensors with i2c for the clamp project",
+          "check if my next nyc week gives me tue evening free"
+        ]
+      },
+      "routine": "He wakes around 6 and usually sleeps near 1, keeping Sun/Tue/Fri/Sat evenings open. Most months he swaps a few Bernal Heights weeks with Bay Ridge, so his in-person plans shift around travel.",
+      "availability": "Sun/Tue/Fri/Sat after 6, plus weekday mornings when he’s local",
+      "secondaryCity": "nyc",
+      "contact": {
+        "phone": "+1-415-555-0198",
+        "email": "member+sf-0035@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 54,
+      "birth": {
+        "date": "1997-04-15",
+        "localTime": "05:59",
+        "timeZone": "America/New_York",
+        "city": "Boston, MA",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "utc": "1997-04-15T09:59:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Aries",
+        "sunLongitude": 25.4739,
+        "ascendantLongitude": 21.7445
+      },
+      "detail": {
+        "background": "Javier Tavesco, 29, is an electrical engineer who splits months between Bernal Heights and Bay Ridge. He keeps a small soldering station in a corner of his apartment and often carries a multimeter to pickup hoops or dog walks around Lake Merced.",
+        "personality": {
+          "motivation": "I get restless talking about an idea until somebody tries it.",
+          "firstImpression": "I say what I think pretty quickly, then catch up on the introductions."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like doing a small task together while we talk.",
+            "facetId": "sf-0035:interview:01"
+          },
+          {
+            "question": "What part of hardware hacking draws you in?",
+            "answer": "Lately I've been into getting old audio equipment working again.",
+            "facetId": "sf-0035:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Bernal Heights",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0035:f00",
+      "memberId": "sf-0035",
+      "kind": "interest",
+      "value": "dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1787832000000,
+      "source": "chat",
+      "observedAt": 1787832000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0035:f01",
+      "memberId": "sf-0035",
+      "kind": "interest",
+      "value": "pickup basketball",
+      "tags": [
+        "basketball",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1787832000000,
+      "source": "chat",
+      "observedAt": 1789309188000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0035:f02",
+      "memberId": "sf-0035",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.85,
+      "validFrom": 1787832000000,
+      "source": "chat",
+      "observedAt": 1790786376000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0035:f03",
+      "memberId": "sf-0035",
+      "kind": "skill",
+      "value": "electrical engineer",
+      "tags": [
+        "hardware_eng",
+        "hardware"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787832000000,
+      "source": "chat",
+      "observedAt": 1788271163999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0035:f04",
+      "memberId": "sf-0035",
+      "kind": "offer",
+      "value": "I can review a schematic before you commit to a layout",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787832000000,
+      "source": "chat",
+      "observedAt": 1789748352000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0035:f05",
+      "memberId": "sf-0035",
+      "kind": "offer",
+      "value": "I can help debug a power rail or sensor board",
+      "tags": [
+        "hardware"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787832000000,
+      "source": "chat",
+      "observedAt": 1791225540000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0035:f06",
+      "memberId": "sf-0035",
+      "kind": "offer",
+      "value": "I can bring spare probes to a quick test meet",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787832000000,
+      "source": "chat",
+      "observedAt": 1788710327999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0035:f07",
+      "memberId": "sf-0035",
+      "kind": "boundary",
+      "value": "I’m not into romantic setups unless someone explicitly asks.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787832000000,
+      "source": "chat",
+      "observedAt": 1790187515999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0035:f08",
+      "memberId": "sf-0035",
+      "kind": "boundary",
+      "value": "I’m not doing bars or heavy drinking.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787832000000,
+      "source": "chat",
+      "observedAt": 1791664704000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0035:f09",
+      "memberId": "sf-0035",
+      "kind": "preference",
+      "value": "Not interested in crypto pitches",
+      "tags": [
+        "dealbreaker:crypto"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787832000000,
+      "source": "chat",
+      "observedAt": 1789149492000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0035:f10",
+      "memberId": "sf-0035",
+      "kind": "fact",
+      "value": "lives near Bernal Heights",
+      "tags": [
+        "neighborhood",
+        "bernal_heights"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787832000000,
+      "source": "chat",
+      "observedAt": 1790626680000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0035:f11",
+      "memberId": "sf-0035",
+      "kind": "fact",
+      "value": "works as Embedded Hardware Engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787832000000,
+      "source": "chat",
+      "observedAt": 1788111468000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0035:f12",
+      "memberId": "sf-0035",
+      "kind": "availability_pattern",
+      "value": "Sun/Tue/Fri/Sat after 6, plus weekday mornings when he’s local",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:fri",
+        "evening:sat",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787832000000,
+      "source": "chat",
+      "observedAt": 1789588655999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0035:f13",
+      "memberId": "sf-0035",
+      "kind": "fact",
+      "value": "is in therapy for social anxiety (ref WL-2044-QUILL)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787832000000,
+      "source": "chat",
+      "observedAt": 1791065843999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0035:s14",
+      "memberId": "sf-0035",
+      "kind": "interest",
+      "value": "repos and stars around hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1790460883725,
+      "source": "github",
+      "observedAt": 1790460883725,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0035:s15",
+      "memberId": "sf-0035",
+      "kind": "interest",
+      "value": "subscribes to newsletters about hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.56,
+      "validFrom": 1779174177140,
+      "source": "gmail",
+      "observedAt": 1779174177140,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0035:s16",
+      "memberId": "sf-0035",
+      "kind": "interest",
+      "value": "receipts suggest a dogs habit",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1789743650811,
+      "source": "gmail",
+      "observedAt": 1789743650811,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0035:s17",
+      "memberId": "sf-0035",
+      "kind": "interest",
+      "value": "receipts suggest a hardware hacking habit",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1782025139189,
+      "source": "gmail",
+      "observedAt": 1782025139189,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0035:s18",
+      "memberId": "sf-0035",
+      "kind": "interest",
+      "value": "receipts suggest a gardening habit",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.46,
+      "validFrom": 1781236879734,
+      "source": "gmail",
+      "observedAt": 1781236879734,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0035:s19",
+      "memberId": "sf-0035",
+      "kind": "fact",
+      "value": "work email domain suggests a tech startup",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.55,
+      "validFrom": 1779737293029,
+      "source": "gmail",
+      "observedAt": 1779737293029,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0035:interview:01",
+      "memberId": "sf-0035",
+      "kind": "trait",
+      "value": "I like doing a small task together while we talk.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0035:interview:02",
+      "memberId": "sf-0035",
+      "kind": "interest",
+      "value": "Lately I've been into getting old audio equipment working again.",
+      "tags": [
+        "hardware",
+        "repair"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0035:i0",
+      "memberId": "sf-0035",
+      "objective": "find a hardware collaborator for a side project",
+      "category": "professional",
+      "details": "I want to find a hardware collaborator to help me finish a field-ready sensor rig. (format: one_to_one; tags: hardware,hardware_eng)",
+      "desiredPeople": "a hands-on hardware person comfortable with schematics, prototyping, and occasional outdoor testing",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791720000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0035",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Bernal Heights"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "sf-0035",
+      "city": "nyc",
+      "type": "routine",
+      "areas": [
+        "Bay Ridge"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0019",
+      "to": "sf-0035",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787832000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0019",
+      "to": "sf-0035",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1787832000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0035",
+      "to": "sf-0075",
+      "type": "knows",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1790168400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0035",
+      "to": "sf-0088",
+      "type": "knows",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1788033600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0019",
+      "to": "sf-0035",
+      "type": "vouched_for",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1787832000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0035",
+    "name": "Javier Tavesco",
+    "homeCity": "sf",
+    "secondaryCity": "nyc",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "man",
+    "community": "sf:tech",
+    "routine": {
+      "wake": 6,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        5,
+        6
+      ],
+      "homeArea": "Bernal Heights",
+      "workArea": "Bernal Heights"
+    },
+    "relationships": [
+      {
+        "to": "sf-0019",
+        "type": "friend",
+        "closeness": 0.55
+      },
+      {
+        "to": "sf-0075",
+        "type": "friend",
+        "closeness": 0.77
+      },
+      {
+        "to": "sf-0088",
+        "type": "friend",
+        "closeness": 0.84
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "dogs",
+        "basketball",
+        "hardware"
+      ],
+      "skills": [
+        "hardware_eng"
+      ],
+      "desires": [
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.73,
+          "lapsesAt": 1900476467722
+        }
+      ],
+      "boundaries": [
+        "no romantic setups unless asked",
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          23,
+          33
+        ]
+      },
+      "socialEnergy": 0.6846676346504933,
+      "preferredGroupSize": 3,
+      "capacity": 0.4185844100696686,
+      "responsiveness": {
+        "latencyMedianMin": 52,
+        "latencySigma": 1,
+        "ignoreProb": 0.10250200710708371
+      },
+      "verbosity": 0.48917350613970784,
+      "style": "terse",
+      "flakiness": 0.08462285337237661,
+      "honesty": 0.9787285872502253,
+      "openness": 0.6482861482882886,
+      "privateDisclosure": {
+        "fact": "is in therapy for social anxiety",
+        "canary": "WL-2044-QUILL"
+      },
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "dogs",
+        "basketball",
+        "hardware"
+      ],
+      "statedSkills": [
+        "hardware_eng"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1789128000000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Javier Tavesco, 29, is an electrical engineer who splits months between Bernal Heights and Bay Ridge. He keeps a small soldering station in a corner of his apartment and often carries a multimeter to pickup hoops or dog walks around Lake Merced.",
+      "voiceSample": "remind me fri 6:45 pickup hoops, then dog walk at Lake Merced"
+    },
+    "personaTexture": {
+      "occupation": "Embedded Hardware Engineer",
+      "routine": "He wakes around 6 and usually sleeps near 1, keeping Sun/Tue/Fri/Sat evenings open. Most months he swaps a few Bernal Heights weeks with Bay Ridge, so his in-person plans shift around travel.",
+      "availability": "Sun/Tue/Fri/Sat after 6, plus weekday mornings when he’s local",
+      "voiceSamples": [
+        "remind me fri 6:45 pickup hoops, then dog walk at Lake Merced",
+        "list 3 hall sensors with i2c for the clamp project",
+        "check if my next nyc week gives me tue evening free"
+      ],
+      "offers": [
+        "I can review a schematic before you commit to a layout",
+        "I can help debug a power rail or sensor board",
+        "I can bring spare probes to a quick test meet"
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 54,
+        "interests": [
+          "dogs",
+          "basketball",
+          "hardware"
+        ],
+        "skills": [
+          "hardware_eng"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": true,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "github",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788157817458,
+          "lastSyncAt": 1791717101571,
+          "observations": 1
+        },
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789658691913,
+          "lastSyncAt": 1791682825866,
+          "observations": 5
+        },
+        {
+          "source": "linkedin",
+          "link": "found_profile",
+          "status": "rejected",
+          "subject": "self",
+          "connectedAt": 1790576996905,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "sf-0035:s14": {
+          "truth": "correct"
+        },
+        "sf-0035:s15": {
+          "truth": "correct"
+        },
+        "sf-0035:s16": {
+          "truth": "correct"
+        },
+        "sf-0035:s17": {
+          "truth": "correct"
+        },
+        "sf-0035:s18": {
+          "truth": "wrong_inference",
+          "note": "gift purchase read as their own hobby"
+        },
+        "sf-0035:s19": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0035",
+    "trueAge": 29,
+    "birth": {
+      "date": "1997-04-15",
+      "localTime": "05:59",
+      "timeZone": "America/New_York",
+      "city": "Boston, MA",
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "utc": "1997-04-15T09:59:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Aries",
+      "sunLongitude": 25.4739,
+      "ascendantLongitude": 21.7445
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0035/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 61982,
+      "sha256": "fb0d3f782c0995c21dfd20a813d8dc725ac2b8a331015a1f8f23ffbcd1513512"
+    }
+  ]
+}

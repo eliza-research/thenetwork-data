@@ -1,0 +1,392 @@
+{
+  "synthetic": true,
+  "id": "ny-0088",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0088",
+    "name": "Gustavo Odaford",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0120",
+    "joinedAt": 1791561600000,
+    "age": 18,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Red Hook",
+      "borough": "Brooklyn",
+      "bio": "Weekend goal in Red Hook is to leave the apartment before my laundry and I develop a deeper relationship. I'd love to find something involving a little harmless competition.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-212-555-0154",
+        "email": "member+ny-0088@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 4,
+      "birth": {
+        "date": "2008-03-17",
+        "localTime": "09:41",
+        "timeZone": "America/New_York",
+        "city": "Newark, NJ",
+        "latitude": 40.74,
+        "longitude": -74.17,
+        "utc": "2008-03-17T13:41:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Taurus",
+        "sunLongitude": 357.3361,
+        "ascendantLongitude": 56.5197
+      },
+      "detail": {
+        "background": "Gustavo, 18, in New York City.",
+        "personality": {
+          "motivation": "I make up stories to go with things I see from the window.",
+          "firstImpression": "I take my time settling in and usually find a comfortable spot to stay."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I enjoy being a beginner alongside somebody else.",
+            "facetId": "ny-0088:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Red Hook",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11231"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0088:interview:01",
+      "memberId": "ny-0088",
+      "kind": "trait",
+      "value": "I enjoy being a beginner alongside somebody else.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0088:i0",
+      "memberId": "ny-0088",
+      "objective": "find something fun to do on weekends",
+      "category": "hobby",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0088",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Red Hook",
+        "Long Island City"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0120",
+      "to": "ny-0088",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791561600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0088",
+      "to": "ny-0120",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1791561600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0088",
+      "to": "ny-0155",
+      "type": "knows",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1791561600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0088",
+      "to": "ny-0193",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1791561600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0120",
+      "to": "ny-0088",
+      "type": "vouched_for",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1791561600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0088",
+    "name": "Gustavo Odaford",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "nyc:tech",
+    "workplace": {
+      "id": "wp-nyc-03",
+      "descriptor": "a 15-person developer-tools startup in Long Island City"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "homeArea": "Red Hook",
+      "workArea": "Long Island City"
+    },
+    "relationships": [
+      {
+        "to": "ny-0120",
+        "type": "friend",
+        "closeness": 0.74
+      },
+      {
+        "to": "ny-0155",
+        "type": "coworker",
+        "closeness": 0.58
+      },
+      {
+        "to": "ny-0193",
+        "type": "coworker",
+        "closeness": 0.61
+      }
+    ],
+    "hidden": {
+      "trueAge": 18,
+      "interests": [
+        "startups",
+        "climbing",
+        "dancing"
+      ],
+      "skills": [
+        "pitch_feedback"
+      ],
+      "desires": [
+        {
+          "id": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "strength": 0.61,
+          "lapsesAt": 1852384961206
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1800229800385
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          18,
+          23
+        ]
+      },
+      "socialEnergy": 0.7350514164505632,
+      "preferredGroupSize": 4,
+      "capacity": 0.8556804963728836,
+      "responsiveness": {
+        "latencyMedianMin": 26,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.022010321033682202
+      },
+      "verbosity": 0.4901703622944519,
+      "style": "sarcastic",
+      "flakiness": 0.05338560923994401,
+      "honesty": 0.8950988776166923,
+      "openness": 0.7613916488637776,
+      "privateDisclosure": {
+        "fact": "is recovering from a burnout leave from work",
+        "canary": "HP-3757-OPAL"
+      },
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "startups",
+        "climbing",
+        "dancing"
+      ],
+      "statedSkills": [
+        "pitch_feedback"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 18,
+      "bio": "Gustavo is an 18-year-old developer-experience engineer at a small Long Island City startup that builds tools for developers. He moved to Red Hook recently and spends his free time chasing bouldering problems, dancing when he can, and collecting pitch-deck opinions. He is trying to turn a small number of city acquaintances into a workable friend group.",
+      "voiceSample": "Find a Sunday bouldering partner without making me sound like I’m starting a cult."
+    },
+    "personaTexture": {
+      "occupation": "Developer Experience Engineer",
+      "routine": "He wakes around 9, works in Long Island City through the day, and protects Sunday, Wednesday, Thursday, and Friday evenings for climbing, dancing, or low-stakes city plans. He sleeps around 11 and generally avoids becoming a late-night text person.",
+      "availability": "Sun/Wed/Thu/Fri evenings; weeknights end by 9",
+      "voiceSamples": [
+        "Find a Sunday bouldering partner without making me sound like I’m starting a cult.",
+        "Write a text that says I’m interested but not desperate, which is the exact bar I need here.",
+        "Give me one-line pitch-deck feedback that’s smart enough to be useful but not so mean it needs a warning."
+      ],
+      "offers": [
+        "I can give you sharp, no-fluff pitch-deck feedback before you present it.",
+        "I can climb with you on a regular evening if you’re actually consistent.",
+        "I can organize a low-key Brooklyn Bridge Park meetup for people who want a small city crew."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 4,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0088",
+    "trueAge": 18,
+    "birth": {
+      "date": "2008-03-17",
+      "localTime": "09:41",
+      "timeZone": "America/New_York",
+      "city": "Newark, NJ",
+      "latitude": 40.74,
+      "longitude": -74.17,
+      "utc": "2008-03-17T13:41:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Taurus",
+      "sunLongitude": 357.3361,
+      "ascendantLongitude": 56.5197
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0088/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65580,
+      "sha256": "c8a8f05f8d7c221e35b091731e5423d399e454f355f7702742344150056caa7b"
+    }
+  ]
+}

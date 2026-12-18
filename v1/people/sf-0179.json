@@ -1,0 +1,757 @@
+{
+  "synthetic": true,
+  "id": "sf-0179",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0179",
+    "name": "Ines Jassen",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "hobby"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0093",
+    "joinedAt": 1791752400000,
+    "age": 31,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "github",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1791804189407,
+        "lastSyncAt": 1791804189407,
+        "observations": 1
+      },
+      {
+        "source": "ai_memory",
+        "link": "paste",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791800913468,
+        "lastSyncAt": 1791800913468,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Hayes Valley",
+      "occupation": "machine-learning engineer",
+      "bio": "I live in Hayes Valley. Climbing is my favorite way to switch off. I also miss the feeling of being in a room when a band gets a song right.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Can you check if Tuesday evening is open? I want to ask someone to help me move a couch in Hayes Valley, and I’d rather do it before it gets too dark. Thanks!",
+          "I’m feeling a little too quiet tonight. Could you think of low-key evening ideas near my block that don’t involve a loud venue? Maybe something with people, but not too much effort."
+        ]
+      },
+      "routine": "She’s up around 6, usually starts the day with a quick stretch or walk near her block, then heads to SoMa before lunch. Evenings on Sunday, Tuesday, Wednesday, and Thursday are the most open, and she usually says goodnight around midnight.",
+      "availability": "Sun/Tue/Wed/Thu after 7; early Sunday mornings if needed",
+      "contact": {
+        "phone": "+1-628-555-0138",
+        "email": "member+sf-0179@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 35,
+      "birth": {
+        "date": "1995-05-07",
+        "localTime": "16:35",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1995-05-07T23:35:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Libra",
+        "sunLongitude": 46.9315,
+        "ascendantLongitude": 185.4373
+      },
+      "detail": {
+        "background": "Ines, 31, lives near Hayes Valley. Works as machine-learning engineer. Into bouldering and climbing, AI and machine learning.",
+        "personality": {
+          "motivation": "I love finding one small thing worth doing slowly.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "Coming back to the same place each week helps me settle in.",
+            "facetId": "sf-0179:interview:01"
+          },
+          {
+            "question": "What part of bouldering and climbing draws you in?",
+            "answer": "I keep coming back to bouldering problems where foot placement matters more than strength.",
+            "facetId": "sf-0179:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Hayes Valley",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94102"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0179:f00",
+      "memberId": "sf-0179",
+      "kind": "interest",
+      "value": "bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1791752400000,
+      "source": "chat",
+      "observedAt": 1791752400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0179:f01",
+      "memberId": "sf-0179",
+      "kind": "interest",
+      "value": "AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1791752400000,
+      "source": "chat",
+      "observedAt": 1791779040000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0179:f02",
+      "memberId": "sf-0179",
+      "kind": "offer",
+      "value": "I can help move a couch for a block or two if it’s near Hayes Valley.",
+      "tags": [
+        "moving_help"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791752400000,
+      "source": "chat",
+      "observedAt": 1791805680000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0179:f03",
+      "memberId": "sf-0179",
+      "kind": "boundary",
+      "value": "Please don’t ask me about work or startup life.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791752400000,
+      "source": "chat",
+      "observedAt": 1791760319999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0179:f04",
+      "memberId": "sf-0179",
+      "kind": "boundary",
+      "value": "I’m not into loud venues, so we need somewhere quieter.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791752400000,
+      "source": "chat",
+      "observedAt": 1791786960000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0179:f05",
+      "memberId": "sf-0179",
+      "kind": "fact",
+      "value": "lives near Hayes Valley",
+      "tags": [
+        "neighborhood",
+        "hayes_valley"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791752400000,
+      "source": "chat",
+      "observedAt": 1791813600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0179:f06",
+      "memberId": "sf-0179",
+      "kind": "fact",
+      "value": "works as machine-learning engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791752400000,
+      "source": "chat",
+      "observedAt": 1791768239999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0179:f07",
+      "memberId": "sf-0179",
+      "kind": "availability_pattern",
+      "value": "Sun/Tue/Wed/Thu after 7; early Sunday mornings if needed",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:wed",
+        "evening:thu",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791752400000,
+      "source": "chat",
+      "observedAt": 1791794879999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0179:s08",
+      "memberId": "sf-0179",
+      "kind": "interest",
+      "value": "repos and stars around AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.69,
+      "validFrom": 1789783829651,
+      "source": "github",
+      "observedAt": 1789783829651,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0179:s09",
+      "memberId": "sf-0179",
+      "kind": "interest",
+      "value": "assistant memory mentions rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.58,
+      "validFrom": 1784783448900,
+      "source": "ai_memory",
+      "observedAt": 1784783448900,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0179:s10",
+      "memberId": "sf-0179",
+      "kind": "interest",
+      "value": "assistant memory mentions AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.61,
+      "validFrom": 1784828744414,
+      "source": "ai_memory",
+      "observedAt": 1784828744414,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0179:s11",
+      "memberId": "sf-0179",
+      "kind": "goal",
+      "value": "wants to make a few new friends in the city",
+      "tags": [
+        "friends"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.63,
+      "validFrom": 1788477472697,
+      "source": "ai_memory",
+      "observedAt": 1788477472697,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0179:interview:01",
+      "memberId": "sf-0179",
+      "kind": "trait",
+      "value": "Coming back to the same place each week helps me settle in.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0179:interview:02",
+      "memberId": "sf-0179",
+      "kind": "interest",
+      "value": "I keep coming back to bouldering problems where foot placement matters more than strength.",
+      "tags": [
+        "climbing",
+        "bouldering"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0179:i0",
+      "memberId": "sf-0179",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need help moving a couch from my Hayes Valley apartment to a nearby corner on Tuesday or Thursday evening, and I’ll bring snacks for the effort. (format: small_group; tags: moving_help)",
+      "desiredPeople": "neighbors or friendly locals who can lift carefully for a few hours",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0179:i1",
+      "memberId": "sf-0179",
+      "objective": "start a rock band",
+      "category": "hobby",
+      "details": "I want to form a small rock band with people who can commit to a few short practices per month and keep the energy friendly. (format: small_group; tags: rock_music,guitar,drums,bass,vocals,band)",
+      "desiredPeople": "mellow rock players who can commit to trying a few songs",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0179:i2",
+      "memberId": "sf-0179",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I’m hoping to make a few new friends in the city through small regular things, like bouldering, a casual guitar practice, or walks in Golden Gate Park. (format: small_group; tags: friends)",
+      "desiredPeople": "low-key San Franciscans who like parks, climbing gyms, or quiet music",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0179",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Hayes Valley",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0093",
+      "to": "sf-0179",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791752400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0040",
+      "to": "sf-0179",
+      "type": "knows",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1791752400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0045",
+      "to": "sf-0179",
+      "type": "knows",
+      "strength": 0.35,
+      "explicit": true,
+      "createdAt": 1791752400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0090",
+      "to": "sf-0179",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1791752400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0138",
+      "to": "sf-0179",
+      "type": "knows",
+      "strength": 0.26,
+      "explicit": true,
+      "createdAt": 1791752400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0093",
+      "to": "sf-0179",
+      "type": "vouched_for",
+      "strength": 0.94,
+      "explicit": true,
+      "createdAt": 1791752400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0179",
+    "name": "Ines Jassen",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "sf:tech",
+    "workplace": {
+      "id": "wp-sf-05",
+      "descriptor": "a 600-person climate-software startup in SoMa"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "homeArea": "Hayes Valley",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0040",
+        "type": "coworker",
+        "closeness": 0.65
+      },
+      {
+        "to": "sf-0045",
+        "type": "friend",
+        "closeness": 0.35
+      },
+      {
+        "to": "sf-0090",
+        "type": "coworker",
+        "closeness": 0.32
+      },
+      {
+        "to": "sf-0138",
+        "type": "friend",
+        "closeness": 0.26
+      }
+    ],
+    "hidden": {
+      "trueAge": 31,
+      "interests": [
+        "rock_music",
+        "climbing",
+        "ai"
+      ],
+      "skills": [
+        "guitar"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.69,
+          "lapsesAt": 1794633556678
+        },
+        {
+          "id": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "strength": 0.88,
+          "lapsesAt": 1909034081433
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1805498007405
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work",
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          23,
+          38
+        ]
+      },
+      "socialEnergy": 0.5731773179484199,
+      "preferredGroupSize": 4,
+      "capacity": 0.9104264661267812,
+      "responsiveness": {
+        "latencyMedianMin": 26,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.04750170800396118
+      },
+      "verbosity": 0.45954554167978834,
+      "style": "warm",
+      "flakiness": 0.10753316420733529,
+      "honesty": 0.8818848368478939,
+      "openness": 0.4985913650674381,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "rock_music",
+        "climbing",
+        "ai"
+      ],
+      "statedSkills": [
+        "guitar"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 31,
+      "bio": "Ines is a machine-learning engineer at a climate-software startup in SoMa, where she helps make hard climate data easier to read. She recently moved to Hayes Valley and spends most free weekends bouldering at a local gym and playing guitar in a spare bedroom. She’s looking to trade small, practical neighborhood favors for a few good friends and maybe a band.",
+      "voiceSample": "Can you check if Tuesday evening is open? I want to ask someone to help me move a couch in Hayes Valley, and I’d rather do it before it gets too dark. Thanks!"
+    },
+    "personaTexture": {
+      "occupation": "machine-learning engineer",
+      "routine": "She’s up around 6, usually starts the day with a quick stretch or walk near her block, then heads to SoMa before lunch. Evenings on Sunday, Tuesday, Wednesday, and Thursday are the most open, and she usually says goodnight around midnight.",
+      "availability": "Sun/Tue/Wed/Thu after 7; early Sunday mornings if needed",
+      "voiceSamples": [
+        "Can you check if Tuesday evening is open? I want to ask someone to help me move a couch in Hayes Valley, and I’d rather do it before it gets too dark. Thanks!",
+        "I’m feeling a little too quiet tonight. Could you think of low-key evening ideas near my block that don’t involve a loud venue? Maybe something with people, but not too much effort.",
+        "Any chance we can sketch a simple practice schedule for a small rock band? Guitar, keys, drums, and maybe a new member who still needs to see if they’re in."
+      ],
+      "offers": [
+        "I can help move a couch for a block or two if it’s near Hayes Valley.",
+        "I can bring my guitar to a low-key practice and help sort out a simple verse and chorus.",
+        "I can trade a hand with a small move or a quick errand if it’s close by."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 35,
+        "interests": [
+          "climbing",
+          "ai"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1,
+          2
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "github",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1791804189407,
+          "lastSyncAt": 1791804189407,
+          "observations": 1
+        },
+        {
+          "source": "ai_memory",
+          "link": "paste",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791800913468,
+          "lastSyncAt": 1791800913468,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "sf-0179:s08": {
+          "truth": "correct"
+        },
+        "sf-0179:s09": {
+          "truth": "correct"
+        },
+        "sf-0179:s10": {
+          "truth": "correct"
+        },
+        "sf-0179:s11": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0179",
+    "trueAge": 31,
+    "birth": {
+      "date": "1995-05-07",
+      "localTime": "16:35",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1995-05-07T23:35:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Libra",
+      "sunLongitude": 46.9315,
+      "ascendantLongitude": 185.4373
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0179/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 60424,
+      "sha256": "47cf9b609619579698af9570f510c22f84e66950c5bbe56b1dfb5a92d18d48dc"
+    }
+  ]
+}

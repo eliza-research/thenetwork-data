@@ -1,0 +1,810 @@
+{
+  "synthetic": true,
+  "id": "ny-0185",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0185",
+    "name": "Nadia Guiquist",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby",
+        "professional"
+      ],
+      "quietHours": [
+        1,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0044",
+    "joinedAt": 1775376000000,
+    "age": 41,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787650209333,
+        "lastSyncAt": 1787650209333,
+        "observations": 4
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Tribeca",
+      "borough": "Manhattan",
+      "occupation": "housing program coordinator",
+      "bio": "I coordinate housing programs in Tribeca. I can negotiate a family dinner menu and a bedtime reading list, yet somehow a weekend tennis game remains the hardest booking in my calendar.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": [
+          "Can you find me a weekend tennis partner who actually shows up? I’m willing to be pleasant for one game, maybe two, before I start narrating like a disappointed sports commentator.",
+          "I need a founder meetup that feels like an event, not a hostage negotiation. Give me two realistic options for Saturday and do try to include actual human conversation."
+        ]
+      },
+      "routine": "She wakes around 9, spends the workday untangling Greenpoint planning files, then resets with a slow dinner and a novel. Tuesday and Saturday evenings are the open slots she actually uses for courts, cooking, or founder meetups.",
+      "availability": "Tuesday and Saturday evenings from 6, plus weekend morning windows",
+      "contact": {
+        "phone": "+1-917-555-0111",
+        "email": "member+ny-0185@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 37,
+      "birth": {
+        "date": "1985-05-04",
+        "localTime": "11:40",
+        "timeZone": "America/New_York",
+        "city": "Miami, FL",
+        "latitude": 25.76,
+        "longitude": -80.19,
+        "utc": "1985-05-04T15:40:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Cancer",
+        "sunLongitude": 44.1127,
+        "ascendantLongitude": 115.94
+      },
+      "detail": {
+        "background": "Nadia, 41, lives near Tribeca. Works as housing program coordinator. Into parenting, reading fiction, tennis.",
+        "personality": {
+          "motivation": "I'd rather get really good at one thing than collect a dozen hobbies.",
+          "firstImpression": "I tend to offer someone a seat before I do anything else."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like having a regular time on the calendar.",
+            "facetId": "ny-0185:interview:01"
+          },
+          {
+            "question": "What part of startups draws you in?",
+            "answer": "I keep coming back to how small teams decide what to build after their first customer interviews.",
+            "facetId": "ny-0185:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Tribeca",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10013"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0185:f00",
+      "memberId": "ny-0185",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1775376000000,
+      "source": "chat",
+      "observedAt": 1775376000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0185:f01",
+      "memberId": "ny-0185",
+      "kind": "interest",
+      "value": "reading fiction",
+      "tags": [
+        "books",
+        "ideas"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1775376000000,
+      "source": "chat",
+      "observedAt": 1781461908000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0185:f02",
+      "memberId": "ny-0185",
+      "kind": "interest",
+      "value": "tennis",
+      "tags": [
+        "tennis",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1775376000000,
+      "source": "chat",
+      "observedAt": 1787547816000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0185:f03",
+      "memberId": "ny-0185",
+      "kind": "interest",
+      "value": "cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1775376000000,
+      "source": "chat",
+      "observedAt": 1777185323999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0185:f04",
+      "memberId": "ny-0185",
+      "kind": "interest",
+      "value": "startups",
+      "tags": [
+        "startups",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.84,
+      "validFrom": 1775376000000,
+      "source": "chat",
+      "observedAt": 1783271232000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0185:f05",
+      "memberId": "ny-0185",
+      "kind": "offer",
+      "value": "I can be your low-stakes weekend tennis practice partner.",
+      "tags": [
+        "tennis"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775376000000,
+      "source": "chat",
+      "observedAt": 1789357140000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0185:f06",
+      "memberId": "ny-0185",
+      "kind": "fact",
+      "value": "lives near Tribeca",
+      "tags": [
+        "neighborhood",
+        "tribeca"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775376000000,
+      "source": "chat",
+      "observedAt": 1778994647999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0185:f07",
+      "memberId": "ny-0185",
+      "kind": "fact",
+      "value": "works as housing program coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775376000000,
+      "source": "chat",
+      "observedAt": 1785080555999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0185:f08",
+      "memberId": "ny-0185",
+      "kind": "availability_pattern",
+      "value": "Tuesday and Saturday evenings from 6, plus weekend morning windows",
+      "tags": [
+        "evening:tue",
+        "evening:sat",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775376000000,
+      "source": "chat",
+      "observedAt": 1791166464000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0185:s09",
+      "memberId": "ny-0185",
+      "kind": "fact",
+      "value": "works as paralegal",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.82,
+      "validFrom": 1704687954320,
+      "source": "linkedin",
+      "observedAt": 1704687954320,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0185:s10",
+      "memberId": "ny-0185",
+      "kind": "fact",
+      "value": "employer type: university lab",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.78,
+      "validFrom": 1754467815273,
+      "source": "linkedin",
+      "observedAt": 1754467815273,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0185:s11",
+      "memberId": "ny-0185",
+      "kind": "fact",
+      "value": "senior-level career stage",
+      "tags": [
+        "seniority:senior"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1776342331798,
+      "source": "linkedin",
+      "observedAt": 1776342331798,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0185:s12",
+      "memberId": "ny-0185",
+      "kind": "skill",
+      "value": "has raised venture funding",
+      "tags": [
+        "fundraising",
+        "startups"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.46,
+      "validFrom": 1785834579559,
+      "source": "linkedin",
+      "observedAt": 1785834579559,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0185:interview:01",
+      "memberId": "ny-0185",
+      "kind": "trait",
+      "value": "I like having a regular time on the calendar.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0185:interview:02",
+      "memberId": "ny-0185",
+      "kind": "interest",
+      "value": "I keep coming back to how small teams decide what to build after their first customer interviews.",
+      "tags": [
+        "startups",
+        "product_research"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0185:i0",
+      "memberId": "ny-0185",
+      "objective": "find a weekend tennis partner",
+      "category": "hobby",
+      "details": "I’m looking for a weekend tennis partner who can keep a regular rhythm and doesn’t mind a sarcastic warm-up. (format: one_to_one; tags: tennis,tennis_coach,tennis)",
+      "desiredPeople": "regular weekend tennis players",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791705600000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0185:i1",
+      "memberId": "ny-0185",
+      "objective": "meet other founders",
+      "category": "professional",
+      "details": "I want to meet other founders who are building something real and don’t need me to perform enthusiasm. (format: small_group; tags: startups,fundraising,design,founders)",
+      "desiredPeople": "pragmatic founders past the idea phase",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1791446400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0185",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Tribeca",
+        "Greenpoint"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0044",
+      "to": "ny-0185",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775376000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0185",
+      "to": "ny-0113",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785880800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0185",
+      "to": "ny-0173",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790647200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0012",
+      "to": "ny-0185",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1791766800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0044",
+      "to": "ny-0185",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1775376000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0080",
+      "to": "ny-0185",
+      "type": "knows",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1778853600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0106",
+      "to": "ny-0185",
+      "type": "knows",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1786165200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0113",
+      "to": "ny-0185",
+      "type": "knows",
+      "strength": 0.9,
+      "explicit": true,
+      "createdAt": 1785880800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0138",
+      "to": "ny-0185",
+      "type": "knows",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1782367200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0173",
+      "to": "ny-0185",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1790647200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0185",
+      "to": "ny-0204",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1789290000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0185",
+      "to": "ny-0173",
+      "type": "vouched_for",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1790647200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0185",
+    "name": "Nadia Guiquist",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:ideas_civic",
+    "workplace": {
+      "id": "wp-nyc-14",
+      "descriptor": "a 120-person city planning office in Greenpoint"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        6
+      ],
+      "homeArea": "Tribeca",
+      "workArea": "Greenpoint"
+    },
+    "relationships": [
+      {
+        "to": "ny-0012",
+        "type": "coworker",
+        "closeness": 0.68
+      },
+      {
+        "to": "ny-0044",
+        "type": "friend",
+        "closeness": 0.45
+      },
+      {
+        "to": "ny-0080",
+        "type": "coworker",
+        "closeness": 0.65
+      },
+      {
+        "to": "ny-0106",
+        "type": "coworker",
+        "closeness": 0.65
+      },
+      {
+        "to": "ny-0113",
+        "type": "friend",
+        "closeness": 0.9
+      },
+      {
+        "to": "ny-0138",
+        "type": "friend",
+        "closeness": 0.81
+      },
+      {
+        "to": "ny-0173",
+        "type": "friend",
+        "closeness": 0.71
+      },
+      {
+        "to": "ny-0204",
+        "type": "coworker",
+        "closeness": 0.73
+      }
+    ],
+    "hidden": {
+      "trueAge": 41,
+      "interests": [
+        "parenting",
+        "books",
+        "tennis",
+        "cooking",
+        "startups"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "tennis_partner",
+          "text": "find a weekend tennis partner",
+          "category": "hobby",
+          "strength": 0.45,
+          "lapsesAt": 1796807715219
+        },
+        {
+          "id": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "strength": 0.85,
+          "lapsesAt": 1873201949076
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          36,
+          49
+        ]
+      },
+      "socialEnergy": 0.5431222272031069,
+      "preferredGroupSize": 3,
+      "capacity": 0.6247271565050448,
+      "responsiveness": {
+        "latencyMedianMin": 32,
+        "latencySigma": 1,
+        "ignoreProb": 0.13046849968337967
+      },
+      "verbosity": 0.6822846944253047,
+      "style": "sarcastic",
+      "flakiness": 0.057437911878419054,
+      "honesty": 0.8796648341231048,
+      "openness": 0.42194577588293647,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "parenting",
+        "books",
+        "tennis",
+        "cooking",
+        "startups"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "tennis_partner",
+          "text": "find a weekend tennis partner",
+          "category": "hobby",
+          "statedAt": 1776153600000
+        },
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1775894400000
+        }
+      ],
+      "claimedAge": 41,
+      "bio": "Nadia Guiquist, 41, lives in Tribeca and works at a 120-person city planning office in Greenpoint as a housing program coordinator. She keeps a steady late-morning-to-late-night rhythm, usually trading Tuesday and Saturday evenings for tennis, fiction, and low-key founder conversations.",
+      "voiceSample": "Can you find me a weekend tennis partner who actually shows up? I’m willing to be pleasant for one game, maybe two, before I start narrating like a disappointed sports commentator."
+    },
+    "personaTexture": {
+      "occupation": "housing program coordinator",
+      "routine": "She wakes around 9, spends the workday untangling Greenpoint planning files, then resets with a slow dinner and a novel. Tuesday and Saturday evenings are the open slots she actually uses for courts, cooking, or founder meetups.",
+      "availability": "Tuesday and Saturday evenings from 6, plus weekend morning windows",
+      "voiceSamples": [
+        "Can you find me a weekend tennis partner who actually shows up? I’m willing to be pleasant for one game, maybe two, before I start narrating like a disappointed sports commentator.",
+        "I need a founder meetup that feels like an event, not a hostage negotiation. Give me two realistic options for Saturday and do try to include actual human conversation.",
+        "Turn Tuesday into a plan that includes cooking, a fiction book, and not becoming a full-time parent-scheduler, because apparently I have very specific standards today."
+      ],
+      "offers": [
+        "I can be your low-stakes weekend tennis practice partner.",
+        "I can help you pressure-test a founder idea with useful pushback.",
+        "I can share a simple dinner recipe that doesn’t require a separate shift."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 37,
+        "interests": [
+          "parenting",
+          "books",
+          "tennis",
+          "cooking",
+          "startups"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787650209333,
+          "lastSyncAt": 1787650209333,
+          "observations": 4
+        }
+      ],
+      "observationTruth": {
+        "ny-0185:s09": {
+          "truth": "stale",
+          "note": "profile not updated since an old job"
+        },
+        "ny-0185:s10": {
+          "truth": "stale",
+          "note": "previous employer"
+        },
+        "ny-0185:s11": {
+          "truth": "correct"
+        },
+        "ny-0185:s12": {
+          "truth": "wrong_inference",
+          "note": "endorsement from a colleague, not a real skill"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0185",
+    "trueAge": 41,
+    "birth": {
+      "date": "1985-05-04",
+      "localTime": "11:40",
+      "timeZone": "America/New_York",
+      "city": "Miami, FL",
+      "latitude": 25.76,
+      "longitude": -80.19,
+      "utc": "1985-05-04T15:40:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Cancer",
+      "sunLongitude": 44.1127,
+      "ascendantLongitude": 115.94
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0185/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67137,
+      "sha256": "697eec7a19bbc24c54499a42fac56a1e027e36135b64957c95e5595b707455d4"
+    }
+  ]
+}

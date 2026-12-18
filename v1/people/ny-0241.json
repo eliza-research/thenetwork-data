@@ -1,0 +1,725 @@
+{
+  "synthetic": true,
+  "id": "ny-0241",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0241",
+    "name": "Ellis Fenani",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0044",
+    "joinedAt": 1775584800000,
+    "age": 52,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "instagram",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787315391475,
+        "lastSyncAt": 1791589242030,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "West Village",
+      "borough": "Manhattan",
+      "bio": "I keep a small record of my tennis matches in the West Village. The most useful entries concern the points I lost simply because I was thinking about the previous one.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Please locate two West Village neighbors for couch-moving help this Sunday."
+        ]
+      },
+      "routine": "She wakes around 8:00 a.m., spends work hours at the Hell's Kitchen bookstore, and sleeps by 10:00 p.m., leaving Sunday, Wednesday, Friday, and Saturday evenings for tennis, theater, or board games.",
+      "availability": "evenings on Sunday, Wednesday, Friday, and Saturday; mornings after 8",
+      "contact": {
+        "phone": "+1-718-555-0113",
+        "email": "member+ny-0241@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 4,
+      "birth": {
+        "date": "1974-03-26",
+        "localTime": "12:59",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1974-03-26T19:59:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Cancer",
+        "sunLongitude": 5.7732,
+        "ascendantLongitude": 108.1402
+      },
+      "detail": {
+        "background": "Ellis, 52, lives near West Village. Into tennis.",
+        "personality": {
+          "motivation": "I get restless talking about an idea until somebody tries it.",
+          "firstImpression": "I tend to offer someone a seat before I do anything else."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like doing a small task together while we talk.",
+            "facetId": "ny-0241:interview:01"
+          },
+          {
+            "question": "What part of tennis draws you in?",
+            "answer": "I'm curious about long tennis rallies where nobody keeps score.",
+            "facetId": "ny-0241:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "West Village",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10014"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0241:f00",
+      "memberId": "ny-0241",
+      "kind": "interest",
+      "value": "tennis",
+      "tags": [
+        "tennis",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1775584800000,
+      "source": "chat",
+      "observedAt": 1775584800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0241:f01",
+      "memberId": "ny-0241",
+      "kind": "skill",
+      "value": "works in climate policy",
+      "tags": [
+        "climate_policy",
+        "climate_tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775584800000,
+      "source": "chat",
+      "observedAt": 1781593452000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0241:f02",
+      "memberId": "ny-0241",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 48-61",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:48-61"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775584800000,
+      "source": "chat",
+      "observedAt": 1787602104000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0241:f03",
+      "memberId": "ny-0241",
+      "kind": "fact",
+      "value": "lives near West Village",
+      "tags": [
+        "neighborhood",
+        "west_village"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775584800000,
+      "source": "chat",
+      "observedAt": 1777371155999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0241:f04",
+      "memberId": "ny-0241",
+      "kind": "availability_pattern",
+      "value": "evenings on Sunday, Wednesday, Friday, and Saturday; mornings after 8",
+      "tags": [
+        "evening:sun",
+        "evening:wed",
+        "evening:fri",
+        "evening:sat",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775584800000,
+      "source": "chat",
+      "observedAt": 1783379808000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0241:s05",
+      "memberId": "ny-0241",
+      "kind": "fact",
+      "value": "often posts from around West Village",
+      "tags": [
+        "place",
+        "west_village"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.74,
+      "validFrom": 1790060902003,
+      "source": "instagram",
+      "observedAt": 1790060902003,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0241:s06",
+      "memberId": "ny-0241",
+      "kind": "trait",
+      "value": "game-day photos",
+      "tags": [
+        "aesthetic",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.63,
+      "validFrom": 1790630878317,
+      "source": "instagram",
+      "observedAt": 1790630878317,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0241:interview:01",
+      "memberId": "ny-0241",
+      "kind": "trait",
+      "value": "I like doing a small task together while we talk.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0241:interview:02",
+      "memberId": "ny-0241",
+      "kind": "interest",
+      "value": "I'm curious about long tennis rallies where nobody keeps score.",
+      "tags": [
+        "tennis",
+        "rallies"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0241:i0",
+      "memberId": "ny-0241",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1776621600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0241",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "West Village",
+        "Hell's Kitchen"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0044",
+      "to": "ny-0241",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775584800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0241",
+      "to": "ny-0068",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782428400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0241",
+      "to": "ny-0152",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782655200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0241",
+      "to": "ny-0164",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1779868800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0241",
+      "to": "ny-0202",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784721600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0044",
+      "to": "ny-0241",
+      "type": "knows",
+      "strength": 0.94,
+      "explicit": true,
+      "createdAt": 1775584800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0056",
+      "to": "ny-0241",
+      "type": "knows",
+      "strength": 0.27,
+      "explicit": true,
+      "createdAt": 1780128000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0089",
+      "to": "ny-0241",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1791068400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0093",
+      "to": "ny-0241",
+      "type": "knows",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1791712800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0152",
+      "to": "ny-0241",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1782655200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0164",
+      "to": "ny-0241",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1779868800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0198",
+      "to": "ny-0241",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1777665600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0241",
+      "to": "ny-0068",
+      "type": "vouched_for",
+      "strength": 0.88,
+      "explicit": true,
+      "createdAt": 1782428400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0241",
+      "to": "ny-0152",
+      "type": "vouched_for",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1782655200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0241",
+      "to": "ny-0164",
+      "type": "vouched_for",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1779868800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0241",
+      "to": "ny-0202",
+      "type": "vouched_for",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1784721600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0241",
+    "name": "Ellis Fenani",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:sports_games",
+    "workplace": {
+      "id": "wp-nyc-16",
+      "descriptor": "a 35-person independent bookstore in Hell's Kitchen"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "homeArea": "West Village",
+      "workArea": "Hell's Kitchen"
+    },
+    "relationships": [
+      {
+        "to": "ny-0044",
+        "type": "friend",
+        "closeness": 0.94
+      },
+      {
+        "to": "ny-0056",
+        "type": "friend",
+        "closeness": 0.27
+      },
+      {
+        "to": "ny-0089",
+        "type": "friend",
+        "closeness": 0.56
+      },
+      {
+        "to": "ny-0093",
+        "type": "friend",
+        "closeness": 0.79
+      },
+      {
+        "to": "ny-0152",
+        "type": "friend",
+        "closeness": 0.41
+      },
+      {
+        "to": "ny-0164",
+        "type": "friend",
+        "closeness": 0.42
+      },
+      {
+        "to": "ny-0198",
+        "type": "friend",
+        "closeness": 0.74
+      }
+    ],
+    "hidden": {
+      "trueAge": 52,
+      "interests": [
+        "tennis",
+        "theater",
+        "board_games"
+      ],
+      "skills": [
+        "tennis_coach",
+        "climate_policy"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.87,
+          "lapsesAt": 1777381848883
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          48,
+          61
+        ]
+      },
+      "socialEnergy": 0.5057356489955334,
+      "preferredGroupSize": 3,
+      "capacity": 0.6066470994853026,
+      "responsiveness": {
+        "latencyMedianMin": 56,
+        "latencySigma": 1,
+        "ignoreProb": 0.11927008316391557
+      },
+      "verbosity": 0.33526212553230483,
+      "style": "formal",
+      "flakiness": 0.07032937950723193,
+      "honesty": 0.8737288199597969,
+      "openness": 0.39882483258095425,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "tennis",
+        "theater",
+        "board_games"
+      ],
+      "statedSkills": [
+        "tennis_coach",
+        "climate_policy"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1776621600000
+        }
+      ],
+      "claimedAge": 52,
+      "bio": "Ellis Fenani is a 52-year-old West Village resident who oversees climate-policy titles at a 35-person independent bookstore in Hell's Kitchen. She follows a steady routine, often playing tennis at Riverside Park, attending theater, and joining board game evenings near Waverly Place.",
+      "voiceSample": "Please locate two West Village neighbors for couch-moving help this Sunday."
+    },
+    "personaTexture": {
+      "occupation": "Climate policy book editor",
+      "routine": "She wakes around 8:00 a.m., spends work hours at the Hell's Kitchen bookstore, and sleeps by 10:00 p.m., leaving Sunday, Wednesday, Friday, and Saturday evenings for tennis, theater, or board games.",
+      "availability": "evenings on Sunday, Wednesday, Friday, and Saturday; mornings after 8",
+      "voiceSamples": [
+        "Please locate two West Village neighbors for couch-moving help this Sunday.",
+        "Could you draft a brief board game invitation for Friday evening?",
+        "Please summarize the latest climate policy briefing for my review."
+      ],
+      "offers": [
+        "I can share concise climate policy summaries.",
+        "I can suggest a suitable public park for a tennis practice session.",
+        "I can help plan a simple board game evening."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 4,
+        "interests": [
+          "tennis"
+        ],
+        "skills": [
+          "climate_policy"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "instagram",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787315391475,
+          "lastSyncAt": 1791589242030,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "ny-0241:s05": {
+          "truth": "correct"
+        },
+        "ny-0241:s06": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0241",
+    "trueAge": 52,
+    "birth": {
+      "date": "1974-03-26",
+      "localTime": "12:59",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1974-03-26T19:59:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Cancer",
+      "sunLongitude": 5.7732,
+      "ascendantLongitude": 108.1402
+    }
+  },
+  "dating": {
+    "memberId": "ny-0241",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:west_village",
+    "maxMiles": 25,
+    "goal": "long_term",
+    "free": [
+      "fri_eve",
+      "sat_eve",
+      "sun_eve",
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:48-61"
+    ],
+    "interests": [
+      "tennis"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0241/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 69481,
+      "sha256": "3fe207fa2b8f090de8355ec18f4f50200df8c4b35249867040ccae181da1721f"
+    }
+  ]
+}

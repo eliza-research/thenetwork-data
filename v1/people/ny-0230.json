@@ -1,0 +1,449 @@
+{
+  "synthetic": true,
+  "id": "ny-0230",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0230",
+    "name": "Idris Mariku",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0069",
+    "joinedAt": 1787252400000,
+    "age": 16,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787760573214,
+        "lastSyncAt": 1791622221229,
+        "observations": 1
+      }
+    ],
+    "segment": "minor",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Mott Haven",
+      "borough": "Bronx",
+      "occupation": "11th grader",
+      "bio": "I'm in eleventh grade in Mott Haven. I love trying to freeze a dance step with a camera 📸 My next experiment is catching a pancake halfway through a flip.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": [
+          "📸👟 solo walk?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-212-555-0150",
+        "email": "member+ny-0230@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 9,
+      "birth": {
+        "date": "2010-07-30",
+        "localTime": "02:30",
+        "timeZone": "America/Phoenix",
+        "city": "Phoenix, AZ",
+        "latitude": 33.45,
+        "longitude": -112.07,
+        "utc": "2010-07-30T09:30:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Gemini",
+        "sunLongitude": 127.1241,
+        "ascendantLongitude": 85.336
+      },
+      "detail": {
+        "background": "Idris, 16, lives near Mott Haven. A 11th grader.",
+        "personality": {
+          "motivation": "I take silly creative challenges surprisingly seriously.",
+          "firstImpression": "I'll happily follow a conversation through three changes of subject."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Bronx",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Mott Haven",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10454"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0230:f00",
+      "memberId": "ny-0230",
+      "kind": "interest",
+      "value": "dancing",
+      "tags": [
+        "dancing",
+        "arts"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1787252400000,
+      "source": "chat",
+      "observedAt": 1787252400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0230:f01",
+      "memberId": "ny-0230",
+      "kind": "interest",
+      "value": "cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.83,
+      "validFrom": 1787252400000,
+      "source": "chat",
+      "observedAt": 1788944040000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0230:f02",
+      "memberId": "ny-0230",
+      "kind": "interest",
+      "value": "photography",
+      "tags": [
+        "photography",
+        "arts"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.95,
+      "validFrom": 1787252400000,
+      "source": "chat",
+      "observedAt": 1790635680000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0230:f03",
+      "memberId": "ny-0230",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1787252400000,
+      "source": "chat",
+      "observedAt": 1787755319999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0230:f04",
+      "memberId": "ny-0230",
+      "kind": "fact",
+      "value": "lives near Mott Haven",
+      "tags": [
+        "neighborhood",
+        "mott_haven"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787252400000,
+      "source": "chat",
+      "observedAt": 1789446960000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0230:f05",
+      "memberId": "ny-0230",
+      "kind": "fact",
+      "value": "11th grader",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787252400000,
+      "source": "chat",
+      "observedAt": 1791138600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0230:s06",
+      "memberId": "ny-0230",
+      "kind": "availability_pattern",
+      "value": "calendar usually free thu/fri/sat evenings",
+      "tags": [
+        "evening:thu",
+        "evening:fri",
+        "evening:sat"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.76,
+      "validFrom": 1780181964197,
+      "source": "google_calendar",
+      "observedAt": 1780181964197,
+      "inferred": true,
+      "confirmedByMember": false
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0230:i0",
+      "memberId": "ny-0230",
+      "objective": "go on photo walks",
+      "category": "hobby",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1788462000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0230",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Mott Haven"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0069",
+      "to": "ny-0230",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787252400000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0230",
+    "name": "Idris Mariku",
+    "homeCity": "nyc",
+    "segment": "minor",
+    "archetype": "never_replies",
+    "gender": "man",
+    "community": "nyc:arts",
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "homeArea": "Mott Haven",
+      "workArea": "Mott Haven"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 16,
+      "interests": [
+        "dancing",
+        "board_games",
+        "hiking",
+        "live_music",
+        "philosophy",
+        "cooking",
+        "photography"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "strength": 0.61,
+          "lapsesAt": 1820499399635
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          16,
+          16
+        ]
+      },
+      "socialEnergy": 0.4160326906764711,
+      "preferredGroupSize": 3,
+      "capacity": 0.08061794273984034,
+      "responsiveness": {
+        "latencyMedianMin": 754,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.8991924696370749
+      },
+      "verbosity": 0,
+      "style": "emoji-heavy",
+      "flakiness": 0.4192166421513421,
+      "honesty": 0.85,
+      "openness": 0.6396129887632479,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "dancing",
+        "board_games",
+        "hiking",
+        "live_music",
+        "philosophy",
+        "cooking",
+        "photography"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "statedAt": 1788462000000
+        }
+      ],
+      "claimedAge": 16,
+      "bio": "Idris is a 16-year-old 11th grader at a public high school near Mott Haven, Bronx. He likes dancing, board games, and quiet phone-photo walks around Bruckner Park. He wants practical solo-walk planning and framing help, not introductions to other people.",
+      "voiceSample": "📸👟 solo walk?"
+    },
+    "personaTexture": {
+      "occupation": "11th grader",
+      "routine": "He wakes around 6am, goes to school, and sleeps around 10pm. His free evenings are usually Monday, Thursday, Friday, and Saturday for solo practice.",
+      "availability": "Mon/Thu/Fri/Sat evenings after school",
+      "voiceSamples": [
+        "📸👟 solo walk?",
+        "u pick route 🙏📷",
+        "thx 🤍✅"
+      ],
+      "offers": [
+        "noticing small photo details",
+        "keeping a simple daily routine"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 9,
+        "interests": [
+          "dancing",
+          "cooking",
+          "photography"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787760573214,
+          "lastSyncAt": 1791622221229,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "ny-0230:s06": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0230",
+    "trueAge": 16,
+    "birth": {
+      "date": "2010-07-30",
+      "localTime": "02:30",
+      "timeZone": "America/Phoenix",
+      "city": "Phoenix, AZ",
+      "latitude": 33.45,
+      "longitude": -112.07,
+      "utc": "2010-07-30T09:30:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Gemini",
+      "sunLongitude": 127.1241,
+      "ascendantLongitude": 85.336
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0230/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67618,
+      "sha256": "908e7ad8c853ddfdcde1c5f7063b6717ae6c700258c3e99661b0f80b720a1f40"
+    }
+  ]
+}

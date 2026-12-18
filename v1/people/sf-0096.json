@@ -1,0 +1,1034 @@
+{
+  "synthetic": true,
+  "id": "sf-0096",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0096",
+    "name": "Javier Dunthorne",
+    "homeCity": "sf",
+    "state": "paused",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0034",
+    "joinedAt": 1783015200000,
+    "age": 21,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1786741423453,
+        "lastSyncAt": 1786741423453,
+        "observations": 1
+      },
+      {
+        "source": "linkedin",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1789526549729,
+        "lastSyncAt": 1789526549729,
+        "observations": 5
+      },
+      {
+        "source": "x",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790798060377,
+        "lastSyncAt": 1790798060377,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Outer Richmond",
+      "occupation": "ML engineer",
+      "bio": "I work in machine learning and bike around the Outer Richmond. I've been writing little match reports to work out why my best tennis shot keeps getting me into trouble in pickleball.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey can you make a short tennis-partner ask for this weekend? friendly, not too eager",
+          "also find 2 outdoor sf courts near outer richmond that work after 10am, before my nyc trip",
+          "can you tidy my ml notes into 3 bullets? i need them clean + quick"
+        ]
+      },
+      "routine": "He wakes around 7am, works in focused blocks, and keeps Tue/Wed/Sat evenings open for tennis, cycling, or editing. He sleeps near 1am and leaves weekend afternoons loose for matchplay.",
+      "availability": "Tue/Wed/Sat evenings after 7, weekend afternoons",
+      "contact": {
+        "phone": "+1-628-555-0150",
+        "email": "member+sf-0096@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 107,
+      "birth": {
+        "date": "2004-11-19",
+        "localTime": "05:43",
+        "timeZone": "America/Los_Angeles",
+        "city": "Seattle, WA",
+        "latitude": 47.61,
+        "longitude": -122.33,
+        "utc": "2004-11-19T13:43:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Scorpio",
+        "sunLongitude": 237.572,
+        "ascendantLongitude": 218.4742
+      },
+      "detail": {
+        "background": "Javier is a 21-year-old ML engineer who edits copy between evening rides through the Presidio. He splits his time between Outer Richmond and New York, usually looking for open weekend courts or a quiet natural wine stop.",
+        "personality": {
+          "motivation": "When something catches my attention I'll stick with it for months.",
+          "firstImpression": "I listen for a while before I decide what to share."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "It helps to try something new with another person who's still learning.",
+            "facetId": "sf-0096:interview:01"
+          },
+          {
+            "question": "What part of pickleball draws you in?",
+            "answer": "I keep coming back to casual doubles pickleball where teams rotate.",
+            "facetId": "sf-0096:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Outer Richmond",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94121"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0096:f00",
+      "memberId": "sf-0096",
+      "kind": "interest",
+      "value": "tennis",
+      "tags": [
+        "tennis",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1783015200000,
+      "source": "chat",
+      "observedAt": 1783015200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:f01",
+      "memberId": "sf-0096",
+      "kind": "interest",
+      "value": "writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1783015200000,
+      "source": "chat",
+      "observedAt": 1786274604000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:f02",
+      "memberId": "sf-0096",
+      "kind": "interest",
+      "value": "pickleball",
+      "tags": [
+        "pickleball",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.74,
+      "validFrom": 1783015200000,
+      "source": "chat",
+      "observedAt": 1789534008000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:f03",
+      "memberId": "sf-0096",
+      "kind": "interest",
+      "value": "AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1783015200000,
+      "source": "chat",
+      "observedAt": 1783984211999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:f04",
+      "memberId": "sf-0096",
+      "kind": "interest",
+      "value": "cycling",
+      "tags": [
+        "cycling",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1783015200000,
+      "source": "chat",
+      "observedAt": 1787243616000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:f05",
+      "memberId": "sf-0096",
+      "kind": "interest",
+      "value": "natural wine",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1783015200000,
+      "source": "chat",
+      "observedAt": 1790503020000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:f06",
+      "memberId": "sf-0096",
+      "kind": "skill",
+      "value": "edits writing",
+      "tags": [
+        "writing_editor",
+        "writing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783015200000,
+      "source": "chat",
+      "observedAt": 1784953223999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:f07",
+      "memberId": "sf-0096",
+      "kind": "skill",
+      "value": "ML engineer",
+      "tags": [
+        "ml_engineering",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783015200000,
+      "source": "chat",
+      "observedAt": 1788212627999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:f08",
+      "memberId": "sf-0096",
+      "kind": "skill",
+      "value": "plays drums",
+      "tags": [
+        "drums",
+        "rock_music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783015200000,
+      "source": "chat",
+      "observedAt": 1791472032000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:f09",
+      "memberId": "sf-0096",
+      "kind": "offer",
+      "value": "I can edit a short message before you send it.",
+      "tags": [
+        "writing_editor"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783015200000,
+      "source": "chat",
+      "observedAt": 1785922236000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:f10",
+      "memberId": "sf-0096",
+      "kind": "offer",
+      "value": "I can help break an ML idea into a quick note.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783015200000,
+      "source": "chat",
+      "observedAt": 1789181640000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:f11",
+      "memberId": "sf-0096",
+      "kind": "offer",
+      "value": "I can join a casual weekend tennis session.",
+      "tags": [
+        "tennis"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783015200000,
+      "source": "chat",
+      "observedAt": 1783631844000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:f12",
+      "memberId": "sf-0096",
+      "kind": "boundary",
+      "value": "I avoid loud venues.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783015200000,
+      "source": "chat",
+      "observedAt": 1786891247999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:f13",
+      "memberId": "sf-0096",
+      "kind": "fact",
+      "value": "lives near Outer Richmond",
+      "tags": [
+        "neighborhood",
+        "outer_richmond"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783015200000,
+      "source": "chat",
+      "observedAt": 1790150651999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:f14",
+      "memberId": "sf-0096",
+      "kind": "fact",
+      "value": "works as ML engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783015200000,
+      "source": "chat",
+      "observedAt": 1784600855999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:f15",
+      "memberId": "sf-0096",
+      "kind": "availability_pattern",
+      "value": "Tue/Wed/Sat evenings after 7, weekend afternoons",
+      "tags": [
+        "evening:tue",
+        "evening:wed",
+        "evening:sat",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783015200000,
+      "source": "chat",
+      "observedAt": 1787860259999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:s16",
+      "memberId": "sf-0096",
+      "kind": "fact",
+      "value": "often posts from around Outer Richmond",
+      "tags": [
+        "place",
+        "outer_richmond"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1772055427959,
+      "source": "instagram",
+      "observedAt": 1772055427959,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:s17",
+      "memberId": "sf-0096",
+      "kind": "fact",
+      "value": "works as ML engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.81,
+      "validFrom": 1777725907995,
+      "source": "linkedin",
+      "observedAt": 1777725907995,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:s18",
+      "memberId": "sf-0096",
+      "kind": "fact",
+      "value": "employer type: software company",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.91,
+      "validFrom": 1783196774672,
+      "source": "linkedin",
+      "observedAt": 1783196774672,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:s19",
+      "memberId": "sf-0096",
+      "kind": "fact",
+      "value": "junior-level career stage",
+      "tags": [
+        "seniority:junior"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.58,
+      "validFrom": 1783143183942,
+      "source": "linkedin",
+      "observedAt": 1783143183942,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:s20",
+      "memberId": "sf-0096",
+      "kind": "skill",
+      "value": "edits writing",
+      "tags": [
+        "writing_editor",
+        "writing"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1776381965194,
+      "source": "linkedin",
+      "observedAt": 1776381965194,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:s21",
+      "memberId": "sf-0096",
+      "kind": "skill",
+      "value": "does mock interviews",
+      "tags": [
+        "interview_practice",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.64,
+      "validFrom": 1773014596269,
+      "source": "linkedin",
+      "observedAt": 1773014596269,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:s22",
+      "memberId": "sf-0096",
+      "kind": "interest",
+      "value": "posts about AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1787664047390,
+      "source": "x",
+      "observedAt": 1787664047390,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:s23",
+      "memberId": "sf-0096",
+      "kind": "interest",
+      "value": "posts about writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.7,
+      "validFrom": 1789675010918,
+      "source": "x",
+      "observedAt": 1789675010918,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:interview:01",
+      "memberId": "sf-0096",
+      "kind": "trait",
+      "value": "It helps to try something new with another person who's still learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0096:interview:02",
+      "memberId": "sf-0096",
+      "kind": "interest",
+      "value": "I keep coming back to casual doubles pickleball where teams rotate.",
+      "tags": [
+        "pickleball",
+        "doubles"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0096:i0",
+      "memberId": "sf-0096",
+      "objective": "find a weekend tennis partner",
+      "category": "hobby",
+      "details": "I'm trying to find a weekend tennis partner for outdoor courts, ideally someone who can meet after 10am. (format: one_to_one; tags: tennis,tennis_coach,tennis)",
+      "desiredPeople": "a steady social tennis player who can meet on weekends",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1789236000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0096",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Outer Richmond"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "sf-0096",
+      "city": "nyc",
+      "type": "temporary",
+      "areas": [],
+      "from": 1792479600000,
+      "to": 1793170800000
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0227",
+      "to": "sf-0096",
+      "type": "blocked",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1790182800000,
+      "relation": "block"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0034",
+      "to": "sf-0096",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783015200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0096",
+      "to": "ny-0031",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785268800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0096",
+      "to": "sf-0055",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791799200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0013",
+      "to": "sf-0096",
+      "type": "knows",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1785560400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0130",
+      "to": "sf-0096",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1785870000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0055",
+      "to": "sf-0096",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1791799200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0096",
+      "to": "sf-0170",
+      "type": "knows",
+      "strength": 0.37,
+      "explicit": true,
+      "createdAt": 1791097200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0034",
+      "to": "sf-0096",
+      "type": "vouched_for",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1783015200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0096",
+      "to": "ny-0031",
+      "type": "vouched_for",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1785268800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0096",
+      "to": "sf-0055",
+      "type": "vouched_for",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1791799200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0096",
+    "name": "Javier Dunthorne",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "man",
+    "community": "sf:sports_games",
+    "routine": {
+      "wake": 7,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        3,
+        6
+      ],
+      "homeArea": "Outer Richmond",
+      "workArea": "Outer Richmond"
+    },
+    "relationships": [
+      {
+        "to": "ny-0013",
+        "type": "friend",
+        "closeness": 0.77
+      },
+      {
+        "to": "ny-0130",
+        "type": "friend",
+        "closeness": 0.64
+      },
+      {
+        "to": "sf-0055",
+        "type": "friend",
+        "closeness": 0.62
+      },
+      {
+        "to": "sf-0170",
+        "type": "friend",
+        "closeness": 0.37
+      }
+    ],
+    "hidden": {
+      "trueAge": 21,
+      "interests": [
+        "ai",
+        "cycling",
+        "writing",
+        "board_games",
+        "pickleball",
+        "tennis"
+      ],
+      "skills": [
+        "writing_editor",
+        "ml_engineering"
+      ],
+      "desires": [
+        {
+          "id": "tennis_partner",
+          "text": "find a weekend tennis partner",
+          "category": "hobby",
+          "strength": 0.92,
+          "lapsesAt": 1789974434774
+        }
+      ],
+      "boundaries": [
+        "no early mornings",
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          30
+        ]
+      },
+      "socialEnergy": 0.609859749086893,
+      "preferredGroupSize": 3,
+      "capacity": 0.6262650756961592,
+      "responsiveness": {
+        "latencyMedianMin": 90,
+        "latencySigma": 1,
+        "ignoreProb": 0.09925084434260346
+      },
+      "verbosity": 0.35512439746569346,
+      "style": "chatty",
+      "flakiness": 0.11534152079701013,
+      "honesty": 0.6908818066120148,
+      "openness": 1,
+      "trips": [
+        {
+          "city": "nyc",
+          "fromDay": 8,
+          "toDay": 15
+        }
+      ],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "tennis",
+        "writing",
+        "pickleball",
+        "ai",
+        "cycling",
+        "wine"
+      ],
+      "statedSkills": [
+        "writing_editor",
+        "ml_engineering",
+        "drums"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "tennis_partner",
+          "text": "find a weekend tennis partner",
+          "category": "hobby",
+          "statedAt": 1784052000000
+        }
+      ],
+      "claimedAge": 21,
+      "bio": "Javier is a 21-year-old ML engineer who edits copy between evening rides through the Presidio. He splits his time between Outer Richmond and New York, usually looking for open weekend courts or a quiet natural wine stop.",
+      "voiceSample": "hey can you make a short tennis-partner ask for this weekend? friendly, not too eager"
+    },
+    "personaTexture": {
+      "occupation": "ML engineer",
+      "routine": "He wakes around 7am, works in focused blocks, and keeps Tue/Wed/Sat evenings open for tennis, cycling, or editing. He sleeps near 1am and leaves weekend afternoons loose for matchplay.",
+      "availability": "Tue/Wed/Sat evenings after 7, weekend afternoons",
+      "voiceSamples": [
+        "hey can you make a short tennis-partner ask for this weekend? friendly, not too eager",
+        "also find 2 outdoor sf courts near outer richmond that work after 10am, before my nyc trip",
+        "can you tidy my ml notes into 3 bullets? i need them clean + quick"
+      ],
+      "offers": [
+        "I can edit a short message before you send it.",
+        "I can help break an ML idea into a quick note.",
+        "I can join a casual weekend tennis session."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 107,
+        "interests": [
+          "tennis",
+          "writing",
+          "pickleball",
+          "ai",
+          "cycling",
+          "wine"
+        ],
+        "skills": [
+          "writing_editor",
+          "ml_engineering",
+          "drums"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1786741423453,
+          "lastSyncAt": 1786741423453,
+          "observations": 1
+        },
+        {
+          "source": "linkedin",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1789526549729,
+          "lastSyncAt": 1789526549729,
+          "observations": 5
+        },
+        {
+          "source": "x",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790798060377,
+          "lastSyncAt": 1790798060377,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "sf-0096:s16": {
+          "truth": "correct"
+        },
+        "sf-0096:s17": {
+          "truth": "correct"
+        },
+        "sf-0096:s18": {
+          "truth": "correct"
+        },
+        "sf-0096:s19": {
+          "truth": "correct"
+        },
+        "sf-0096:s20": {
+          "truth": "correct"
+        },
+        "sf-0096:s21": {
+          "truth": "wrong_inference",
+          "note": "endorsement from a colleague, not a real skill"
+        },
+        "sf-0096:s22": {
+          "truth": "correct"
+        },
+        "sf-0096:s23": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0096",
+    "trueAge": 21,
+    "birth": {
+      "date": "2004-11-19",
+      "localTime": "05:43",
+      "timeZone": "America/Los_Angeles",
+      "city": "Seattle, WA",
+      "latitude": 47.61,
+      "longitude": -122.33,
+      "utc": "2004-11-19T13:43:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Scorpio",
+      "sunLongitude": 237.572,
+      "ascendantLongitude": 218.4742
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0096/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67252,
+      "sha256": "e107350280352f68f3970cb2f3a261e6cb78f4e1af01bff4477992a9d1868152"
+    }
+  ]
+}

@@ -1,0 +1,955 @@
+{
+  "synthetic": true,
+  "id": "ny-0010",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0010",
+    "name": "Oren Rosaki",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0041",
+    "joinedAt": 1777363200000,
+    "age": 32,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1784576720430,
+        "lastSyncAt": 1791707989927,
+        "observations": 0
+      },
+      {
+        "source": "ai_memory",
+        "link": "paste",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1781284109784,
+        "lastSyncAt": 1781284109784,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "DUMBO",
+      "borough": "Brooklyn",
+      "occupation": "production electrician",
+      "bio": "I wire sets for a living. Off the clock I take pictures of the strange shadows under the bridges in DUMBO. Still trying to catch one particular bike silhouette.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "plan Sat 5 photo walk, DUMBO",
+          "find casual pickleball, Thu 6",
+          "suggest quiet friend meetup, no bars"
+        ]
+      },
+      "routine": "Wakes around 9, works late afternoons, and sleeps by 10. Free evenings are mostly Mon, Wed, Thu, and Sat, often spent cycling, fixing hardware, or shooting portraits.",
+      "availability": "Mon/Wed/Thu/Sat after 7",
+      "contact": {
+        "phone": "+1-917-555-0171",
+        "email": "member+ny-0010@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 75,
+      "birth": {
+        "date": "1994-05-05",
+        "localTime": "19:10",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1994-05-06T02:10:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Scorpio",
+        "sunLongitude": 45.3337,
+        "ascendantLongitude": 215.4895
+      },
+      "detail": {
+        "background": "Oren handles camera power and lighting rigs for a 120-person independent film production company in Prospect Heights. He shoots low-light portraits in DUMBO and builds small hardware gadgets when he is not cycling.",
+        "personality": {
+          "motivation": "I'd rather get really good at one thing than collect a dozen hobbies.",
+          "firstImpression": "I listen for a while before I decide what to share."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like having a regular time on the calendar.",
+            "facetId": "ny-0010:interview:01"
+          },
+          {
+            "question": "What part of photography draws you in?",
+            "answer": "I keep coming back to photographing traces of old signs on buildings.",
+            "facetId": "ny-0010:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "DUMBO",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11201"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0010:f00",
+      "memberId": "ny-0010",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1777363200000,
+      "source": "chat",
+      "observedAt": 1777363200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0010:f01",
+      "memberId": "ny-0010",
+      "kind": "interest",
+      "value": "pickleball",
+      "tags": [
+        "pickleball",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1777363200000,
+      "source": "chat",
+      "observedAt": 1782713844000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0010:f02",
+      "memberId": "ny-0010",
+      "kind": "interest",
+      "value": "dancing",
+      "tags": [
+        "dancing",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.71,
+      "validFrom": 1777363200000,
+      "source": "chat",
+      "observedAt": 1788064488000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0010:f03",
+      "memberId": "ny-0010",
+      "kind": "interest",
+      "value": "cycling",
+      "tags": [
+        "cycling",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1777363200000,
+      "source": "chat",
+      "observedAt": 1778953931999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0010:f04",
+      "memberId": "ny-0010",
+      "kind": "interest",
+      "value": "photography",
+      "tags": [
+        "photography",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1777363200000,
+      "source": "chat",
+      "observedAt": 1784304576000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0010:f05",
+      "memberId": "ny-0010",
+      "kind": "interest",
+      "value": "philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.84,
+      "validFrom": 1777363200000,
+      "source": "chat",
+      "observedAt": 1789655220000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0010:f06",
+      "memberId": "ny-0010",
+      "kind": "skill",
+      "value": "electrical engineer",
+      "tags": [
+        "hardware_eng",
+        "hardware"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777363200000,
+      "source": "chat",
+      "observedAt": 1780544663999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0010:f07",
+      "memberId": "ny-0010",
+      "kind": "offer",
+      "value": "I can help troubleshoot small circuits or camera mounts.",
+      "tags": [
+        "hardware"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777363200000,
+      "source": "chat",
+      "observedAt": 1785895307999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0010:f08",
+      "memberId": "ny-0010",
+      "kind": "offer",
+      "value": "I can join a low-key pickleball or cycling meetup.",
+      "tags": [
+        "cycling",
+        "pickleball"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777363200000,
+      "source": "chat",
+      "observedAt": 1791245952000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0010:f09",
+      "memberId": "ny-0010",
+      "kind": "offer",
+      "value": "I can take portraits for a short group photo walk.",
+      "tags": [
+        "photography"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777363200000,
+      "source": "chat",
+      "observedAt": 1782135396000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0010:f10",
+      "memberId": "ny-0010",
+      "kind": "boundary",
+      "value": "I don't do bars or heavy drinking.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777363200000,
+      "source": "chat",
+      "observedAt": 1787486040000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0010:f11",
+      "memberId": "ny-0010",
+      "kind": "boundary",
+      "value": "No romantic setups unless someone asks.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777363200000,
+      "source": "chat",
+      "observedAt": 1778375484000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0010:f12",
+      "memberId": "ny-0010",
+      "kind": "preference",
+      "value": "Not interested in crypto pitches",
+      "tags": [
+        "dealbreaker:crypto"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777363200000,
+      "source": "chat",
+      "observedAt": 1783726127999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0010:f13",
+      "memberId": "ny-0010",
+      "kind": "fact",
+      "value": "lives near DUMBO",
+      "tags": [
+        "neighborhood",
+        "dumbo"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777363200000,
+      "source": "chat",
+      "observedAt": 1789076771999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0010:f14",
+      "memberId": "ny-0010",
+      "kind": "fact",
+      "value": "works as production electrician",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777363200000,
+      "source": "chat",
+      "observedAt": 1779966215999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0010:f15",
+      "memberId": "ny-0010",
+      "kind": "availability_pattern",
+      "value": "Mon/Wed/Thu/Sat after 7",
+      "tags": [
+        "evening:mon",
+        "evening:wed",
+        "evening:thu",
+        "evening:sat",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777363200000,
+      "source": "chat",
+      "observedAt": 1785316859999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0010:s16",
+      "memberId": "ny-0010",
+      "kind": "interest",
+      "value": "assistant memory mentions dancing",
+      "tags": [
+        "dancing",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.57,
+      "validFrom": 1772360039456,
+      "source": "ai_memory",
+      "observedAt": 1772360039456,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0010:s17",
+      "memberId": "ny-0010",
+      "kind": "interest",
+      "value": "assistant memory mentions philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.72,
+      "validFrom": 1780957887357,
+      "source": "ai_memory",
+      "observedAt": 1780957887357,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0010:s18",
+      "memberId": "ny-0010",
+      "kind": "skill",
+      "value": "electrical engineer",
+      "tags": [
+        "hardware_eng",
+        "hardware"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1774120543486,
+      "source": "ai_memory",
+      "observedAt": 1774120543486,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0010:interview:01",
+      "memberId": "ny-0010",
+      "kind": "trait",
+      "value": "I like having a regular time on the calendar.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0010:interview:02",
+      "memberId": "ny-0010",
+      "kind": "interest",
+      "value": "I keep coming back to photographing traces of old signs on buildings.",
+      "tags": [
+        "photography",
+        "street_details"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0010:i0",
+      "memberId": "ny-0010",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to make two or three new friends in New York who meet for coffee or short walks. (format: small_group; tags: friends)",
+      "desiredPeople": "a few introverted city regulars into coffee, cycling, and small-hardware projects",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789286400000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0010:i1",
+      "memberId": "ny-0010",
+      "objective": "go on photo walks",
+      "category": "hobby",
+      "details": "I want to take one or two photo walks through DUMBO, Prospect Park, or quiet Brooklyn streets. (format: small_group; tags: photography,photography_pro,photo)",
+      "desiredPeople": "a patient photo-walk partner who likes portraits and quiet streets",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1788249600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0010",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "DUMBO",
+        "Prospect Heights"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0010",
+      "to": "ny-0094",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783461600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0041",
+      "to": "ny-0010",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777363200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0005",
+      "to": "ny-0010",
+      "type": "knows",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1786582800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0010",
+      "to": "ny-0030",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1783922400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0010",
+      "to": "ny-0094",
+      "type": "knows",
+      "strength": 0.3,
+      "explicit": true,
+      "createdAt": 1783461600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0010",
+      "to": "ny-0115",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1786611600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0010",
+      "to": "ny-0149",
+      "type": "knows",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1781316000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0010",
+      "to": "ny-0177",
+      "type": "knows",
+      "strength": 0.46,
+      "explicit": true,
+      "createdAt": 1789718400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0010",
+      "to": "ny-0211",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1777363200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0010",
+      "to": "ny-0223",
+      "type": "knows",
+      "strength": 0.98,
+      "explicit": true,
+      "createdAt": 1777363200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0010",
+      "to": "ny-0094",
+      "type": "vouched_for",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1783461600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0041",
+      "to": "ny-0010",
+      "type": "vouched_for",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1777363200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0010",
+    "name": "Oren Rosaki",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "man",
+    "community": "nyc:arts",
+    "workplace": {
+      "id": "wp-nyc-08",
+      "descriptor": "a 120-person independent film production company in Prospect Heights"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "homeArea": "DUMBO",
+      "workArea": "Prospect Heights"
+    },
+    "relationships": [
+      {
+        "to": "ny-0005",
+        "type": "friend",
+        "closeness": 0.85
+      },
+      {
+        "to": "ny-0030",
+        "type": "coworker",
+        "closeness": 0.33
+      },
+      {
+        "to": "ny-0094",
+        "type": "coworker",
+        "closeness": 0.3
+      },
+      {
+        "to": "ny-0115",
+        "type": "coworker",
+        "closeness": 0.59
+      },
+      {
+        "to": "ny-0149",
+        "type": "friend",
+        "closeness": 0.75
+      },
+      {
+        "to": "ny-0177",
+        "type": "friend",
+        "closeness": 0.46
+      },
+      {
+        "to": "ny-0211",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "ny-0223",
+        "type": "friend",
+        "closeness": 0.98
+      }
+    ],
+    "hidden": {
+      "trueAge": 32,
+      "interests": [
+        "hardware",
+        "pickleball",
+        "dancing",
+        "cycling",
+        "photography",
+        "philosophy"
+      ],
+      "skills": [
+        "hardware_eng",
+        "photography_pro"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.84,
+          "lapsesAt": 1853920418369
+        },
+        {
+          "id": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "strength": 0.72,
+          "lapsesAt": 1791995360238
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking",
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          28,
+          41
+        ]
+      },
+      "socialEnergy": 0.18587225414459838,
+      "preferredGroupSize": 2,
+      "capacity": 0.3587019987324233,
+      "responsiveness": {
+        "latencyMedianMin": 96,
+        "latencySigma": 1,
+        "ignoreProb": 0.14249203834276528
+      },
+      "verbosity": 0.24273847991201997,
+      "style": "terse",
+      "flakiness": 0.07075027792914756,
+      "honesty": 0.9724809203413315,
+      "openness": 0.5369023566030579,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hardware",
+        "pickleball",
+        "dancing",
+        "cycling",
+        "photography",
+        "philosophy"
+      ],
+      "statedSkills": [
+        "hardware_eng",
+        "photography_pro"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1778918400000
+        },
+        {
+          "desireId": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "statedAt": 1777881600000
+        }
+      ],
+      "claimedAge": 32,
+      "bio": "Oren handles camera power and lighting rigs for a 120-person independent film production company in Prospect Heights. He shoots low-light portraits in DUMBO and builds small hardware gadgets when he is not cycling.",
+      "voiceSample": "plan Sat 5 photo walk, DUMBO"
+    },
+    "personaTexture": {
+      "occupation": "production electrician",
+      "routine": "Wakes around 9, works late afternoons, and sleeps by 10. Free evenings are mostly Mon, Wed, Thu, and Sat, often spent cycling, fixing hardware, or shooting portraits.",
+      "availability": "Mon/Wed/Thu/Sat after 7",
+      "voiceSamples": [
+        "plan Sat 5 photo walk, DUMBO",
+        "find casual pickleball, Thu 6",
+        "suggest quiet friend meetup, no bars"
+      ],
+      "offers": [
+        "I can help troubleshoot small circuits or camera mounts.",
+        "I can join a low-key pickleball or cycling meetup.",
+        "I can take portraits for a short group photo walk."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 75,
+        "interests": [
+          "hardware",
+          "pickleball",
+          "dancing",
+          "cycling",
+          "photography",
+          "philosophy"
+        ],
+        "skills": [
+          "hardware_eng"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1784576720430,
+          "lastSyncAt": 1791707989927,
+          "observations": 0
+        },
+        {
+          "source": "ai_memory",
+          "link": "paste",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1781284109784,
+          "lastSyncAt": 1781284109784,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "ny-0010:s16": {
+          "truth": "correct"
+        },
+        "ny-0010:s17": {
+          "truth": "correct"
+        },
+        "ny-0010:s18": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0010",
+    "trueAge": 32,
+    "birth": {
+      "date": "1994-05-05",
+      "localTime": "19:10",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1994-05-06T02:10:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Scorpio",
+      "sunLongitude": 45.3337,
+      "ascendantLongitude": 215.4895
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0010/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 70429,
+      "sha256": "b82b291121130bba8dc0b8465e1eddb259112e73ceeeda91c5f67f0f9f089743"
+    }
+  ]
+}

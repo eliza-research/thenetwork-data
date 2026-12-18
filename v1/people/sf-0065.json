@@ -1,0 +1,789 @@
+{
+  "synthetic": true,
+  "id": "sf-0065",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0065",
+    "name": "Sasha Quinvale",
+    "homeCity": "sf",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0248",
+    "joinedAt": 1786395600000,
+    "age": 30,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "instagram",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1786902910187,
+        "lastSyncAt": 1791759338853,
+        "observations": 5
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "they/them",
+      "neighborhood": "Bernal Heights",
+      "bio": "I volunteer in Bernal Heights and have a soft spot for projects the whole family can help with. I'd love to hear what other parents do when a rainy day changes the plan.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hi! What natural wine goes with white beans?",
+          "Can you sketch a beginner boulder plan?"
+        ]
+      },
+      "routine": "Sasha wakes around 7, keeps a 10pm bedtime, and spends weekdays on work, kids, and quick meals. Saturday evenings are their main free block for climbing, dinners, or parent time.",
+      "availability": "Saturday evenings after dinner",
+      "contact": {
+        "phone": "+1-628-555-0165",
+        "email": "member+sf-0065@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 26,
+      "birth": {
+        "date": "1996-09-30",
+        "localTime": "08:45",
+        "timeZone": "America/Los_Angeles",
+        "city": "Portland, OR",
+        "latitude": 45.52,
+        "longitude": -122.68,
+        "utc": "1996-09-30T15:45:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Libra",
+        "sunLongitude": 187.7542,
+        "ascendantLongitude": 205.0542
+      },
+      "detail": {
+        "background": "Sasha, 30, lives near Bernal Heights. Into volunteering, parenting, dogs.",
+        "personality": {
+          "motivation": "I want everyone to have a say, even if it takes a little longer.",
+          "firstImpression": "I often ask what everyone else feels like doing first."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I love a conversation that keeps going where we left off last time.",
+            "facetId": "sf-0065:interview:01"
+          },
+          {
+            "question": "What part of parenting draws you in?",
+            "answer": "Lately I've been into free local activities that work for families with kids of different ages.",
+            "facetId": "sf-0065:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Bernal Heights",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0065:f00",
+      "memberId": "sf-0065",
+      "kind": "interest",
+      "value": "volunteering",
+      "tags": [
+        "volunteering",
+        "civic"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1786395600000,
+      "source": "chat",
+      "observedAt": 1786395600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0065:f01",
+      "memberId": "sf-0065",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1786395600000,
+      "source": "chat",
+      "observedAt": 1788404256000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0065:f02",
+      "memberId": "sf-0065",
+      "kind": "skill",
+      "value": "loves hosting dinners",
+      "tags": [
+        "hosting",
+        "cooking",
+        "host"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786395600000,
+      "source": "chat",
+      "observedAt": 1790412912000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0065:f03",
+      "memberId": "sf-0065",
+      "kind": "skill",
+      "value": "experienced climber who likes taking beginners",
+      "tags": [
+        "climbing_belay",
+        "climbing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786395600000,
+      "source": "chat",
+      "observedAt": 1786992767999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0065:f04",
+      "memberId": "sf-0065",
+      "kind": "offer",
+      "value": "I can host a small dinner for a few members.",
+      "tags": [
+        "hosting",
+        "host"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786395600000,
+      "source": "chat",
+      "observedAt": 1789001424000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0065:f05",
+      "memberId": "sf-0065",
+      "kind": "preference",
+      "value": "Open to dating; interested in men and women and nonbinary people, ages 26-39",
+      "tags": [
+        "romance:is:nonbinary",
+        "romance:seeks:man",
+        "romance:seeks:woman",
+        "romance:seeks:nonbinary",
+        "romance:age:26-39"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786395600000,
+      "source": "chat",
+      "observedAt": 1791010080000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0065:f06",
+      "memberId": "sf-0065",
+      "kind": "fact",
+      "value": "lives near Bernal Heights",
+      "tags": [
+        "neighborhood",
+        "bernal_heights"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786395600000,
+      "source": "chat",
+      "observedAt": 1787589935999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0065:f07",
+      "memberId": "sf-0065",
+      "kind": "availability_pattern",
+      "value": "Saturday evenings after dinner",
+      "tags": [
+        "evening:sat",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786395600000,
+      "source": "chat",
+      "observedAt": 1789598591999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0065:s08",
+      "memberId": "sf-0065",
+      "kind": "interest",
+      "value": "posts photos of natural wine",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.64,
+      "validFrom": 1784098598694,
+      "source": "instagram",
+      "observedAt": 1784098598694,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0065:s09",
+      "memberId": "sf-0065",
+      "kind": "interest",
+      "value": "posts photos of cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.74,
+      "validFrom": 1786872277141,
+      "source": "instagram",
+      "observedAt": 1786872277141,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0065:s10",
+      "memberId": "sf-0065",
+      "kind": "interest",
+      "value": "posts photos of dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1780237910417,
+      "source": "instagram",
+      "observedAt": 1780237910417,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0065:s11",
+      "memberId": "sf-0065",
+      "kind": "interest",
+      "value": "posts photos of bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.79,
+      "validFrom": 1784306562136,
+      "source": "instagram",
+      "observedAt": 1784306562136,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0065:s12",
+      "memberId": "sf-0065",
+      "kind": "fact",
+      "value": "often posts from around Bernal Heights",
+      "tags": [
+        "place",
+        "bernal_heights"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.56,
+      "validFrom": 1779282248963,
+      "source": "instagram",
+      "observedAt": 1779282248963,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0065:interview:01",
+      "memberId": "sf-0065",
+      "kind": "trait",
+      "value": "I love a conversation that keeps going where we left off last time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0065:interview:02",
+      "memberId": "sf-0065",
+      "kind": "interest",
+      "value": "Lately I've been into free local activities that work for families with kids of different ages.",
+      "tags": [
+        "parenting",
+        "family_activities"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0065:i0",
+      "memberId": "sf-0065",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I'd love to meet someone to date over a Saturday evening walk. (format: one_to_one; tags: romance)",
+      "desiredPeople": "someone warm, patient, and good with easy conversation",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1787691600000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0065:i1",
+      "memberId": "sf-0065",
+      "objective": "meet other parents nearby",
+      "category": "social",
+      "details": "I'd like to meet other parents nearby for a short Saturday evening park walk. (format: small_group; tags: parenting,parents)",
+      "desiredPeople": "other Bernal parents with young kids",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789246800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0065",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Bernal Heights"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0248",
+      "to": "sf-0065",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786395600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0001",
+      "to": "sf-0065",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1786395600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0009",
+      "to": "sf-0065",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1790514000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0034",
+      "to": "sf-0065",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1786395600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0065",
+      "to": "sf-0191",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1786395600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0065",
+      "to": "sf-0248",
+      "type": "knows",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1786395600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0248",
+      "to": "sf-0065",
+      "type": "vouched_for",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1786395600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0065",
+    "name": "Sasha Quinvale",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "nonbinary",
+    "community": "sf:family",
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        6
+      ],
+      "homeArea": "Bernal Heights",
+      "workArea": "Bernal Heights"
+    },
+    "relationships": [
+      {
+        "to": "sf-0001",
+        "type": "friend",
+        "closeness": 0.55
+      },
+      {
+        "to": "sf-0009",
+        "type": "friend",
+        "closeness": 0.91
+      },
+      {
+        "to": "sf-0034",
+        "type": "friend",
+        "closeness": 0.55
+      },
+      {
+        "to": "sf-0191",
+        "type": "friend",
+        "closeness": 0.61
+      },
+      {
+        "to": "sf-0248",
+        "type": "friend",
+        "closeness": 0.6
+      }
+    ],
+    "hidden": {
+      "trueAge": 30,
+      "interests": [
+        "wine",
+        "volunteering",
+        "cooking",
+        "dogs",
+        "climbing",
+        "parenting"
+      ],
+      "skills": [
+        "hosting",
+        "climbing_belay"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.56,
+          "lapsesAt": 1805936058289
+        },
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.57,
+          "lapsesAt": 1791237669495
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man",
+          "woman",
+          "nonbinary"
+        ],
+        "ageRange": [
+          26,
+          39
+        ]
+      },
+      "socialEnergy": 0.6089136352848389,
+      "preferredGroupSize": 3,
+      "capacity": 0.01743436499957482,
+      "responsiveness": {
+        "latencyMedianMin": 194,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.25429290092025336
+      },
+      "verbosity": 0.2041748653996477,
+      "style": "warm",
+      "flakiness": 0.12325007469484878,
+      "honesty": 0.8504977660602889,
+      "openness": 0.27391676317119174,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "wine",
+        "volunteering",
+        "cooking",
+        "dogs",
+        "climbing",
+        "parenting"
+      ],
+      "statedSkills": [
+        "hosting",
+        "climbing_belay"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1787691600000
+        },
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1786654800000
+        }
+      ],
+      "claimedAge": 30,
+      "bio": "Sasha (they/them) is a 30-year-old family events coordinator in Bernal Heights, raising young kids with a 7am wake-up and a 10pm sleep target. They host natural-wine dinners, volunteer with neighborhood dog-walk teams, and coach first-time boulderers. Saturday evenings are their main open block for climbing, cooking, and parent meetups.",
+      "voiceSample": "Hi! What natural wine goes with white beans?"
+    },
+    "personaTexture": {
+      "occupation": "family events coordinator",
+      "routine": "Sasha wakes around 7, keeps a 10pm bedtime, and spends weekdays on work, kids, and quick meals. Saturday evenings are their main free block for climbing, dinners, or parent time.",
+      "availability": "Saturday evenings after dinner",
+      "voiceSamples": [
+        "Hi! What natural wine goes with white beans?",
+        "Can you sketch a beginner boulder plan?",
+        "Need a quick Saturday parent meetup idea near Bernal."
+      ],
+      "offers": [
+        "I can host a small dinner for a few members.",
+        "I can give a beginner bouldering intro.",
+        "I can swap quick recipes and parent tips."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 26,
+        "interests": [
+          "volunteering",
+          "parenting"
+        ],
+        "skills": [
+          "hosting",
+          "climbing_belay"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "instagram",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1786902910187,
+          "lastSyncAt": 1791759338853,
+          "observations": 5
+        }
+      ],
+      "observationTruth": {
+        "sf-0065:s08": {
+          "truth": "correct"
+        },
+        "sf-0065:s09": {
+          "truth": "correct"
+        },
+        "sf-0065:s10": {
+          "truth": "correct"
+        },
+        "sf-0065:s11": {
+          "truth": "correct"
+        },
+        "sf-0065:s12": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0065",
+    "trueAge": 30,
+    "birth": {
+      "date": "1996-09-30",
+      "localTime": "08:45",
+      "timeZone": "America/Los_Angeles",
+      "city": "Portland, OR",
+      "latitude": 45.52,
+      "longitude": -122.68,
+      "utc": "1996-09-30T15:45:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Libra",
+      "sunLongitude": 187.7542,
+      "ascendantLongitude": 205.0542
+    }
+  },
+  "dating": {
+    "memberId": "sf-0065",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:bernal_heights",
+    "maxMiles": 15,
+    "goal": "long_term",
+    "free": [
+      "sat_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:nonbinary",
+      "romance:seeks:man",
+      "romance:seeks:woman",
+      "romance:seeks:nonbinary",
+      "romance:age:26-39"
+    ],
+    "interests": [
+      "parenting",
+      "volunteering"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0065/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 55163,
+      "sha256": "a3b8cd41058e4f773d099b9327612a5304fbd933f79d84d3995297ad9da8f6d7"
+    },
+    {
+      "path": "../images/sf-0065/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68368,
+      "sha256": "ca6d360b79fb8ca840c668872245af68d285911625e59f73f8ddaacef68e9c0f"
+    }
+  ]
+}

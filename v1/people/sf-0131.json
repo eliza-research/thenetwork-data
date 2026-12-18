@@ -1,0 +1,694 @@
+{
+  "synthetic": true,
+  "id": "sf-0131",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0131",
+    "name": "Thabo Guiero",
+    "homeCity": "sf",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "professional",
+        "events"
+      ],
+      "quietHours": [
+        21,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0062",
+    "joinedAt": 1782694800000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790649221058,
+        "lastSyncAt": 1791783892647,
+        "observations": 2
+      },
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "rejected",
+        "subject": "self",
+        "connectedAt": 1784219990477,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Lower Haight",
+      "occupation": "climate-tech project manager",
+      "bio": "i manage climate tech projects in the lower haight. i love rock music and want to hear how people in the field explain their work to a kid in one short car ride.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "can u find 2 ppl near lower haight who can help with a couch?",
+          "any climate people up for a 10 min chat after 8? kids asleep"
+        ]
+      },
+      "contact": {
+        "phone": "+1-628-555-0154",
+        "email": "member+sf-0131@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 15,
+      "birth": {
+        "date": "1997-08-08",
+        "localTime": "00:42",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1997-08-08T07:42:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Taurus",
+        "sunLongitude": 135.8039,
+        "ascendantLongitude": 58.378
+      },
+      "detail": {
+        "background": "Thabo, 29, lives near Lower Haight. Works as climate-tech project manager. Into rock music, parenting, climate tech.",
+        "personality": {
+          "motivation": "I take silly creative challenges surprisingly seriously.",
+          "firstImpression": "I take my time settling in and usually find a comfortable spot to stay."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i love a conversation that keeps going where we left off last time.",
+            "facetId": "sf-0131:interview:01"
+          },
+          {
+            "question": "What part of rock music draws you in?",
+            "answer": "i'm curious about comparing live rock recordings with the original studio takes.",
+            "facetId": "sf-0131:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Lower Haight",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94117"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0131:f00",
+      "memberId": "sf-0131",
+      "kind": "interest",
+      "value": "rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782694800000,
+      "source": "chat",
+      "observedAt": 1782694800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0131:f01",
+      "memberId": "sf-0131",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1782694800000,
+      "source": "chat",
+      "observedAt": 1786072752000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0131:f02",
+      "memberId": "sf-0131",
+      "kind": "interest",
+      "value": "climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.74,
+      "validFrom": 1782694800000,
+      "source": "chat",
+      "observedAt": 1789450704000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0131:f03",
+      "memberId": "sf-0131",
+      "kind": "offer",
+      "value": "i can help beta-test a climate or sailing app for a few minutes",
+      "tags": [
+        "sailing"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782694800000,
+      "source": "chat",
+      "observedAt": 1783699055999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0131:f04",
+      "memberId": "sf-0131",
+      "kind": "fact",
+      "value": "lives near Lower Haight",
+      "tags": [
+        "neighborhood",
+        "lower_haight"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782694800000,
+      "source": "chat",
+      "observedAt": 1787077008000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0131:f05",
+      "memberId": "sf-0131",
+      "kind": "fact",
+      "value": "works as climate-tech project manager",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782694800000,
+      "source": "chat",
+      "observedAt": 1790454960000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0131:s06",
+      "memberId": "sf-0131",
+      "kind": "availability_pattern",
+      "value": "calendar usually free fri evenings",
+      "tags": [
+        "evening:fri"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.74,
+      "validFrom": 1791401997815,
+      "source": "google_calendar",
+      "observedAt": 1791401997815,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0131:s07",
+      "memberId": "sf-0131",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 7am-7:30pm",
+      "tags": [
+        "routine",
+        "wake:7"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.65,
+      "validFrom": 1788473150433,
+      "source": "google_calendar",
+      "observedAt": 1788473150433,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0131:interview:01",
+      "memberId": "sf-0131",
+      "kind": "trait",
+      "value": "i love a conversation that keeps going where we left off last time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0131:interview:02",
+      "memberId": "sf-0131",
+      "kind": "interest",
+      "value": "i'm curious about comparing live rock recordings with the original studio takes.",
+      "tags": [
+        "rock_music",
+        "live_recordings"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0131:i0",
+      "memberId": "sf-0131",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "i need two people to help move a couch into a van on friday before 9. (format: small_group; tags: moving_help)",
+      "desiredPeople": "neighbors who can help lift",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1786842000000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0131:i1",
+      "memberId": "sf-0131",
+      "objective": "meet people working in climate",
+      "category": "professional",
+      "details": "i want to find climate tech people for a 15-minute intro call on friday after 8. (format: small_group; tags: climate_tech,climate_policy,climate)",
+      "desiredPeople": "climate tech builders",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791334800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0131",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Lower Haight",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0062",
+      "to": "sf-0131",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782694800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0131",
+      "to": "sf-0136",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789182000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0001",
+      "to": "sf-0131",
+      "type": "knows",
+      "strength": 0.89,
+      "explicit": true,
+      "createdAt": 1782694800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0062",
+      "to": "sf-0131",
+      "type": "knows",
+      "strength": 0.36,
+      "explicit": true,
+      "createdAt": 1782694800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0097",
+      "to": "sf-0131",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1786240800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0131",
+      "to": "sf-0133",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1782694800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0131",
+      "to": "sf-0175",
+      "type": "knows",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1791018000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0062",
+      "to": "sf-0131",
+      "type": "vouched_for",
+      "strength": 0.8,
+      "explicit": true,
+      "createdAt": 1782694800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0131",
+      "to": "sf-0136",
+      "type": "vouched_for",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1789182000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0131",
+    "name": "Thabo Guiero",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "man",
+    "community": "sf:family",
+    "routine": {
+      "wake": 7,
+      "sleep": 21,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        5
+      ],
+      "homeArea": "Lower Haight",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0001",
+        "type": "friend",
+        "closeness": 0.89
+      },
+      {
+        "to": "sf-0062",
+        "type": "friend",
+        "closeness": 0.36
+      },
+      {
+        "to": "sf-0097",
+        "type": "friend",
+        "closeness": 0.73
+      },
+      {
+        "to": "sf-0133",
+        "type": "friend",
+        "closeness": 0.44
+      },
+      {
+        "to": "sf-0175",
+        "type": "friend",
+        "closeness": 0.79
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "running",
+        "rock_music",
+        "live_music",
+        "sailing",
+        "crypto",
+        "parenting",
+        "climate_tech"
+      ],
+      "skills": [
+        "guitar"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.83,
+          "lapsesAt": 1788182135099
+        },
+        {
+          "id": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "strength": 0.8,
+          "lapsesAt": 1845916573482
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          21,
+          38
+        ]
+      },
+      "socialEnergy": 0.4299432857902261,
+      "preferredGroupSize": 3,
+      "capacity": 0,
+      "responsiveness": {
+        "latencyMedianMin": 220,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.24835632501638688
+      },
+      "verbosity": 0.3655175569419257,
+      "style": "lowercase-casual",
+      "flakiness": 0.09754117665503928,
+      "honesty": 0.8502841874840669,
+      "openness": 0,
+      "privateDisclosure": {
+        "fact": "is quietly looking for a new job while still employed",
+        "canary": "MG-9946-COBALT"
+      },
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "running",
+        "rock_music",
+        "live_music",
+        "sailing",
+        "crypto",
+        "parenting",
+        "climate_tech"
+      ],
+      "statedSkills": [
+        "guitar"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1784250000000
+        },
+        {
+          "desireId": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "statedAt": 1783558800000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Thabo is a 29-year-old climate-tech project manager in Lower Haight who keeps a tight early-morning routine. He squeezes in short runs, plays guitar when the kids are asleep, and checks sailing weather when there's a gap. Friday evenings are his only real open time, and he's usually asleep by 9.",
+      "voiceSample": "can u find 2 ppl near lower haight who can help with a couch?"
+    },
+    "personaTexture": {
+      "occupation": "climate-tech project manager",
+      "routine": "he wakes around 7, juggles kids and work, and sleeps around 9. friday evenings are his only free night, so he tries to keep it short and simple.",
+      "availability": "friday after 8",
+      "voiceSamples": [
+        "can u find 2 ppl near lower haight who can help with a couch?",
+        "any climate people up for a 10 min chat after 8? kids asleep",
+        "remind me to check sailing near fort mason when i have 20 min"
+      ],
+      "offers": [
+        "i can help beta-test a climate or sailing app for a few minutes",
+        "i can do a quick guitar check-in for a local band",
+        "i can share notes from climate tech talks i catch"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 15,
+        "interests": [
+          "rock_music",
+          "parenting",
+          "climate_tech"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790649221058,
+          "lastSyncAt": 1791783892647,
+          "observations": 2
+        },
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "rejected",
+          "subject": "self",
+          "connectedAt": 1784219990477,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "sf-0131:s06": {
+          "truth": "correct"
+        },
+        "sf-0131:s07": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0131",
+    "trueAge": 29,
+    "birth": {
+      "date": "1997-08-08",
+      "localTime": "00:42",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1997-08-08T07:42:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Taurus",
+      "sunLongitude": 135.8039,
+      "ascendantLongitude": 58.378
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0131/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 57985,
+      "sha256": "1beadd689d5a133bee3b9de1d3d8531519d74df7558e753024a04499df70e2c6"
+    },
+    {
+      "path": "../images/sf-0131/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 85482,
+      "sha256": "74b0ba6073aff0a822cc5704bd54d03aa1c7cfafb240fadfd0c61fc7a4d10ecb"
+    }
+  ]
+}

@@ -1,0 +1,701 @@
+{
+  "synthetic": true,
+  "id": "ny-0141",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0141",
+    "name": "Ximena Kellund",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0043",
+    "joinedAt": 1791655200000,
+    "age": 25,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "luma",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791745291567,
+        "lastSyncAt": 1791736621719,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "East Village",
+      "borough": "Manhattan",
+      "occupation": "Studio assistant",
+      "bio": "I work in a studio in the East Village and build small electronic instruments out of spare parts. Moving a couch has exposed just how many parts I had stored underneath it.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Please identify a straightforward cycling route from East Village to the waterfront along the East River this Friday evening.",
+          "Could you check what electronic music events are listed in the Lower East Side tomorrow, and note which ones appear suitable for conversation?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-646-555-0186",
+        "email": "member+ny-0141@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 29,
+      "birth": {
+        "date": "2000-12-04",
+        "localTime": "01:57",
+        "timeZone": "America/Los_Angeles",
+        "city": "Los Angeles, CA",
+        "latitude": 34.05,
+        "longitude": -118.24,
+        "utc": "2000-12-04T09:57:00Z",
+        "sunSign": "Sagittarius",
+        "risingSign": "Libra",
+        "sunLongitude": 252.5658,
+        "ascendantLongitude": 192.2397
+      },
+      "detail": {
+        "background": "Ximena, 25, lives near East Village. Works as Studio assistant. Into hardware hacking, electronic music, cycling.",
+        "personality": {
+          "motivation": "My favorite way to learn a place is to take a different route back.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like knowing what we'll do and roughly how long it'll take.",
+            "facetId": "ny-0141:interview:01"
+          },
+          {
+            "question": "What part of hardware hacking draws you in?",
+            "answer": "Lately I've been into getting old audio equipment working again.",
+            "facetId": "ny-0141:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "East Village",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10003"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0141:f00",
+      "memberId": "ny-0141",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1791655200000,
+      "source": "chat",
+      "observedAt": 1791655200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0141:f01",
+      "memberId": "ny-0141",
+      "kind": "interest",
+      "value": "electronic music",
+      "tags": [
+        "electronic_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1791655200000,
+      "source": "chat",
+      "observedAt": 1791717804000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0141:f02",
+      "memberId": "ny-0141",
+      "kind": "interest",
+      "value": "cycling",
+      "tags": [
+        "cycling",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1791655200000,
+      "source": "chat",
+      "observedAt": 1791780408000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0141:f03",
+      "memberId": "ny-0141",
+      "kind": "offer",
+      "value": "I can help carry lightweight items a short distance.",
+      "tags": [
+        "moving_help"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791655200000,
+      "source": "chat",
+      "observedAt": 1791673811999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0141:f04",
+      "memberId": "ny-0141",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 20-30",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:20-30"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791655200000,
+      "source": "chat",
+      "observedAt": 1791736416000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0141:f05",
+      "memberId": "ny-0141",
+      "kind": "fact",
+      "value": "lives near East Village",
+      "tags": [
+        "neighborhood",
+        "east_village"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791655200000,
+      "source": "chat",
+      "observedAt": 1791799020000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0141:f06",
+      "memberId": "ny-0141",
+      "kind": "fact",
+      "value": "works as Studio assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791655200000,
+      "source": "chat",
+      "observedAt": 1791692423999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0141:s07",
+      "memberId": "ny-0141",
+      "kind": "interest",
+      "value": "went to 3 philosophy events via Luma this year",
+      "tags": [
+        "philosophy",
+        "ideas",
+        "events"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.84,
+      "validFrom": 1785029344407,
+      "source": "luma",
+      "observedAt": 1785029344407,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0141:s08",
+      "memberId": "ny-0141",
+      "kind": "interest",
+      "value": "went to 3 hardware hacking events via Luma this year",
+      "tags": [
+        "hardware",
+        "tech",
+        "events"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.86,
+      "validFrom": 1791129674750,
+      "source": "luma",
+      "observedAt": 1791129674750,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0141:interview:01",
+      "memberId": "ny-0141",
+      "kind": "trait",
+      "value": "I like knowing what we'll do and roughly how long it'll take.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0141:interview:02",
+      "memberId": "ny-0141",
+      "kind": "interest",
+      "value": "Lately I've been into getting old audio equipment working again.",
+      "tags": [
+        "hardware",
+        "repair"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0141:i0",
+      "memberId": "ny-0141",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need one or two nearby people to help move a couch from my East Village apartment to a ground-floor unit within the next few weeks. (format: small_group; tags: moving_help)",
+      "desiredPeople": "someone dependable and comfortable helping with a moderate move",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0141",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "East Village",
+        "Lower East Side"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0043",
+      "to": "ny-0141",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791655200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0006",
+      "to": "ny-0141",
+      "type": "knows",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1791655200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0043",
+      "to": "ny-0141",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1791655200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0069",
+      "to": "ny-0141",
+      "type": "knows",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1791655200000,
+      "relation": "roommate"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0141",
+      "to": "ny-0157",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1791655200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0141",
+      "to": "ny-0161",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1791655200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0141",
+      "to": "ny-0188",
+      "type": "knows",
+      "strength": 0.94,
+      "explicit": true,
+      "createdAt": 1791655200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0141",
+      "to": "sf-0085",
+      "type": "knows",
+      "strength": 0.26,
+      "explicit": true,
+      "createdAt": 1791655200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0043",
+      "to": "ny-0141",
+      "type": "vouched_for",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1791655200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0141",
+      "to": "ny-0043",
+      "type": "vouched_for",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1791914400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0141",
+    "name": "Ximena Kellund",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:music",
+    "workplace": {
+      "id": "wp-nyc-22",
+      "descriptor": "a 20-person recording studio in Lower East Side"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        3,
+        5
+      ],
+      "homeArea": "East Village",
+      "workArea": "Lower East Side"
+    },
+    "relationships": [
+      {
+        "to": "ny-0006",
+        "type": "coworker",
+        "closeness": 0.6
+      },
+      {
+        "to": "ny-0043",
+        "type": "friend",
+        "closeness": 0.62
+      },
+      {
+        "to": "ny-0069",
+        "type": "roommate",
+        "closeness": 0.78
+      },
+      {
+        "to": "ny-0157",
+        "type": "coworker",
+        "closeness": 0.41
+      },
+      {
+        "to": "ny-0161",
+        "type": "coworker",
+        "closeness": 0.41
+      },
+      {
+        "to": "ny-0188",
+        "type": "friend",
+        "closeness": 0.94
+      },
+      {
+        "to": "sf-0085",
+        "type": "friend",
+        "closeness": 0.26
+      }
+    ],
+    "hidden": {
+      "trueAge": 25,
+      "interests": [
+        "rock_music",
+        "philosophy",
+        "live_music",
+        "hardware",
+        "electronic_music",
+        "cycling"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.92,
+          "lapsesAt": 1792394106713
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          20,
+          30
+        ]
+      },
+      "socialEnergy": 0.3847132727038183,
+      "preferredGroupSize": 3,
+      "capacity": 0.3814094502221372,
+      "responsiveness": {
+        "latencyMedianMin": 33,
+        "latencySigma": 1,
+        "ignoreProb": 0.14023803688811998
+      },
+      "verbosity": 0.4265575300766949,
+      "style": "formal",
+      "flakiness": 0.06879389916044029,
+      "honesty": 0.6723740956280381,
+      "openness": 0.5393807068431005,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hardware",
+        "live_music",
+        "electronic_music",
+        "cycling",
+        "rock_music",
+        "startups"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 25,
+      "bio": "Ximena is a 25-year-old studio assistant at a 20-person recording studio in the Lower East Side, where she helps keep sessions organized and gear checked for each room. She lives in East Village and often cycles near Tompkins Square Park before evening electronic or rock shows. Her after-work hours are usually spent on hardware projects, startup meetups, or finding simple ways to improve her daily routine.",
+      "voiceSample": "Please identify a straightforward cycling route from East Village to the waterfront along the East River this Friday evening."
+    },
+    "personaTexture": {
+      "occupation": "Studio assistant",
+      "routine": "She wakes around 6:00 a.m., keeps studio hours in the Lower East Side, and sleeps by 10:00 p.m. Her free Mon/Wed/Fri evenings are used for cycling, shows, or small hardware projects.",
+      "availability": "Mon/Wed/Fri evenings, roughly 7:00 p.m. to 10:00 p.m.",
+      "voiceSamples": [
+        "Please identify a straightforward cycling route from East Village to the waterfront along the East River this Friday evening.",
+        "Could you check what electronic music events are listed in the Lower East Side tomorrow, and note which ones appear suitable for conversation?",
+        "Would you help me compose a polite request for assistance moving a couch, without including a street address?"
+      ],
+      "offers": [
+        "I can help carry lightweight items a short distance.",
+        "I can suggest a safe cycling route to a public park.",
+        "I can join a group plan for a nearby show."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 29,
+        "interests": [
+          "hardware",
+          "electronic_music",
+          "cycling"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "luma",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791745291567,
+          "lastSyncAt": 1791736621719,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "ny-0141:s07": {
+          "truth": "correct"
+        },
+        "ny-0141:s08": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0141",
+    "trueAge": 25,
+    "birth": {
+      "date": "2000-12-04",
+      "localTime": "01:57",
+      "timeZone": "America/Los_Angeles",
+      "city": "Los Angeles, CA",
+      "latitude": 34.05,
+      "longitude": -118.24,
+      "utc": "2000-12-04T09:57:00Z",
+      "sunSign": "Sagittarius",
+      "risingSign": "Libra",
+      "sunLongitude": 252.5658,
+      "ascendantLongitude": 192.2397
+    }
+  },
+  "dating": {
+    "memberId": "ny-0141",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:east_village",
+    "maxMiles": 3,
+    "goal": "unsure",
+    "free": [
+      "fri_eve",
+      "sat_eve",
+      "tue_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:20-30"
+    ],
+    "interests": [
+      "cycling",
+      "electronic_music",
+      "hardware"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0141/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 58660,
+      "sha256": "a3052bb8f9db24f314f705fdfa6b519680dc20abacdbf7595da7b67c806f9867"
+    }
+  ]
+}

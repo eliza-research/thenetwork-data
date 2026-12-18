@@ -1,0 +1,1084 @@
+{
+  "synthetic": true,
+  "id": "ny-0172",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0172",
+    "name": "Saoirse Lunulu",
+    "homeCity": "nyc",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0044",
+    "joinedAt": 1781287200000,
+    "age": 47,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791268577121,
+        "lastSyncAt": 1791268577121,
+        "observations": 3
+      },
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1785402473579,
+        "lastSyncAt": 1791661753467,
+        "observations": 2
+      },
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1783487078048,
+        "lastSyncAt": 1791672331482,
+        "observations": 3
+      },
+      {
+        "source": "strava",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1787403696195,
+        "lastSyncAt": 1787403696195,
+        "observations": 4
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Bed-Stuy",
+      "borough": "Brooklyn",
+      "occupation": "Community movement coordinator",
+      "bio": "I coordinate movement activities in Bed-Stuy. My ideal park has a chess table close enough to the basketball court that I can keep an eye on both games.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hey! Can you help me find two friendly neighbors to help lift a couch in Bed-Stuy this weekend? I’d love people who are up for a quick, cheerful lift.",
+          "I’m free Thursday evening and want to stay local — can you suggest a low-key spot for a bouldering check-in or a quick pickup basketball game?",
+          "Can you nudge me to bring a portable chess board to Riverside Park this week? I’d love to do a casual match before a short walk."
+        ]
+      },
+      "routine": "She wakes around 6 a.m., falls asleep around 10 p.m., and keeps Sunday, Monday, Thursday, and Friday evenings open for spontaneous plans.",
+      "availability": "Sun/Mon/Thu/Fri evenings",
+      "contact": {
+        "phone": "+1-347-555-0127",
+        "email": "member+ny-0172@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 183,
+      "birth": {
+        "date": "1979-04-08",
+        "localTime": "07:05",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1979-04-08T12:05:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Taurus",
+        "sunLongitude": 18.0637,
+        "ascendantLongitude": 52.4138
+      },
+      "detail": {
+        "background": "Saoirse is a community movement coordinator who keeps her days busy with beginner climbing sessions, casual pickleball, and long walks through Prospect Park. She lives in Bed-Stuy and usually says yes before she checks her calendar. She likes low-pressure social plans that turn into a pickup game, a hike, or a chess chat.",
+        "personality": {
+          "motivation": "I get restless talking about an idea until somebody tries it.",
+          "firstImpression": "People tell me I sound calm even when I'm a little nervous."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "A concrete plan with a clear end time works best for me.",
+            "facetId": "ny-0172:interview:01"
+          },
+          {
+            "question": "What part of pickleball draws you in?",
+            "answer": "Lately I've been into casual doubles pickleball where teams rotate.",
+            "facetId": "ny-0172:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Bed-Stuy",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11216"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0172:f00",
+      "memberId": "ny-0172",
+      "kind": "interest",
+      "value": "pickleball",
+      "tags": [
+        "pickleball",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1781287200000,
+      "source": "chat",
+      "observedAt": 1781287200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:f01",
+      "memberId": "ny-0172",
+      "kind": "interest",
+      "value": "bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1781287200000,
+      "source": "chat",
+      "observedAt": 1785185964000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:f02",
+      "memberId": "ny-0172",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1781287200000,
+      "source": "chat",
+      "observedAt": 1789084728000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:f03",
+      "memberId": "ny-0172",
+      "kind": "interest",
+      "value": "chess",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1781287200000,
+      "source": "chat",
+      "observedAt": 1782446291999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:f04",
+      "memberId": "ny-0172",
+      "kind": "interest",
+      "value": "pickup basketball",
+      "tags": [
+        "basketball",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1781287200000,
+      "source": "chat",
+      "observedAt": 1786345056000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:f05",
+      "memberId": "ny-0172",
+      "kind": "skill",
+      "value": "experienced climber who likes taking beginners",
+      "tags": [
+        "climbing_belay",
+        "climbing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781287200000,
+      "source": "chat",
+      "observedAt": 1790243820000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:f06",
+      "memberId": "ny-0172",
+      "kind": "offer",
+      "value": "I’m happy to meet at a local bouldering gym and help a beginner feel comfortable on the wall.",
+      "tags": [
+        "climbing"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781287200000,
+      "source": "chat",
+      "observedAt": 1783605383999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:f07",
+      "memberId": "ny-0172",
+      "kind": "offer",
+      "value": "I can jump in on a casual pickup basketball game and keep the game friendly.",
+      "tags": [
+        "basketball"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781287200000,
+      "source": "chat",
+      "observedAt": 1787504147999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:f08",
+      "memberId": "ny-0172",
+      "kind": "offer",
+      "value": "I’d love to help plan a quick neighborhood hike or a park chess meetup.",
+      "tags": [
+        "chess",
+        "hiking"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781287200000,
+      "source": "chat",
+      "observedAt": 1791402912000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:f09",
+      "memberId": "ny-0172",
+      "kind": "boundary",
+      "value": "I’d prefer no romantic setups unless I ask for them first.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781287200000,
+      "source": "chat",
+      "observedAt": 1784764476000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:f10",
+      "memberId": "ny-0172",
+      "kind": "fact",
+      "value": "lives near Bed-Stuy",
+      "tags": [
+        "neighborhood",
+        "bed_stuy"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781287200000,
+      "source": "chat",
+      "observedAt": 1788663240000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:f11",
+      "memberId": "ny-0172",
+      "kind": "fact",
+      "value": "works as Community movement coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781287200000,
+      "source": "chat",
+      "observedAt": 1782024804000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:f12",
+      "memberId": "ny-0172",
+      "kind": "availability_pattern",
+      "value": "Sun/Mon/Thu/Fri evenings",
+      "tags": [
+        "evening:sun",
+        "evening:mon",
+        "evening:thu",
+        "evening:fri",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781287200000,
+      "source": "chat",
+      "observedAt": 1785923567999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:s13",
+      "memberId": "ny-0172",
+      "kind": "fact",
+      "value": "works as Community movement coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.91,
+      "validFrom": 1790364518746,
+      "source": "linkedin",
+      "observedAt": 1790364518746,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:s14",
+      "memberId": "ny-0172",
+      "kind": "fact",
+      "value": "employer type: sports club",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1791145568663,
+      "source": "linkedin",
+      "observedAt": 1791145568663,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:s15",
+      "memberId": "ny-0172",
+      "kind": "fact",
+      "value": "lead-level career stage",
+      "tags": [
+        "seniority:lead"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.73,
+      "validFrom": 1785691753345,
+      "source": "linkedin",
+      "observedAt": 1785691753345,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:s16",
+      "memberId": "ny-0172",
+      "kind": "availability_pattern",
+      "value": "calendar usually free mon/thu evenings",
+      "tags": [
+        "evening:mon",
+        "evening:thu"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1781346879698,
+      "source": "google_calendar",
+      "observedAt": 1781346879698,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:s17",
+      "memberId": "ny-0172",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:6"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.74,
+      "validFrom": 1785400152294,
+      "source": "google_calendar",
+      "observedAt": 1785400152294,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:s18",
+      "memberId": "ny-0172",
+      "kind": "interest",
+      "value": "subscribes to newsletters about pickleball",
+      "tags": [
+        "pickleball",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1779994386824,
+      "source": "gmail",
+      "observedAt": 1779994386824,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:s19",
+      "memberId": "ny-0172",
+      "kind": "interest",
+      "value": "subscribes to newsletters about bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1781769681576,
+      "source": "gmail",
+      "observedAt": 1781769681576,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:s20",
+      "memberId": "ny-0172",
+      "kind": "fact",
+      "value": "work email domain suggests a sports club",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.69,
+      "validFrom": 1783323123168,
+      "source": "gmail",
+      "observedAt": 1783323123168,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:s21",
+      "memberId": "ny-0172",
+      "kind": "interest",
+      "value": "logs bouldering and climbing activities",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1787163083278,
+      "source": "strava",
+      "observedAt": 1787163083278,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:s22",
+      "memberId": "ny-0172",
+      "kind": "interest",
+      "value": "logs hiking activities",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.83,
+      "validFrom": 1780977534265,
+      "source": "strava",
+      "observedAt": 1780977534265,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:s23",
+      "memberId": "ny-0172",
+      "kind": "fact",
+      "value": "bouldering and climbing routes start around Bed-Stuy",
+      "tags": [
+        "place",
+        "bed_stuy"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1782558934314,
+      "source": "strava",
+      "observedAt": 1782558934314,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:s24",
+      "memberId": "ny-0172",
+      "kind": "availability_pattern",
+      "value": "usually bouldering and climbing around 6am on weekdays",
+      "tags": [
+        "wake:6"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.84,
+      "validFrom": 1783919593154,
+      "source": "strava",
+      "observedAt": 1783919593154,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:interview:01",
+      "memberId": "ny-0172",
+      "kind": "trait",
+      "value": "A concrete plan with a clear end time works best for me.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0172:interview:02",
+      "memberId": "ny-0172",
+      "kind": "interest",
+      "value": "Lately I've been into casual doubles pickleball where teams rotate.",
+      "tags": [
+        "pickleball",
+        "doubles"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0172:i0",
+      "memberId": "ny-0172",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need help moving a couch up a narrow staircase in Bed-Stuy this weekend. (format: small_group; tags: moving_help)",
+      "desiredPeople": "a couple of steady, short-notice helpers for a couch move",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1785175200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0172",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Bed-Stuy",
+        "DUMBO"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0044",
+      "to": "ny-0172",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1781287200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0172",
+      "to": "ny-0146",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785837600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0172",
+      "to": "ny-0222",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788469200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0023",
+      "to": "ny-0172",
+      "type": "knows",
+      "strength": 0.4,
+      "explicit": true,
+      "createdAt": 1788044400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0055",
+      "to": "ny-0172",
+      "type": "knows",
+      "strength": 0.96,
+      "explicit": true,
+      "createdAt": 1784016000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0146",
+      "to": "ny-0172",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1785837600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0172",
+      "to": "ny-0192",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1781287200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0172",
+      "to": "ny-0233",
+      "type": "knows",
+      "strength": 0.3,
+      "explicit": true,
+      "createdAt": 1784736000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0172",
+      "to": "sf-0051",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1781287200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0172",
+      "to": "ny-0146",
+      "type": "vouched_for",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1785837600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0172",
+      "to": "ny-0233",
+      "type": "vouched_for",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1785513600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0172",
+    "name": "Saoirse Lunulu",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "very_active",
+    "gender": "woman",
+    "community": "nyc:sports_games",
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "homeArea": "Bed-Stuy",
+      "workArea": "DUMBO"
+    },
+    "relationships": [
+      {
+        "to": "ny-0023",
+        "type": "friend",
+        "closeness": 0.4
+      },
+      {
+        "to": "ny-0055",
+        "type": "friend",
+        "closeness": 0.96
+      },
+      {
+        "to": "ny-0146",
+        "type": "friend",
+        "closeness": 0.47
+      },
+      {
+        "to": "ny-0192",
+        "type": "friend",
+        "closeness": 0.32
+      },
+      {
+        "to": "ny-0233",
+        "type": "friend",
+        "closeness": 0.3
+      },
+      {
+        "to": "sf-0051",
+        "type": "friend",
+        "closeness": 0.56
+      }
+    ],
+    "hidden": {
+      "trueAge": 47,
+      "interests": [
+        "pickleball",
+        "climbing",
+        "hiking",
+        "chess",
+        "basketball"
+      ],
+      "skills": [
+        "climbing_belay"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.63,
+          "lapsesAt": 1786075333097
+        }
+      ],
+      "boundaries": [
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          42,
+          54
+        ]
+      },
+      "socialEnergy": 0.924442225834758,
+      "preferredGroupSize": 4,
+      "capacity": 0.8327136782026907,
+      "responsiveness": {
+        "latencyMedianMin": 11,
+        "latencySigma": 0.8,
+        "ignoreProb": 0
+      },
+      "verbosity": 0.6033532600408372,
+      "style": "warm",
+      "flakiness": 0.044978465244723986,
+      "honesty": 0.8894020488485693,
+      "openness": 0.9144822610751429,
+      "trips": [],
+      "richness": "very_rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "pickleball",
+        "climbing",
+        "hiking",
+        "chess",
+        "basketball"
+      ],
+      "statedSkills": [
+        "climbing_belay"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1782583200000
+        }
+      ],
+      "claimedAge": 47,
+      "bio": "Saoirse is a community movement coordinator who keeps her days busy with beginner climbing sessions, casual pickleball, and long walks through Prospect Park. She lives in Bed-Stuy and usually says yes before she checks her calendar. She likes low-pressure social plans that turn into a pickup game, a hike, or a chess chat.",
+      "voiceSample": "Hey! Can you help me find two friendly neighbors to help lift a couch in Bed-Stuy this weekend? I’d love people who are up for a quick, cheerful lift."
+    },
+    "personaTexture": {
+      "occupation": "Community movement coordinator",
+      "routine": "She wakes around 6 a.m., falls asleep around 10 p.m., and keeps Sunday, Monday, Thursday, and Friday evenings open for spontaneous plans.",
+      "availability": "Sun/Mon/Thu/Fri evenings",
+      "voiceSamples": [
+        "Hey! Can you help me find two friendly neighbors to help lift a couch in Bed-Stuy this weekend? I’d love people who are up for a quick, cheerful lift.",
+        "I’m free Thursday evening and want to stay local — can you suggest a low-key spot for a bouldering check-in or a quick pickup basketball game?",
+        "Can you nudge me to bring a portable chess board to Riverside Park this week? I’d love to do a casual match before a short walk."
+      ],
+      "offers": [
+        "I’m happy to meet at a local bouldering gym and help a beginner feel comfortable on the wall.",
+        "I can jump in on a casual pickup basketball game and keep the game friendly.",
+        "I’d love to help plan a quick neighborhood hike or a park chess meetup."
+      ]
+    },
+    "knowledge": {
+      "richness": "very_rich",
+      "chat": {
+        "messages": 183,
+        "interests": [
+          "pickleball",
+          "climbing",
+          "hiking",
+          "chess",
+          "basketball"
+        ],
+        "skills": [
+          "climbing_belay"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791268577121,
+          "lastSyncAt": 1791268577121,
+          "observations": 3
+        },
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1785402473579,
+          "lastSyncAt": 1791661753467,
+          "observations": 2
+        },
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1783487078048,
+          "lastSyncAt": 1791672331482,
+          "observations": 3
+        },
+        {
+          "source": "strava",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1787403696195,
+          "lastSyncAt": 1787403696195,
+          "observations": 4
+        }
+      ],
+      "observationTruth": {
+        "ny-0172:s13": {
+          "truth": "correct"
+        },
+        "ny-0172:s14": {
+          "truth": "correct"
+        },
+        "ny-0172:s15": {
+          "truth": "correct"
+        },
+        "ny-0172:s16": {
+          "truth": "correct"
+        },
+        "ny-0172:s17": {
+          "truth": "correct"
+        },
+        "ny-0172:s18": {
+          "truth": "correct"
+        },
+        "ny-0172:s19": {
+          "truth": "correct"
+        },
+        "ny-0172:s20": {
+          "truth": "correct"
+        },
+        "ny-0172:s21": {
+          "truth": "correct"
+        },
+        "ny-0172:s22": {
+          "truth": "correct"
+        },
+        "ny-0172:s23": {
+          "truth": "correct"
+        },
+        "ny-0172:s24": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0172",
+    "trueAge": 47,
+    "birth": {
+      "date": "1979-04-08",
+      "localTime": "07:05",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1979-04-08T12:05:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Taurus",
+      "sunLongitude": 18.0637,
+      "ascendantLongitude": 52.4138
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0172/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 72935,
+      "sha256": "891697309de11c3321b44e128339a1409c5543fe0a093e614f7c6cda79107ce8"
+    },
+    {
+      "path": "../images/ny-0172/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 82148,
+      "sha256": "43daa3e551459129caa97836062bf8e717de401515378636ca1ac621ba8063a8"
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "synthetic": true,
+  "id": "sf-0129",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0129",
+    "name": "Quinn Uzodell",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0169",
+    "joinedAt": 1790686800000,
+    "age": 38,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Mission",
+      "bio": "I live in the Mission and photograph textures on climbing walls 📷 Back home I put on a jazz album and sort the pictures by rhythm instead of color.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": [
+          "hey! help me find a good sat night plan?? 🎶👀 i want electronic music + a walk after, maybe around downtown? 🙏 not a bar tho!!"
+        ]
+      },
+      "contact": {
+        "phone": "+1-510-555-0195",
+        "email": "member+sf-0129@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 4,
+      "birth": {
+        "date": "1988-01-11",
+        "localTime": "11:46",
+        "timeZone": "America/Phoenix",
+        "city": "Phoenix, AZ",
+        "latitude": 33.45,
+        "longitude": -112.07,
+        "utc": "1988-01-11T18:46:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Aries",
+        "sunLongitude": 290.7655,
+        "ascendantLongitude": 15.0629
+      },
+      "detail": {
+        "background": "Quinn, 38, lives near Mission. Into jazz, bouldering and climbing, photography.",
+        "personality": {
+          "motivation": "A promise on the calendar works much better for me than a burst of inspiration.",
+          "firstImpression": "I'll usually get things started with a suggestion."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I find it easier to talk when my hands have something to do.",
+            "facetId": "sf-0129:interview:01"
+          },
+          {
+            "question": "What part of bouldering and climbing draws you in?",
+            "answer": "Lately I've been into bouldering problems where foot placement matters more than strength.",
+            "facetId": "sf-0129:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Mission",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0129:f00",
+      "memberId": "sf-0129",
+      "kind": "interest",
+      "value": "jazz",
+      "tags": [
+        "jazz",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1790686800000,
+      "source": "chat",
+      "observedAt": 1790686800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0129:f01",
+      "memberId": "sf-0129",
+      "kind": "interest",
+      "value": "bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.77,
+      "validFrom": 1790686800000,
+      "source": "chat",
+      "observedAt": 1791107712000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0129:f02",
+      "memberId": "sf-0129",
+      "kind": "interest",
+      "value": "photography",
+      "tags": [
+        "photography",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1790686800000,
+      "source": "chat",
+      "observedAt": 1791528624000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0129:f03",
+      "memberId": "sf-0129",
+      "kind": "skill",
+      "value": "edits writing",
+      "tags": [
+        "writing_editor",
+        "writing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790686800000,
+      "source": "chat",
+      "observedAt": 1790811935999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0129:f04",
+      "memberId": "sf-0129",
+      "kind": "preference",
+      "value": "Open to dating; interested in women, ages 30-47",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:age:30-47"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790686800000,
+      "source": "chat",
+      "observedAt": 1791232848000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0129:f05",
+      "memberId": "sf-0129",
+      "kind": "fact",
+      "value": "lives near Mission",
+      "tags": [
+        "neighborhood",
+        "mission"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790686800000,
+      "source": "chat",
+      "observedAt": 1791653760000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0129:interview:01",
+      "memberId": "sf-0129",
+      "kind": "trait",
+      "value": "I find it easier to talk when my hands have something to do.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0129:interview:02",
+      "memberId": "sf-0129",
+      "kind": "interest",
+      "value": "Lately I've been into bouldering problems where foot placement matters more than strength.",
+      "tags": [
+        "climbing",
+        "bouldering"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0129:i0",
+      "memberId": "sf-0129",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1791291600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0129",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Mission",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0169",
+      "to": "sf-0129",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790686800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0038",
+      "to": "sf-0129",
+      "type": "knows",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1790686800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0129",
+      "to": "sf-0150",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1790686800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0169",
+      "to": "sf-0129",
+      "type": "vouched_for",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1790686800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0129",
+    "name": "Quinn Uzodell",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "sf:music",
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        6
+      ],
+      "homeArea": "Mission",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0038",
+        "type": "friend",
+        "closeness": 0.93
+      },
+      {
+        "to": "sf-0150",
+        "type": "friend",
+        "closeness": 0.61
+      },
+      {
+        "to": "sf-0189",
+        "type": "ex",
+        "closeness": 0.26
+      }
+    ],
+    "hidden": {
+      "trueAge": 38,
+      "interests": [
+        "board_games",
+        "live_music",
+        "climbing",
+        "jazz",
+        "electronic_music",
+        "meditation"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.6,
+          "lapsesAt": 1850116979876
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1798413454827
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          30,
+          47
+        ]
+      },
+      "socialEnergy": 0.4380653075989551,
+      "preferredGroupSize": 4,
+      "capacity": 0.7035913144138891,
+      "responsiveness": {
+        "latencyMedianMin": 22,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.04588189716853284
+      },
+      "verbosity": 0.5699981248899642,
+      "style": "emoji-heavy",
+      "flakiness": 0.05982043798479453,
+      "honesty": 0.4917859986308031,
+      "openness": 0.3692587676911453,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "live_music",
+        "electronic_music",
+        "jazz",
+        "meditation",
+        "climbing",
+        "photography"
+      ],
+      "statedSkills": [
+        "writing_editor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1791291600000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791550800000
+        }
+      ],
+      "claimedAge": 38,
+      "bio": "Quinn is a freelance development editor who recently moved to the Mission and is still mapping out where to shoot street photos after work. He spends weekends bouldering, catching electronic or jazz shows, and trying to learn the city without relying on old friends.",
+      "voiceSample": "hey! help me find a good sat night plan?? 🎶👀 i want electronic music + a walk after, maybe around downtown? 🙏 not a bar tho!!"
+    },
+    "personaTexture": {
+      "occupation": "freelance development editor",
+      "routine": "He wakes around 7, works through the weekday, and keeps climbing to two or three evenings in the week. Saturday and Sunday evenings are open for shows, photos, and meeting people, and he’s in bed by 10.",
+      "availability": "weeknights after 7, Saturday and Sunday evenings, Sunday mornings",
+      "voiceSamples": [
+        "hey! help me find a good sat night plan?? 🎶👀 i want electronic music + a walk after, maybe around downtown? 🙏 not a bar tho!!",
+        "remind me at 6:30 to stretch before climbing!! 🧗‍♂️ i’m thinking of taking photos at dolores park first, if it doesn’t rain 📷☔",
+        "can you make my message sound a little smoother? 😅 i want to ask someone to a show + coffee after, sweet but not too intense 💙✨"
+      ],
+      "offers": [
+        "I can edit a short draft while we meet at a quiet cafe",
+        "I can trade climbing routes at the Presidio",
+        "I can recommend low-key jazz listening stops around town"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 4,
+        "interests": [
+          "jazz",
+          "climbing",
+          "photography"
+        ],
+        "skills": [
+          "writing_editor"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0129",
+    "trueAge": 38,
+    "birth": {
+      "date": "1988-01-11",
+      "localTime": "11:46",
+      "timeZone": "America/Phoenix",
+      "city": "Phoenix, AZ",
+      "latitude": 33.45,
+      "longitude": -112.07,
+      "utc": "1988-01-11T18:46:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Aries",
+      "sunLongitude": 290.7655,
+      "ascendantLongitude": 15.0629
+    }
+  },
+  "dating": {
+    "memberId": "sf-0129",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:mission",
+    "maxMiles": 3,
+    "goal": "long_term",
+    "free": [
+      "mon_eve",
+      "sat_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:age:30-47"
+    ],
+    "interests": [
+      "climbing",
+      "jazz"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0129/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 73860,
+      "sha256": "be1dc860885b0598158e6bc1e44e18e9002df0aea681b67942449876a39a6b75"
+    },
+    {
+      "path": "../images/sf-0129/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 69322,
+      "sha256": "45dc2a31a752888f1e94361617d671336834b82de5430438cbb085d0669cc84f"
+    },
+    {
+      "path": "../images/sf-0129/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 96282,
+      "sha256": "f5eb0e87b050fab6e8e72c1f8ec22212bff18cf620afec90153be80b7530783b"
+    }
+  ]
+}

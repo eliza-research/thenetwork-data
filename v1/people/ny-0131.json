@@ -1,0 +1,656 @@
+{
+  "synthetic": true,
+  "id": "ny-0131",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0131",
+    "name": "Yuna Jasanza",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance",
+        "hobby",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0129",
+    "joinedAt": 1787058000000,
+    "age": 26,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Riverdale",
+      "borough": "Bronx",
+      "bio": "I like working with small parts and have been repairing an old chess clock in Riverdale. The two buttons finally agree about whose turn it is.",
+      "bioSource": "member",
+      "voice": {
+        "style": "non-native English",
+        "samples": [
+          "Can you make small plan for Tuesday evening? I want to go to a public park for chess, meet one person maybe, but first with small group and no bar stop.",
+          "Please find a calm sail day later. I like small boat, wind, and open water, but not too crowded. I will bring my own tea and simple snack."
+        ]
+      },
+      "contact": {
+        "phone": "+1-646-555-0146",
+        "email": "member+ny-0131@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 40,
+      "birth": {
+        "date": "2000-01-23",
+        "localTime": "07:32",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2000-01-23T12:32:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Aquarius",
+        "sunLongitude": 302.8084,
+        "ascendantLongitude": 307.0065
+      },
+      "detail": {
+        "background": "Yuna, 26, lives near Riverdale. Into hardware hacking, chess.",
+        "personality": {
+          "motivation": "I keep trying to find a simpler way for people to share what they know.",
+          "firstImpression": "My first contribution is usually an idea for doing things a little differently."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like knowing what we'll do and roughly how long it'll take.",
+            "facetId": "ny-0131:interview:01"
+          },
+          {
+            "question": "What part of hardware hacking draws you in?",
+            "answer": "I especially like getting old audio equipment working again.",
+            "facetId": "ny-0131:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Bronx",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Riverdale",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10471"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0131:f00",
+      "memberId": "ny-0131",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1787058000000,
+      "source": "chat",
+      "observedAt": 1787058000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0131:f01",
+      "memberId": "ny-0131",
+      "kind": "interest",
+      "value": "chess",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1787058000000,
+      "source": "chat",
+      "observedAt": 1788821568000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0131:f02",
+      "memberId": "ny-0131",
+      "kind": "skill",
+      "value": "rated chess player",
+      "tags": [
+        "chess_strong",
+        "chess"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787058000000,
+      "source": "chat",
+      "observedAt": 1790585136000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0131:f03",
+      "memberId": "ny-0131",
+      "kind": "offer",
+      "value": "I can host a casual over-the-board chess table at a public park.",
+      "tags": [
+        "chess",
+        "hosting",
+        "host"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787058000000,
+      "source": "chat",
+      "observedAt": 1787582303999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0131:f04",
+      "memberId": "ny-0131",
+      "kind": "boundary",
+      "value": "I prefer starting in a small group before meeting one-on-one.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787058000000,
+      "source": "chat",
+      "observedAt": 1789345872000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0131:f05",
+      "memberId": "ny-0131",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 22-31",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:22-31"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787058000000,
+      "source": "chat",
+      "observedAt": 1791109440000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0131:f06",
+      "memberId": "ny-0131",
+      "kind": "fact",
+      "value": "lives near Riverdale",
+      "tags": [
+        "neighborhood",
+        "riverdale"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787058000000,
+      "source": "chat",
+      "observedAt": 1788106607999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0131:interview:01",
+      "memberId": "ny-0131",
+      "kind": "trait",
+      "value": "I like knowing what we'll do and roughly how long it'll take.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0131:interview:02",
+      "memberId": "ny-0131",
+      "kind": "interest",
+      "value": "I especially like getting old audio equipment working again.",
+      "tags": [
+        "hardware",
+        "repair"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0131:i0",
+      "memberId": "ny-0131",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I would like to meet a person for a slow date, starting with a small group chess meetup and then a walk by the waterfront. (format: one_to_one; tags: romance)",
+      "desiredPeople": "a calm person who likes parks, wind, and slow conversations",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1790859600000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0131:i1",
+      "memberId": "ny-0131",
+      "objective": "play chess over the board",
+      "category": "hobby",
+      "details": "I want to play over-the-board chess with someone who can sit for the whole game and discuss openings simply. (format: one_to_one; tags: chess,chess_strong,chess)",
+      "desiredPeople": "a patient over-the-board chess player who enjoys quiet games",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790341200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0131",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Riverdale",
+        "Crown Heights"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0129",
+      "to": "ny-0131",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787058000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0056",
+      "to": "ny-0131",
+      "type": "knows",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1787058000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0066",
+      "to": "ny-0131",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787058000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0129",
+      "to": "ny-0131",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1787058000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0131",
+      "to": "ny-0158",
+      "type": "knows",
+      "strength": 0.8,
+      "explicit": true,
+      "createdAt": 1787058000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0131",
+      "to": "ny-0200",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1787058000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0131",
+      "to": "ny-0219",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1787058000000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0131",
+    "name": "Yuna Jasanza",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:sports_games",
+    "workplace": {
+      "id": "wp-nyc-23",
+      "descriptor": "a 35-person climbing gym in Crown Heights"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        3
+      ],
+      "homeArea": "Riverdale",
+      "workArea": "Crown Heights"
+    },
+    "relationships": [
+      {
+        "to": "ny-0056",
+        "type": "coworker",
+        "closeness": 0.63
+      },
+      {
+        "to": "ny-0066",
+        "type": "coworker",
+        "closeness": 0.7
+      },
+      {
+        "to": "ny-0129",
+        "type": "friend",
+        "closeness": 0.49
+      },
+      {
+        "to": "ny-0158",
+        "type": "friend",
+        "closeness": 0.8
+      },
+      {
+        "to": "ny-0200",
+        "type": "coworker",
+        "closeness": 0.56
+      },
+      {
+        "to": "ny-0219",
+        "type": "friend",
+        "closeness": 0.61
+      }
+    ],
+    "hidden": {
+      "trueAge": 26,
+      "interests": [
+        "hardware",
+        "chess",
+        "sailing"
+      ],
+      "skills": [
+        "chess_strong"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.89,
+          "lapsesAt": 1805895491150
+        },
+        {
+          "id": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "strength": 0.53,
+          "lapsesAt": 1849391782714
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking",
+        "prefers groups over one-on-one with strangers"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          22,
+          31
+        ]
+      },
+      "socialEnergy": 0.3138386873839214,
+      "preferredGroupSize": 3,
+      "capacity": 0.4117612924092055,
+      "responsiveness": {
+        "latencyMedianMin": 53,
+        "latencySigma": 1,
+        "ignoreProb": 0.1435475546977019
+      },
+      "verbosity": 0.4064980593824161,
+      "style": "non-native English",
+      "flakiness": 0.09716498095240252,
+      "honesty": 0.9924195541883819,
+      "openness": 0.5116992729033935,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hardware",
+        "chess",
+        "sailing"
+      ],
+      "statedSkills": [
+        "chess_strong"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1788267600000
+        },
+        {
+          "desireId": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "statedAt": 1787749200000
+        }
+      ],
+      "claimedAge": 26,
+      "bio": "Yuna is a 26-year-old Riverdale resident who works at a small community climbing gym in Crown Heights, helping with beginner wall nights and floor flow. She likes taking apart old routers, playing rated chess, and catching wind on the Hudson. On calm evenings she may practice endgames or sketch a simple boat route by the water.",
+      "voiceSample": "Can you make small plan for Tuesday evening? I want to go to a public park for chess, meet one person maybe, but first with small group and no bar stop."
+    },
+    "personaTexture": {
+      "occupation": "Climbing gym floor coordinator",
+      "routine": "She wakes around 9 and tries to be asleep by 10, keeping her middle week steady. Tuesday and Wednesday evenings are usually open for walking, small meetups, or a chess game.",
+      "availability": "Tuesday and Wednesday evenings after 7",
+      "voiceSamples": [
+        "Can you make small plan for Tuesday evening? I want to go to a public park for chess, meet one person maybe, but first with small group and no bar stop.",
+        "Please find a calm sail day later. I like small boat, wind, and open water, but not too crowded. I will bring my own tea and simple snack.",
+        "Can you check if there is a small hardware hacking meetup? I want to take apart an old router with people, but first meeting should feel like group."
+      ],
+      "offers": [
+        "I can host a casual over-the-board chess table at a public park.",
+        "I can help beginners learn safe climbing beta at a small gym.",
+        "I can set up a simple open-source router project for a group."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 40,
+        "interests": [
+          "hardware",
+          "chess"
+        ],
+        "skills": [
+          "chess_strong"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0131",
+    "trueAge": 26,
+    "birth": {
+      "date": "2000-01-23",
+      "localTime": "07:32",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2000-01-23T12:32:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Aquarius",
+      "sunLongitude": 302.8084,
+      "ascendantLongitude": 307.0065
+    }
+  },
+  "dating": {
+    "memberId": "ny-0131",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:riverdale",
+    "maxMiles": 25,
+    "goal": "long_term",
+    "free": [
+      "sun_day",
+      "sun_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:22-31"
+    ],
+    "interests": [
+      "hardware"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0131/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 56763,
+      "sha256": "0a9da9db9689db748eb2771be098454e74257f6e8644b9181666939eb250d85d"
+    },
+    {
+      "path": "../images/ny-0131/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 66223,
+      "sha256": "18327a1c41585bf4a89c8a7a7c6f67cf76304bcac2da1651febfc636886cce89"
+    },
+    {
+      "path": "../images/ny-0131/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 87389,
+      "sha256": "4b95f045a5a17089986f96ca74e2be9630f760a1969d2653d39567ceb08d4104"
+    },
+    {
+      "path": "../images/ny-0131/04.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 70289,
+      "sha256": "efa08242a2156f8e697ae7932521dfdeb7d7f94e1766bcc95bef7f4b1e0cdc8f"
+    }
+  ]
+}

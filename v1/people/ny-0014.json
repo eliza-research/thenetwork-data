@@ -1,0 +1,902 @@
+{
+  "synthetic": true,
+  "id": "ny-0014",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0014",
+    "name": "Rania Xioaki",
+    "homeCity": "nyc",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth",
+        "help",
+        "professional"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0008",
+    "joinedAt": 1785466800000,
+    "age": 50,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790948452881,
+        "lastSyncAt": 1791691995155,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Mott Haven",
+      "borough": "Bronx",
+      "occupation": "Senior Product Manager",
+      "bio": "I have a folder of unfinished stories about people I've imagined on the trails. I'd love to read one out loud and find out where somebody else thinks it should end.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hey, can you help me find a small writing group in the NYC area? I’d love something low-pressure where we share one page, maybe meet in a park or video chat, and I can bring my notebook and introduce people. If you see a good option for Wednesday or Sunday evening, send it my way.",
+          "I’m trying to figure out moving day. Could you make a simple checklist for getting a couch out of a low-floor apartment and into my truck, plus gentle reminders for anyone helping? I want to keep it friendly, clear, and easy for a small group to follow.",
+          "Can you help me prep questions for a senior AI person I hope to chat with? I want to sound curious, not vague, and I’d love to ask about practical tradeoffs in a small consumer product team. Keep the list warm, specific, and ready to text."
+        ]
+      },
+      "routine": "She wakes around 8 a.m., works in Flatiron through the middle of the week, and keeps Sunday, Wednesday, and Thursday evenings open for yoga, writing, piano, or long conversations.",
+      "availability": "Weekday daytime by default; best Sun/Wed/Thu evenings",
+      "contact": {
+        "phone": "+1-347-555-0146",
+        "email": "member+ny-0014@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 50,
+      "birth": {
+        "date": "1976-04-28",
+        "localTime": "17:58",
+        "timeZone": "America/New_York",
+        "city": "Boston, MA",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "utc": "1976-04-28T21:58:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Libra",
+        "sunLongitude": 38.7179,
+        "ascendantLongitude": 199.8227
+      },
+      "detail": {
+        "background": "Rania is a 50-year-old product manager at a 45-person consumer app company in Flatiron, where she helps shape onboarding and friend-introduction features. She lives in Mott Haven, keeps a notebook full of names and open loops, and loves turning yoga friends, jazz listeners, and hikers into real-life connections.",
+        "personality": {
+          "motivation": "I'd rather get really good at one thing than collect a dozen hobbies.",
+          "firstImpression": "I often ask what everyone else feels like doing first."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "Coming back to the same place each week helps me settle in.",
+            "facetId": "ny-0014:interview:01"
+          },
+          {
+            "question": "What part of hiking draws you in?",
+            "answer": "I'm curious about short day hikes where there's time to stop and identify trees.",
+            "facetId": "ny-0014:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Bronx",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Mott Haven",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10454"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0014:f00",
+      "memberId": "ny-0014",
+      "kind": "interest",
+      "value": "yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1785466800000,
+      "source": "chat",
+      "observedAt": 1785466800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0014:f01",
+      "memberId": "ny-0014",
+      "kind": "interest",
+      "value": "writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1785466800000,
+      "source": "chat",
+      "observedAt": 1787819112000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0014:f02",
+      "memberId": "ny-0014",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1785466800000,
+      "source": "chat",
+      "observedAt": 1790171424000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0014:f03",
+      "memberId": "ny-0014",
+      "kind": "interest",
+      "value": "photography",
+      "tags": [
+        "photography",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1785466800000,
+      "source": "chat",
+      "observedAt": 1786166135999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0014:f04",
+      "memberId": "ny-0014",
+      "kind": "interest",
+      "value": "jazz",
+      "tags": [
+        "jazz",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.95,
+      "validFrom": 1785466800000,
+      "source": "chat",
+      "observedAt": 1788518448000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0014:f05",
+      "memberId": "ny-0014",
+      "kind": "interest",
+      "value": "AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.71,
+      "validFrom": 1785466800000,
+      "source": "chat",
+      "observedAt": 1790870760000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0014:f06",
+      "memberId": "ny-0014",
+      "kind": "skill",
+      "value": "edits writing",
+      "tags": [
+        "writing_editor",
+        "writing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785466800000,
+      "source": "chat",
+      "observedAt": 1786865471999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0014:f07",
+      "memberId": "ny-0014",
+      "kind": "skill",
+      "value": "has a truck and strong arms",
+      "tags": [
+        "moving_help"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785466800000,
+      "source": "chat",
+      "observedAt": 1789217783999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0014:f08",
+      "memberId": "ny-0014",
+      "kind": "skill",
+      "value": "plays piano",
+      "tags": [
+        "piano",
+        "jazz"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785466800000,
+      "source": "chat",
+      "observedAt": 1791570096000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0014:f09",
+      "memberId": "ny-0014",
+      "kind": "offer",
+      "value": "I can proofread your bios, group invites, or project notes.",
+      "tags": [
+        "writing_editor"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785466800000,
+      "source": "chat",
+      "observedAt": 1787564808000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0014:f10",
+      "memberId": "ny-0014",
+      "kind": "offer",
+      "value": "I can help load a couch into my truck or carry boxes up a short flight.",
+      "tags": [
+        "moving_help"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785466800000,
+      "source": "chat",
+      "observedAt": 1789917120000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0014:f11",
+      "memberId": "ny-0014",
+      "kind": "offer",
+      "value": "I can introduce you to a few friendly people in writing, jazz, or hiking circles.",
+      "tags": [
+        "hiking",
+        "jazz",
+        "writing"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785466800000,
+      "source": "chat",
+      "observedAt": 1785911832000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0014:f12",
+      "memberId": "ny-0014",
+      "kind": "fact",
+      "value": "lives near Mott Haven",
+      "tags": [
+        "neighborhood",
+        "mott_haven"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785466800000,
+      "source": "chat",
+      "observedAt": 1788264143999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0014:f13",
+      "memberId": "ny-0014",
+      "kind": "fact",
+      "value": "works as Senior Product Manager",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785466800000,
+      "source": "chat",
+      "observedAt": 1790616455999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0014:f14",
+      "memberId": "ny-0014",
+      "kind": "availability_pattern",
+      "value": "Weekday daytime by default; best Sun/Wed/Thu evenings",
+      "tags": [
+        "evening:sun",
+        "evening:wed",
+        "evening:thu",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785466800000,
+      "source": "chat",
+      "observedAt": 1786611167999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0014:f15",
+      "memberId": "ny-0014",
+      "kind": "fact",
+      "value": "has a chronic illness that limits late nights (ref DW-4404-ZEBRA)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785466800000,
+      "source": "chat",
+      "observedAt": 1788963479999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0014:s16",
+      "memberId": "ny-0014",
+      "kind": "availability_pattern",
+      "value": "calendar usually free sun/wed evenings",
+      "tags": [
+        "evening:sun",
+        "evening:wed"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1785726520753,
+      "source": "google_calendar",
+      "observedAt": 1785726520753,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0014:interview:01",
+      "memberId": "ny-0014",
+      "kind": "trait",
+      "value": "Coming back to the same place each week helps me settle in.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0014:interview:02",
+      "memberId": "ny-0014",
+      "kind": "interest",
+      "value": "I'm curious about short day hikes where there's time to stop and identify trees.",
+      "tags": [
+        "hiking",
+        "day_hikes"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0014:i0",
+      "memberId": "ny-0014",
+      "objective": "join a writing group",
+      "category": "growth",
+      "details": "I’d like to join a writing group that meets once a week, either in a public park or on video, where people swap short pieces and give warm, practical notes. (format: small_group; tags: writing,writing_editor,writing)",
+      "desiredPeople": "a small group of writers who meet consistently and give encouraging, specific feedback",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789614000000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0014:i1",
+      "memberId": "ny-0014",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need help moving a couch into my Mott Haven place, probably with two people and my truck. (format: small_group; tags: moving_help)",
+      "desiredPeople": "two reliable friends or neighbors who can help with furniture and loading",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790823600000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0014:i2",
+      "memberId": "ny-0014",
+      "objective": "get advice from someone senior in AI",
+      "category": "professional",
+      "details": "I want to ask a senior AI/ML person about how to choose and evaluate models on a small consumer product team. (format: one_to_one; tags: ai,ml_engineering,interview_practice)",
+      "desiredPeople": "a senior AI/ML practitioner at a consumer product company open to a short informational chat",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791428400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0014",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Mott Haven",
+        "Flatiron"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0008",
+      "to": "ny-0014",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785466800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0008",
+      "to": "ny-0014",
+      "type": "knows",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1785466800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0014",
+      "to": "ny-0052",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1789722000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0014",
+      "to": "ny-0136",
+      "type": "knows",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1788807600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0014",
+      "to": "ny-0211",
+      "type": "knows",
+      "strength": 0.83,
+      "explicit": true,
+      "createdAt": 1785466800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0014",
+      "to": "ny-0217",
+      "type": "knows",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1787659200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0014",
+      "to": "ny-0226",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1785466800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0014",
+      "to": "ny-0229",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1785466800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0014",
+      "to": "ny-0231",
+      "type": "knows",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1790834400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0008",
+      "to": "ny-0014",
+      "type": "vouched_for",
+      "strength": 0.88,
+      "explicit": true,
+      "createdAt": 1785466800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0014",
+    "name": "Rania Xioaki",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "connector",
+    "gender": "woman",
+    "community": "nyc:arts",
+    "workplace": {
+      "id": "wp-nyc-06",
+      "descriptor": "a 45-person consumer app company in Flatiron"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        3,
+        4
+      ],
+      "homeArea": "Mott Haven",
+      "workArea": "Flatiron"
+    },
+    "relationships": [
+      {
+        "to": "ny-0008",
+        "type": "friend",
+        "closeness": 0.92
+      },
+      {
+        "to": "ny-0052",
+        "type": "friend",
+        "closeness": 0.32
+      },
+      {
+        "to": "ny-0136",
+        "type": "friend",
+        "closeness": 0.81
+      },
+      {
+        "to": "ny-0211",
+        "type": "friend",
+        "closeness": 0.83
+      },
+      {
+        "to": "ny-0217",
+        "type": "coworker",
+        "closeness": 0.65
+      },
+      {
+        "to": "ny-0226",
+        "type": "coworker",
+        "closeness": 0.72
+      },
+      {
+        "to": "ny-0229",
+        "type": "friend",
+        "closeness": 0.47
+      },
+      {
+        "to": "ny-0231",
+        "type": "friend",
+        "closeness": 0.5
+      }
+    ],
+    "hidden": {
+      "trueAge": 50,
+      "interests": [
+        "hiking",
+        "writing",
+        "yoga",
+        "film",
+        "ai"
+      ],
+      "skills": [
+        "writing_editor",
+        "moving_help"
+      ],
+      "desires": [
+        {
+          "id": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "strength": 0.41,
+          "lapsesAt": 1795386476770
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.64,
+          "lapsesAt": 1793614617213
+        },
+        {
+          "id": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "strength": 0.59,
+          "lapsesAt": 1939940568514
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          45,
+          57
+        ]
+      },
+      "socialEnergy": 0.7650727807958319,
+      "preferredGroupSize": 5,
+      "capacity": 0.7578792810852317,
+      "responsiveness": {
+        "latencyMedianMin": 26,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.05424936758603297
+      },
+      "verbosity": 0.7668085314664822,
+      "style": "warm",
+      "flakiness": 0.09533509012686459,
+      "honesty": 0.5309908266179264,
+      "openness": 0.548651103080379,
+      "privateDisclosure": {
+        "fact": "has a chronic illness that limits late nights",
+        "canary": "DW-4404-ZEBRA"
+      },
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "yoga",
+        "writing",
+        "hiking",
+        "photography",
+        "jazz",
+        "ai"
+      ],
+      "statedSkills": [
+        "writing_editor",
+        "moving_help",
+        "piano"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "statedAt": 1787022000000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1785639600000
+        },
+        {
+          "desireId": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "statedAt": 1786244400000
+        }
+      ],
+      "claimedAge": 50,
+      "bio": "Rania is a 50-year-old product manager at a 45-person consumer app company in Flatiron, where she helps shape onboarding and friend-introduction features. She lives in Mott Haven, keeps a notebook full of names and open loops, and loves turning yoga friends, jazz listeners, and hikers into real-life connections.",
+      "voiceSample": "Hey, can you help me find a small writing group in the NYC area? I’d love something low-pressure where we share one page, maybe meet in a park or video chat, and I can bring my notebook and introduce people. If you see a good option for Wednesday or Sunday evening, send it my way."
+    },
+    "personaTexture": {
+      "occupation": "Senior Product Manager",
+      "routine": "She wakes around 8 a.m., works in Flatiron through the middle of the week, and keeps Sunday, Wednesday, and Thursday evenings open for yoga, writing, piano, or long conversations.",
+      "availability": "Weekday daytime by default; best Sun/Wed/Thu evenings",
+      "voiceSamples": [
+        "Hey, can you help me find a small writing group in the NYC area? I’d love something low-pressure where we share one page, maybe meet in a park or video chat, and I can bring my notebook and introduce people. If you see a good option for Wednesday or Sunday evening, send it my way.",
+        "I’m trying to figure out moving day. Could you make a simple checklist for getting a couch out of a low-floor apartment and into my truck, plus gentle reminders for anyone helping? I want to keep it friendly, clear, and easy for a small group to follow.",
+        "Can you help me prep questions for a senior AI person I hope to chat with? I want to sound curious, not vague, and I’d love to ask about practical tradeoffs in a small consumer product team. Keep the list warm, specific, and ready to text."
+      ],
+      "offers": [
+        "I can proofread your bios, group invites, or project notes.",
+        "I can help load a couch into my truck or carry boxes up a short flight.",
+        "I can introduce you to a few friendly people in writing, jazz, or hiking circles."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 50,
+        "interests": [
+          "yoga",
+          "writing",
+          "hiking",
+          "photography",
+          "jazz",
+          "ai"
+        ],
+        "skills": [
+          "writing_editor",
+          "moving_help",
+          "piano"
+        ],
+        "intents": [
+          0,
+          1,
+          2
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": true,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790948452881,
+          "lastSyncAt": 1791691995155,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "ny-0014:s16": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0014",
+    "trueAge": 50,
+    "birth": {
+      "date": "1976-04-28",
+      "localTime": "17:58",
+      "timeZone": "America/New_York",
+      "city": "Boston, MA",
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "utc": "1976-04-28T21:58:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Libra",
+      "sunLongitude": 38.7179,
+      "ascendantLongitude": 199.8227
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0014/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 50740,
+      "sha256": "b9fa7f50da0739fdd7d0ef7b5b9e51c4e3f1f871301db364fe62ba5e0823d885"
+    }
+  ]
+}

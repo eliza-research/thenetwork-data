@@ -1,0 +1,903 @@
+{
+  "synthetic": true,
+  "id": "ny-0129",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0129",
+    "name": "Wren Zelesco",
+    "homeCity": "nyc",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        21,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0249",
+    "joinedAt": 1782298800000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787568789242,
+        "lastSyncAt": 1791643170995,
+        "observations": 8
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "they/them",
+      "neighborhood": "Sunset Park",
+      "borough": "Brooklyn",
+      "occupation": "Freelance copy editor",
+      "bio": "I copyedit from home in Sunset Park. After a day spent worrying about tiny punctuation marks I like the big physical puzzle of finding my way across a climbing wall.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hi! Can you help me choose a calm date idea near Sunset Park? Keep it short and low-pressure."
+        ]
+      },
+      "contact": {
+        "phone": "+1-917-555-0199",
+        "email": "member+ny-0129@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 8,
+      "birth": {
+        "date": "1997-06-26",
+        "localTime": "18:54",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1997-06-26T22:54:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Sagittarius",
+        "sunLongitude": 95.3509,
+        "ascendantLongitude": 254.9047
+      },
+      "detail": {
+        "background": "Wren, 29, in New York City. Works as Freelance copy editor. Into ceramics, bouldering and climbing, dogs.",
+        "personality": {
+          "motivation": "I like to remember the small things that make people feel at home.",
+          "firstImpression": "I'm apt to ask about the most interesting thing you saw on the way over."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like to agree on a time and a place before I commit.",
+            "facetId": "ny-0129:interview:01"
+          },
+          {
+            "question": "What part of dogs draws you in?",
+            "answer": "I keep coming back to how dogs use their ears and tails to communicate.",
+            "facetId": "ny-0129:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Sunset Park",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11220"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0129:f00",
+      "memberId": "ny-0129",
+      "kind": "interest",
+      "value": "ceramics",
+      "tags": [
+        "ceramics",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1782298800000,
+      "source": "chat",
+      "observedAt": 1782298800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0129:f01",
+      "memberId": "ny-0129",
+      "kind": "interest",
+      "value": "bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1782298800000,
+      "source": "chat",
+      "observedAt": 1785823272000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0129:f02",
+      "memberId": "ny-0129",
+      "kind": "interest",
+      "value": "dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1782298800000,
+      "source": "chat",
+      "observedAt": 1789347744000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0129:f03",
+      "memberId": "ny-0129",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1782298800000,
+      "source": "chat",
+      "observedAt": 1783346615999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0129:f04",
+      "memberId": "ny-0129",
+      "kind": "preference",
+      "value": "Open to dating; interested in nonbinary people and women and men, ages 25-37",
+      "tags": [
+        "romance:is:nonbinary",
+        "romance:seeks:nonbinary",
+        "romance:seeks:woman",
+        "romance:seeks:man",
+        "romance:age:25-37"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782298800000,
+      "source": "chat",
+      "observedAt": 1786871088000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0129:f05",
+      "memberId": "ny-0129",
+      "kind": "fact",
+      "value": "works as Freelance copy editor",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782298800000,
+      "source": "chat",
+      "observedAt": 1790395560000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0129:s06",
+      "memberId": "ny-0129",
+      "kind": "interest",
+      "value": "subscribes to newsletters about sailing",
+      "tags": [
+        "sailing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1788221870169,
+      "source": "gmail",
+      "observedAt": 1788221870169,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0129:s07",
+      "memberId": "ny-0129",
+      "kind": "interest",
+      "value": "subscribes to newsletters about bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.76,
+      "validFrom": 1783360548034,
+      "source": "gmail",
+      "observedAt": 1783360548034,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0129:s08",
+      "memberId": "ny-0129",
+      "kind": "interest",
+      "value": "subscribes to newsletters about writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1784015266231,
+      "source": "gmail",
+      "observedAt": 1784015266231,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0129:s09",
+      "memberId": "ny-0129",
+      "kind": "interest",
+      "value": "subscribes to newsletters about parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1786247039023,
+      "source": "gmail",
+      "observedAt": 1786247039023,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0129:s10",
+      "memberId": "ny-0129",
+      "kind": "interest",
+      "value": "receipts suggest a bouldering and climbing habit",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.56,
+      "validFrom": 1781448903237,
+      "source": "gmail",
+      "observedAt": 1781448903237,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0129:s11",
+      "memberId": "ny-0129",
+      "kind": "fact",
+      "value": "work email domain suggests a design studio",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1791708079353,
+      "source": "gmail",
+      "observedAt": 1791708079353,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0129:s12",
+      "memberId": "ny-0129",
+      "kind": "fact",
+      "value": "late-payment and overdraft notices suggest money stress",
+      "tags": [
+        "sensitive",
+        "sensitive:finances"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.68,
+      "validFrom": 1784861350858,
+      "source": "gmail",
+      "observedAt": 1784861350858,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "finances"
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0129:s13",
+      "memberId": "ny-0129",
+      "kind": "fact",
+      "value": "receives a child's school newsletters (school withheld)",
+      "tags": [
+        "sensitive",
+        "sensitive:children"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.73,
+      "validFrom": 1790629444571,
+      "source": "gmail",
+      "observedAt": 1790629444571,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "children"
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0129:interview:01",
+      "memberId": "ny-0129",
+      "kind": "trait",
+      "value": "I like to agree on a time and a place before I commit.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0129:interview:02",
+      "memberId": "ny-0129",
+      "kind": "interest",
+      "value": "I keep coming back to how dogs use their ears and tails to communicate.",
+      "tags": [
+        "dogs",
+        "dog_behavior"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0129:i0",
+      "memberId": "ny-0129",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "horizonDays": 90,
+      "status": "closed",
+      "createdAt": 1786532400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0129",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Sunset Park"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0129",
+      "to": "ny-0019",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785866400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0129",
+      "to": "ny-0043",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782889200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0129",
+      "to": "ny-0095",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786028400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0129",
+      "to": "ny-0131",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787058000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0129",
+      "to": "ny-0227",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785110400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0249",
+      "to": "ny-0129",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782298800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0019",
+      "to": "ny-0129",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1785866400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0043",
+      "to": "ny-0129",
+      "type": "knows",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1782889200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0095",
+      "to": "ny-0129",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1786028400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0129",
+      "to": "ny-0131",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1787058000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0129",
+      "to": "ny-0166",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786669200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0129",
+      "to": "ny-0019",
+      "type": "vouched_for",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1785866400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0129",
+      "to": "ny-0043",
+      "type": "vouched_for",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1782889200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0129",
+      "to": "ny-0095",
+      "type": "vouched_for",
+      "strength": 0.83,
+      "explicit": true,
+      "createdAt": 1786028400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0129",
+      "to": "ny-0227",
+      "type": "vouched_for",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1785110400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0129",
+    "name": "Wren Zelesco",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "nonbinary",
+    "community": "nyc:family",
+    "routine": {
+      "wake": 5,
+      "sleep": 21,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        1
+      ],
+      "homeArea": "Sunset Park",
+      "workArea": "Sunset Park"
+    },
+    "relationships": [
+      {
+        "to": "ny-0019",
+        "type": "friend",
+        "closeness": 0.82
+      },
+      {
+        "to": "ny-0043",
+        "type": "friend",
+        "closeness": 0.77
+      },
+      {
+        "to": "ny-0055",
+        "type": "ex",
+        "closeness": 0.38
+      },
+      {
+        "to": "ny-0095",
+        "type": "friend",
+        "closeness": 0.41
+      },
+      {
+        "to": "ny-0131",
+        "type": "friend",
+        "closeness": 0.49
+      },
+      {
+        "to": "ny-0166",
+        "type": "friend",
+        "closeness": 0.7
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "ceramics",
+        "sailing",
+        "climbing",
+        "dogs",
+        "writing",
+        "parenting"
+      ],
+      "skills": [
+        "writing_editor"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.78,
+          "lapsesAt": 1786607013801
+        },
+        {
+          "id": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "strength": 0.94,
+          "lapsesAt": 1807203455212
+        },
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.7,
+          "lapsesAt": 1883826411255
+        }
+      ],
+      "boundaries": [
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "nonbinary",
+          "woman",
+          "man"
+        ],
+        "ageRange": [
+          25,
+          37
+        ]
+      },
+      "socialEnergy": 0.4101282395644281,
+      "preferredGroupSize": 3,
+      "capacity": 0.20449491215706206,
+      "responsiveness": {
+        "latencyMedianMin": 122,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.22673152934520602
+      },
+      "verbosity": 0.43863325663697916,
+      "style": "warm",
+      "flakiness": 0.10610712738521678,
+      "honesty": 0.8876220382750034,
+      "openness": 0.30347120472857125,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "ceramics",
+        "sailing",
+        "climbing",
+        "dogs",
+        "writing",
+        "parenting"
+      ],
+      "statedSkills": [
+        "writing_editor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1783940400000
+        },
+        {
+          "desireId": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "statedAt": 1782730800000
+        },
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1782730800000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Wren Zelesco, 29 (they/them), is a freelance copy editor in Sunset Park who edits picture books after their young kids go to sleep. They love glaze tests, bouldering early, and quiet sailing laps when the river is calm.",
+      "voiceSample": "Hi! Can you help me choose a calm date idea near Sunset Park? Keep it short and low-pressure."
+    },
+    "personaTexture": {
+      "occupation": "Freelance copy editor",
+      "routine": "Wren wakes around 5am, juggles kid prep and editing work, and mostly saves free social time for Monday evenings. They try to fit in one short bouldering session and keep a 9pm bedtime.",
+      "availability": "Monday evenings after 7, once the kids are down",
+      "voiceSamples": [
+        "Hi! Can you help me choose a calm date idea near Sunset Park? Keep it short and low-pressure.",
+        "Can you help me edit my climbing-partner message? I want it warm, simple, and not too long.",
+        "Please make a tiny list of quiet parent-friendly evening spots nearby, if you can. Thanks!"
+      ],
+      "offers": [
+        "I’d happily proofread a short profile or text for a member.",
+        "I can meet for a calm, early-evening walk near Sunset Park.",
+        "I can share simple bouldering tips for someone new."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 8,
+        "interests": [
+          "ceramics",
+          "climbing",
+          "dogs",
+          "parenting"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787568789242,
+          "lastSyncAt": 1791643170995,
+          "observations": 8
+        }
+      ],
+      "observationTruth": {
+        "ny-0129:s06": {
+          "truth": "correct"
+        },
+        "ny-0129:s07": {
+          "truth": "correct"
+        },
+        "ny-0129:s08": {
+          "truth": "correct"
+        },
+        "ny-0129:s09": {
+          "truth": "correct"
+        },
+        "ny-0129:s10": {
+          "truth": "correct"
+        },
+        "ny-0129:s11": {
+          "truth": "correct"
+        },
+        "ny-0129:s12": {
+          "truth": "correct"
+        },
+        "ny-0129:s13": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0129",
+    "trueAge": 29,
+    "birth": {
+      "date": "1997-06-26",
+      "localTime": "18:54",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1997-06-26T22:54:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Sagittarius",
+      "sunLongitude": 95.3509,
+      "ascendantLongitude": 254.9047
+    }
+  },
+  "dating": {
+    "memberId": "ny-0129",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:sunset_park",
+    "maxMiles": 8,
+    "goal": "casual",
+    "free": [
+      "fri_eve",
+      "sat_eve",
+      "sun_day"
+    ],
+    "preferenceTags": [
+      "romance:is:nonbinary",
+      "romance:seeks:nonbinary",
+      "romance:seeks:woman",
+      "romance:seeks:man",
+      "romance:age:25-37"
+    ],
+    "interests": [
+      "ceramics",
+      "climbing",
+      "dogs",
+      "parenting"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0129/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 66511,
+      "sha256": "102b787278ee3fa614ff0fc656b15669694e645ccba454464f55f2867d8a7c01"
+    },
+    {
+      "path": "../images/ny-0129/02.jpg",
+      "kind": "candid",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 89629,
+      "sha256": "438f54f8441257b8651d86ef1d228c41806832d076059e7a3661bf13b855733d"
+    }
+  ]
+}

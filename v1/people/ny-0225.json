@@ -1,0 +1,447 @@
+{
+  "synthetic": true,
+  "id": "ny-0225",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0225",
+    "name": "Mei Rineiro",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0022",
+    "joinedAt": 1791550800000,
+    "age": 16,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791727011699,
+        "lastSyncAt": 1791657851642,
+        "observations": 2
+      }
+    ],
+    "segment": "minor",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Mott Haven",
+      "borough": "Bronx",
+      "occupation": "11th grader",
+      "bio": "junior in mott haven. i paint from photos i take on my way to school. i want to see what happens when i wrap one of those scenes around a clay bowl.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey can u help me make a plan to try ceramics? i want a small bowl"
+        ]
+      },
+      "contact": {
+        "phone": "+1-212-555-0138",
+        "email": "member+ny-0225@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 10,
+      "birth": {
+        "date": "2010-01-08",
+        "localTime": "10:17",
+        "timeZone": "America/New_York",
+        "city": "Boston, MA",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "utc": "2010-01-08T15:17:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Pisces",
+        "sunLongitude": 288.2322,
+        "ascendantLongitude": 353.2617
+      },
+      "detail": {
+        "background": "Mei, 16, lives near Mott Haven. A 11th grader.",
+        "personality": {
+          "motivation": "I like a project I can build in small pieces over several months.",
+          "firstImpression": "I tend to notice the mood of the room before I notice the names."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Bronx",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Mott Haven",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10454"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0225:f00",
+      "memberId": "ny-0225",
+      "kind": "interest",
+      "value": "photography",
+      "tags": [
+        "photography",
+        "arts"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.71,
+      "validFrom": 1791550800000,
+      "source": "chat",
+      "observedAt": 1791550800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0225:f01",
+      "memberId": "ny-0225",
+      "kind": "interest",
+      "value": "painting",
+      "tags": [
+        "painting",
+        "arts"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1791550800000,
+      "source": "chat",
+      "observedAt": 1791652032000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0225:f02",
+      "memberId": "ny-0225",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1791550800000,
+      "source": "chat",
+      "observedAt": 1791753264000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0225:f03",
+      "memberId": "ny-0225",
+      "kind": "fact",
+      "value": "lives near Mott Haven",
+      "tags": [
+        "neighborhood",
+        "mott_haven"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791550800000,
+      "source": "chat",
+      "observedAt": 1791580895999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0225:f04",
+      "memberId": "ny-0225",
+      "kind": "fact",
+      "value": "11th grader",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791550800000,
+      "source": "chat",
+      "observedAt": 1791682128000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0225:s05",
+      "memberId": "ny-0225",
+      "kind": "availability_pattern",
+      "value": "calendar usually free wed/thu evenings",
+      "tags": [
+        "evening:wed",
+        "evening:thu"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.55,
+      "validFrom": 1785856525506,
+      "source": "google_calendar",
+      "observedAt": 1785856525506,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0225:s06",
+      "memberId": "ny-0225",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 7:30am-3:30pm",
+      "tags": [
+        "routine",
+        "wake:6"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.73,
+      "validFrom": 1787205654374,
+      "source": "google_calendar",
+      "observedAt": 1787205654374,
+      "inferred": true,
+      "confirmedByMember": false
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0225:i0",
+      "memberId": "ny-0225",
+      "objective": "try ceramics",
+      "category": "growth",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0225",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Mott Haven"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0022",
+      "to": "ny-0225",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791550800000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0225",
+    "name": "Mei Rineiro",
+    "homeCity": "nyc",
+    "segment": "minor",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "nyc:arts",
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        4,
+        6
+      ],
+      "homeArea": "Mott Haven",
+      "workArea": "Mott Haven"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 16,
+      "interests": [
+        "photography",
+        "painting",
+        "ceramics"
+      ],
+      "skills": [
+        "photography_pro",
+        "pottery_wheel"
+      ],
+      "desires": [
+        {
+          "id": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "strength": 0.53,
+          "lapsesAt": 1792170550046
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          16,
+          16
+        ]
+      },
+      "socialEnergy": 0.5120466201513081,
+      "preferredGroupSize": 4,
+      "capacity": 0.8281564156363397,
+      "responsiveness": {
+        "latencyMedianMin": 32,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.06186518004881263
+      },
+      "verbosity": 0.461081484371483,
+      "style": "lowercase-casual",
+      "flakiness": 0.1162632213131394,
+      "honesty": 0.9931607470614836,
+      "openness": 0.7570887723538169,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "photography",
+        "painting",
+        "ceramics"
+      ],
+      "statedSkills": [
+        "photography_pro",
+        "pottery_wheel"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 16,
+      "bio": "Mei is a 16-year-old 11th grader at a public high school in Mott Haven who shoots portrait photos and fills small sketchbooks with painted still lifes. She has thrown a few simple practice cups and now wants to learn how to try a small bowl on her own. She often takes evening walks near the Bronx River to find photo ideas.",
+      "voiceSample": "hey can u help me make a plan to try ceramics? i want a small bowl"
+    },
+    "personaTexture": {
+      "occupation": "11th grader",
+      "routine": "she wakes around 6, goes to a public high school during the day, and keeps wed, thu, and sat evenings open for art practice before bed around 10.",
+      "availability": "wed, thu, and sat evenings",
+      "voiceSamples": [
+        "hey can u help me make a plan to try ceramics? i want a small bowl",
+        "i shoot portraits outside, can u give me 3 easy photo ideas",
+        "can u make a 15 minute painting routine for my still life practice"
+      ],
+      "offers": [
+        "portrait photography",
+        "throwing pottery"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 10,
+        "interests": [
+          "photography",
+          "painting"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791727011699,
+          "lastSyncAt": 1791657851642,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "ny-0225:s05": {
+          "truth": "correct"
+        },
+        "ny-0225:s06": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0225",
+    "trueAge": 16,
+    "birth": {
+      "date": "2010-01-08",
+      "localTime": "10:17",
+      "timeZone": "America/New_York",
+      "city": "Boston, MA",
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "utc": "2010-01-08T15:17:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Pisces",
+      "sunLongitude": 288.2322,
+      "ascendantLongitude": 353.2617
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0225/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67532,
+      "sha256": "6bc6684473140c5814c8cf8fe51794f785fff888d402dff83b9bc6bce5ad025e"
+    }
+  ]
+}

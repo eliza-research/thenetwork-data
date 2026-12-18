@@ -1,0 +1,890 @@
+{
+  "synthetic": true,
+  "id": "sf-0047",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0047",
+    "name": "Sasha Hokuoto",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0103",
+    "joinedAt": 1783134000000,
+    "age": 41,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "ai_memory",
+        "link": "paste",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787279277421,
+        "lastSyncAt": 1787279277421,
+        "observations": 6
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "they/them",
+      "neighborhood": "Cow Hollow",
+      "occupation": "housing design consultant",
+      "bio": "I consult on housing design in Cow Hollow. I keep track of buildings where a parent with a stroller and a dog can open the door with one hand.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "set Thu 6:30 reminder: beginner boulder list",
+          "find a Sunday parents meetup near Cow Hollow",
+          "block Sat 19:00 for tennis practice, short session"
+        ]
+      },
+      "routine": "Wakes at 6, works in focused blocks, and keeps most evenings simple. Sunday, Thursday, and Saturday evenings stay free for climbing, tennis, or nearby parent meetups.",
+      "availability": "Sun/Thu/Sat evenings",
+      "contact": {
+        "phone": "+1-415-555-0116",
+        "email": "member+sf-0047@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 97,
+      "birth": {
+        "date": "1985-05-08",
+        "localTime": "19:29",
+        "timeZone": "America/Los_Angeles",
+        "city": "Oakland, CA",
+        "latitude": 37.8,
+        "longitude": -122.27,
+        "utc": "1985-05-09T02:29:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Scorpio",
+        "sunLongitude": 48.4205,
+        "ascendantLongitude": 221.9263
+      },
+      "detail": {
+        "background": "Sasha Hokuoto is a 41-year-old housing design consultant in Cow Hollow who focuses on how apartment blocks fit into neighborhood life. They parent nearby, boulder with beginners on weekends, and keep a tight weekly loop around 6am starts and 12am lights. Sunday, Thursday, and Saturday evenings are the open slots for low-pressure meetups.",
+        "personality": {
+          "motivation": "I'd rather get really good at one thing than collect a dozen hobbies.",
+          "firstImpression": "I usually start with one question and stay with the answer for a while."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I love a conversation that keeps going where we left off last time.",
+            "facetId": "sf-0047:interview:01"
+          },
+          {
+            "question": "What part of bouldering and climbing draws you in?",
+            "answer": "Lately I've been into bouldering problems where foot placement matters more than strength.",
+            "facetId": "sf-0047:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Cow Hollow",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94123"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0047:f00",
+      "memberId": "sf-0047",
+      "kind": "interest",
+      "value": "urbanism and housing",
+      "tags": [
+        "urbanism",
+        "civic"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1783134000000,
+      "source": "chat",
+      "observedAt": 1783134000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0047:f01",
+      "memberId": "sf-0047",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1783134000000,
+      "source": "chat",
+      "observedAt": 1786349448000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0047:f02",
+      "memberId": "sf-0047",
+      "kind": "interest",
+      "value": "bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1783134000000,
+      "source": "chat",
+      "observedAt": 1789564896000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0047:f03",
+      "memberId": "sf-0047",
+      "kind": "interest",
+      "value": "dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.71,
+      "validFrom": 1783134000000,
+      "source": "chat",
+      "observedAt": 1784089943999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0047:f04",
+      "memberId": "sf-0047",
+      "kind": "interest",
+      "value": "yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1783134000000,
+      "source": "chat",
+      "observedAt": 1787305392000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0047:f05",
+      "memberId": "sf-0047",
+      "kind": "skill",
+      "value": "experienced climber who likes taking beginners",
+      "tags": [
+        "climbing_belay",
+        "climbing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783134000000,
+      "source": "chat",
+      "observedAt": 1790520840000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0047:f06",
+      "memberId": "sf-0047",
+      "kind": "skill",
+      "value": "strong tennis player",
+      "tags": [
+        "tennis_coach",
+        "tennis"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783134000000,
+      "source": "chat",
+      "observedAt": 1785045887999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0047:f07",
+      "memberId": "sf-0047",
+      "kind": "offer",
+      "value": "I can run a short beginner bouldering check-in.",
+      "tags": [
+        "running",
+        "climbing"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783134000000,
+      "source": "chat",
+      "observedAt": 1788261335999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0047:f08",
+      "memberId": "sf-0047",
+      "kind": "offer",
+      "value": "I’m down to share a simple tennis skill plan.",
+      "tags": [
+        "tennis"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783134000000,
+      "source": "chat",
+      "observedAt": 1791476784000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0047:f09",
+      "memberId": "sf-0047",
+      "kind": "offer",
+      "value": "I can do a low-key dog walk near Dolores Park.",
+      "tags": [
+        "dogs"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783134000000,
+      "source": "chat",
+      "observedAt": 1786001832000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0047:f10",
+      "memberId": "sf-0047",
+      "kind": "fact",
+      "value": "lives near Cow Hollow",
+      "tags": [
+        "neighborhood",
+        "cow_hollow"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783134000000,
+      "source": "chat",
+      "observedAt": 1789217280000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0047:f11",
+      "memberId": "sf-0047",
+      "kind": "fact",
+      "value": "works as housing design consultant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783134000000,
+      "source": "chat",
+      "observedAt": 1783742328000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0047:f12",
+      "memberId": "sf-0047",
+      "kind": "availability_pattern",
+      "value": "Sun/Thu/Sat evenings",
+      "tags": [
+        "evening:sun",
+        "evening:thu",
+        "evening:sat",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783134000000,
+      "source": "chat",
+      "observedAt": 1786957775999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0047:f13",
+      "memberId": "sf-0047",
+      "kind": "fact",
+      "value": "is quietly looking for a new job while still employed (ref LE-6352-ZEBRA)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783134000000,
+      "source": "chat",
+      "observedAt": 1790173223999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0047:s14",
+      "memberId": "sf-0047",
+      "kind": "interest",
+      "value": "assistant memory mentions bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.85,
+      "validFrom": 1775751212599,
+      "source": "ai_memory",
+      "observedAt": 1775751212599,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0047:s15",
+      "memberId": "sf-0047",
+      "kind": "interest",
+      "value": "assistant memory mentions dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.58,
+      "validFrom": 1776545042802,
+      "source": "ai_memory",
+      "observedAt": 1776545042802,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0047:s16",
+      "memberId": "sf-0047",
+      "kind": "interest",
+      "value": "assistant memory mentions yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.81,
+      "validFrom": 1781819869326,
+      "source": "ai_memory",
+      "observedAt": 1781819869326,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0047:s17",
+      "memberId": "sf-0047",
+      "kind": "skill",
+      "value": "experienced climber who likes taking beginners",
+      "tags": [
+        "climbing_belay",
+        "climbing"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1777087248640,
+      "source": "ai_memory",
+      "observedAt": 1777087248640,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0047:s18",
+      "memberId": "sf-0047",
+      "kind": "skill",
+      "value": "strong tennis player",
+      "tags": [
+        "tennis_coach",
+        "tennis"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1783787973308,
+      "source": "ai_memory",
+      "observedAt": 1783787973308,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0047:s19",
+      "memberId": "sf-0047",
+      "kind": "goal",
+      "value": "wants to meet other parents nearby",
+      "tags": [
+        "parenting",
+        "parents"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.64,
+      "validFrom": 1770906324145,
+      "source": "ai_memory",
+      "observedAt": 1770906324145,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0047:interview:01",
+      "memberId": "sf-0047",
+      "kind": "trait",
+      "value": "I love a conversation that keeps going where we left off last time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0047:interview:02",
+      "memberId": "sf-0047",
+      "kind": "interest",
+      "value": "Lately I've been into bouldering problems where foot placement matters more than strength.",
+      "tags": [
+        "climbing",
+        "bouldering"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0047:i0",
+      "memberId": "sf-0047",
+      "objective": "meet other parents nearby",
+      "category": "social",
+      "details": "I want to find nearby parents for casual Sunday or Saturday meetups. (format: small_group; tags: parenting,parents)",
+      "desiredPeople": "parents nearby",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791428400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0047",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Cow Hollow"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0047",
+      "to": "sf-0220",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787061600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0103",
+      "to": "sf-0047",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783134000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0016",
+      "to": "sf-0047",
+      "type": "knows",
+      "strength": 0.25,
+      "explicit": true,
+      "createdAt": 1788634800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0047",
+      "to": "sf-0099",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1788332400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0047",
+      "to": "sf-0103",
+      "type": "knows",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1783134000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0047",
+      "to": "sf-0133",
+      "type": "knows",
+      "strength": 0.43,
+      "explicit": true,
+      "createdAt": 1783134000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0047",
+      "to": "sf-0148",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1785157200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0047",
+      "to": "sf-0220",
+      "type": "knows",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1787061600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0103",
+      "to": "sf-0047",
+      "type": "vouched_for",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1783134000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0047",
+    "name": "Sasha Hokuoto",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "nonbinary",
+    "community": "sf:family",
+    "routine": {
+      "wake": 6,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        4,
+        6
+      ],
+      "homeArea": "Cow Hollow",
+      "workArea": "Cow Hollow"
+    },
+    "relationships": [
+      {
+        "to": "sf-0016",
+        "type": "friend",
+        "closeness": 0.25
+      },
+      {
+        "to": "sf-0099",
+        "type": "friend",
+        "closeness": 0.55
+      },
+      {
+        "to": "sf-0103",
+        "type": "friend",
+        "closeness": 0.93
+      },
+      {
+        "to": "sf-0133",
+        "type": "friend",
+        "closeness": 0.43
+      },
+      {
+        "to": "sf-0148",
+        "type": "friend",
+        "closeness": 0.51
+      },
+      {
+        "to": "sf-0220",
+        "type": "friend",
+        "closeness": 0.78
+      }
+    ],
+    "hidden": {
+      "trueAge": 41,
+      "interests": [
+        "urbanism",
+        "parenting",
+        "climbing",
+        "dogs",
+        "yoga"
+      ],
+      "skills": [
+        "climbing_belay",
+        "tennis_coach"
+      ],
+      "desires": [
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.41,
+          "lapsesAt": 1822119017169
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man",
+          "nonbinary",
+          "woman"
+        ],
+        "ageRange": [
+          33,
+          45
+        ]
+      },
+      "socialEnergy": 0.5872129967874656,
+      "preferredGroupSize": 3,
+      "capacity": 0.6426482393435375,
+      "responsiveness": {
+        "latencyMedianMin": 42,
+        "latencySigma": 1,
+        "ignoreProb": 0.06691451511419294
+      },
+      "verbosity": 0.444404748503744,
+      "style": "terse",
+      "flakiness": 0.11331078698167282,
+      "honesty": 0.9653851898969151,
+      "openness": 0.5520810064078281,
+      "privateDisclosure": {
+        "fact": "is quietly looking for a new job while still employed",
+        "canary": "LE-6352-ZEBRA"
+      },
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "urbanism",
+        "parenting",
+        "climbing",
+        "dogs",
+        "yoga"
+      ],
+      "statedSkills": [
+        "climbing_belay",
+        "tennis_coach"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1783652400000
+        }
+      ],
+      "claimedAge": 41,
+      "bio": "Sasha Hokuoto is a 41-year-old housing design consultant in Cow Hollow who focuses on how apartment blocks fit into neighborhood life. They parent nearby, boulder with beginners on weekends, and keep a tight weekly loop around 6am starts and 12am lights. Sunday, Thursday, and Saturday evenings are the open slots for low-pressure meetups.",
+      "voiceSample": "set Thu 6:30 reminder: beginner boulder list"
+    },
+    "personaTexture": {
+      "occupation": "housing design consultant",
+      "routine": "Wakes at 6, works in focused blocks, and keeps most evenings simple. Sunday, Thursday, and Saturday evenings stay free for climbing, tennis, or nearby parent meetups.",
+      "availability": "Sun/Thu/Sat evenings",
+      "voiceSamples": [
+        "set Thu 6:30 reminder: beginner boulder list",
+        "find a Sunday parents meetup near Cow Hollow",
+        "block Sat 19:00 for tennis practice, short session"
+      ],
+      "offers": [
+        "I can run a short beginner bouldering check-in.",
+        "I’m down to share a simple tennis skill plan.",
+        "I can do a low-key dog walk near Dolores Park."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 97,
+        "interests": [
+          "urbanism",
+          "parenting",
+          "climbing",
+          "dogs",
+          "yoga"
+        ],
+        "skills": [
+          "climbing_belay",
+          "tennis_coach"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": true,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "ai_memory",
+          "link": "paste",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787279277421,
+          "lastSyncAt": 1787279277421,
+          "observations": 6
+        }
+      ],
+      "observationTruth": {
+        "sf-0047:s14": {
+          "truth": "correct"
+        },
+        "sf-0047:s15": {
+          "truth": "correct"
+        },
+        "sf-0047:s16": {
+          "truth": "correct"
+        },
+        "sf-0047:s17": {
+          "truth": "correct"
+        },
+        "sf-0047:s18": {
+          "truth": "correct"
+        },
+        "sf-0047:s19": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0047",
+    "trueAge": 41,
+    "birth": {
+      "date": "1985-05-08",
+      "localTime": "19:29",
+      "timeZone": "America/Los_Angeles",
+      "city": "Oakland, CA",
+      "latitude": 37.8,
+      "longitude": -122.27,
+      "utc": "1985-05-09T02:29:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Scorpio",
+      "sunLongitude": 48.4205,
+      "ascendantLongitude": 221.9263
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0047/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 74560,
+      "sha256": "41d5b03787ddba35a41b977df8383f1d9e323b9f56b891fd9ec1db5cd29346b9"
+    }
+  ]
+}

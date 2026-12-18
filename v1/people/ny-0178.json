@@ -1,0 +1,563 @@
+{
+  "synthetic": true,
+  "id": "ny-0178",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0178",
+    "name": "Bashir Ashbury",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0076",
+    "joinedAt": 1791111600000,
+    "age": 38,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Financial District",
+      "borough": "Manhattan",
+      "bio": "I take a pocket sketchbook to live shows downtown 🎨 Back home I try to paint the color the room turned when the first chord hit.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": [
+          "hey! can you find 2 chill urbanism/housing meetups near Tribeca this Fri? 🏙️📐✨"
+        ]
+      },
+      "contact": {
+        "phone": "+1-917-555-0125",
+        "email": "member+ny-0178@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 11,
+      "birth": {
+        "date": "1988-08-03",
+        "localTime": "21:02",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1988-08-04T01:02:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Pisces",
+        "sunLongitude": 131.8735,
+        "ascendantLongitude": 333.4372
+      },
+      "detail": {
+        "background": "Bashir, 38, in New York City. Into going to shows, painting.",
+        "personality": {
+          "motivation": "I get a lot of joy out of making an ordinary occasion feel special.",
+          "firstImpression": "I'm a bit of a daydreamer until someone starts telling a story."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I love a conversation that keeps going where we left off last time.",
+            "facetId": "ny-0178:interview:01"
+          },
+          {
+            "question": "What part of going to shows draws you in?",
+            "answer": "I keep coming back to catching the opening set when I go to a show.",
+            "facetId": "ny-0178:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Financial District",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10005"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0178:f00",
+      "memberId": "ny-0178",
+      "kind": "interest",
+      "value": "going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1791111600000,
+      "source": "chat",
+      "observedAt": 1791111600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0178:f01",
+      "memberId": "ny-0178",
+      "kind": "interest",
+      "value": "painting",
+      "tags": [
+        "painting",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1791111600000,
+      "source": "chat",
+      "observedAt": 1791375336000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0178:f02",
+      "memberId": "ny-0178",
+      "kind": "preference",
+      "value": "Open to dating; interested in women, ages 31-45",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:age:31-45"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791111600000,
+      "source": "chat",
+      "observedAt": 1791639072000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0178:interview:01",
+      "memberId": "ny-0178",
+      "kind": "trait",
+      "value": "I love a conversation that keeps going where we left off last time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0178:interview:02",
+      "memberId": "ny-0178",
+      "kind": "interest",
+      "value": "I keep coming back to catching the opening set when I go to a show.",
+      "tags": [
+        "live_music",
+        "opening_acts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0178:i0",
+      "memberId": "ny-0178",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0178",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Financial District",
+        "Tribeca"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0111",
+      "to": "ny-0178",
+      "type": "blocked",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1790355600000,
+      "relation": "block"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0076",
+      "to": "ny-0178",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0005",
+      "to": "ny-0178",
+      "type": "knows",
+      "strength": 0.67,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0027",
+      "to": "ny-0178",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0045",
+      "to": "ny-0178",
+      "type": "knows",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0076",
+      "to": "ny-0178",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0122",
+      "to": "ny-0178",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1791410400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0139",
+      "to": "ny-0178",
+      "type": "knows",
+      "strength": 0.4,
+      "explicit": true,
+      "createdAt": 1791140400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0178",
+      "to": "ny-0226",
+      "type": "knows",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0076",
+      "to": "ny-0178",
+      "type": "vouched_for",
+      "strength": 0.94,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0178",
+    "name": "Bashir Ashbury",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "nyc:arts",
+    "workplace": {
+      "id": "wp-nyc-07",
+      "descriptor": "a 20-person design studio in Tribeca"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        5
+      ],
+      "homeArea": "Financial District",
+      "workArea": "Tribeca"
+    },
+    "relationships": [
+      {
+        "to": "ny-0005",
+        "type": "coworker",
+        "closeness": 0.67
+      },
+      {
+        "to": "ny-0027",
+        "type": "coworker",
+        "closeness": 0.7
+      },
+      {
+        "to": "ny-0045",
+        "type": "friend",
+        "closeness": 0.81
+      },
+      {
+        "to": "ny-0048",
+        "type": "ex",
+        "closeness": 0.3
+      },
+      {
+        "to": "ny-0076",
+        "type": "friend",
+        "closeness": 0.71
+      },
+      {
+        "to": "ny-0122",
+        "type": "coworker",
+        "closeness": 0.45
+      },
+      {
+        "to": "ny-0139",
+        "type": "coworker",
+        "closeness": 0.4
+      },
+      {
+        "to": "ny-0226",
+        "type": "friend",
+        "closeness": 0.58
+      }
+    ],
+    "hidden": {
+      "trueAge": 38,
+      "interests": [
+        "urbanism",
+        "live_music",
+        "painting"
+      ],
+      "skills": [
+        "fundraising"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.92,
+          "lapsesAt": 1799413863553
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          31,
+          45
+        ]
+      },
+      "socialEnergy": 0.38951197167276375,
+      "preferredGroupSize": 4,
+      "capacity": 0.8306230452430312,
+      "responsiveness": {
+        "latencyMedianMin": 28,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.0949565435584159
+      },
+      "verbosity": 0.5028557277578578,
+      "style": "emoji-heavy",
+      "flakiness": 0.07863864227652924,
+      "honesty": 0.9354618589277379,
+      "openness": 0.21128776697744778,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "urbanism",
+        "live_music",
+        "painting"
+      ],
+      "statedSkills": [
+        "fundraising"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 38,
+      "bio": "Bashir Ashbury (he/him, 38) is a senior brand designer at a 20-person Tribeca studio and a recent Financial District transplant still mapping City Hall Park and Canal Street. He thinks a lot about urbanism and housing, goes to local shows, and paints loose watercolors on quiet Sunday mornings.",
+      "voiceSample": "hey! can you find 2 chill urbanism/housing meetups near Tribeca this Fri? 🏙️📐✨"
+    },
+    "personaTexture": {
+      "occupation": "Senior Brand Designer",
+      "routine": "Wakes around 8 and sleeps around 11, keeping Friday and Sunday evenings open for new connections, painting, or shows.",
+      "availability": "Friday/Sunday evenings",
+      "voiceSamples": [
+        "hey! can you find 2 chill urbanism/housing meetups near Tribeca this Fri? 🏙️📐✨",
+        "plan my Sunday: walk around City Hall Park, then a calm spot to paint 🖌️☀️😌",
+        "remind me after work to send 2 friendly texts about a show near the High Line 🎟️🔥"
+      ],
+      "offers": [
+        "I can be a friendly first date in Manhattan for someone new in town 🔄",
+        "I’ll send you a short list of public places around Tribeca to notice 🏛️",
+        "I can walk a friend to a show and then people-watch nearby 🚶"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 11,
+        "interests": [
+          "live_music",
+          "painting"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0178",
+    "trueAge": 38,
+    "birth": {
+      "date": "1988-08-03",
+      "localTime": "21:02",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1988-08-04T01:02:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Pisces",
+      "sunLongitude": 131.8735,
+      "ascendantLongitude": 333.4372
+    }
+  },
+  "dating": {
+    "memberId": "ny-0178",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:financial_district",
+    "maxMiles": 5,
+    "goal": "casual",
+    "free": [
+      "fri_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:age:31-45"
+    ],
+    "interests": [
+      "live_music",
+      "painting"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0178/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 41968,
+      "sha256": "cf52bf5bf2399a3cf1c64503c636481795d6dce1ea1f398e4860fbf33cc2a86a"
+    },
+    {
+      "path": "../images/ny-0178/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 71236,
+      "sha256": "28442e851bae087c433d8c042c44781d78a86b9756942dc3ab2bc817be4cc8ee"
+    }
+  ]
+}

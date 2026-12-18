@@ -1,0 +1,411 @@
+{
+  "synthetic": true,
+  "id": "sf-0006",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0006",
+    "name": "Rania Venond",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0002",
+    "joinedAt": 1790758800000,
+    "age": 32,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Portola",
+      "bio": "I have a little contest going with myself to try a different route through Portola every week. It would be nice to know a few people along the way.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-510-555-0136",
+        "email": "member+sf-0006@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 1,
+      "birth": {
+        "date": "1993-10-14",
+        "localTime": "22:22",
+        "timeZone": "America/Chicago",
+        "city": "Austin, TX",
+        "latitude": 30.27,
+        "longitude": -97.74,
+        "utc": "1993-10-15T03:22:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Gemini",
+        "sunLongitude": 201.7824,
+        "ascendantLongitude": 81.6415
+      },
+      "detail": {
+        "background": "Rania, 32, in San Francisco.",
+        "personality": {
+          "motivation": "I want everyone to have a say, even if it takes a little longer.",
+          "firstImpression": "I start by asking a few questions and sometimes forget to introduce myself."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I'd rather work on something side by side while we get acquainted.",
+            "facetId": "sf-0006:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Portola",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94134"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0006:interview:01",
+      "memberId": "sf-0006",
+      "kind": "trait",
+      "value": "I'd rather work on something side by side while we get acquainted.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0006:i0",
+      "memberId": "sf-0006",
+      "objective": "meet some new people",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791363600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0006",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Portola",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0002",
+      "to": "sf-0006",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790758800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0002",
+      "to": "sf-0006",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1790758800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0006",
+      "to": "sf-0116",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1790758800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0006",
+      "to": "sf-0128",
+      "type": "knows",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1790758800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0006",
+      "to": "sf-0153",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1790758800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0006",
+      "to": "sf-0240",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1790758800000,
+      "relation": "coworker"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0006",
+    "name": "Rania Venond",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "sf:sports_games",
+    "workplace": {
+      "id": "wp-sf-24",
+      "descriptor": "a 20-person board game cafe in SoMa"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        3,
+        5
+      ],
+      "homeArea": "Portola",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0002",
+        "type": "friend",
+        "closeness": 0.47
+      },
+      {
+        "to": "sf-0116",
+        "type": "coworker",
+        "closeness": 0.72
+      },
+      {
+        "to": "sf-0128",
+        "type": "friend",
+        "closeness": 0.85
+      },
+      {
+        "to": "sf-0153",
+        "type": "coworker",
+        "closeness": 0.47
+      },
+      {
+        "to": "sf-0240",
+        "type": "coworker",
+        "closeness": 0.53
+      }
+    ],
+    "hidden": {
+      "trueAge": 32,
+      "interests": [
+        "board_games",
+        "chess",
+        "climate_tech",
+        "dogs",
+        "painting",
+        "gardening"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.5,
+          "lapsesAt": 1796260689869
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          28,
+          37
+        ]
+      },
+      "socialEnergy": 0.5599280760410852,
+      "preferredGroupSize": 4,
+      "capacity": 0.7691124376117879,
+      "responsiveness": {
+        "latencyMedianMin": 22,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.06294168745912063
+      },
+      "verbosity": 0.3513031467990009,
+      "style": "chatty",
+      "flakiness": 0.06487574134761658,
+      "honesty": 0.9809818368637935,
+      "openness": 0.5242813551535546,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "board_games",
+        "chess",
+        "climate_tech",
+        "dogs",
+        "painting",
+        "gardening"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791363600000
+        }
+      ],
+      "claimedAge": 32,
+      "bio": "Rania (she/her) is a recently arrived 32-year-old in Portola who coordinates casual game nights at a 20-person SoMa board game cafe. On quieter nights she plays chess, follows climate-tech stories, and experiments with windowsill painting and herbs. She hopes to trade game recommendations and find a steady group nearby.",
+      "voiceSample": "hey! what are three good low-setup board games for a casual group of five on a tuesday night? friendly vibes only"
+    },
+    "personaTexture": {
+      "occupation": "game-night coordinator at a small SoMa board game cafe",
+      "routine": "She wakes around 6am, works at the cafe, and usually winds down by midnight. Monday, Wednesday, and Friday evenings are her most open time for meeting people or hobbies.",
+      "availability": "evenings after 7, especially Mon/Wed/Fri",
+      "voiceSamples": [
+        "hey! what are three good low-setup board games for a casual group of five on a tuesday night? friendly vibes only",
+        "can you remind me to check my windowsill plants after work on friday? i might try more thyme",
+        "what’s a nice evening stroll near Mission Dolores Park i could do around 7:30?"
+      ],
+      "offers": [
+        "I can bring a simple group board game to a casual meetup.",
+        "I can help set up a small windowsill garden with basic plants.",
+        "I can chat about climate-tech news over a slow coffee."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 1,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0006",
+    "trueAge": 32,
+    "birth": {
+      "date": "1993-10-14",
+      "localTime": "22:22",
+      "timeZone": "America/Chicago",
+      "city": "Austin, TX",
+      "latitude": 30.27,
+      "longitude": -97.74,
+      "utc": "1993-10-15T03:22:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Gemini",
+      "sunLongitude": 201.7824,
+      "ascendantLongitude": 81.6415
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0006/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65845,
+      "sha256": "502568ab9d299776ceb7849fafd4aa8ab922e88e76d70992dc8ccfa42a1d422c"
+    },
+    {
+      "path": "../images/sf-0006/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 83775,
+      "sha256": "1134ef72d0e773e52fc94a6feb9823a3d218b890f9a989c2daa0b151c2561496"
+    },
+    {
+      "path": "../images/sf-0006/03.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68480,
+      "sha256": "80eed979db9bb8c8b36a11118a3e0755bae041f2752637e02ae6bad50e3e3d2b"
+    }
+  ]
+}

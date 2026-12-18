@@ -1,0 +1,614 @@
+{
+  "synthetic": true,
+  "id": "sf-0101",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0101",
+    "name": "Leilani Beluki",
+    "homeCity": "sf",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        21,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0154",
+    "joinedAt": 1789628400000,
+    "age": 41,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790686839334,
+        "lastSyncAt": 1791675859167,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Bernal Heights",
+      "occupation": "practice coordinator",
+      "bio": "I coordinate a practice in Bernal Heights. Chopping vegetables for a family dinner doubles as meditation. I'd like to trade recipes with parents who have a picky eater to please.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "find Mon parent meetups nearby",
+          "easy dinner for 6?"
+        ]
+      },
+      "routine": "Wakes around 7, works the Western Addition office and school runs, and keeps Monday evenings mostly open. Most other nights end by 9.",
+      "availability": "Monday evenings after 7",
+      "contact": {
+        "phone": "+1-628-555-0142",
+        "email": "member+sf-0101@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 37,
+      "birth": {
+        "date": "1985-03-14",
+        "localTime": "18:01",
+        "timeZone": "America/New_York",
+        "city": "Philadelphia, PA",
+        "latitude": 39.95,
+        "longitude": -75.17,
+        "utc": "1985-03-14T23:01:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Virgo",
+        "sunLongitude": 354.3123,
+        "ascendantLongitude": 174.0712
+      },
+      "detail": {
+        "background": "Leilani, 41, lives near Bernal Heights. Works as practice coordinator. Into meditation, cooking, parenting.",
+        "personality": {
+          "motivation": "I find it easier to describe a memory through color or sound.",
+          "firstImpression": "I'm the person who double-checks the directions on the way in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I enjoy being a beginner alongside somebody else.",
+            "facetId": "sf-0101:interview:01"
+          },
+          {
+            "question": "What part of meditation draws you in?",
+            "answer": "Lately I've been into short walking meditations that fit around ordinary errands.",
+            "facetId": "sf-0101:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Bernal Heights",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0101:f00",
+      "memberId": "sf-0101",
+      "kind": "interest",
+      "value": "meditation",
+      "tags": [
+        "meditation",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1789628400000,
+      "source": "chat",
+      "observedAt": 1789628400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0101:f01",
+      "memberId": "sf-0101",
+      "kind": "interest",
+      "value": "cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1789628400000,
+      "source": "chat",
+      "observedAt": 1790440920000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0101:f02",
+      "memberId": "sf-0101",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1789628400000,
+      "source": "chat",
+      "observedAt": 1791253440000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0101:f03",
+      "memberId": "sf-0101",
+      "kind": "skill",
+      "value": "cooks for groups",
+      "tags": [
+        "chef",
+        "cooking",
+        "host"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789628400000,
+      "source": "chat",
+      "observedAt": 1789869959999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0101:f04",
+      "memberId": "sf-0101",
+      "kind": "offer",
+      "value": "I can host a simple dinner for six.",
+      "tags": [
+        "hosting",
+        "host"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789628400000,
+      "source": "chat",
+      "observedAt": 1790682480000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0101:f05",
+      "memberId": "sf-0101",
+      "kind": "fact",
+      "value": "lives near Bernal Heights",
+      "tags": [
+        "neighborhood",
+        "bernal_heights"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789628400000,
+      "source": "chat",
+      "observedAt": 1791495000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0101:f06",
+      "memberId": "sf-0101",
+      "kind": "fact",
+      "value": "works as practice coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789628400000,
+      "source": "chat",
+      "observedAt": 1790111519999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0101:f07",
+      "memberId": "sf-0101",
+      "kind": "availability_pattern",
+      "value": "Monday evenings after 7",
+      "tags": [
+        "evening:mon",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789628400000,
+      "source": "chat",
+      "observedAt": 1790924039999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0101:interview:01",
+      "memberId": "sf-0101",
+      "kind": "trait",
+      "value": "I enjoy being a beginner alongside somebody else.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0101:interview:02",
+      "memberId": "sf-0101",
+      "kind": "interest",
+      "value": "Lately I've been into short walking meditations that fit around ordinary errands.",
+      "tags": [
+        "meditation",
+        "walking_meditation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0101:i0",
+      "memberId": "sf-0101",
+      "objective": "meet other parents nearby",
+      "category": "social",
+      "details": "I’m looking for nearby parents with young kids to join a Monday coffee or low-key dinner. (format: small_group; tags: parenting,parents)",
+      "desiredPeople": "nearby parents with young kids who want low-effort meetups",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791010800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0101",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Bernal Heights",
+        "Western Addition"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0154",
+      "to": "sf-0101",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789628400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0005",
+      "to": "sf-0101",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1789628400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0067",
+      "to": "sf-0101",
+      "type": "knows",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1789628400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0101",
+      "to": "sf-0145",
+      "type": "knows",
+      "strength": 0.86,
+      "explicit": true,
+      "createdAt": 1789628400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0101",
+      "to": "sf-0220",
+      "type": "knows",
+      "strength": 0.4,
+      "explicit": true,
+      "createdAt": 1789628400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0101",
+      "to": "sf-0226",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1790812800000,
+      "relation": "coworker"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0101",
+    "name": "Leilani Beluki",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "woman",
+    "community": "sf:family",
+    "workplace": {
+      "id": "wp-sf-20",
+      "descriptor": "a 6-person pediatric dental practice in Western Addition"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 21,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        1
+      ],
+      "homeArea": "Bernal Heights",
+      "workArea": "Western Addition"
+    },
+    "relationships": [
+      {
+        "to": "sf-0005",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "sf-0067",
+        "type": "friend",
+        "closeness": 0.75
+      },
+      {
+        "to": "sf-0145",
+        "type": "friend",
+        "closeness": 0.86
+      },
+      {
+        "to": "sf-0205",
+        "type": "ex",
+        "closeness": 0.11
+      },
+      {
+        "to": "sf-0220",
+        "type": "coworker",
+        "closeness": 0.4
+      },
+      {
+        "to": "sf-0226",
+        "type": "coworker",
+        "closeness": 0.59
+      }
+    ],
+    "hidden": {
+      "trueAge": 41,
+      "interests": [
+        "meditation",
+        "board_games",
+        "cooking",
+        "coffee",
+        "yoga",
+        "parenting"
+      ],
+      "skills": [
+        "chef",
+        "hosting"
+      ],
+      "desires": [
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.84,
+          "lapsesAt": 1824559923971
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          33,
+          49
+        ]
+      },
+      "socialEnergy": 0.4832844720130294,
+      "preferredGroupSize": 3,
+      "capacity": 0,
+      "responsiveness": {
+        "latencyMedianMin": 211,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.23186756920054716
+      },
+      "verbosity": 0.14859885897026132,
+      "style": "terse",
+      "flakiness": 0.15098699826448156,
+      "honesty": 0.9730828095460311,
+      "openness": 0.4464424384007597,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "meditation",
+        "board_games",
+        "cooking",
+        "coffee",
+        "yoga",
+        "parenting"
+      ],
+      "statedSkills": [
+        "chef",
+        "hosting"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1791010800000
+        }
+      ],
+      "claimedAge": 41,
+      "bio": "Leilani is a 41-year-old Bernal Heights parent who coordinates a six-person pediatric dental office in the Western Addition. Her week is packed with early mornings, pickups, and a 9 p.m. bedtime, so she treats Monday evenings as a rare reset. She cooks for groups and keeps a rotating board game on the table for whoever makes it in time.",
+      "voiceSample": "find Mon parent meetups nearby"
+    },
+    "personaTexture": {
+      "occupation": "practice coordinator",
+      "routine": "Wakes around 7, works the Western Addition office and school runs, and keeps Monday evenings mostly open. Most other nights end by 9.",
+      "availability": "Monday evenings after 7",
+      "voiceSamples": [
+        "find Mon parent meetups nearby",
+        "easy dinner for 6?",
+        "20 min meditation before bed"
+      ],
+      "offers": [
+        "I can host a simple dinner for six.",
+        "I can set up a quick board-game night.",
+        "I can suggest a walkable coffee stop near Bernal Heights."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 37,
+        "interests": [
+          "meditation",
+          "cooking",
+          "parenting"
+        ],
+        "skills": [
+          "chef"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790686839334,
+          "lastSyncAt": 1791675859167,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0101",
+    "trueAge": 41,
+    "birth": {
+      "date": "1985-03-14",
+      "localTime": "18:01",
+      "timeZone": "America/New_York",
+      "city": "Philadelphia, PA",
+      "latitude": 39.95,
+      "longitude": -75.17,
+      "utc": "1985-03-14T23:01:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Virgo",
+      "sunLongitude": 354.3123,
+      "ascendantLongitude": 174.0712
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0101/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65653,
+      "sha256": "59e55172f8ade7ca9b3624e6e2c4420bdfdc2c9fa7c5df863b55ca850b5fe260"
+    }
+  ]
+}

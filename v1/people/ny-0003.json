@@ -1,0 +1,756 @@
+{
+  "synthetic": true,
+  "id": "ny-0003",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0003",
+    "name": "Chiara Banoulu",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional",
+        "events",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0120",
+    "joinedAt": 1787835600000,
+    "age": 36,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "strava",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1788686288253,
+        "lastSyncAt": 1788686288253,
+        "observations": 3
+      },
+      {
+        "source": "partiful",
+        "link": "oauth",
+        "status": "revoked",
+        "subject": "self",
+        "connectedAt": 1791028365306,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Ridgewood",
+      "borough": "Queens",
+      "occupation": "community library events assistant",
+      "bio": "I run library events in Ridgewood. My current test of artificial intelligence is whether it can write a better film introduction than I can with ten minutes and a dead projector.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": [
+          "okay, help me sound less like a tourist when I ask someone senior in AI for advice. I want confidence, not a panic voice.",
+          "remind me that my bread maker is a hardware hacking project now and that I should maybe leave it alone. also quiet natural wine, not a club.",
+          "what’s the minimal home setup for testing an old camera board so I can pretend I’m an engineer tonight? no explosions, no shame."
+        ]
+      },
+      "routine": "Chiara wakes around 9 and sleeps around 12, keeping a steady week with open evenings on Tue, Wed, Fri, and Sat. Those are the slots she uses for gadgets, pickleball, film, or a low-stakes drink somewhere not too loud.",
+      "availability": "Tue/Wed/Fri/Sat evenings after 7",
+      "contact": {
+        "phone": "+1-718-555-0106",
+        "email": "member+ny-0003@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 79,
+      "birth": {
+        "date": "1990-01-23",
+        "localTime": "08:13",
+        "timeZone": "America/Los_Angeles",
+        "city": "Oakland, CA",
+        "latitude": 37.8,
+        "longitude": -122.27,
+        "utc": "1990-01-23T16:13:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Aquarius",
+        "sunLongitude": 303.3992,
+        "ascendantLongitude": 319.2546
+      },
+      "detail": {
+        "background": "Chiara Banoulu, 36, lives in Ridgewood, Queens, and works as a community library events assistant, mostly keeping projectors from dying and cables from becoming folklore. She spends off-hours with broken gadgets, weekend pickleball, and natural wine that has too many opinions.",
+        "personality": {
+          "motivation": "I love comparing notes with people who solved the same problem differently.",
+          "firstImpression": "My first contribution is usually an idea for doing things a little differently."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like doing a small task together while we talk.",
+            "facetId": "ny-0003:interview:01"
+          },
+          {
+            "question": "What part of AI and machine learning draws you in?",
+            "answer": "I keep coming back to small tests that show when an AI system is guessing.",
+            "facetId": "ny-0003:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Queens",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Ridgewood",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11385"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0003:f00",
+      "memberId": "ny-0003",
+      "kind": "interest",
+      "value": "AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1787835600000,
+      "source": "chat",
+      "observedAt": 1787835600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0003:f01",
+      "memberId": "ny-0003",
+      "kind": "interest",
+      "value": "film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1787835600000,
+      "source": "chat",
+      "observedAt": 1789311456000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0003:f02",
+      "memberId": "ny-0003",
+      "kind": "interest",
+      "value": "natural wine",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.85,
+      "validFrom": 1787835600000,
+      "source": "chat",
+      "observedAt": 1790787312000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0003:f03",
+      "memberId": "ny-0003",
+      "kind": "offer",
+      "value": "I can help someone sanity-check a small hardware teardown without pretending to know everything.",
+      "tags": [
+        "hardware"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787835600000,
+      "source": "chat",
+      "observedAt": 1788274367999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0003:f04",
+      "memberId": "ny-0003",
+      "kind": "offer",
+      "value": "I can meet for pickleball if the court is calm and the group is not too loud.",
+      "tags": [
+        "pickleball"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787835600000,
+      "source": "chat",
+      "observedAt": 1789750224000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0003:f05",
+      "memberId": "ny-0003",
+      "kind": "offer",
+      "value": "I can be a quiet second person for a natural wine tasting that does not require shouting.",
+      "tags": [
+        "wine"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787835600000,
+      "source": "chat",
+      "observedAt": 1791226080000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0003:f06",
+      "memberId": "ny-0003",
+      "kind": "boundary",
+      "value": "I’m not going to loud venues.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787835600000,
+      "source": "chat",
+      "observedAt": 1788713135999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0003:f07",
+      "memberId": "ny-0003",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 31-43",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:31-43"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787835600000,
+      "source": "chat",
+      "observedAt": 1790188991999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0003:f08",
+      "memberId": "ny-0003",
+      "kind": "fact",
+      "value": "lives near Ridgewood",
+      "tags": [
+        "neighborhood",
+        "ridgewood"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787835600000,
+      "source": "chat",
+      "observedAt": 1791664848000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0003:f09",
+      "memberId": "ny-0003",
+      "kind": "fact",
+      "value": "works as community library events assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787835600000,
+      "source": "chat",
+      "observedAt": 1789151904000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0003:f10",
+      "memberId": "ny-0003",
+      "kind": "availability_pattern",
+      "value": "Tue/Wed/Fri/Sat evenings after 7",
+      "tags": [
+        "evening:tue",
+        "evening:wed",
+        "evening:fri",
+        "evening:sat",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787835600000,
+      "source": "chat",
+      "observedAt": 1790627760000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0003:s11",
+      "memberId": "ny-0003",
+      "kind": "interest",
+      "value": "logs hiking activities",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.86,
+      "validFrom": 1778926049304,
+      "source": "strava",
+      "observedAt": 1778926049304,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0003:s12",
+      "memberId": "ny-0003",
+      "kind": "fact",
+      "value": "hiking routes start around Ridgewood",
+      "tags": [
+        "place",
+        "ridgewood"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.84,
+      "validFrom": 1772119014699,
+      "source": "strava",
+      "observedAt": 1772119014699,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0003:s13",
+      "memberId": "ny-0003",
+      "kind": "availability_pattern",
+      "value": "usually hiking around 9am on weekdays",
+      "tags": [
+        "wake:9"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.67,
+      "validFrom": 1776279459990,
+      "source": "strava",
+      "observedAt": 1776279459990,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0003:interview:01",
+      "memberId": "ny-0003",
+      "kind": "trait",
+      "value": "I like doing a small task together while we talk.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0003:interview:02",
+      "memberId": "ny-0003",
+      "kind": "interest",
+      "value": "I keep coming back to small tests that show when an AI system is guessing.",
+      "tags": [
+        "ai",
+        "model_evaluation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0003:i0",
+      "memberId": "ny-0003",
+      "objective": "get advice from someone senior in AI",
+      "category": "professional",
+      "details": "I’d like to get straight-talking advice from someone senior in AI about whether my tinker-y ML ideas are a hobby, a side project, or just my imagination. (format: one_to_one; tags: ai,ml_engineering,interview_practice)",
+      "desiredPeople": "a senior AI person who can tell me what I’m missing in one or two sentences",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789304400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0003",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Ridgewood",
+        "Financial District"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0003",
+      "to": "ny-0184",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789700400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0120",
+      "to": "ny-0003",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787835600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0003",
+      "to": "ny-0047",
+      "type": "knows",
+      "strength": 0.4,
+      "explicit": true,
+      "createdAt": 1787835600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0003",
+      "to": "ny-0107",
+      "type": "knows",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1787835600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0003",
+      "to": "ny-0120",
+      "type": "knows",
+      "strength": 0.43,
+      "explicit": true,
+      "createdAt": 1787835600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0120",
+      "to": "ny-0003",
+      "type": "vouched_for",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1787835600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0003",
+    "name": "Chiara Banoulu",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:tech",
+    "routine": {
+      "wake": 9,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "homeArea": "Ridgewood",
+      "workArea": "Financial District"
+    },
+    "relationships": [
+      {
+        "to": "ny-0047",
+        "type": "friend",
+        "closeness": 0.4
+      },
+      {
+        "to": "ny-0107",
+        "type": "friend",
+        "closeness": 0.5
+      },
+      {
+        "to": "ny-0120",
+        "type": "friend",
+        "closeness": 0.43
+      }
+    ],
+    "hidden": {
+      "trueAge": 36,
+      "interests": [
+        "hiking",
+        "pickleball",
+        "hardware",
+        "ai",
+        "film"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "strength": 0.68,
+          "lapsesAt": 1826446721621
+        }
+      ],
+      "boundaries": [
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          31,
+          43
+        ]
+      },
+      "socialEnergy": 0.5776431105983266,
+      "preferredGroupSize": 3,
+      "capacity": 0.6524354150741867,
+      "responsiveness": {
+        "latencyMedianMin": 56,
+        "latencySigma": 1,
+        "ignoreProb": 0.04198877344133189
+      },
+      "verbosity": 0.41679167681769247,
+      "style": "sarcastic",
+      "flakiness": 0.06044610214618745,
+      "honesty": 0.5534243460395374,
+      "openness": 0.8101317481416366,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "ai",
+        "pickleball",
+        "hardware",
+        "film",
+        "wine"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "statedAt": 1789304400000
+        }
+      ],
+      "claimedAge": 36,
+      "bio": "Chiara Banoulu, 36, lives in Ridgewood, Queens, and works as a community library events assistant, mostly keeping projectors from dying and cables from becoming folklore. She spends off-hours with broken gadgets, weekend pickleball, and natural wine that has too many opinions.",
+      "voiceSample": "okay, help me sound less like a tourist when I ask someone senior in AI for advice. I want confidence, not a panic voice."
+    },
+    "personaTexture": {
+      "occupation": "community library events assistant",
+      "routine": "Chiara wakes around 9 and sleeps around 12, keeping a steady week with open evenings on Tue, Wed, Fri, and Sat. Those are the slots she uses for gadgets, pickleball, film, or a low-stakes drink somewhere not too loud.",
+      "availability": "Tue/Wed/Fri/Sat evenings after 7",
+      "voiceSamples": [
+        "okay, help me sound less like a tourist when I ask someone senior in AI for advice. I want confidence, not a panic voice.",
+        "remind me that my bread maker is a hardware hacking project now and that I should maybe leave it alone. also quiet natural wine, not a club.",
+        "what’s the minimal home setup for testing an old camera board so I can pretend I’m an engineer tonight? no explosions, no shame."
+      ],
+      "offers": [
+        "I can help someone sanity-check a small hardware teardown without pretending to know everything.",
+        "I can meet for pickleball if the court is calm and the group is not too loud.",
+        "I can be a quiet second person for a natural wine tasting that does not require shouting."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 79,
+        "interests": [
+          "ai",
+          "film",
+          "wine"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "strava",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1788686288253,
+          "lastSyncAt": 1788686288253,
+          "observations": 3
+        },
+        {
+          "source": "partiful",
+          "link": "oauth",
+          "status": "revoked",
+          "subject": "self",
+          "connectedAt": 1791028365306,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "ny-0003:s11": {
+          "truth": "correct"
+        },
+        "ny-0003:s12": {
+          "truth": "correct"
+        },
+        "ny-0003:s13": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0003",
+    "trueAge": 36,
+    "birth": {
+      "date": "1990-01-23",
+      "localTime": "08:13",
+      "timeZone": "America/Los_Angeles",
+      "city": "Oakland, CA",
+      "latitude": 37.8,
+      "longitude": -122.27,
+      "utc": "1990-01-23T16:13:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Aquarius",
+      "sunLongitude": 303.3992,
+      "ascendantLongitude": 319.2546
+    }
+  },
+  "dating": {
+    "memberId": "ny-0003",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:ridgewood",
+    "maxMiles": 8,
+    "goal": "long_term",
+    "free": [
+      "fri_eve",
+      "sat_eve",
+      "tue_eve",
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:31-43"
+    ],
+    "interests": [
+      "ai",
+      "film",
+      "wine"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0003/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 61654,
+      "sha256": "a8f8d004e9a03304be221b29c373c17f4aaad208af66a87b6bb511c55cd17b73"
+    }
+  ]
+}

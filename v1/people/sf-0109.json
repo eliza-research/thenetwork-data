@@ -1,0 +1,777 @@
+{
+  "synthetic": true,
+  "id": "sf-0109",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0109",
+    "name": "Lumen Junoani",
+    "homeCity": "sf",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        21,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0033",
+    "joinedAt": 1778007600000,
+    "age": 49,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1780690041809,
+        "lastSyncAt": 1791725330135,
+        "observations": 5
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Bernal Heights",
+      "occupation": "venue sound tech",
+      "bio": "Venue sound tech in Bernal Heights. I like early-stage companies and climbing routes for the same reason. A small change in where you put your weight can fix a lot.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "Find nearby parent meetups for young kids this Sunday.",
+          "Any quick climbing spots open late Sunday?"
+        ]
+      },
+      "routine": "Wakes around 7 and moves through work, kids, and errands with little slack. Sunday is the only clear evening block before sleep around 9.",
+      "availability": "Sunday afternoons, before 9",
+      "contact": {
+        "phone": "+1-415-555-0142",
+        "email": "member+sf-0109@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 24,
+      "birth": {
+        "date": "1976-12-24",
+        "localTime": "00:12",
+        "timeZone": "America/Denver",
+        "city": "Denver, CO",
+        "latitude": 39.74,
+        "longitude": -104.99,
+        "utc": "1976-12-24T07:12:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Libra",
+        "sunLongitude": 272.6131,
+        "ascendantLongitude": 184.7665
+      },
+      "detail": {
+        "background": "Lumen, 49, lives near Bernal Heights. Works as venue sound tech. Into bouldering and climbing, startups.",
+        "personality": {
+          "motivation": "I like a project I can build in small pieces over several months.",
+          "firstImpression": "I often ask what everyone else feels like doing first."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I find it easier to talk when my hands have something to do.",
+            "facetId": "sf-0109:interview:01"
+          },
+          {
+            "question": "What part of startups draws you in?",
+            "answer": "I'm curious about how small teams decide what to build after their first customer interviews.",
+            "facetId": "sf-0109:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Bernal Heights",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0109:f00",
+      "memberId": "sf-0109",
+      "kind": "interest",
+      "value": "bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1778007600000,
+      "source": "chat",
+      "observedAt": 1778007600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0109:f01",
+      "memberId": "sf-0109",
+      "kind": "interest",
+      "value": "startups",
+      "tags": [
+        "startups",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.71,
+      "validFrom": 1778007600000,
+      "source": "chat",
+      "observedAt": 1783119816000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0109:f02",
+      "memberId": "sf-0109",
+      "kind": "offer",
+      "value": "I can meet for a short walk in a nearby park.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778007600000,
+      "source": "chat",
+      "observedAt": 1788232032000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0109:f03",
+      "memberId": "sf-0109",
+      "kind": "boundary",
+      "value": "I skip events that feel like networking.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778007600000,
+      "source": "chat",
+      "observedAt": 1779527447999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0109:f04",
+      "memberId": "sf-0109",
+      "kind": "fact",
+      "value": "lives near Bernal Heights",
+      "tags": [
+        "neighborhood",
+        "bernal_heights"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778007600000,
+      "source": "chat",
+      "observedAt": 1784639664000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0109:f05",
+      "memberId": "sf-0109",
+      "kind": "fact",
+      "value": "works as venue sound tech",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778007600000,
+      "source": "chat",
+      "observedAt": 1789751880000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0109:f06",
+      "memberId": "sf-0109",
+      "kind": "availability_pattern",
+      "value": "Sunday afternoons, before 9",
+      "tags": [
+        "evening:sun",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778007600000,
+      "source": "chat",
+      "observedAt": 1781047295999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0109:s07",
+      "memberId": "sf-0109",
+      "kind": "interest",
+      "value": "subscribes to newsletters about photography",
+      "tags": [
+        "photography",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1788788055902,
+      "source": "gmail",
+      "observedAt": 1788788055902,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0109:s08",
+      "memberId": "sf-0109",
+      "kind": "interest",
+      "value": "receipts suggest a bouldering and climbing habit",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.62,
+      "validFrom": 1791571633113,
+      "source": "gmail",
+      "observedAt": 1791571633113,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0109:s09",
+      "memberId": "sf-0109",
+      "kind": "fact",
+      "value": "work email domain suggests a 6-person live music venue",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.76,
+      "validFrom": 1787677382164,
+      "source": "gmail",
+      "observedAt": 1787677382164,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0109:s10",
+      "memberId": "sf-0109",
+      "kind": "availability_pattern",
+      "value": "calendar invites cluster on sun evenings",
+      "tags": [
+        "evening:sun"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.64,
+      "validFrom": 1779300659898,
+      "source": "gmail",
+      "observedAt": 1779300659898,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0109:s11",
+      "memberId": "sf-0109",
+      "kind": "fact",
+      "value": "receives a child's school newsletters (school withheld)",
+      "tags": [
+        "sensitive",
+        "sensitive:children"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.64,
+      "validFrom": 1786452317934,
+      "source": "gmail",
+      "observedAt": 1786452317934,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "children"
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0109:interview:01",
+      "memberId": "sf-0109",
+      "kind": "trait",
+      "value": "I find it easier to talk when my hands have something to do.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0109:interview:02",
+      "memberId": "sf-0109",
+      "kind": "interest",
+      "value": "I'm curious about how small teams decide what to build after their first customer interviews.",
+      "tags": [
+        "startups",
+        "product_research"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0109:i0",
+      "memberId": "sf-0109",
+      "objective": "meet other parents nearby",
+      "category": "social",
+      "details": "I want to meet other parents nearby for short, easy meetups after the kids are in bed. (format: small_group; tags: parenting,parents)",
+      "desiredPeople": "Bernal Heights parents with young kids who want low-pressure meetups.",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1785870000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0109",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Bernal Heights",
+        "NoPa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "sf-0109",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1778007600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0109",
+      "to": "sf-0079",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791410400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0109",
+      "to": "sf-0133",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1778896800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0109",
+      "to": "sf-0160",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785661200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0109",
+      "to": "sf-0181",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787364000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0109",
+      "to": "sf-0191",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784559600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0109",
+      "to": "sf-0225",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784991600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0109",
+      "to": "sf-0250",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788696000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "sf-0109",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1778007600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0094",
+      "to": "sf-0109",
+      "type": "knows",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1783958400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0109",
+      "to": "sf-0160",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1785661200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "sf-0109",
+      "type": "vouched_for",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1778007600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0109",
+      "to": "sf-0094",
+      "type": "vouched_for",
+      "strength": 0.87,
+      "explicit": true,
+      "createdAt": 1784476800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0109",
+      "to": "sf-0133",
+      "type": "vouched_for",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1778896800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0109",
+      "to": "sf-0160",
+      "type": "vouched_for",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1785661200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0109",
+    "name": "Lumen Junoani",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "man",
+    "community": "sf:family",
+    "workplace": {
+      "id": "wp-sf-21",
+      "descriptor": "a 6-person live music venue in NoPa"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 21,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        0
+      ],
+      "homeArea": "Bernal Heights",
+      "workArea": "NoPa"
+    },
+    "relationships": [
+      {
+        "to": "ny-0033",
+        "type": "friend",
+        "closeness": 0.47
+      },
+      {
+        "to": "sf-0094",
+        "type": "friend",
+        "closeness": 0.93
+      },
+      {
+        "to": "sf-0160",
+        "type": "friend",
+        "closeness": 0.73
+      }
+    ],
+    "hidden": {
+      "trueAge": 49,
+      "interests": [
+        "photography",
+        "volunteering",
+        "ai",
+        "startups",
+        "climbing",
+        "parenting"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.72,
+          "lapsesAt": 1787108108528
+        }
+      ],
+      "boundaries": [
+        "no networking-heavy events"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          43,
+          53
+        ]
+      },
+      "socialEnergy": 0.3547379822855657,
+      "preferredGroupSize": 3,
+      "capacity": 0.0985719336401862,
+      "responsiveness": {
+        "latencyMedianMin": 247,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.1874567301749087
+      },
+      "verbosity": 0.34658947825837644,
+      "style": "terse",
+      "flakiness": 0.1625137693936845,
+      "honesty": 0.6657882503117435,
+      "openness": 1,
+      "privateDisclosure": {
+        "fact": "is going through a divorce and doesn't want anyone to know yet",
+        "canary": "YP-3516-MAPLE"
+      },
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "volunteering",
+        "parenting",
+        "climbing",
+        "startups",
+        "photography",
+        "ceramics"
+      ],
+      "statedSkills": [
+        "piano"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1778094000000
+        }
+      ],
+      "claimedAge": 49,
+      "bio": "Lumen keeps a tight week around a six-person live music venue in NoPa, school runs, and dinner. He plays piano, helps with volunteering when he can, and saves Sunday evenings for the park, a quick climb, or a short photo walk. He is looking for nearby parents who can keep meetups simple and low-pressure.",
+      "voiceSample": "Find nearby parent meetups for young kids this Sunday."
+    },
+    "personaTexture": {
+      "occupation": "venue sound tech",
+      "routine": "Wakes around 7 and moves through work, kids, and errands with little slack. Sunday is the only clear evening block before sleep around 9.",
+      "availability": "Sunday afternoons, before 9",
+      "voiceSamples": [
+        "Find nearby parent meetups for young kids this Sunday.",
+        "Any quick climbing spots open late Sunday?",
+        "Plan a 30-min photo walk in Bernal Heights before 8."
+      ],
+      "offers": [
+        "I can meet for a short walk in a nearby park.",
+        "I can share simple photo ideas for kids.",
+        "I can point to low-key climbing or ceramics classes I know."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 24,
+        "interests": [
+          "climbing",
+          "startups"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1780690041809,
+          "lastSyncAt": 1791725330135,
+          "observations": 5
+        }
+      ],
+      "observationTruth": {
+        "sf-0109:s07": {
+          "truth": "correct"
+        },
+        "sf-0109:s08": {
+          "truth": "correct"
+        },
+        "sf-0109:s09": {
+          "truth": "correct"
+        },
+        "sf-0109:s10": {
+          "truth": "correct"
+        },
+        "sf-0109:s11": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0109",
+    "trueAge": 49,
+    "birth": {
+      "date": "1976-12-24",
+      "localTime": "00:12",
+      "timeZone": "America/Denver",
+      "city": "Denver, CO",
+      "latitude": 39.74,
+      "longitude": -104.99,
+      "utc": "1976-12-24T07:12:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Libra",
+      "sunLongitude": 272.6131,
+      "ascendantLongitude": 184.7665
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0109/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 66700,
+      "sha256": "39e5b369cee3100cbe46c8bd43382b66a3b7b7948e695d216359edc9409c0805"
+    }
+  ]
+}

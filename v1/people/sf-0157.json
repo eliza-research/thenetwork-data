@@ -1,0 +1,908 @@
+{
+  "synthetic": true,
+  "id": "sf-0157",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0157",
+    "name": "Noor Wynith",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "professional",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0188",
+    "joinedAt": 1783090800000,
+    "age": 34,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "x",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1785615487232,
+        "lastSyncAt": 1785615487232,
+        "observations": 1
+      },
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787797682515,
+        "lastSyncAt": 1791595936469,
+        "observations": 4
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Outer Richmond",
+      "occupation": "Climbing gym front-desk coordinator",
+      "bio": "I coordinate the front desk at a climbing gym and live in the Outer Richmond. I'd love to hear how other people start a business around a game they love playing.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "Can you help me make this pitch deck clearer without turning it into startup-bro soup?",
+          "I’m thinking pickleball Thursday, but somewhere I can get to from the Richmond without making a whole expedition of it.",
+          "Give me a few low-key board game night ideas for people who haven’t all met before?"
+        ]
+      },
+      "routine": "She’s usually up around 7 and tends to stay up late, but keeps weeknight plans to before 9. Tuesdays and Thursdays are her open evenings; the rest of the week has a steady work-and-home rhythm.",
+      "availability": "Tuesday and Thursday evenings, before 9",
+      "contact": {
+        "phone": "+1-628-555-0188",
+        "email": "member+sf-0157@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 72,
+      "birth": {
+        "date": "1991-10-15",
+        "localTime": "00:29",
+        "timeZone": "America/New_York",
+        "city": "Newark, NJ",
+        "latitude": 40.74,
+        "longitude": -74.17,
+        "utc": "1991-10-15T04:29:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Leo",
+        "sunLongitude": 201.3177,
+        "ascendantLongitude": 122.0086
+      },
+      "detail": {
+        "background": "Noor Wynith, 34, lives in the Outer Richmond and works at a 20-person climbing gym in SoMa, where she keeps the front desk and class schedule running smoothly. She’s into early walks near Ocean Beach, rock playlists, housing conversations, pickleball, board games, and painting—usually with a half-finished canvas tucked beside her table.",
+        "personality": {
+          "motivation": "I want everyone to have a say, even if it takes a little longer.",
+          "firstImpression": "I break the ice by telling a story, preferably at my own expense."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "A concrete plan with a clear end time works best for me.",
+            "facetId": "sf-0157:interview:01"
+          },
+          {
+            "question": "What part of pickleball draws you in?",
+            "answer": "I keep coming back to casual doubles pickleball where teams rotate.",
+            "facetId": "sf-0157:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Outer Richmond",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94121"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0157:f00",
+      "memberId": "sf-0157",
+      "kind": "interest",
+      "value": "rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1783090800000,
+      "source": "chat",
+      "observedAt": 1783090800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0157:f01",
+      "memberId": "sf-0157",
+      "kind": "interest",
+      "value": "urbanism and housing",
+      "tags": [
+        "urbanism",
+        "civic"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1783090800000,
+      "source": "chat",
+      "observedAt": 1786322232000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0157:f02",
+      "memberId": "sf-0157",
+      "kind": "interest",
+      "value": "pickleball",
+      "tags": [
+        "pickleball",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1783090800000,
+      "source": "chat",
+      "observedAt": 1789553664000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0157:f03",
+      "memberId": "sf-0157",
+      "kind": "interest",
+      "value": "board games",
+      "tags": [
+        "board_games",
+        "play"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1783090800000,
+      "source": "chat",
+      "observedAt": 1784051495999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0157:f04",
+      "memberId": "sf-0157",
+      "kind": "interest",
+      "value": "painting",
+      "tags": [
+        "painting",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1783090800000,
+      "source": "chat",
+      "observedAt": 1787282928000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0157:f05",
+      "memberId": "sf-0157",
+      "kind": "offer",
+      "value": "I’d happily join a casual board game night.",
+      "tags": [
+        "board_games"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783090800000,
+      "source": "chat",
+      "observedAt": 1790514360000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0157:f06",
+      "memberId": "sf-0157",
+      "kind": "offer",
+      "value": "I’m up for a relaxed pickleball game.",
+      "tags": [
+        "pickleball"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783090800000,
+      "source": "chat",
+      "observedAt": 1785012191999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0157:f07",
+      "memberId": "sf-0157",
+      "kind": "offer",
+      "value": "I can give a fellow member’s idea a thoughtful first-pass reaction.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783090800000,
+      "source": "chat",
+      "observedAt": 1788243623999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0157:f08",
+      "memberId": "sf-0157",
+      "kind": "boundary",
+      "value": "I’m not available for plans after 9pm on weeknights.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783090800000,
+      "source": "chat",
+      "observedAt": 1791475056000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0157:f09",
+      "memberId": "sf-0157",
+      "kind": "boundary",
+      "value": "Please don’t set me up romantically unless I ask.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783090800000,
+      "source": "chat",
+      "observedAt": 1785972888000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0157:f10",
+      "memberId": "sf-0157",
+      "kind": "preference",
+      "value": "Not interested in crypto pitches",
+      "tags": [
+        "dealbreaker:crypto"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783090800000,
+      "source": "chat",
+      "observedAt": 1789204320000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0157:f11",
+      "memberId": "sf-0157",
+      "kind": "fact",
+      "value": "lives near Outer Richmond",
+      "tags": [
+        "neighborhood",
+        "outer_richmond"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783090800000,
+      "source": "chat",
+      "observedAt": 1783702152000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0157:f12",
+      "memberId": "sf-0157",
+      "kind": "fact",
+      "value": "works as Climbing gym front-desk coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783090800000,
+      "source": "chat",
+      "observedAt": 1786933583999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0157:f13",
+      "memberId": "sf-0157",
+      "kind": "availability_pattern",
+      "value": "Tuesday and Thursday evenings, before 9",
+      "tags": [
+        "evening:tue",
+        "evening:thu",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783090800000,
+      "source": "chat",
+      "observedAt": 1790165015999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0157:s14",
+      "memberId": "sf-0157",
+      "kind": "interest",
+      "value": "posts about urbanism and housing",
+      "tags": [
+        "urbanism",
+        "civic"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1778563442908,
+      "source": "x",
+      "observedAt": 1778563442908,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0157:s15",
+      "memberId": "sf-0157",
+      "kind": "interest",
+      "value": "receipts suggest a bouldering and climbing habit",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.58,
+      "validFrom": 1785391242819,
+      "source": "gmail",
+      "observedAt": 1785391242819,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0157:s16",
+      "memberId": "sf-0157",
+      "kind": "interest",
+      "value": "buys tickets for rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1790451593860,
+      "source": "gmail",
+      "observedAt": 1790451593860,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0157:s17",
+      "memberId": "sf-0157",
+      "kind": "interest",
+      "value": "buys tickets for dancing",
+      "tags": [
+        "dancing",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.56,
+      "validFrom": 1779118130568,
+      "source": "gmail",
+      "observedAt": 1779118130568,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0157:s18",
+      "memberId": "sf-0157",
+      "kind": "fact",
+      "value": "work email domain suggests a 20-person climbing gym",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.67,
+      "validFrom": 1779148597617,
+      "source": "gmail",
+      "observedAt": 1779148597617,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0157:interview:01",
+      "memberId": "sf-0157",
+      "kind": "trait",
+      "value": "A concrete plan with a clear end time works best for me.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0157:interview:02",
+      "memberId": "sf-0157",
+      "kind": "interest",
+      "value": "I keep coming back to casual doubles pickleball where teams rotate.",
+      "tags": [
+        "pickleball",
+        "doubles"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0157:i0",
+      "memberId": "sf-0157",
+      "objective": "get feedback on a pitch deck",
+      "category": "help",
+      "details": "I’d love clear, candid feedback on my pitch deck, especially where the story gets hard to follow. (format: one_to_one; tags: startups,pitch_feedback,fundraising)",
+      "desiredPeople": "Founders willing to give practical, kind feedback on a pitch deck",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1784041200000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0157:i1",
+      "memberId": "sf-0157",
+      "objective": "meet other founders",
+      "category": "professional",
+      "details": "I want to meet other founders and hear what they’re building. (format: small_group; tags: startups,fundraising,design,founders)",
+      "desiredPeople": "Other founders who enjoy swapping notes about what they’re building",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1784214000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0157",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Outer Richmond",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0157",
+      "to": "sf-0193",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786629600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0188",
+      "to": "sf-0157",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783090800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0023",
+      "to": "sf-0157",
+      "type": "knows",
+      "strength": 0.34,
+      "explicit": true,
+      "createdAt": 1786914000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0157",
+      "to": "sf-0188",
+      "type": "knows",
+      "strength": 0.98,
+      "explicit": true,
+      "createdAt": 1783090800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0157",
+      "to": "sf-0193",
+      "type": "knows",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1786629600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0157",
+      "to": "sf-0218",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789045200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0157",
+      "to": "sf-0193",
+      "type": "vouched_for",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1786629600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0188",
+      "to": "sf-0157",
+      "type": "vouched_for",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1783090800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0157",
+    "name": "Noor Wynith",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:sports_games",
+    "workplace": {
+      "id": "wp-sf-23",
+      "descriptor": "a 20-person climbing gym in SoMa"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        4
+      ],
+      "homeArea": "Outer Richmond",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0023",
+        "type": "coworker",
+        "closeness": 0.34
+      },
+      {
+        "to": "sf-0188",
+        "type": "friend",
+        "closeness": 0.98
+      },
+      {
+        "to": "sf-0193",
+        "type": "friend",
+        "closeness": 0.85
+      },
+      {
+        "to": "sf-0218",
+        "type": "coworker",
+        "closeness": 0.7
+      }
+    ],
+    "hidden": {
+      "trueAge": 34,
+      "interests": [
+        "startups",
+        "rock_music",
+        "urbanism",
+        "pickleball",
+        "board_games",
+        "painting"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "pitch_feedback",
+          "text": "get feedback on a pitch deck",
+          "category": "help",
+          "strength": 0.49,
+          "lapsesAt": 1786189734929
+        },
+        {
+          "id": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "strength": 0.78,
+          "lapsesAt": 1801586832373
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights",
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          28,
+          40
+        ]
+      },
+      "socialEnergy": 0.6038161104487353,
+      "preferredGroupSize": 3,
+      "capacity": 0.47751610012632945,
+      "responsiveness": {
+        "latencyMedianMin": 30,
+        "latencySigma": 1,
+        "ignoreProb": 0.1284022257890413
+      },
+      "verbosity": 0.44244379048404653,
+      "style": "chatty",
+      "flakiness": 0.0490829102803621,
+      "honesty": 0.9596679445938208,
+      "openness": 0.7303108108616286,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "startups",
+        "rock_music",
+        "urbanism",
+        "pickleball",
+        "board_games",
+        "painting"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "pitch_feedback",
+          "text": "get feedback on a pitch deck",
+          "category": "help",
+          "statedAt": 1784041200000
+        },
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1784214000000
+        }
+      ],
+      "claimedAge": 34,
+      "bio": "Noor Wynith, 34, lives in the Outer Richmond and works at a 20-person climbing gym in SoMa, where she keeps the front desk and class schedule running smoothly. She’s into early walks near Ocean Beach, rock playlists, housing conversations, pickleball, board games, and painting—usually with a half-finished canvas tucked beside her table.",
+      "voiceSample": "Can you help me make this pitch deck clearer without turning it into startup-bro soup?"
+    },
+    "personaTexture": {
+      "occupation": "Climbing gym front-desk coordinator",
+      "routine": "She’s usually up around 7 and tends to stay up late, but keeps weeknight plans to before 9. Tuesdays and Thursdays are her open evenings; the rest of the week has a steady work-and-home rhythm.",
+      "availability": "Tuesday and Thursday evenings, before 9",
+      "voiceSamples": [
+        "Can you help me make this pitch deck clearer without turning it into startup-bro soup?",
+        "I’m thinking pickleball Thursday, but somewhere I can get to from the Richmond without making a whole expedition of it.",
+        "Give me a few low-key board game night ideas for people who haven’t all met before?"
+      ],
+      "offers": [
+        "I’d happily join a casual board game night.",
+        "I’m up for a relaxed pickleball game.",
+        "I can give a fellow member’s idea a thoughtful first-pass reaction."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 72,
+        "interests": [
+          "rock_music",
+          "urbanism",
+          "pickleball",
+          "board_games",
+          "painting"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "x",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1785615487232,
+          "lastSyncAt": 1785615487232,
+          "observations": 1
+        },
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787797682515,
+          "lastSyncAt": 1791595936469,
+          "observations": 4
+        }
+      ],
+      "observationTruth": {
+        "sf-0157:s14": {
+          "truth": "correct"
+        },
+        "sf-0157:s15": {
+          "truth": "wrong_inference",
+          "note": "gift purchase read as their own hobby"
+        },
+        "sf-0157:s16": {
+          "truth": "correct"
+        },
+        "sf-0157:s17": {
+          "truth": "wrong_inference",
+          "note": "tickets bought for someone else"
+        },
+        "sf-0157:s18": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0157",
+    "trueAge": 34,
+    "birth": {
+      "date": "1991-10-15",
+      "localTime": "00:29",
+      "timeZone": "America/New_York",
+      "city": "Newark, NJ",
+      "latitude": 40.74,
+      "longitude": -74.17,
+      "utc": "1991-10-15T04:29:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Leo",
+      "sunLongitude": 201.3177,
+      "ascendantLongitude": 122.0086
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0157/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68300,
+      "sha256": "7412b63c111be468befe6c137803ba12dd88cfa67fc2a29b1342533c79dbdb74"
+    },
+    {
+      "path": "../images/sf-0157/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 79226,
+      "sha256": "87877247e26f3aecb46d0516ac2cc261ee700676b5dd86a8bc0212c404524d9c"
+    },
+    {
+      "path": "../images/sf-0157/03.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 75651,
+      "sha256": "417589ae85f2307e08245e4fa90b4bc0b9e01d27eee635edea5e8008d34b6e45"
+    }
+  ]
+}

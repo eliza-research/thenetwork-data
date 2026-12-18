@@ -1,0 +1,559 @@
+{
+  "synthetic": true,
+  "id": "ny-0091",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0091",
+    "name": "Gulnara Guiell",
+    "homeCity": "nyc",
+    "state": "receiving",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0222",
+    "joinedAt": 1790636400000,
+    "age": 20,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "DUMBO",
+      "borough": "Brooklyn",
+      "bio": "i collect pictures of old vineyard labels for the lettering. lately i've been thinking about which little details make a brand new company look like it's been around for years.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "can you plan a quiet first date for tue around 7, walk + natural wine, no bars"
+        ]
+      },
+      "contact": {
+        "phone": "+1-718-555-0137",
+        "email": "member+ny-0091@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 6,
+      "birth": {
+        "date": "2006-05-08",
+        "localTime": "03:08",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2006-05-08T07:08:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Pisces",
+        "sunLongitude": 47.5643,
+        "ascendantLongitude": 341.0788
+      },
+      "detail": {
+        "background": "Gulnara, 20, in New York City. Into natural wine, startups.",
+        "personality": {
+          "motivation": "I love finding one small thing worth doing slowly.",
+          "firstImpression": "I'm a bit of a daydreamer until someone starts telling a story."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i warm up slowly and usually say more the second time.",
+            "facetId": "ny-0091:interview:01"
+          },
+          {
+            "question": "What part of startups draws you in?",
+            "answer": "i especially like how small teams decide what to build after their first customer interviews.",
+            "facetId": "ny-0091:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "DUMBO",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11201"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0091:f00",
+      "memberId": "ny-0091",
+      "kind": "interest",
+      "value": "natural wine",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.76,
+      "validFrom": 1790636400000,
+      "source": "chat",
+      "observedAt": 1790636400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0091:f01",
+      "memberId": "ny-0091",
+      "kind": "interest",
+      "value": "startups",
+      "tags": [
+        "startups",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.76,
+      "validFrom": 1790636400000,
+      "source": "chat",
+      "observedAt": 1791075960000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0091:f02",
+      "memberId": "ny-0091",
+      "kind": "boundary",
+      "value": "i'd prefer no loud venues.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790636400000,
+      "source": "chat",
+      "observedAt": 1791515520000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0091:f03",
+      "memberId": "ny-0091",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 18-28",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:18-28"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790636400000,
+      "source": "chat",
+      "observedAt": 1790767079999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0091:interview:01",
+      "memberId": "ny-0091",
+      "kind": "trait",
+      "value": "i warm up slowly and usually say more the second time.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0091:interview:02",
+      "memberId": "ny-0091",
+      "kind": "interest",
+      "value": "i especially like how small teams decide what to build after their first customer interviews.",
+      "tags": [
+        "startups",
+        "product_research"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0091:i0",
+      "memberId": "ny-0091",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1791327600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0091",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "DUMBO",
+        "Chelsea"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0222",
+      "to": "ny-0091",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790636400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0090",
+      "to": "ny-0091",
+      "type": "knows",
+      "strength": 0.46,
+      "explicit": true,
+      "createdAt": 1790636400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0091",
+      "to": "ny-0163",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1790636400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0091",
+      "to": "ny-0176",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1790636400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0091",
+      "to": "ny-0219",
+      "type": "knows",
+      "strength": 0.43,
+      "explicit": true,
+      "createdAt": 1790636400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0091",
+      "to": "ny-0222",
+      "type": "knows",
+      "strength": 0.94,
+      "explicit": true,
+      "createdAt": 1790636400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0219",
+      "to": "ny-0091",
+      "type": "vouched_for",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1791154800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0222",
+      "to": "ny-0091",
+      "type": "vouched_for",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1790636400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0091",
+    "name": "Gulnara Guiell",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "nyc:food",
+    "routine": {
+      "wake": 9,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        4,
+        6
+      ],
+      "homeArea": "DUMBO",
+      "workArea": "Chelsea"
+    },
+    "relationships": [
+      {
+        "to": "ny-0086",
+        "type": "ex",
+        "closeness": 0.39
+      },
+      {
+        "to": "ny-0090",
+        "type": "friend",
+        "closeness": 0.46
+      },
+      {
+        "to": "ny-0163",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "ny-0176",
+        "type": "friend",
+        "closeness": 0.62
+      },
+      {
+        "to": "ny-0219",
+        "type": "friend",
+        "closeness": 0.43
+      },
+      {
+        "to": "ny-0222",
+        "type": "friend",
+        "closeness": 0.94
+      }
+    ],
+    "hidden": {
+      "trueAge": 20,
+      "interests": [
+        "film",
+        "wine",
+        "startups"
+      ],
+      "skills": [
+        "design"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.7,
+          "lapsesAt": 1793826862782
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.89,
+          "lapsesAt": 1802411881884
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking",
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          28
+        ]
+      },
+      "socialEnergy": 0.1925764271720539,
+      "preferredGroupSize": 2,
+      "capacity": 0.2664697767197023,
+      "responsiveness": {
+        "latencyMedianMin": 191,
+        "latencySigma": 1,
+        "ignoreProb": 0.146501019563784
+      },
+      "verbosity": 0.2646803093319099,
+      "style": "lowercase-casual",
+      "flakiness": 0.1289701172696872,
+      "honesty": 0.9563709716312587,
+      "openness": 0.507485560149399,
+      "privateDisclosure": {
+        "fact": "is grieving a parent who died this spring",
+        "canary": "RX-3141-OPAL"
+      },
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "film",
+        "wine",
+        "startups"
+      ],
+      "statedSkills": [
+        "design"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1791327600000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791673200000
+        }
+      ],
+      "claimedAge": 20,
+      "bio": "Gulnara is a 20-year-old product designer in DUMBO who sketches mobile flows for startup side projects in her notebook. She likes quiet one-on-one plans, like a walk by the Esplanade before a small, low-key natural wine meetup. On free evenings she often watches indie films or maps the next hour in a calm, analog way.",
+      "voiceSample": "can you plan a quiet first date for tue around 7, walk + natural wine, no bars"
+    },
+    "personaTexture": {
+      "occupation": "product designer",
+      "routine": "she wakes around 9, works through much of the day, sleeps by 11, and blocks tue, thu, and sat evenings for one-on-one or tiny group plans",
+      "availability": "tue/thu/sat evenings, usually after 6:30",
+      "voiceSamples": [
+        "can you plan a quiet first date for tue around 7, walk + natural wine, no bars",
+        "suggest one tiny group idea for thursday evening, low noise, near downtown brooklyn",
+        "help me keep this sat simple: one new person, one walk, one film, no chaos"
+      ],
+      "offers": [
+        "i can help someone review a simple app flow in about 30 minutes",
+        "i can do one calm walk with a new person around the esplanade",
+        "i can share a short list of quiet date ideas for the city"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 6,
+        "interests": [
+          "wine",
+          "startups"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0091",
+    "trueAge": 20,
+    "birth": {
+      "date": "2006-05-08",
+      "localTime": "03:08",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2006-05-08T07:08:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Pisces",
+      "sunLongitude": 47.5643,
+      "ascendantLongitude": 341.0788
+    }
+  },
+  "dating": {
+    "memberId": "ny-0091",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "zip:11201",
+    "maxMiles": 15,
+    "goal": "long_term",
+    "free": [
+      "fri_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:18-28"
+    ],
+    "interests": [
+      "startups",
+      "wine"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0091/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68832,
+      "sha256": "1e91c56f7cf6ac97cca4b3c04bedc6cff70dd8cf90281f3259366b59976d2e6c"
+    }
+  ]
+}

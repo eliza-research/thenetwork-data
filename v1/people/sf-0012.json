@@ -1,0 +1,580 @@
+{
+  "synthetic": true,
+  "id": "sf-0012",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0012",
+    "name": "Leilani Adeiku",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0173",
+    "joinedAt": 1788966000000,
+    "age": 33,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "NoPa",
+      "occupation": "Platform Engineer",
+      "bio": "Platform engineer in NoPa by day, electronic music tinkerer when the laptop closes 🎛️ I'm trying to make a whole track from the noises of a very old keyboard.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": [
+          "hey find group board game nights near dolores park? 🎲👀"
+        ]
+      },
+      "contact": {
+        "phone": "+1-415-555-0169",
+        "email": "member+sf-0012@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 9,
+      "birth": {
+        "date": "1993-09-07",
+        "localTime": "03:26",
+        "timeZone": "America/Los_Angeles",
+        "city": "Portland, OR",
+        "latitude": 45.52,
+        "longitude": -122.68,
+        "utc": "1993-09-07T10:26:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Leo",
+        "sunLongitude": 164.8055,
+        "ascendantLongitude": 127.6634
+      },
+      "detail": {
+        "background": "Leilani, 33, lives near NoPa. Works as Platform Engineer. Into electronic music, crypto.",
+        "personality": {
+          "motivation": "I enjoy taking something clumsy and making it easier to use.",
+          "firstImpression": "I break the ice by telling a story, preferably at my own expense."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I tend to get into the details of one topic at a time.",
+            "facetId": "sf-0012:interview:01"
+          },
+          {
+            "question": "What part of crypto draws you in?",
+            "answer": "Lately I've been into how wallet interfaces explain transaction fees.",
+            "facetId": "sf-0012:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "NoPa",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94115"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0012:f00",
+      "memberId": "sf-0012",
+      "kind": "interest",
+      "value": "electronic music",
+      "tags": [
+        "electronic_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.94,
+      "validFrom": 1788966000000,
+      "source": "chat",
+      "observedAt": 1788966000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0012:f01",
+      "memberId": "sf-0012",
+      "kind": "interest",
+      "value": "crypto",
+      "tags": [
+        "crypto",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.94,
+      "validFrom": 1788966000000,
+      "source": "chat",
+      "observedAt": 1790023608000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0012:f02",
+      "memberId": "sf-0012",
+      "kind": "boundary",
+      "value": "I skip bars and heavy drinking.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788966000000,
+      "source": "chat",
+      "observedAt": 1791081216000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0012:f03",
+      "memberId": "sf-0012",
+      "kind": "fact",
+      "value": "lives near NoPa",
+      "tags": [
+        "neighborhood",
+        "nopa"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788966000000,
+      "source": "chat",
+      "observedAt": 1789280423999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0012:f04",
+      "memberId": "sf-0012",
+      "kind": "fact",
+      "value": "works as Platform Engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788966000000,
+      "source": "chat",
+      "observedAt": 1790338032000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0012:interview:01",
+      "memberId": "sf-0012",
+      "kind": "trait",
+      "value": "I tend to get into the details of one topic at a time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0012:interview:02",
+      "memberId": "sf-0012",
+      "kind": "interest",
+      "value": "Lately I've been into how wallet interfaces explain transaction fees.",
+      "tags": [
+        "crypto",
+        "wallet_design"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0012:i0",
+      "memberId": "sf-0012",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789311600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0012",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "NoPa",
+        "Mission"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0173",
+      "to": "sf-0012",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788966000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0012",
+      "to": "sf-0063",
+      "type": "knows",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1789682400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0012",
+      "to": "sf-0098",
+      "type": "knows",
+      "strength": 0.48,
+      "explicit": true,
+      "createdAt": 1788966000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0012",
+      "to": "sf-0123",
+      "type": "knows",
+      "strength": 0.89,
+      "explicit": true,
+      "createdAt": 1788966000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0012",
+      "to": "sf-0158",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1788966000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0012",
+      "to": "sf-0231",
+      "type": "knows",
+      "strength": 0.26,
+      "explicit": true,
+      "createdAt": 1791136800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0012",
+      "to": "sf-0244",
+      "type": "knows",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1788966000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0012",
+      "to": "sf-0245",
+      "type": "knows",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1791745200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0173",
+      "to": "sf-0012",
+      "type": "vouched_for",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1788966000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0012",
+    "name": "Leilani Adeiku",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:tech",
+    "workplace": {
+      "id": "wp-sf-01",
+      "descriptor": "a 15-person AI infrastructure startup in Mission"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        2,
+        6
+      ],
+      "homeArea": "NoPa",
+      "workArea": "Mission"
+    },
+    "relationships": [
+      {
+        "to": "sf-0063",
+        "type": "friend",
+        "closeness": 1
+      },
+      {
+        "to": "sf-0098",
+        "type": "coworker",
+        "closeness": 0.48
+      },
+      {
+        "to": "sf-0123",
+        "type": "friend",
+        "closeness": 0.89
+      },
+      {
+        "to": "sf-0158",
+        "type": "friend",
+        "closeness": 0.56
+      },
+      {
+        "to": "sf-0231",
+        "type": "friend",
+        "closeness": 0.26
+      },
+      {
+        "to": "sf-0244",
+        "type": "friend",
+        "closeness": 0.84
+      },
+      {
+        "to": "sf-0245",
+        "type": "friend",
+        "closeness": 0.95
+      }
+    ],
+    "hidden": {
+      "trueAge": 33,
+      "interests": [
+        "crypto",
+        "volunteering",
+        "electronic_music",
+        "ai"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.66,
+          "lapsesAt": 1817665656224
+        },
+        {
+          "id": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "strength": 0.61,
+          "lapsesAt": 1873460453941
+        }
+      ],
+      "boundaries": [
+        "prefers groups over one-on-one with strangers",
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          26,
+          40
+        ]
+      },
+      "socialEnergy": 0.3896852757823469,
+      "preferredGroupSize": 3,
+      "capacity": 0.6845056315702971,
+      "responsiveness": {
+        "latencyMedianMin": 40,
+        "latencySigma": 1,
+        "ignoreProb": 0.08100722496856294
+      },
+      "verbosity": 0.17568714308069502,
+      "style": "emoji-heavy",
+      "flakiness": 0.08786424969635007,
+      "honesty": 0.7707913613179699,
+      "openness": 0.32379071275010163,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "electronic_music",
+        "crypto",
+        "board_games",
+        "dancing",
+        "ai"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1789311600000
+        },
+        {
+          "desireId": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "statedAt": 1789311600000
+        }
+      ],
+      "claimedAge": 33,
+      "bio": "Leilani, 33, is a platform engineer at a 15-person AI infrastructure startup in Mission. She lives in NoPa and likes short evening walks near Dolores Park. She keeps a steady routine around board games, electronic music, dancing, and AI/ML.",
+      "voiceSample": "hey find group board game nights near dolores park? 🎲👀"
+    },
+    "personaTexture": {
+      "occupation": "Platform Engineer",
+      "routine": "She wakes around 9am, works daytime in Mission, and keeps Sun, Mon, Tue, and Sat evenings open for games, dancing, or group hangouts. She’s asleep by 10pm.",
+      "availability": "Sun/Mon/Tue/Sat evenings",
+      "voiceSamples": [
+        "hey find group board game nights near dolores park? 🎲👀",
+        "remind me to message senior ai mentor later 🤖✨",
+        "add 20 min dance practice mon thurs 🩰🕺"
+      ],
+      "offers": [
+        "I can host a small board-game group near NoPa.",
+        "I can organize a low-key group walk near Dolores Park.",
+        "I can help plan a beginner dance meetup."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 9,
+        "interests": [
+          "electronic_music",
+          "crypto"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0012",
+    "trueAge": 33,
+    "birth": {
+      "date": "1993-09-07",
+      "localTime": "03:26",
+      "timeZone": "America/Los_Angeles",
+      "city": "Portland, OR",
+      "latitude": 45.52,
+      "longitude": -122.68,
+      "utc": "1993-09-07T10:26:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Leo",
+      "sunLongitude": 164.8055,
+      "ascendantLongitude": 127.6634
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0012/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 62164,
+      "sha256": "cbee32f2734564e050a5a306035210f13f2032c5e790200b74f1786982de492c"
+    },
+    {
+      "path": "../images/sf-0012/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 73332,
+      "sha256": "9aabf9f29eec5d996e087010449bbf11cb7772cf6cae04779f152bc36bab6d8c"
+    }
+  ]
+}

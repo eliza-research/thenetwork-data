@@ -1,0 +1,538 @@
+{
+  "synthetic": true,
+  "id": "ny-0168",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0168",
+    "name": "Marlowe Adeenko",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0028",
+    "joinedAt": 1783836000000,
+    "age": 26,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "strava",
+        "link": "found_profile",
+        "status": "pending_confirmation",
+        "subject": "self",
+        "connectedAt": 1788786188751,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "they/them",
+      "neighborhood": "Carroll Gardens",
+      "borough": "Brooklyn",
+      "bio": "i've been reading up on natural wine in carroll gardens. i'd like a regular dinner where someone picks a dish they grew up with and we build the meal around it.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey, any small indie shows thursday in bk that won’t be too loud?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-347-555-0191",
+        "email": "member+ny-0168@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 8,
+      "birth": {
+        "date": "2000-06-13",
+        "localTime": "02:49",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2000-06-13T06:49:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Taurus",
+        "sunLongitude": 82.5666,
+        "ascendantLongitude": 33.5454
+      },
+      "detail": {
+        "background": "Marlowe, 26, lives near Carroll Gardens. Into natural wine.",
+        "personality": {
+          "motivation": "Every new subject sends me down two or three side paths.",
+          "firstImpression": "People tell me I sound calm even when I'm a little nervous."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i like staying with one question for a good long while.",
+            "facetId": "ny-0168:interview:01"
+          },
+          {
+            "question": "What part of natural wine draws you in?",
+            "answer": "i especially like how natural winemakers work with different harvests.",
+            "facetId": "ny-0168:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Carroll Gardens",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11231"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0168:f00",
+      "memberId": "ny-0168",
+      "kind": "interest",
+      "value": "natural wine",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1783836000000,
+      "source": "chat",
+      "observedAt": 1783836000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0168:f01",
+      "memberId": "ny-0168",
+      "kind": "preference",
+      "value": "Open to dating; interested in nonbinary people and women, ages 18-30",
+      "tags": [
+        "romance:is:nonbinary",
+        "romance:seeks:nonbinary",
+        "romance:seeks:woman",
+        "romance:age:18-30"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783836000000,
+      "source": "chat",
+      "observedAt": 1786791708000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0168:f02",
+      "memberId": "ny-0168",
+      "kind": "fact",
+      "value": "lives near Carroll Gardens",
+      "tags": [
+        "neighborhood",
+        "carroll_gardens"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783836000000,
+      "source": "chat",
+      "observedAt": 1789747416000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0168:interview:01",
+      "memberId": "ny-0168",
+      "kind": "trait",
+      "value": "i like staying with one question for a good long while.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0168:interview:02",
+      "memberId": "ny-0168",
+      "kind": "interest",
+      "value": "i especially like how natural winemakers work with different harvests.",
+      "tags": [
+        "wine",
+        "natural_wine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0168:i0",
+      "memberId": "ny-0168",
+      "objective": "be part of a regular dinner group",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791784800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0168",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Carroll Gardens",
+        "Chelsea"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0028",
+      "to": "ny-0168",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783836000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0028",
+      "to": "ny-0168",
+      "type": "knows",
+      "strength": 0.67,
+      "explicit": true,
+      "createdAt": 1783836000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0034",
+      "to": "ny-0168",
+      "type": "knows",
+      "strength": 0.48,
+      "explicit": true,
+      "createdAt": 1787511600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0042",
+      "to": "ny-0168",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1788274800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0168",
+      "to": "ny-0217",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1787659200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0028",
+      "to": "ny-0168",
+      "type": "vouched_for",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1783836000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0168",
+    "name": "Marlowe Adeenko",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "nonbinary",
+    "community": "nyc:tech",
+    "routine": {
+      "wake": 9,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "homeArea": "Carroll Gardens",
+      "workArea": "Chelsea"
+    },
+    "relationships": [
+      {
+        "to": "ny-0028",
+        "type": "friend",
+        "closeness": 0.67
+      },
+      {
+        "to": "ny-0034",
+        "type": "friend",
+        "closeness": 0.48
+      },
+      {
+        "to": "ny-0042",
+        "type": "friend",
+        "closeness": 0.69
+      },
+      {
+        "to": "ny-0217",
+        "type": "friend",
+        "closeness": 0.42
+      }
+    ],
+    "hidden": {
+      "trueAge": 26,
+      "interests": [
+        "live_music",
+        "crypto",
+        "running",
+        "wine",
+        "climate_tech"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "strength": 0.99,
+          "lapsesAt": 1792338019207
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.87,
+          "lapsesAt": 1839723454636
+        },
+        {
+          "id": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "strength": 0.86,
+          "lapsesAt": 1837952935339
+        }
+      ],
+      "boundaries": [
+        "prefers groups over one-on-one with strangers",
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "nonbinary",
+          "woman"
+        ],
+        "ageRange": [
+          18,
+          30
+        ]
+      },
+      "socialEnergy": 0.2100379207069156,
+      "preferredGroupSize": 2,
+      "capacity": 0.3976358920256536,
+      "responsiveness": {
+        "latencyMedianMin": 109,
+        "latencySigma": 1,
+        "ignoreProb": 0.09467638067068793
+      },
+      "verbosity": 0.44187193649803413,
+      "style": "lowercase-casual",
+      "flakiness": 0.09415762658696004,
+      "honesty": 0.8992076014052145,
+      "openness": 0.35853535839634776,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "live_music",
+        "crypto",
+        "running",
+        "wine",
+        "climate_tech"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "statedAt": 1784008800000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1784700000000
+        },
+        {
+          "desireId": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "statedAt": 1784354400000
+        }
+      ],
+      "claimedAge": 26,
+      "bio": "Marlowe Adeenko, 26, they/them, is an events assistant in Carroll Gardens, Brooklyn. They keep a quiet routine around indie shows, runs by Prospect Park, and a small shelf of natural wine. They’re hoping to find a regular dinner group and a few climate tech friends.",
+      "voiceSample": "hey, any small indie shows thursday in bk that won’t be too loud?"
+    },
+    "personaTexture": {
+      "occupation": "events assistant",
+      "routine": "wakes around 9am, works through the afternoon, and keeps tues, thur, fri, sat evenings open for shows, runs, or dinner practice.",
+      "availability": "tues, thur, fri, sat after 7",
+      "voiceSamples": [
+        "hey, any small indie shows thursday in bk that won’t be too loud?",
+        "can you help me plan a low-key dinner group in brooklyn that’s not a bar?",
+        "remind me to grab my running jacket before the prospect park loop on tuesday."
+      ],
+      "offers": [
+        "i can help set up a low-key monthly dinner night",
+        "i can help pick a short run route by prospect park",
+        "i can help organize a small climate tech meet-up"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 8,
+        "interests": [
+          "wine"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "strava",
+          "link": "found_profile",
+          "status": "pending_confirmation",
+          "subject": "self",
+          "connectedAt": 1788786188751,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0168",
+    "trueAge": 26,
+    "birth": {
+      "date": "2000-06-13",
+      "localTime": "02:49",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2000-06-13T06:49:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Taurus",
+      "sunLongitude": 82.5666,
+      "ascendantLongitude": 33.5454
+    }
+  },
+  "dating": {
+    "memberId": "ny-0168",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:carroll_gardens",
+    "maxMiles": 5,
+    "goal": "long_term",
+    "free": [
+      "sat_day"
+    ],
+    "preferenceTags": [
+      "romance:is:nonbinary",
+      "romance:seeks:nonbinary",
+      "romance:seeks:woman",
+      "romance:age:18-30"
+    ],
+    "interests": [
+      "wine"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0168/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 61708,
+      "sha256": "c8a6169b674d8909653e00521cf0916daeacf172ec3c9ed60539a8c8a949028d"
+    }
+  ]
+}

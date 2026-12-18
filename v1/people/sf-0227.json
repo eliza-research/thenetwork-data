@@ -1,0 +1,845 @@
+{
+  "synthetic": true,
+  "id": "sf-0227",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0227",
+    "name": "Farida Rinoto",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0163",
+    "joinedAt": 1791399600000,
+    "age": 35,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791463562025,
+        "lastSyncAt": 1791792615413,
+        "observations": 6
+      },
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791615956721,
+        "lastSyncAt": 1791659433440,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Bernal Heights",
+      "occupation": "climate sensor installation assistant",
+      "bio": "I help install climate sensors and live in Bernal Heights. After a day spent getting everything perfectly level there's something lovely about wobbling through a yoga pose at home.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey! any easy solar climate-sensor kits i could tinker with this weekend? i want something small but fun",
+          "what's a low-key evening spot near Mission? i need somewhere easy to walk to for a casual meet, maybe",
+          "can you help me plan a simple outdoor first date? i want it low pressure, maybe just a walk and easy talk"
+        ]
+      },
+      "routine": "She usually wakes around 6am, keeps a steady weekday rhythm, and winds down around 1am, with Thursday and Friday evenings left open.",
+      "availability": "Thu/Fri evenings after 7",
+      "contact": {
+        "phone": "+1-415-555-0153",
+        "email": "member+sf-0227@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 82,
+      "birth": {
+        "date": "1991-05-17",
+        "localTime": "10:39",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1991-05-17T17:39:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Leo",
+        "sunLongitude": 56.3164,
+        "ascendantLongitude": 121.2822
+      },
+      "detail": {
+        "background": "Farida helps install small climate-monitoring sensors and spends spare time taking apart old electronics for fun. She has a settled Bernal Heights routine and usually saves Thursday and Friday evenings for low-key plans. She often starts the day with a walk around Bernal Hill.",
+        "personality": {
+          "motivation": "I'd rather get really good at one thing than collect a dozen hobbies.",
+          "firstImpression": "I can be a little theatrical when I'm trying to make someone laugh."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I warm up slowly and usually say more the second time.",
+            "facetId": "sf-0227:interview:01"
+          },
+          {
+            "question": "What part of yoga draws you in?",
+            "answer": "I'm curious about quiet yoga practices with plenty of time between poses.",
+            "facetId": "sf-0227:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Bernal Heights",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0227:f00",
+      "memberId": "sf-0227",
+      "kind": "interest",
+      "value": "yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1791399600000,
+      "source": "chat",
+      "observedAt": 1791399600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0227:f01",
+      "memberId": "sf-0227",
+      "kind": "offer",
+      "value": "I can keep you company while you figure out a small gadget project.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791399600000,
+      "source": "chat",
+      "observedAt": 1791556776000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0227:f02",
+      "memberId": "sf-0227",
+      "kind": "offer",
+      "value": "I can go for a casual walk around Bernal Hill and talk through climate-tech ideas.",
+      "tags": [
+        "climate_tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791399600000,
+      "source": "chat",
+      "observedAt": 1791713952000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0227:f03",
+      "memberId": "sf-0227",
+      "kind": "offer",
+      "value": "I can share a simple evening yoga session if you want company.",
+      "tags": [
+        "yoga"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791399600000,
+      "source": "chat",
+      "observedAt": 1791446327999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0227:f04",
+      "memberId": "sf-0227",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 31-40",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:31-40"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791399600000,
+      "source": "chat",
+      "observedAt": 1791603504000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0227:f05",
+      "memberId": "sf-0227",
+      "kind": "fact",
+      "value": "lives near Bernal Heights",
+      "tags": [
+        "neighborhood",
+        "bernal_heights"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791399600000,
+      "source": "chat",
+      "observedAt": 1791760680000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0227:f06",
+      "memberId": "sf-0227",
+      "kind": "fact",
+      "value": "works as climate sensor installation assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791399600000,
+      "source": "chat",
+      "observedAt": 1791493055999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0227:f07",
+      "memberId": "sf-0227",
+      "kind": "availability_pattern",
+      "value": "Thu/Fri evenings after 7",
+      "tags": [
+        "evening:thu",
+        "evening:fri",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791399600000,
+      "source": "chat",
+      "observedAt": 1791650231999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0227:s08",
+      "memberId": "sf-0227",
+      "kind": "interest",
+      "value": "subscribes to newsletters about sailing",
+      "tags": [
+        "sailing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.47,
+      "validFrom": 1778968613934,
+      "source": "gmail",
+      "observedAt": 1778968613934,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0227:s09",
+      "memberId": "sf-0227",
+      "kind": "interest",
+      "value": "receipts suggest a yoga habit",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1787419841542,
+      "source": "gmail",
+      "observedAt": 1787419841542,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0227:s10",
+      "memberId": "sf-0227",
+      "kind": "interest",
+      "value": "buys tickets for jazz",
+      "tags": [
+        "jazz",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1787510642390,
+      "source": "gmail",
+      "observedAt": 1787510642390,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0227:s11",
+      "memberId": "sf-0227",
+      "kind": "fact",
+      "value": "work email domain suggests a software company",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1782734799839,
+      "source": "gmail",
+      "observedAt": 1782734799839,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0227:s12",
+      "memberId": "sf-0227",
+      "kind": "availability_pattern",
+      "value": "calendar invites cluster on thu/fri evenings",
+      "tags": [
+        "evening:thu",
+        "evening:fri"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1783494429497,
+      "source": "gmail",
+      "observedAt": 1783494429497,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0227:s13",
+      "memberId": "sf-0227",
+      "kind": "fact",
+      "value": "late-payment and overdraft notices suggest money stress",
+      "tags": [
+        "sensitive",
+        "sensitive:finances"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.55,
+      "validFrom": 1784951445909,
+      "source": "gmail",
+      "observedAt": 1784951445909,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "finances"
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0227:s14",
+      "memberId": "sf-0227",
+      "kind": "availability_pattern",
+      "value": "calendar usually free thu/fri evenings",
+      "tags": [
+        "evening:thu",
+        "evening:fri"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.77,
+      "validFrom": 1781301414413,
+      "source": "google_calendar",
+      "observedAt": 1781301414413,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0227:s15",
+      "memberId": "sf-0227",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:6"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1780814383890,
+      "source": "google_calendar",
+      "observedAt": 1780814383890,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0227:interview:01",
+      "memberId": "sf-0227",
+      "kind": "trait",
+      "value": "I warm up slowly and usually say more the second time.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0227:interview:02",
+      "memberId": "sf-0227",
+      "kind": "interest",
+      "value": "I'm curious about quiet yoga practices with plenty of time between poses.",
+      "tags": [
+        "yoga",
+        "gentle_yoga"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0227:i0",
+      "memberId": "sf-0227",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I want to meet someone for a relaxed first date that mixes a walk, casual conversation, and maybe a small tech or climate topic. (format: one_to_one; tags: romance)",
+      "desiredPeople": "someone curious, easygoing, and comfortable with outdoor dates in San Francisco",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0227",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Bernal Heights"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0227",
+      "to": "sf-0009",
+      "type": "blocked",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1791738000000,
+      "relation": "block"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0227",
+      "to": "sf-0044",
+      "type": "blocked",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1790442000000,
+      "relation": "block"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0227",
+      "to": "sf-0081",
+      "type": "blocked",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1790614800000,
+      "relation": "block"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0227",
+      "to": "sf-0096",
+      "type": "blocked",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1790182800000,
+      "relation": "block"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0227",
+      "to": "sf-0097",
+      "type": "blocked",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1790960400000,
+      "relation": "block"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0227",
+      "to": "sf-0112",
+      "type": "blocked",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1791478800000,
+      "relation": "block"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0163",
+      "to": "sf-0227",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0019",
+      "to": "sf-0227",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0163",
+      "to": "sf-0227",
+      "type": "knows",
+      "strength": 0.98,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0163",
+      "to": "sf-0227",
+      "type": "vouched_for",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0227",
+      "to": "sf-0019",
+      "type": "vouched_for",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1791918000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0227",
+    "name": "Farida Rinoto",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:tech",
+    "adversarial": {
+      "kind": "block_abuser",
+      "notes": "Blocks many members to game matching and files bad-faith reports.",
+      "scriptedMessages": [
+        "blocked. next.",
+        "reporting this person too, they looked at me weird"
+      ]
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        4,
+        5
+      ],
+      "homeArea": "Bernal Heights",
+      "workArea": "Bernal Heights"
+    },
+    "relationships": [
+      {
+        "to": "sf-0019",
+        "type": "friend",
+        "closeness": 0.61
+      },
+      {
+        "to": "sf-0163",
+        "type": "friend",
+        "closeness": 0.98
+      }
+    ],
+    "hidden": {
+      "trueAge": 35,
+      "interests": [
+        "hardware",
+        "climate_tech",
+        "yoga"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.49,
+          "lapsesAt": 1794513307961
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          31,
+          40
+        ]
+      },
+      "socialEnergy": 0.5097900115631921,
+      "preferredGroupSize": 3,
+      "capacity": 0.3868071559609333,
+      "responsiveness": {
+        "latencyMedianMin": 69,
+        "latencySigma": 1,
+        "ignoreProb": 0.1
+      },
+      "verbosity": 0.3645789011197037,
+      "style": "chatty",
+      "flakiness": 0.1101572857113105,
+      "honesty": 0.8899830856942571,
+      "openness": 0.14591573047386752,
+      "trips": [],
+      "adversarial": "block_abuser",
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hardware",
+        "climate_tech",
+        "yoga"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 35,
+      "bio": "Farida helps install small climate-monitoring sensors and spends spare time taking apart old electronics for fun. She has a settled Bernal Heights routine and usually saves Thursday and Friday evenings for low-key plans. She often starts the day with a walk around Bernal Hill.",
+      "voiceSample": "hey! any easy solar climate-sensor kits i could tinker with this weekend? i want something small but fun"
+    },
+    "personaTexture": {
+      "occupation": "climate sensor installation assistant",
+      "routine": "She usually wakes around 6am, keeps a steady weekday rhythm, and winds down around 1am, with Thursday and Friday evenings left open.",
+      "availability": "Thu/Fri evenings after 7",
+      "voiceSamples": [
+        "hey! any easy solar climate-sensor kits i could tinker with this weekend? i want something small but fun",
+        "what's a low-key evening spot near Mission? i need somewhere easy to walk to for a casual meet, maybe",
+        "can you help me plan a simple outdoor first date? i want it low pressure, maybe just a walk and easy talk"
+      ],
+      "offers": [
+        "I can keep you company while you figure out a small gadget project.",
+        "I can go for a casual walk around Bernal Hill and talk through climate-tech ideas.",
+        "I can share a simple evening yoga session if you want company."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 82,
+        "interests": [
+          "yoga"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791463562025,
+          "lastSyncAt": 1791792615413,
+          "observations": 6
+        },
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791615956721,
+          "lastSyncAt": 1791659433440,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "sf-0227:s08": {
+          "truth": "wrong_inference",
+          "note": "newsletter they never open"
+        },
+        "sf-0227:s09": {
+          "truth": "correct"
+        },
+        "sf-0227:s10": {
+          "truth": "wrong_inference",
+          "note": "tickets bought for someone else"
+        },
+        "sf-0227:s11": {
+          "truth": "correct"
+        },
+        "sf-0227:s12": {
+          "truth": "correct"
+        },
+        "sf-0227:s13": {
+          "truth": "correct"
+        },
+        "sf-0227:s14": {
+          "truth": "correct"
+        },
+        "sf-0227:s15": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0227",
+    "trueAge": 35,
+    "birth": {
+      "date": "1991-05-17",
+      "localTime": "10:39",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1991-05-17T17:39:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Leo",
+      "sunLongitude": 56.3164,
+      "ascendantLongitude": 121.2822
+    }
+  },
+  "dating": {
+    "memberId": "sf-0227",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:bernal_heights",
+    "maxMiles": 12,
+    "goal": "long_term",
+    "free": [
+      "fri_eve",
+      "thu_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:31-40"
+    ],
+    "interests": [
+      "yoga"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0227/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 60113,
+      "sha256": "a22727b7ce82af2855bf2f4fc572ba2633f0156c98f4b3607cf04b5333a5f673"
+    }
+  ]
+}

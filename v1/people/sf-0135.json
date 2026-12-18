@@ -1,0 +1,865 @@
+{
+  "synthetic": true,
+  "id": "sf-0135",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0135",
+    "name": "Anahi Wenond",
+    "homeCity": "sf",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth",
+        "hobby"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0031",
+    "joinedAt": 1786100400000,
+    "age": 46,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "ai_memory",
+        "link": "paste",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788121533945,
+        "lastSyncAt": 1788121533945,
+        "observations": 2
+      },
+      {
+        "source": "eventbrite",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788561389536,
+        "lastSyncAt": 1791792301524,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Cole Valley",
+      "occupation": "Bike shop service assistant",
+      "bio": "I help service bikes in Cole Valley 🚲 I'm hoping to learn to sail and get back to running regularly. A slow stretch and a very good coffee usually follow.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": [
+          "hey!! 🚲☕ can you find me a beginner sailing intro this winter?? i want bay basics, nothing too early 🙏",
+          "i’m down to join a casual run crew 🏃‍♀️💨 maybe Dolores Park to the waterfront? keep it mid-pace & after 9am pls 😅",
+          "what’s a good Tue night plan for coffee + pickup basketball?? 🏀☕ i’m spontaneous but no early stuff 🙅‍♀️✨"
+        ]
+      },
+      "routine": "Her week usually starts around 7am and ends around midnight, with most workdays centered around her bike shop in SoMa. Tuesday and Saturday evenings are her freest time for running, coffee, yoga, or pickup basketball.",
+      "availability": "Tue/Sat after 7; weekend late-morning to evening",
+      "contact": {
+        "phone": "+1-510-555-0181",
+        "email": "member+sf-0135@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 80,
+      "birth": {
+        "date": "1979-10-15",
+        "localTime": "03:52",
+        "timeZone": "America/New_York",
+        "city": "Boston, MA",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "utc": "1979-10-15T07:52:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Virgo",
+        "sunLongitude": 201.3656,
+        "ascendantLongitude": 164.5516
+      },
+      "detail": {
+        "background": "Anahi is a 46-year-old service assistant at a 35-person bike shop in SoMa who loves spontaneous evening plans. She lives in Cole Valley, wakes around 7am, and often winds down around midnight after running, coffee, or pickup basketball.",
+        "personality": {
+          "motivation": "I keep changing my mind because I can see both sides.",
+          "firstImpression": "I'm the person who double-checks the directions on the way in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I warm up slowly and usually say more the second time.",
+            "facetId": "sf-0135:interview:01"
+          },
+          {
+            "question": "What part of specialty coffee draws you in?",
+            "answer": "I especially like how the same coffee tastes at different roast levels.",
+            "facetId": "sf-0135:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Cole Valley",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94117"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0135:f00",
+      "memberId": "sf-0135",
+      "kind": "interest",
+      "value": "specialty coffee",
+      "tags": [
+        "coffee",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1786100400000,
+      "source": "chat",
+      "observedAt": 1786100400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0135:f01",
+      "memberId": "sf-0135",
+      "kind": "interest",
+      "value": "sailing",
+      "tags": [
+        "sailing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.77,
+      "validFrom": 1786100400000,
+      "source": "chat",
+      "observedAt": 1788218280000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0135:f02",
+      "memberId": "sf-0135",
+      "kind": "interest",
+      "value": "yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1786100400000,
+      "source": "chat",
+      "observedAt": 1790336160000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0135:f03",
+      "memberId": "sf-0135",
+      "kind": "interest",
+      "value": "philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1786100400000,
+      "source": "chat",
+      "observedAt": 1786730039999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0135:f04",
+      "memberId": "sf-0135",
+      "kind": "interest",
+      "value": "pickup basketball",
+      "tags": [
+        "basketball",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1786100400000,
+      "source": "chat",
+      "observedAt": 1788847920000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0135:f05",
+      "memberId": "sf-0135",
+      "kind": "offer",
+      "value": "I can help plan a casual beginner sailing meetup",
+      "tags": [
+        "sailing"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786100400000,
+      "source": "chat",
+      "observedAt": 1790965800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0135:f06",
+      "memberId": "sf-0135",
+      "kind": "offer",
+      "value": "I can join a pickup basketball game and keep the energy friendly",
+      "tags": [
+        "basketball"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786100400000,
+      "source": "chat",
+      "observedAt": 1787359679999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0135:f07",
+      "memberId": "sf-0135",
+      "kind": "offer",
+      "value": "I can walk a simple run route with a coffee stop along the way",
+      "tags": [
+        "coffee",
+        "running"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786100400000,
+      "source": "chat",
+      "observedAt": 1789477559999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0135:f08",
+      "memberId": "sf-0135",
+      "kind": "boundary",
+      "value": "I keep my mornings after 7, so no early plans.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786100400000,
+      "source": "chat",
+      "observedAt": 1791595440000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0135:f09",
+      "memberId": "sf-0135",
+      "kind": "fact",
+      "value": "lives near Cole Valley",
+      "tags": [
+        "neighborhood",
+        "cole_valley"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786100400000,
+      "source": "chat",
+      "observedAt": 1787989320000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0135:f10",
+      "memberId": "sf-0135",
+      "kind": "fact",
+      "value": "works as Bike shop service assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786100400000,
+      "source": "chat",
+      "observedAt": 1790107200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0135:f11",
+      "memberId": "sf-0135",
+      "kind": "availability_pattern",
+      "value": "Tue/Sat after 7; weekend late-morning to evening",
+      "tags": [
+        "evening:tue",
+        "evening:sat",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786100400000,
+      "source": "chat",
+      "observedAt": 1786501080000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0135:s12",
+      "memberId": "sf-0135",
+      "kind": "interest",
+      "value": "assistant memory mentions running",
+      "tags": [
+        "running",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.84,
+      "validFrom": 1782058632069,
+      "source": "ai_memory",
+      "observedAt": 1782058632069,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0135:s13",
+      "memberId": "sf-0135",
+      "kind": "interest",
+      "value": "assistant memory mentions theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.43,
+      "validFrom": 1778508513216,
+      "source": "ai_memory",
+      "observedAt": 1778508513216,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0135:interview:01",
+      "memberId": "sf-0135",
+      "kind": "trait",
+      "value": "I warm up slowly and usually say more the second time.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0135:interview:02",
+      "memberId": "sf-0135",
+      "kind": "interest",
+      "value": "I especially like how the same coffee tastes at different roast levels.",
+      "tags": [
+        "coffee",
+        "coffee_roasting"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0135:i0",
+      "memberId": "sf-0135",
+      "objective": "learn to sail",
+      "category": "growth",
+      "details": "I want to learn the basics of sailing with a patient instructor or experienced sailor, ideally on a short intro course near the bay. (format: one_to_one; tags: sailing,sailing_instructor)",
+      "desiredPeople": "patient, beginner-friendly sailing mentors",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790161200000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0135:i1",
+      "memberId": "sf-0135",
+      "objective": "find people to run with",
+      "category": "hobby",
+      "details": "I want to find a small group of easy-going runners for mid-morning or evening loops around local SF parks. (format: small_group; tags: running,run)",
+      "desiredPeople": "friendly mid-pace runners who like spontaneous meetups",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789470000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0135",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Cole Valley",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0135",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786100400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0135",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1786100400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0036",
+      "to": "sf-0135",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786863600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0078",
+      "to": "sf-0135",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1787691600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0091",
+      "to": "sf-0135",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1790301600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0135",
+      "to": "sf-0161",
+      "type": "knows",
+      "strength": 0.89,
+      "explicit": true,
+      "createdAt": 1789408800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0135",
+      "to": "sf-0187",
+      "type": "knows",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1788778800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0135",
+      "to": "sf-0209",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1786100400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0135",
+      "to": "sf-0215",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1786100400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0135",
+      "to": "sf-0223",
+      "type": "knows",
+      "strength": 0.48,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0135",
+      "to": "sf-0248",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1786100400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0135",
+      "type": "vouched_for",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1786100400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0215",
+      "to": "sf-0135",
+      "type": "vouched_for",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1786186800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0135",
+    "name": "Anahi Wenond",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "very_active",
+    "gender": "woman",
+    "community": "sf:outdoors",
+    "workplace": {
+      "id": "wp-sf-25",
+      "descriptor": "a 35-person bike shop in SoMa"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        6
+      ],
+      "homeArea": "Cole Valley",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0031",
+        "type": "friend",
+        "closeness": 0.47
+      },
+      {
+        "to": "sf-0036",
+        "type": "friend",
+        "closeness": 0.7
+      },
+      {
+        "to": "sf-0078",
+        "type": "coworker",
+        "closeness": 0.71
+      },
+      {
+        "to": "sf-0091",
+        "type": "friend",
+        "closeness": 0.91
+      },
+      {
+        "to": "sf-0161",
+        "type": "friend",
+        "closeness": 0.89
+      },
+      {
+        "to": "sf-0187",
+        "type": "friend",
+        "closeness": 0.78
+      },
+      {
+        "to": "sf-0209",
+        "type": "friend",
+        "closeness": 0.56
+      },
+      {
+        "to": "sf-0215",
+        "type": "friend",
+        "closeness": 0.33
+      },
+      {
+        "to": "sf-0223",
+        "type": "coworker",
+        "closeness": 0.48
+      },
+      {
+        "to": "sf-0248",
+        "type": "coworker",
+        "closeness": 0.71
+      }
+    ],
+    "hidden": {
+      "trueAge": 46,
+      "interests": [
+        "running",
+        "coffee",
+        "sailing",
+        "yoga",
+        "philosophy",
+        "basketball"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "learn_sailing",
+          "text": "learn to sail",
+          "category": "growth",
+          "strength": 0.66,
+          "lapsesAt": 1794006338752
+        },
+        {
+          "id": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "strength": 0.47,
+          "lapsesAt": 1835749869398
+        }
+      ],
+      "boundaries": [
+        "no early mornings"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          42,
+          54
+        ]
+      },
+      "socialEnergy": 0.8191927886877471,
+      "preferredGroupSize": 4,
+      "capacity": 0.7569253273105562,
+      "responsiveness": {
+        "latencyMedianMin": 6,
+        "latencySigma": 0.8,
+        "ignoreProb": 0.03742272729784943
+      },
+      "verbosity": 0.6252400026421467,
+      "style": "emoji-heavy",
+      "flakiness": 0.07253381813710633,
+      "honesty": 0.9059083411237225,
+      "openness": 0.22536927539371354,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "running",
+        "coffee",
+        "sailing",
+        "yoga",
+        "philosophy",
+        "basketball"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "learn_sailing",
+          "text": "learn to sail",
+          "category": "growth",
+          "statedAt": 1787569200000
+        },
+        {
+          "desireId": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "statedAt": 1786878000000
+        }
+      ],
+      "claimedAge": 46,
+      "bio": "Anahi is a 46-year-old service assistant at a 35-person bike shop in SoMa who loves spontaneous evening plans. She lives in Cole Valley, wakes around 7am, and often winds down around midnight after running, coffee, or pickup basketball.",
+      "voiceSample": "hey!! 🚲☕ can you find me a beginner sailing intro this winter?? i want bay basics, nothing too early 🙏"
+    },
+    "personaTexture": {
+      "occupation": "Bike shop service assistant",
+      "routine": "Her week usually starts around 7am and ends around midnight, with most workdays centered around her bike shop in SoMa. Tuesday and Saturday evenings are her freest time for running, coffee, yoga, or pickup basketball.",
+      "availability": "Tue/Sat after 7; weekend late-morning to evening",
+      "voiceSamples": [
+        "hey!! 🚲☕ can you find me a beginner sailing intro this winter?? i want bay basics, nothing too early 🙏",
+        "i’m down to join a casual run crew 🏃‍♀️💨 maybe Dolores Park to the waterfront? keep it mid-pace & after 9am pls 😅",
+        "what’s a good Tue night plan for coffee + pickup basketball?? 🏀☕ i’m spontaneous but no early stuff 🙅‍♀️✨"
+      ],
+      "offers": [
+        "I can help plan a casual beginner sailing meetup",
+        "I can join a pickup basketball game and keep the energy friendly",
+        "I can walk a simple run route with a coffee stop along the way"
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 80,
+        "interests": [
+          "coffee",
+          "sailing",
+          "yoga",
+          "philosophy",
+          "basketball"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "ai_memory",
+          "link": "paste",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788121533945,
+          "lastSyncAt": 1788121533945,
+          "observations": 2
+        },
+        {
+          "source": "eventbrite",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788561389536,
+          "lastSyncAt": 1791792301524,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "sf-0135:s12": {
+          "truth": "correct"
+        },
+        "sf-0135:s13": {
+          "truth": "wrong_inference",
+          "note": "one-off question to the assistant"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0135",
+    "trueAge": 46,
+    "birth": {
+      "date": "1979-10-15",
+      "localTime": "03:52",
+      "timeZone": "America/New_York",
+      "city": "Boston, MA",
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "utc": "1979-10-15T07:52:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Virgo",
+      "sunLongitude": 201.3656,
+      "ascendantLongitude": 164.5516
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0135/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 66225,
+      "sha256": "7670cc1096981aac4972c7fccdcf5840ff8d9887ff741a737aac12221a2419d2"
+    }
+  ]
+}

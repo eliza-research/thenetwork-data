@@ -1,0 +1,565 @@
+{
+  "synthetic": true,
+  "id": "ny-0212",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0212",
+    "name": "Selin Corcroft",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0045",
+    "joinedAt": 1785031200000,
+    "age": 25,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Mott Haven",
+      "borough": "Bronx",
+      "bio": "I'm into theater and board games in Mott Haven. I always seem to get the job of reading the story cards out loud and somehow every character ends up with a different voice.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey, what’s a chill film option near the Bronx for next thursday after 7? not too intense if you can find one"
+        ]
+      },
+      "contact": {
+        "phone": "+1-646-555-0150",
+        "email": "member+ny-0212@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 7,
+      "birth": {
+        "date": "2001-03-24",
+        "localTime": "18:03",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2001-03-24T23:03:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Libra",
+        "sunLongitude": 4.3731,
+        "ascendantLongitude": 183.3532
+      },
+      "detail": {
+        "background": "Selin, 25, lives near Mott Haven. Into theater, board games.",
+        "personality": {
+          "motivation": "I find it easier to start things than to wait for the right moment.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I find it easier to talk when my hands have something to do.",
+            "facetId": "ny-0212:interview:01"
+          },
+          {
+            "question": "What part of theater draws you in?",
+            "answer": "I keep coming back to how small theaters use light to make one set feel like several places.",
+            "facetId": "ny-0212:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Bronx",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Mott Haven",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10454"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0212:f00",
+      "memberId": "ny-0212",
+      "kind": "interest",
+      "value": "theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1785031200000,
+      "source": "chat",
+      "observedAt": 1785031200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0212:f01",
+      "memberId": "ny-0212",
+      "kind": "interest",
+      "value": "board games",
+      "tags": [
+        "board_games",
+        "play"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1785031200000,
+      "source": "chat",
+      "observedAt": 1787544684000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0212:f02",
+      "memberId": "ny-0212",
+      "kind": "skill",
+      "value": "teaches sailing",
+      "tags": [
+        "sailing_instructor",
+        "sailing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785031200000,
+      "source": "chat",
+      "observedAt": 1790058168000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0212:f03",
+      "memberId": "ny-0212",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 20-29",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:20-29"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785031200000,
+      "source": "chat",
+      "observedAt": 1785778451999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0212:f04",
+      "memberId": "ny-0212",
+      "kind": "fact",
+      "value": "lives near Mott Haven",
+      "tags": [
+        "neighborhood",
+        "mott_haven"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785031200000,
+      "source": "chat",
+      "observedAt": 1788291936000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0212:interview:01",
+      "memberId": "ny-0212",
+      "kind": "trait",
+      "value": "I find it easier to talk when my hands have something to do.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0212:interview:02",
+      "memberId": "ny-0212",
+      "kind": "interest",
+      "value": "I keep coming back to how small theaters use light to make one set feel like several places.",
+      "tags": [
+        "theater",
+        "stagecraft"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0212:i0",
+      "memberId": "ny-0212",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1789005600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0212",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Mott Haven"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0045",
+      "to": "ny-0212",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785031200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0045",
+      "to": "ny-0212",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1785031200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0083",
+      "to": "ny-0212",
+      "type": "knows",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1791752400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0097",
+      "to": "ny-0212",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1790895600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0099",
+      "to": "ny-0212",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1790996400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0212",
+      "to": "ny-0231",
+      "type": "knows",
+      "strength": 0.99,
+      "explicit": true,
+      "createdAt": 1790834400000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0212",
+    "name": "Selin Corcroft",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:arts",
+    "routine": {
+      "wake": 6,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "homeArea": "Mott Haven",
+      "workArea": "Mott Haven"
+    },
+    "relationships": [
+      {
+        "to": "ny-0045",
+        "type": "friend",
+        "closeness": 0.59
+      },
+      {
+        "to": "ny-0083",
+        "type": "friend",
+        "closeness": 0.79
+      },
+      {
+        "to": "ny-0097",
+        "type": "friend",
+        "closeness": 0.74
+      },
+      {
+        "to": "ny-0099",
+        "type": "friend",
+        "closeness": 0.62
+      },
+      {
+        "to": "ny-0231",
+        "type": "friend",
+        "closeness": 0.99
+      }
+    ],
+    "hidden": {
+      "trueAge": 25,
+      "interests": [
+        "gardening",
+        "theater",
+        "film",
+        "meditation",
+        "board_games"
+      ],
+      "skills": [
+        "sailing_instructor"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.54,
+          "lapsesAt": 1802106002429
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.88,
+          "lapsesAt": 1794325465803
+        }
+      ],
+      "boundaries": [
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          20,
+          29
+        ]
+      },
+      "socialEnergy": 0.5088569858561368,
+      "preferredGroupSize": 3,
+      "capacity": 0.3321992745881539,
+      "responsiveness": {
+        "latencyMedianMin": 56,
+        "latencySigma": 1,
+        "ignoreProb": 0.14495747618243315
+      },
+      "verbosity": 0.4731656058019637,
+      "style": "chatty",
+      "flakiness": 0.0888559241540582,
+      "honesty": 0.991708490345627,
+      "openness": 0.3108446229191998,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "gardening",
+        "theater",
+        "film",
+        "meditation",
+        "board_games"
+      ],
+      "statedSkills": [
+        "sailing_instructor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1786413600000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1786240800000
+        }
+      ],
+      "claimedAge": 25,
+      "bio": "Selin keeps a small balcony garden in Mott Haven and spends her days teaching beginner sailing on calm water. She likes slow evenings that shift from meditation to a neighborhood theater matinee or a board game with the right people.",
+      "voiceSample": "hey, what’s a chill film option near the Bronx for next thursday after 7? not too intense if you can find one"
+    },
+    "personaTexture": {
+      "occupation": "sailing instructor",
+      "routine": "She wakes around 6, keeps a steady work-and-water rhythm through the day, and saves Tuesday, Thursday, Friday, and Saturday evenings for social plans. She’s usually asleep by 11.",
+      "availability": "Tue/Thu/Fri/Sat evenings after 7",
+      "voiceSamples": [
+        "hey, what’s a chill film option near the Bronx for next thursday after 7? not too intense if you can find one",
+        "can you pick a fast-ish board game for four people? something that ends before 10",
+        "remind me to check the balcony tomatoes before my evening sailing prep"
+      ],
+      "offers": [
+        "I can give a friendly intro to basic sailing terms if you’re ever on the water.",
+        "I can bring a beginner-friendly board game to a small group night.",
+        "I can share a simple evening wind-down routine I use before bed."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 7,
+        "interests": [
+          "theater",
+          "board_games"
+        ],
+        "skills": [
+          "sailing_instructor"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0212",
+    "trueAge": 25,
+    "birth": {
+      "date": "2001-03-24",
+      "localTime": "18:03",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2001-03-24T23:03:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Libra",
+      "sunLongitude": 4.3731,
+      "ascendantLongitude": 183.3532
+    }
+  },
+  "dating": {
+    "memberId": "ny-0212",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:mott_haven",
+    "maxMiles": 15,
+    "goal": "long_term",
+    "free": [
+      "thu_eve",
+      "tue_eve",
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:20-29"
+    ],
+    "interests": [
+      "board_games",
+      "theater"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0212/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 72285,
+      "sha256": "467b4e6cceff73c1626b1ad668c86690442b31437d88cd20cb9080072ec38434"
+    },
+    {
+      "path": "../images/ny-0212/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 77639,
+      "sha256": "2cfc397687b5bc1864a7df27d50146f84938f1442b2689ce7ec25c90b763da5f"
+    }
+  ]
+}

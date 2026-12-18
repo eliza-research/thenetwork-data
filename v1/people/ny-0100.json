@@ -1,0 +1,906 @@
+{
+  "synthetic": true,
+  "id": "ny-0100",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0100",
+    "name": "Anika Keladi",
+    "homeCity": "nyc",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0044",
+    "joinedAt": 1783393200000,
+    "age": 42,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788691585928,
+        "lastSyncAt": 1788691585928,
+        "observations": 4
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Tribeca",
+      "borough": "Manhattan",
+      "occupation": "Front Desk Lead",
+      "bio": "I run a front desk in Tribeca. I write on the train home and give myself exactly one stop to describe a room without naming anything in it. It's surprisingly hard.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey can you check if any parents near me are free for a quick coffee this week? i’m trying to build a little neighborhood crew",
+          "also can you remind me to ask if someone can help with the couch? it’s in the hallway and i need actual arms"
+        ]
+      },
+      "contact": {
+        "phone": "+1-212-555-0171",
+        "email": "member+ny-0100@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 23,
+      "birth": {
+        "date": "1983-10-26",
+        "localTime": "21:28",
+        "timeZone": "America/Chicago",
+        "city": "Austin, TX",
+        "latitude": 30.27,
+        "longitude": -97.74,
+        "utc": "1983-10-27T02:28:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Gemini",
+        "sunLongitude": 213.105,
+        "ascendantLongitude": 79.438
+      },
+      "detail": {
+        "background": "Anika, 42, lives near Tribeca. Works as Front Desk Lead. Into writing.",
+        "personality": {
+          "motivation": "When something catches my attention I'll stick with it for months.",
+          "firstImpression": "I'll happily follow a conversation through three changes of subject."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like knowing what we'll do and roughly how long it'll take.",
+            "facetId": "ny-0100:interview:01"
+          },
+          {
+            "question": "What part of writing draws you in?",
+            "answer": "I especially like short stories told from an unexpected point of view.",
+            "facetId": "ny-0100:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Tribeca",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10013"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0100:f00",
+      "memberId": "ny-0100",
+      "kind": "interest",
+      "value": "writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1783393200000,
+      "source": "chat",
+      "observedAt": 1783393200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0100:f01",
+      "memberId": "ny-0100",
+      "kind": "offer",
+      "value": "I can edit a short piece and leave helpful notes.",
+      "tags": [
+        "writing_editor"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783393200000,
+      "source": "chat",
+      "observedAt": 1786512744000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0100:f02",
+      "memberId": "ny-0100",
+      "kind": "fact",
+      "value": "lives near Tribeca",
+      "tags": [
+        "neighborhood",
+        "tribeca"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783393200000,
+      "source": "chat",
+      "observedAt": 1789632288000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0100:f03",
+      "memberId": "ny-0100",
+      "kind": "fact",
+      "value": "works as Front Desk Lead",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783393200000,
+      "source": "chat",
+      "observedAt": 1784320631999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0100:s04",
+      "memberId": "ny-0100",
+      "kind": "fact",
+      "value": "works as Front Desk Lead",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.83,
+      "validFrom": 1775541628157,
+      "source": "linkedin",
+      "observedAt": 1775541628157,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0100:s05",
+      "memberId": "ny-0100",
+      "kind": "fact",
+      "value": "employer type: 12-person pediatric dental practice",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.82,
+      "validFrom": 1777021117586,
+      "source": "linkedin",
+      "observedAt": 1777021117586,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0100:s06",
+      "memberId": "ny-0100",
+      "kind": "fact",
+      "value": "lead-level career stage",
+      "tags": [
+        "seniority:lead"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.6,
+      "validFrom": 1772168823965,
+      "source": "linkedin",
+      "observedAt": 1772168823965,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0100:s07",
+      "memberId": "ny-0100",
+      "kind": "skill",
+      "value": "edits writing",
+      "tags": [
+        "writing_editor",
+        "writing"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.83,
+      "validFrom": 1775716578627,
+      "source": "linkedin",
+      "observedAt": 1775716578627,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0100:interview:01",
+      "memberId": "ny-0100",
+      "kind": "trait",
+      "value": "I like knowing what we'll do and roughly how long it'll take.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0100:interview:02",
+      "memberId": "ny-0100",
+      "kind": "interest",
+      "value": "I especially like short stories told from an unexpected point of view.",
+      "tags": [
+        "writing",
+        "short_fiction"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0100:i0",
+      "memberId": "ny-0100",
+      "objective": "meet other parents nearby",
+      "category": "social",
+      "details": "I’d like to meet a few nearby parents for coffee or a park walk. (format: small_group; tags: parenting,parents)",
+      "desiredPeople": "parents within a couple of blocks",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1783738800000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0100:i1",
+      "memberId": "ny-0100",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need help moving a couch this weekend. (format: small_group; tags: moving_help)",
+      "desiredPeople": "a couple of extra hands for couch-moving",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1786158000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0100",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Tribeca",
+        "Chinatown"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0044",
+      "to": "ny-0100",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783393200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0105",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786323600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0145",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786802400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0019",
+      "to": "ny-0100",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1785866400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0038",
+      "to": "ny-0100",
+      "type": "knows",
+      "strength": 0.38,
+      "explicit": true,
+      "createdAt": 1787151600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0042",
+      "to": "ny-0100",
+      "type": "knows",
+      "strength": 0.37,
+      "explicit": true,
+      "createdAt": 1788274800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0100",
+      "type": "knows",
+      "strength": 0.31,
+      "explicit": true,
+      "createdAt": 1783393200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0064",
+      "to": "ny-0100",
+      "type": "knows",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1783393200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0069",
+      "to": "ny-0100",
+      "type": "knows",
+      "strength": 0.31,
+      "explicit": true,
+      "createdAt": 1783393200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0074",
+      "to": "ny-0100",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1784836800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0087",
+      "to": "ny-0100",
+      "type": "knows",
+      "strength": 0.43,
+      "explicit": true,
+      "createdAt": 1789704000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0103",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1783393200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0105",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1786323600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0110",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789178400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0145",
+      "type": "knows",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1786802400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0147",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1788418800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0160",
+      "type": "knows",
+      "strength": 0.83,
+      "explicit": true,
+      "createdAt": 1786874400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0162",
+      "type": "knows",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1791212400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0189",
+      "type": "knows",
+      "strength": 0.39,
+      "explicit": true,
+      "createdAt": 1784174400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0198",
+      "type": "knows",
+      "strength": 0.86,
+      "explicit": true,
+      "createdAt": 1783393200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0210",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1790776800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0238",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1783393200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0249",
+      "type": "knows",
+      "strength": 0.35,
+      "explicit": true,
+      "createdAt": 1783393200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0044",
+      "to": "ny-0100",
+      "type": "vouched_for",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1783393200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0145",
+      "type": "vouched_for",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1786802400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0100",
+    "name": "Anika Keladi",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "connector",
+    "gender": "woman",
+    "community": "nyc:family",
+    "workplace": {
+      "id": "wp-nyc-20",
+      "descriptor": "a 12-person pediatric dental practice in Chinatown"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1
+      ],
+      "homeArea": "Tribeca",
+      "workArea": "Chinatown"
+    },
+    "relationships": [
+      {
+        "to": "ny-0019",
+        "type": "friend",
+        "closeness": 0.53
+      },
+      {
+        "to": "ny-0038",
+        "type": "coworker",
+        "closeness": 0.38
+      },
+      {
+        "to": "ny-0042",
+        "type": "coworker",
+        "closeness": 0.37
+      },
+      {
+        "to": "ny-0054",
+        "type": "coworker",
+        "closeness": 0.31
+      },
+      {
+        "to": "ny-0064",
+        "type": "coworker",
+        "closeness": 0.5
+      },
+      {
+        "to": "ny-0069",
+        "type": "friend",
+        "closeness": 0.31
+      },
+      {
+        "to": "ny-0074",
+        "type": "coworker",
+        "closeness": 0.32
+      },
+      {
+        "to": "ny-0087",
+        "type": "friend",
+        "closeness": 0.43
+      },
+      {
+        "to": "ny-0103",
+        "type": "coworker",
+        "closeness": 0.72
+      },
+      {
+        "to": "ny-0105",
+        "type": "friend",
+        "closeness": 0.51
+      },
+      {
+        "to": "ny-0110",
+        "type": "friend",
+        "closeness": 0.7
+      },
+      {
+        "to": "ny-0145",
+        "type": "friend",
+        "closeness": 0.77
+      },
+      {
+        "to": "ny-0147",
+        "type": "friend",
+        "closeness": 0.62
+      },
+      {
+        "to": "ny-0160",
+        "type": "friend",
+        "closeness": 0.83
+      },
+      {
+        "to": "ny-0162",
+        "type": "friend",
+        "closeness": 0.76
+      },
+      {
+        "to": "ny-0189",
+        "type": "coworker",
+        "closeness": 0.39
+      },
+      {
+        "to": "ny-0198",
+        "type": "friend",
+        "closeness": 0.86
+      },
+      {
+        "to": "ny-0210",
+        "type": "coworker",
+        "closeness": 0.68
+      },
+      {
+        "to": "ny-0238",
+        "type": "friend",
+        "closeness": 0.41
+      },
+      {
+        "to": "ny-0249",
+        "type": "friend",
+        "closeness": 0.35
+      }
+    ],
+    "hidden": {
+      "trueAge": 42,
+      "interests": [
+        "writing",
+        "jazz",
+        "parenting"
+      ],
+      "skills": [
+        "writing_editor",
+        "piano"
+      ],
+      "desires": [
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.88,
+          "lapsesAt": 1784559796276
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.49,
+          "lapsesAt": 1787922978443
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          34,
+          46
+        ]
+      },
+      "socialEnergy": 0.9069025015936508,
+      "preferredGroupSize": 5,
+      "capacity": 0.6527602353975788,
+      "responsiveness": {
+        "latencyMedianMin": 28,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.007837628312152414
+      },
+      "verbosity": 0.5355385600979911,
+      "style": "chatty",
+      "flakiness": 0.05265251403679423,
+      "honesty": 0.9648566990275868,
+      "openness": 0.8899791224752241,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "writing",
+        "jazz",
+        "parenting"
+      ],
+      "statedSkills": [
+        "writing_editor",
+        "piano"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1783738800000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1783566000000
+        }
+      ],
+      "claimedAge": 42,
+      "bio": "Anika Keladi, 42, she/her, works the front desk at a 12-person pediatric dental practice in Chinatown and knows half the local parents by name. She lives in Tribeca, edits writing in the evenings, and often ends the day with a jazz record and a quick piano run at home.",
+      "voiceSample": "hey can you check if any parents near me are free for a quick coffee this week? i’m trying to build a little neighborhood crew"
+    },
+    "personaTexture": {
+      "occupation": "Front Desk Lead",
+      "routine": "She wakes around 9, works daytime, and keeps Sunday and Monday evenings open for writing, music, or neighbor-ish plans.",
+      "availability": "Sunday and Monday evenings",
+      "voiceSamples": [
+        "hey can you check if any parents near me are free for a quick coffee this week? i’m trying to build a little neighborhood crew",
+        "also can you remind me to ask if someone can help with the couch? it’s in the hallway and i need actual arms",
+        "can you nudge me to finish editing that chapter and maybe find a jazz playlist for sunday night? thank you"
+      ],
+      "offers": [
+        "I can edit a short piece and leave helpful notes.",
+        "I can host a tiny jazz listening night in the park.",
+        "I can help with a quick moving errand if I can get over there."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 23,
+        "interests": [
+          "writing"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788691585928,
+          "lastSyncAt": 1788691585928,
+          "observations": 4
+        }
+      ],
+      "observationTruth": {
+        "ny-0100:s04": {
+          "truth": "correct"
+        },
+        "ny-0100:s05": {
+          "truth": "correct"
+        },
+        "ny-0100:s06": {
+          "truth": "correct"
+        },
+        "ny-0100:s07": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0100",
+    "trueAge": 42,
+    "birth": {
+      "date": "1983-10-26",
+      "localTime": "21:28",
+      "timeZone": "America/Chicago",
+      "city": "Austin, TX",
+      "latitude": 30.27,
+      "longitude": -97.74,
+      "utc": "1983-10-27T02:28:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Gemini",
+      "sunLongitude": 213.105,
+      "ascendantLongitude": 79.438
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0100/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59633,
+      "sha256": "d64d60fc3c53167917b3037ff3d394dc7808c2f40992de11cf3950d281a3674c"
+    },
+    {
+      "path": "../images/ny-0100/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 74480,
+      "sha256": "97592be0c818bf601361b777e7a21da83110806bf510b21c1d3d0e9136f319b0"
+    }
+  ]
+}

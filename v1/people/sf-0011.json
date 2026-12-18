@@ -1,0 +1,375 @@
+{
+  "synthetic": true,
+  "id": "sf-0011",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0011",
+    "name": "Hana Ekosen",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0098",
+    "joinedAt": 1789833600000,
+    "age": 35,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Cole Valley",
+      "bio": "I live in Cole Valley and keep finding reasons to take the long way back from errands. I'd love to get to know a few regulars along my loop.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-628-555-0187",
+        "email": "member+sf-0011@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 4,
+      "birth": {
+        "date": "1991-01-13",
+        "localTime": "11:36",
+        "timeZone": "America/Chicago",
+        "city": "Austin, TX",
+        "latitude": 30.27,
+        "longitude": -97.74,
+        "utc": "1991-01-13T17:36:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Aries",
+        "sunLongitude": 293.0305,
+        "ascendantLongitude": 13.0027
+      },
+      "detail": {
+        "background": "Hana, 35, in San Francisco.",
+        "personality": {
+          "motivation": "A promise on the calendar works much better for me than a burst of inspiration.",
+          "firstImpression": "I'll usually get things started with a suggestion."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "A concrete plan with a clear end time works best for me.",
+            "facetId": "sf-0011:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Cole Valley",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94117"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0011:interview:01",
+      "memberId": "sf-0011",
+      "kind": "trait",
+      "value": "A concrete plan with a clear end time works best for me.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0011:i0",
+      "memberId": "sf-0011",
+      "objective": "meet some new people",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790784000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0011",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Cole Valley",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0098",
+      "to": "sf-0011",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789833600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0011",
+      "to": "sf-0046",
+      "type": "knows",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1789833600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0011",
+      "to": "sf-0098",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1789833600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0011",
+      "to": "sf-0125",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1789833600000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0011",
+    "name": "Hana Ekosen",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:sports_games",
+    "routine": {
+      "wake": 6,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        4,
+        6
+      ],
+      "homeArea": "Cole Valley",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0046",
+        "type": "friend",
+        "closeness": 0.6
+      },
+      {
+        "to": "sf-0098",
+        "type": "friend",
+        "closeness": 0.64
+      },
+      {
+        "to": "sf-0125",
+        "type": "friend",
+        "closeness": 0.44
+      }
+    ],
+    "hidden": {
+      "trueAge": 35,
+      "interests": [
+        "chess",
+        "ai",
+        "gardening",
+        "yoga",
+        "basketball"
+      ],
+      "skills": [
+        "interview_practice"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.58,
+          "lapsesAt": 1831362100603
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          30,
+          40
+        ]
+      },
+      "socialEnergy": 0.5420556590965663,
+      "preferredGroupSize": 3,
+      "capacity": 0.49827752759729416,
+      "responsiveness": {
+        "latencyMedianMin": 72,
+        "latencySigma": 1,
+        "ignoreProb": 0.14300774983823603
+      },
+      "verbosity": 0.5586622821185038,
+      "style": "chatty",
+      "flakiness": 0.08716466247084098,
+      "honesty": 0.966299083433114,
+      "openness": 0.23528699359563604,
+      "privateDisclosure": {
+        "fact": "is behind on rent and stressed about money",
+        "canary": "VR-6870-QUILL"
+      },
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "chess",
+        "ai",
+        "gardening",
+        "yoga",
+        "basketball"
+      ],
+      "statedSkills": [
+        "interview_practice"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1790784000000
+        }
+      ],
+      "claimedAge": 35,
+      "bio": "Hana Ekosen, 35, is a settled Cole Valley resident who works as a machine learning engineer. She tends a small raised-bed garden near Corona Heights and keeps a personal chess notebook full of opening variations. Her routine is calm but social: early yoga, steady work, and open evenings that often become park basketball or a casual meeting with a new neighbor.",
+      "voiceSample": "hey, can you help me draft a light text to someone i just met through chess? i want to suggest coffee + a walk near dolores park, no pressure, no bars"
+    },
+    "personaTexture": {
+      "occupation": "Machine learning engineer",
+      "routine": "Wakes around 6am, sleeps around 12am, and keeps Sunday, Monday, Thursday, and Saturday evenings free for yoga, basketball, chess, or gardening.",
+      "availability": "Sun, Mon, Thu, Sat after 6pm; occasionally weekday evenings after 8pm",
+      "voiceSamples": [
+        "hey, can you help me draft a light text to someone i just met through chess? i want to suggest coffee + a walk near dolores park, no pressure, no bars",
+        "also run a 2-min mock interview with me: ask one machine learning systems question, then tell me if my answer sounds too vague",
+        "which pickup basketball windows would be easiest for me this week? i’m mostly free sun/mon/thu/sat after 6 and i like easygoing groups"
+      ],
+      "offers": [
+        "I’ll run a friendly mock interview and give clear, practical feedback.",
+        "I can meet for a chess tactic swap or a casual game at a public park.",
+        "I can share simple raised-bed or balcony garden tips if you’re starting out."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 4,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0011",
+    "trueAge": 35,
+    "birth": {
+      "date": "1991-01-13",
+      "localTime": "11:36",
+      "timeZone": "America/Chicago",
+      "city": "Austin, TX",
+      "latitude": 30.27,
+      "longitude": -97.74,
+      "utc": "1991-01-13T17:36:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Aries",
+      "sunLongitude": 293.0305,
+      "ascendantLongitude": 13.0027
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0011/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59294,
+      "sha256": "93972130ddc203a342ba63a93f393ba65f3a9da66f7e104029dcae4af20c2d44"
+    },
+    {
+      "path": "../images/sf-0011/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 58903,
+      "sha256": "f2072f006c975997698fffd8fd0b9c85ad062b154f4bb8b30f05efa3442e4a80"
+    }
+  ]
+}

@@ -1,0 +1,692 @@
+{
+  "synthetic": true,
+  "id": "ny-0026",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0026",
+    "name": "Farhan Rosoye",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0112",
+    "joinedAt": 1774764000000,
+    "age": 34,
+    "unansweredProactive": 1,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Sunset Park",
+      "borough": "Brooklyn",
+      "occupation": "venue operations manager",
+      "bio": "i run operations at a venue in sunset park. after a show i sometimes paint the empty stage from memory, right down to the tape marks where the monitors go.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey, what’s a small show near me this wed? after 7 only",
+          "can you help me clean up this note to the band? keep it short and friendly"
+        ]
+      },
+      "routine": "He wakes around 6am and works venue shifts, keeping Sunday, Wednesday, Thursday, and Saturday evenings open. He usually sleeps around 1am after a show, painting, or editing photos.",
+      "availability": "after 7 on sun, wed, thu, sat",
+      "contact": {
+        "phone": "+1-347-555-0158",
+        "email": "member+ny-0026@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 37,
+      "birth": {
+        "date": "1992-08-02",
+        "localTime": "04:50",
+        "timeZone": "America/New_York",
+        "city": "Baltimore, MD",
+        "latitude": 39.29,
+        "longitude": -76.61,
+        "utc": "1992-08-02T08:50:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Cancer",
+        "sunLongitude": 130.302,
+        "ascendantLongitude": 113.8479
+      },
+      "detail": {
+        "background": "Farhan, 34, lives near Sunset Park. Works as venue operations manager. Into going to shows, startups, painting.",
+        "personality": {
+          "motivation": "I take silly creative challenges surprisingly seriously.",
+          "firstImpression": "I tend to offer someone a seat before I do anything else."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i like staying with one question for a good long while.",
+            "facetId": "ny-0026:interview:01"
+          },
+          {
+            "question": "What part of painting draws you in?",
+            "answer": "i'm curious about painting with just three colors and a little white.",
+            "facetId": "ny-0026:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Sunset Park",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11220"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0026:f00",
+      "memberId": "ny-0026",
+      "kind": "interest",
+      "value": "going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1774764000000,
+      "source": "chat",
+      "observedAt": 1774764000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0026:f01",
+      "memberId": "ny-0026",
+      "kind": "interest",
+      "value": "startups",
+      "tags": [
+        "startups",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1774764000000,
+      "source": "chat",
+      "observedAt": 1781076348000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0026:f02",
+      "memberId": "ny-0026",
+      "kind": "interest",
+      "value": "painting",
+      "tags": [
+        "painting",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1774764000000,
+      "source": "chat",
+      "observedAt": 1787388696000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0026:f03",
+      "memberId": "ny-0026",
+      "kind": "skill",
+      "value": "product designer",
+      "tags": [
+        "design",
+        "startups"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774764000000,
+      "source": "chat",
+      "observedAt": 1776640643999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0026:f04",
+      "memberId": "ny-0026",
+      "kind": "skill",
+      "value": "edits writing",
+      "tags": [
+        "writing_editor",
+        "writing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774764000000,
+      "source": "chat",
+      "observedAt": 1782952992000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0026:f05",
+      "memberId": "ny-0026",
+      "kind": "offer",
+      "value": "i can edit a short bio or pitch for you",
+      "tags": [
+        "writing_editor",
+        "pitch_feedback"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774764000000,
+      "source": "chat",
+      "observedAt": 1789265340000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0026:f06",
+      "memberId": "ny-0026",
+      "kind": "boundary",
+      "value": "i don’t do early morning plans",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774764000000,
+      "source": "chat",
+      "observedAt": 1778517287999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0026:f07",
+      "memberId": "ny-0026",
+      "kind": "fact",
+      "value": "lives near Sunset Park",
+      "tags": [
+        "neighborhood",
+        "sunset_park"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774764000000,
+      "source": "chat",
+      "observedAt": 1784829635999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0026:f08",
+      "memberId": "ny-0026",
+      "kind": "fact",
+      "value": "works as venue operations manager",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774764000000,
+      "source": "chat",
+      "observedAt": 1791141984000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0026:f09",
+      "memberId": "ny-0026",
+      "kind": "availability_pattern",
+      "value": "after 7 on sun, wed, thu, sat",
+      "tags": [
+        "evening:sun",
+        "evening:wed",
+        "evening:thu",
+        "evening:sat",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774764000000,
+      "source": "chat",
+      "observedAt": 1780393932000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0026:f10",
+      "memberId": "ny-0026",
+      "kind": "fact",
+      "value": "is behind on rent and stressed about money (ref MX-5634-ORCHID)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774764000000,
+      "source": "chat",
+      "observedAt": 1786706280000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0026:interview:01",
+      "memberId": "ny-0026",
+      "kind": "trait",
+      "value": "i like staying with one question for a good long while.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0026:interview:02",
+      "memberId": "ny-0026",
+      "kind": "interest",
+      "value": "i'm curious about painting with just three colors and a little white.",
+      "tags": [
+        "painting",
+        "limited_palette"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0026:i0",
+      "memberId": "ny-0026",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "i want to make a few new friends in the city who would go to small shows with me and talk about building stuff. (format: small_group; tags: friends)",
+      "desiredPeople": "curious locals into music, startups, photography, or painting who are easy to text",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1782626400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0026",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Sunset Park",
+        "Lower East Side"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0026",
+      "to": "ny-0050",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1774918800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0026",
+      "to": "ny-0144",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788498000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0026",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1774764000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0026",
+      "to": "ny-0051",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1784080800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0026",
+      "to": "ny-0107",
+      "type": "knows",
+      "strength": 0.38,
+      "explicit": true,
+      "createdAt": 1783738800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0026",
+      "to": "ny-0112",
+      "type": "knows",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1774764000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0026",
+      "to": "ny-0114",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788163200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0026",
+      "to": "ny-0143",
+      "type": "knows",
+      "strength": 0.86,
+      "explicit": true,
+      "createdAt": 1783263600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0026",
+      "to": "ny-0050",
+      "type": "vouched_for",
+      "strength": 0.86,
+      "explicit": true,
+      "createdAt": 1774918800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0026",
+      "type": "vouched_for",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1774764000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0026",
+    "name": "Farhan Rosoye",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "nyc:music",
+    "workplace": {
+      "id": "wp-nyc-21",
+      "descriptor": "a 35-person live music venue in Lower East Side"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        3,
+        4,
+        6
+      ],
+      "homeArea": "Sunset Park",
+      "workArea": "Lower East Side"
+    },
+    "relationships": [
+      {
+        "to": "ny-0051",
+        "type": "coworker",
+        "closeness": 0.45
+      },
+      {
+        "to": "ny-0107",
+        "type": "friend",
+        "closeness": 0.38
+      },
+      {
+        "to": "ny-0112",
+        "type": "friend",
+        "closeness": 0.93
+      },
+      {
+        "to": "ny-0114",
+        "type": "friend",
+        "closeness": 0.7
+      },
+      {
+        "to": "ny-0143",
+        "type": "friend",
+        "closeness": 0.86
+      }
+    ],
+    "hidden": {
+      "trueAge": 34,
+      "interests": [
+        "meditation",
+        "startups",
+        "live_music"
+      ],
+      "skills": [
+        "fundraising",
+        "design"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.63,
+          "lapsesAt": 1783187857103
+        }
+      ],
+      "boundaries": [
+        "no early mornings"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          30,
+          40
+        ]
+      },
+      "socialEnergy": 0.46878490048361615,
+      "preferredGroupSize": 3,
+      "capacity": 0.44075247982957194,
+      "responsiveness": {
+        "latencyMedianMin": 34,
+        "latencySigma": 1,
+        "ignoreProb": 0.10543636659358875
+      },
+      "verbosity": 0.3863123748766812,
+      "style": "lowercase-casual",
+      "flakiness": 0.04639751833037163,
+      "honesty": 0.7880128232645802,
+      "openness": 0.4819406660934359,
+      "privateDisclosure": {
+        "fact": "is behind on rent and stressed about money",
+        "canary": "MX-5634-ORCHID"
+      },
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "live_music",
+        "startups",
+        "photography",
+        "painting"
+      ],
+      "statedSkills": [
+        "fundraising",
+        "design",
+        "writing_editor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1774850400000
+        }
+      ],
+      "claimedAge": 34,
+      "bio": "Farhan works at a 35-person live music venue in the Lower East Side, where he handles bookings and keeps the room running. He lives in Sunset Park, keeps a steady routine, and often spends free evenings photographing street corners or painting small canvases. He likes finding new people to go to shows and think through product ideas with.",
+      "voiceSample": "hey, what’s a small show near me this wed? after 7 only"
+    },
+    "personaTexture": {
+      "occupation": "venue operations manager",
+      "routine": "He wakes around 6am and works venue shifts, keeping Sunday, Wednesday, Thursday, and Saturday evenings open. He usually sleeps around 1am after a show, painting, or editing photos.",
+      "availability": "after 7 on sun, wed, thu, sat",
+      "voiceSamples": [
+        "hey, what’s a small show near me this wed? after 7 only",
+        "can you help me clean up this note to the band? keep it short and friendly",
+        "any low-key startup conversations this thurs? i can do 7:30"
+      ],
+      "offers": [
+        "i can edit a short bio or pitch for you",
+        "i can help you pick a first show to check out",
+        "i can bounce product ideas around for a few minutes"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 37,
+        "interests": [
+          "live_music",
+          "startups",
+          "painting"
+        ],
+        "skills": [
+          "design",
+          "writing_editor"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": true,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0026",
+    "trueAge": 34,
+    "birth": {
+      "date": "1992-08-02",
+      "localTime": "04:50",
+      "timeZone": "America/New_York",
+      "city": "Baltimore, MD",
+      "latitude": 39.29,
+      "longitude": -76.61,
+      "utc": "1992-08-02T08:50:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Cancer",
+      "sunLongitude": 130.302,
+      "ascendantLongitude": 113.8479
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0026/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 52990,
+      "sha256": "334dc3a5f1a2033d4fd5b207fc509f2511ad422ebcb62a9be0e66f2e16b4d7e2"
+    }
+  ]
+}

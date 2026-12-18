@@ -1,0 +1,627 @@
+{
+  "synthetic": true,
+  "id": "ny-0043",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0043",
+    "name": "Dagny Rinhollow",
+    "homeCity": "nyc",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0129",
+    "joinedAt": 1782889200000,
+    "age": 42,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "github",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1783850447175,
+        "lastSyncAt": 1791642828778,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Tribeca",
+      "borough": "Manhattan",
+      "occupation": "venue logistics coordinator",
+      "bio": "I coordinate venues in Tribeca and keep wondering how much electricity a half-empty room needs. I'd love to ask somebody experienced in AI how they'd test a better forecast.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hi! Can you help me phrase a short, warm ask for AI mentorship?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-917-555-0114",
+        "email": "member+ny-0043@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 5,
+      "birth": {
+        "date": "1984-04-30",
+        "localTime": "06:24",
+        "timeZone": "America/Los_Angeles",
+        "city": "Portland, OR",
+        "latitude": 45.52,
+        "longitude": -122.68,
+        "utc": "1984-04-30T13:24:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Taurus",
+        "sunLongitude": 40.3763,
+        "ascendantLongitude": 47.7388
+      },
+      "detail": {
+        "background": "Dagny, 42, lives near Tribeca. Works as venue logistics coordinator. Into climate tech.",
+        "personality": {
+          "motivation": "I'd rather get really good at one thing than collect a dozen hobbies.",
+          "firstImpression": "People tell me I sound calm even when I'm a little nervous."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I warm up slowly and usually say more the second time.",
+            "facetId": "ny-0043:interview:01"
+          },
+          {
+            "question": "What part of climate tech draws you in?",
+            "answer": "I'm curious about small changes that cut energy use in older buildings.",
+            "facetId": "ny-0043:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Tribeca",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10013"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0043:f00",
+      "memberId": "ny-0043",
+      "kind": "interest",
+      "value": "climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1782889200000,
+      "source": "chat",
+      "observedAt": 1782889200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0043:f01",
+      "memberId": "ny-0043",
+      "kind": "boundary",
+      "value": "I prefer starting in a group before any one-on-one conversation with someone I do not know well.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782889200000,
+      "source": "chat",
+      "observedAt": 1786195224000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0043:f02",
+      "memberId": "ny-0043",
+      "kind": "fact",
+      "value": "lives near Tribeca",
+      "tags": [
+        "neighborhood",
+        "tribeca"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782889200000,
+      "source": "chat",
+      "observedAt": 1789501248000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0043:f03",
+      "memberId": "ny-0043",
+      "kind": "fact",
+      "value": "works as venue logistics coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782889200000,
+      "source": "chat",
+      "observedAt": 1783872071999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0043:s04",
+      "memberId": "ny-0043",
+      "kind": "interest",
+      "value": "repos and stars around AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.73,
+      "validFrom": 1780338212611,
+      "source": "github",
+      "observedAt": 1780338212611,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0043:s05",
+      "memberId": "ny-0043",
+      "kind": "interest",
+      "value": "repos and stars around crypto",
+      "tags": [
+        "crypto",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.62,
+      "validFrom": 1782215135870,
+      "source": "github",
+      "observedAt": 1782215135870,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0043:interview:01",
+      "memberId": "ny-0043",
+      "kind": "trait",
+      "value": "I warm up slowly and usually say more the second time.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0043:interview:02",
+      "memberId": "ny-0043",
+      "kind": "interest",
+      "value": "I'm curious about small changes that cut energy use in older buildings.",
+      "tags": [
+        "climate_tech",
+        "building_energy"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0043:i0",
+      "memberId": "ny-0043",
+      "objective": "get advice from someone senior in AI",
+      "category": "professional",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789282800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0043",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Tribeca",
+        "Lower East Side"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0043",
+      "to": "ny-0141",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791655200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0129",
+      "to": "ny-0043",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782889200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0043",
+      "to": "ny-0051",
+      "type": "knows",
+      "strength": 0.54,
+      "explicit": true,
+      "createdAt": 1784080800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0043",
+      "to": "ny-0112",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1782889200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0043",
+      "to": "ny-0129",
+      "type": "knows",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1782889200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0043",
+      "to": "ny-0141",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1791655200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0043",
+      "to": "ny-0183",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1782889200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0043",
+      "to": "ny-0141",
+      "type": "vouched_for",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1791655200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0129",
+      "to": "ny-0043",
+      "type": "vouched_for",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1782889200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0141",
+      "to": "ny-0043",
+      "type": "vouched_for",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1791914400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0043",
+    "name": "Dagny Rinhollow",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "woman",
+    "community": "nyc:family",
+    "workplace": {
+      "id": "wp-nyc-21",
+      "descriptor": "a 35-person live music venue in Lower East Side"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        5
+      ],
+      "homeArea": "Tribeca",
+      "workArea": "Lower East Side"
+    },
+    "relationships": [
+      {
+        "to": "ny-0051",
+        "type": "coworker",
+        "closeness": 0.54
+      },
+      {
+        "to": "ny-0112",
+        "type": "coworker",
+        "closeness": 0.73
+      },
+      {
+        "to": "ny-0129",
+        "type": "friend",
+        "closeness": 0.77
+      },
+      {
+        "to": "ny-0137",
+        "type": "ex",
+        "closeness": 0.23
+      },
+      {
+        "to": "ny-0141",
+        "type": "friend",
+        "closeness": 0.62
+      },
+      {
+        "to": "ny-0183",
+        "type": "coworker",
+        "closeness": 0.51
+      }
+    ],
+    "hidden": {
+      "trueAge": 42,
+      "interests": [
+        "sailing",
+        "ai",
+        "board_games",
+        "crypto",
+        "parenting"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "strength": 0.6,
+          "lapsesAt": 1816508443710
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.46,
+          "lapsesAt": 1785440355057
+        }
+      ],
+      "boundaries": [
+        "prefers groups over one-on-one with strangers"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          37,
+          46
+        ]
+      },
+      "socialEnergy": 0.4616712951146638,
+      "preferredGroupSize": 3,
+      "capacity": 0.07281948809764657,
+      "responsiveness": {
+        "latencyMedianMin": 177,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.2923681059124207
+      },
+      "verbosity": 0.2046098747169831,
+      "style": "warm",
+      "flakiness": 0.16011738590302568,
+      "honesty": 0.6530797890620307,
+      "openness": 0.172732821976482,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "parenting",
+        "sailing",
+        "crypto",
+        "board_games",
+        "climate_tech"
+      ],
+      "statedSkills": [
+        "writing_editor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "statedAt": 1784098800000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1783926000000
+        }
+      ],
+      "claimedAge": 42,
+      "bio": "Dagny coordinates day-to-day operations for a 35-person live-music venue in Lower East Side. She lives in Tribeca with young kids and likes quick board-game nights, Hudson sailing, and climate-tech or crypto chats in small groups.",
+      "voiceSample": "Hi! Can you help me phrase a short, warm ask for AI mentorship?"
+    },
+    "personaTexture": {
+      "occupation": "venue logistics coordinator",
+      "routine": "She typically wakes around 7, spends mornings with school and venue tasks, and sleeps around 10. Friday evenings are usually her main free block.",
+      "availability": "Fridays after 7",
+      "voiceSamples": [
+        "Hi! Can you help me phrase a short, warm ask for AI mentorship?",
+        "Can you make a simple group checklist for moving a couch?",
+        "Suggest 3 easy board games for a quick family night, please."
+      ],
+      "offers": [
+        "I can do a light edit on a short message or bio.",
+        "I can help draft a warm group invite for a local meetup.",
+        "I can suggest a simple board game for a small gathering."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 5,
+        "interests": [
+          "climate_tech"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "github",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1783850447175,
+          "lastSyncAt": 1791642828778,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "ny-0043:s04": {
+          "truth": "correct"
+        },
+        "ny-0043:s05": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0043",
+    "trueAge": 42,
+    "birth": {
+      "date": "1984-04-30",
+      "localTime": "06:24",
+      "timeZone": "America/Los_Angeles",
+      "city": "Portland, OR",
+      "latitude": 45.52,
+      "longitude": -122.68,
+      "utc": "1984-04-30T13:24:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Taurus",
+      "sunLongitude": 40.3763,
+      "ascendantLongitude": 47.7388
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0043/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 54174,
+      "sha256": "054104e2b3f642f3997c27812c296a0eb87fffc2729d72590eb7bf4fbcb80ab6"
+    }
+  ]
+}

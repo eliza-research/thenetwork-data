@@ -1,0 +1,575 @@
+{
+  "synthetic": true,
+  "id": "sf-0119",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0119",
+    "name": "Avery Tavhollow",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0038",
+    "joinedAt": 1784898000000,
+    "age": 41,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790893977705,
+        "lastSyncAt": 1791641602091,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Mission Dolores",
+      "bio": "I have a little bench near Mission Dolores where I rescue old hardware. My happiest repair was getting a music box to play the last three notes of its tune again.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "hey, can you keep my 8 on wednesday clear for a synth tinker night?",
+          "i might take a slow walk around Dolores Park tonight — does that work?"
+        ]
+      },
+      "routine": "She wakes around 9, works in the late afternoon, and keeps Wednesday through Saturday evenings open for tinkering, walks, and texting.",
+      "availability": "Wed–Sat evenings after 7",
+      "contact": {
+        "phone": "+1-415-555-0108",
+        "email": "member+sf-0119@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 24,
+      "birth": {
+        "date": "1984-11-13",
+        "localTime": "17:11",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1984-11-14T01:11:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Taurus",
+        "sunLongitude": 231.8549,
+        "ascendantLongitude": 56.8376
+      },
+      "detail": {
+        "background": "Avery, 41, lives near Mission Dolores. Into hardware hacking.",
+        "personality": {
+          "motivation": "I keep coming back to the same puzzle until I understand why it works.",
+          "firstImpression": "I take my time settling in and usually find a comfortable spot to stay."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I prefer a little time to listen before I tell my own story.",
+            "facetId": "sf-0119:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Mission Dolores",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0119:f00",
+      "memberId": "sf-0119",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1784898000000,
+      "source": "chat",
+      "observedAt": 1784898000000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0119:f01",
+      "memberId": "sf-0119",
+      "kind": "offer",
+      "value": "I can help someone sort out a MIDI or footswitch wiring question.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784898000000,
+      "source": "chat",
+      "observedAt": 1787460768000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0119:f02",
+      "memberId": "sf-0119",
+      "kind": "preference",
+      "value": "Not interested in crypto pitches",
+      "tags": [
+        "dealbreaker:crypto"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784898000000,
+      "source": "chat",
+      "observedAt": 1790023536000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0119:f03",
+      "memberId": "sf-0119",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 37-49",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:37-49"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784898000000,
+      "source": "chat",
+      "observedAt": 1785659903999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0119:f04",
+      "memberId": "sf-0119",
+      "kind": "fact",
+      "value": "lives near Mission Dolores",
+      "tags": [
+        "neighborhood",
+        "mission_dolores"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784898000000,
+      "source": "chat",
+      "observedAt": 1788222672000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0119:f05",
+      "memberId": "sf-0119",
+      "kind": "availability_pattern",
+      "value": "Wed–Sat evenings after 7",
+      "tags": [
+        "evening:wed",
+        "evening:thu",
+        "evening:fri",
+        "evening:sat",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784898000000,
+      "source": "chat",
+      "observedAt": 1790785440000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0119:s06",
+      "memberId": "sf-0119",
+      "kind": "availability_pattern",
+      "value": "calendar usually free wed/thu/fri evenings",
+      "tags": [
+        "evening:wed",
+        "evening:thu",
+        "evening:fri"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1788959618329,
+      "source": "google_calendar",
+      "observedAt": 1788959618329,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0119:s07",
+      "memberId": "sf-0119",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:9"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.58,
+      "validFrom": 1783295520350,
+      "source": "google_calendar",
+      "observedAt": 1783295520350,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0119:interview:01",
+      "memberId": "sf-0119",
+      "kind": "trait",
+      "value": "I prefer a little time to listen before I tell my own story.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0119:i0",
+      "memberId": "sf-0119",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I want to meet someone to date who is easy to talk to and curious about making things. (format: one_to_one; tags: romance)",
+      "desiredPeople": "someone steady who enjoys electronic music, hardware, or thoughtful conversation",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1791723600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0119",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Mission Dolores"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0038",
+      "to": "sf-0119",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784898000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0022",
+      "to": "sf-0119",
+      "type": "knows",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1787461200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0038",
+      "to": "sf-0119",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1784898000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0119",
+      "to": "sf-0198",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1791532800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0038",
+      "to": "sf-0119",
+      "type": "vouched_for",
+      "strength": 0.67,
+      "explicit": true,
+      "createdAt": 1784898000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0119",
+    "name": "Avery Tavhollow",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:music",
+    "routine": {
+      "wake": 9,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "homeArea": "Mission Dolores",
+      "workArea": "Mission Dolores"
+    },
+    "relationships": [
+      {
+        "to": "sf-0022",
+        "type": "friend",
+        "closeness": 0.52
+      },
+      {
+        "to": "sf-0038",
+        "type": "friend",
+        "closeness": 0.71
+      },
+      {
+        "to": "sf-0198",
+        "type": "friend",
+        "closeness": 0.72
+      }
+    ],
+    "hidden": {
+      "trueAge": 41,
+      "interests": [
+        "philosophy",
+        "electronic_music",
+        "hardware"
+      ],
+      "skills": [
+        "hardware_eng"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.67,
+          "lapsesAt": 1829328524553
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          37,
+          49
+        ]
+      },
+      "socialEnergy": 0.6461280202475554,
+      "preferredGroupSize": 3,
+      "capacity": 0.48216796403681605,
+      "responsiveness": {
+        "latencyMedianMin": 60,
+        "latencySigma": 1,
+        "ignoreProb": 0.10295167188754385
+      },
+      "verbosity": 0.40469096982377833,
+      "style": "warm",
+      "flakiness": 0.048474659229382336,
+      "honesty": 0.8783243036363274,
+      "openness": 0.21932429192810282,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "philosophy",
+        "electronic_music",
+        "hardware"
+      ],
+      "statedSkills": [
+        "hardware_eng"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1786539600000
+        }
+      ],
+      "claimedAge": 41,
+      "bio": "Avery is a 41-year-old electrical engineer who designs audio-control boards for boutique synth builders. She lives in Mission Dolores and often tests small circuits at a kitchen workbench before a walk around Dolores Park. She keeps a settled routine and likes electronic music, hardware hacking, and short philosophical conversations between builds.",
+      "voiceSample": "hey, can you keep my 8 on wednesday clear for a synth tinker night?"
+    },
+    "personaTexture": {
+      "occupation": "audio hardware engineer",
+      "routine": "She wakes around 9, works in the late afternoon, and keeps Wednesday through Saturday evenings open for tinkering, walks, and texting.",
+      "availability": "Wed–Sat evenings after 7",
+      "voiceSamples": [
+        "hey, can you keep my 8 on wednesday clear for a synth tinker night?",
+        "i might take a slow walk around Dolores Park tonight — does that work?",
+        "can you send me a short prompt about machines and listening for this weekend?"
+      ],
+      "offers": [
+        "I can help someone sort out a MIDI or footswitch wiring question.",
+        "I’m happy to walk with someone near Dolores Park and chat about music or ideas.",
+        "I can share a simple playlist idea if they want to pick a sound."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 24,
+        "interests": [
+          "hardware"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790893977705,
+          "lastSyncAt": 1791641602091,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "sf-0119:s06": {
+          "truth": "correct"
+        },
+        "sf-0119:s07": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0119",
+    "trueAge": 41,
+    "birth": {
+      "date": "1984-11-13",
+      "localTime": "17:11",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1984-11-14T01:11:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Taurus",
+      "sunLongitude": 231.8549,
+      "ascendantLongitude": 56.8376
+    }
+  },
+  "dating": {
+    "memberId": "sf-0119",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:mission_dolores",
+    "maxMiles": 12,
+    "goal": "long_term",
+    "free": [
+      "fri_eve",
+      "sat_eve",
+      "thu_eve",
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:37-49"
+    ],
+    "interests": []
+  },
+  "images": [
+    {
+      "path": "../images/sf-0119/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59591,
+      "sha256": "c1ee032d53a05f267fbd8a9f5fbda60afea86ce7d95291edf301ea0bb9cf594c"
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "synthetic": true,
+  "id": "ny-0109",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0109",
+    "name": "Mei Dalesco",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0059",
+    "joinedAt": 1791432000000,
+    "age": 41,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Mott Haven",
+      "borough": "Bronx",
+      "bio": "i miss having a familiar face to nod to on the way through mott haven. there's a corner where someone always puts out a chair for the afternoon sun.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-347-555-0121",
+        "email": "member+ny-0109@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 2,
+      "birth": {
+        "date": "1985-07-05",
+        "localTime": "22:08",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1985-07-06T02:08:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Aquarius",
+        "sunLongitude": 103.9645,
+        "ascendantLongitude": 314.8968
+      },
+      "detail": {
+        "background": "Mei, 41, in New York City.",
+        "personality": {
+          "motivation": "I like having small traditions to pass along.",
+          "firstImpression": "I'll often come in with a slightly odd question I've been saving up."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Bronx",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Mott Haven",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10454"
+  },
+  "facets": [],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0109:i0",
+      "memberId": "ny-0109",
+      "objective": "meet some new people",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0109",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Mott Haven",
+        "Murray Hill"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0059",
+      "to": "ny-0109",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791432000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0109",
+      "to": "ny-0191",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1791432000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0109",
+      "to": "ny-0216",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1791432000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0109",
+      "to": "ny-0249",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1791432000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0059",
+      "to": "ny-0109",
+      "type": "vouched_for",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1791432000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0109",
+    "name": "Mei Dalesco",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "nyc:outdoors",
+    "workplace": {
+      "id": "wp-nyc-25",
+      "descriptor": "a 35-person bike shop in Murray Hill"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        5,
+        6
+      ],
+      "homeArea": "Mott Haven",
+      "workArea": "Murray Hill"
+    },
+    "relationships": [
+      {
+        "to": "ny-0191",
+        "type": "coworker",
+        "closeness": 0.33
+      },
+      {
+        "to": "ny-0216",
+        "type": "friend",
+        "closeness": 0.33
+      },
+      {
+        "to": "ny-0249",
+        "type": "coworker",
+        "closeness": 0.55
+      }
+    ],
+    "hidden": {
+      "trueAge": 41,
+      "interests": [
+        "books",
+        "climbing",
+        "wine"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.97,
+          "lapsesAt": 1810416816868
+        },
+        {
+          "id": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "strength": 0.75,
+          "lapsesAt": 1919821948175
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          34,
+          45
+        ]
+      },
+      "socialEnergy": 0.2688651992873799,
+      "preferredGroupSize": 2,
+      "capacity": 0.4511019922164607,
+      "responsiveness": {
+        "latencyMedianMin": 161,
+        "latencySigma": 1,
+        "ignoreProb": 0.1352439263392277
+      },
+      "verbosity": 0.3537404689820405,
+      "style": "lowercase-casual",
+      "flakiness": 0.15464976484666418,
+      "honesty": 0.9564666060381569,
+      "openness": 0.5366931269206004,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "books",
+        "climbing",
+        "wine"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 41,
+      "bio": "mei, 41, lives in mott haven and likes slow evenings with a paperback near mosholu park, a short bouldering session, or a bottle of natural wine. she prefers one-on-one chats and small groups, and she is looking for steady, low-key social hours in the city.",
+      "voiceSample": "find a small bouldering group near central park next tuesday, maybe 3 or 4 people?"
+    },
+    "personaTexture": {
+      "occupation": "parts clerk",
+      "routine": "mei usually wakes around 8am and sleeps around 11pm. her open evenings are sun, tue, fri, and sat, often used for reading, climbing, or a small dinner plan.",
+      "availability": "sun, tue, fri, and sat evenings",
+      "voiceSamples": [
+        "find a small bouldering group near central park next tuesday, maybe 3 or 4 people?",
+        "any calm short fiction for before a natural wine dinner saturday?",
+        "help me reply to someone asking about a dinner group, friendly but short"
+      ],
+      "offers": [
+        "i can be a quiet text buddy for someone who wants to talk through a small social plan.",
+        "i'm happy to meet for a one-on-one book swap or coffee near mott haven.",
+        "i can help plan a natural wine dinner for six or fewer people."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 2,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0109",
+    "trueAge": 41,
+    "birth": {
+      "date": "1985-07-05",
+      "localTime": "22:08",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1985-07-06T02:08:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Aquarius",
+      "sunLongitude": 103.9645,
+      "ascendantLongitude": 314.8968
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0109/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 64255,
+      "sha256": "81cd45fa7aea1cf6c926bb424e127fe1167ca33c53f9504e405d46812626fe07"
+    }
+  ]
+}

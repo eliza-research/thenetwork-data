@@ -1,0 +1,565 @@
+{
+  "synthetic": true,
+  "id": "sf-0223",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0223",
+    "name": "Adaeze Peraeiro",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0037",
+    "joinedAt": 1791262800000,
+    "age": 40,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Inner Sunset",
+      "bio": "I live in the Inner Sunset and enjoy photographing board games in progress. I am particularly fond of the expressions just before someone notices a move that changes the whole game.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Good morning. Please identify two nearby Thursday evening running groups that meet before 7:30 and note whether they are suitable for a recently arrived resident."
+        ]
+      },
+      "routine": "She wakes around 9:00, works during the day at the SoMa bike shop, and keeps Thursday, Friday, and Saturday evenings free for social activities. She usually sleeps by 11:00 and uses Sunday for light hiking or photography.",
+      "availability": "Thursday, Friday, and Saturday evenings after 6:30",
+      "contact": {
+        "phone": "+1-628-555-0148",
+        "email": "member+sf-0223@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 10,
+      "birth": {
+        "date": "1985-12-25",
+        "localTime": "01:25",
+        "timeZone": "America/New_York",
+        "city": "Boston, MA",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "utc": "1985-12-25T06:25:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Libra",
+        "sunLongitude": 273.4103,
+        "ascendantLongitude": 202.5192
+      },
+      "detail": {
+        "background": "Adaeze, 40, lives near Inner Sunset. Into board games, photography.",
+        "personality": {
+          "motivation": "I like a project I can build in small pieces over several months.",
+          "firstImpression": "I often ask what everyone else feels like doing first."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I'd rather work on something side by side while we get acquainted.",
+            "facetId": "sf-0223:interview:01"
+          },
+          {
+            "question": "What part of photography draws you in?",
+            "answer": "I especially like photographing traces of old signs on buildings.",
+            "facetId": "sf-0223:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Inner Sunset",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94122"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0223:f00",
+      "memberId": "sf-0223",
+      "kind": "interest",
+      "value": "board games",
+      "tags": [
+        "board_games",
+        "play"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1791262800000,
+      "source": "chat",
+      "observedAt": 1791262800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0223:f01",
+      "memberId": "sf-0223",
+      "kind": "interest",
+      "value": "photography",
+      "tags": [
+        "photography",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1791262800000,
+      "source": "chat",
+      "observedAt": 1791470592000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0223:f02",
+      "memberId": "sf-0223",
+      "kind": "fact",
+      "value": "lives near Inner Sunset",
+      "tags": [
+        "neighborhood",
+        "inner_sunset"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791262800000,
+      "source": "chat",
+      "observedAt": 1791678384000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0223:f03",
+      "memberId": "sf-0223",
+      "kind": "availability_pattern",
+      "value": "Thursday, Friday, and Saturday evenings after 6:30",
+      "tags": [
+        "evening:thu",
+        "evening:fri",
+        "evening:sat",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791262800000,
+      "source": "chat",
+      "observedAt": 1791324575999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0223:interview:01",
+      "memberId": "sf-0223",
+      "kind": "trait",
+      "value": "I'd rather work on something side by side while we get acquainted.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0223:interview:02",
+      "memberId": "sf-0223",
+      "kind": "interest",
+      "value": "I especially like photographing traces of old signs on buildings.",
+      "tags": [
+        "photography",
+        "street_details"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0223:i0",
+      "memberId": "sf-0223",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0223",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Inner Sunset",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0037",
+      "to": "sf-0223",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0223",
+      "type": "knows",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0037",
+      "to": "sf-0223",
+      "type": "knows",
+      "strength": 0.46,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0135",
+      "to": "sf-0223",
+      "type": "knows",
+      "strength": 0.48,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0141",
+      "to": "sf-0223",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1791673200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0172",
+      "to": "sf-0223",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0187",
+      "to": "sf-0223",
+      "type": "knows",
+      "strength": 0.54,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0215",
+      "to": "sf-0223",
+      "type": "knows",
+      "strength": 0.38,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0223",
+      "to": "sf-0248",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0037",
+      "to": "sf-0223",
+      "type": "vouched_for",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0223",
+    "name": "Adaeze Peraeiro",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "sf:outdoors",
+    "workplace": {
+      "id": "wp-sf-25",
+      "descriptor": "a 35-person bike shop in SoMa"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        4,
+        5,
+        6
+      ],
+      "homeArea": "Inner Sunset",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0031",
+        "type": "friend",
+        "closeness": 0.6
+      },
+      {
+        "to": "sf-0037",
+        "type": "friend",
+        "closeness": 0.46
+      },
+      {
+        "to": "sf-0135",
+        "type": "coworker",
+        "closeness": 0.48
+      },
+      {
+        "to": "sf-0141",
+        "type": "coworker",
+        "closeness": 0.64
+      },
+      {
+        "to": "sf-0172",
+        "type": "friend",
+        "closeness": 0.51
+      },
+      {
+        "to": "sf-0187",
+        "type": "coworker",
+        "closeness": 0.54
+      },
+      {
+        "to": "sf-0215",
+        "type": "coworker",
+        "closeness": 0.38
+      },
+      {
+        "to": "sf-0248",
+        "type": "coworker",
+        "closeness": 0.45
+      }
+    ],
+    "hidden": {
+      "trueAge": 40,
+      "interests": [
+        "running",
+        "board_games",
+        "startups",
+        "photography",
+        "tennis",
+        "hiking"
+      ],
+      "skills": [
+        "tennis_coach",
+        "fundraising"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.87,
+          "lapsesAt": 1849828346161
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          35,
+          45
+        ]
+      },
+      "socialEnergy": 0.6091321884971411,
+      "preferredGroupSize": 4,
+      "capacity": 0.892272991912149,
+      "responsiveness": {
+        "latencyMedianMin": 37,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.10324590371771981
+      },
+      "verbosity": 0.46164344564352117,
+      "style": "formal",
+      "flakiness": 0.07774011444080602,
+      "honesty": 0.9715802697231993,
+      "openness": 0.13958092586536663,
+      "privateDisclosure": {
+        "fact": "is in early recovery from alcohol and avoids bars",
+        "canary": "DE-6827-OPAL"
+      },
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "running",
+        "board_games",
+        "startups",
+        "photography",
+        "tennis",
+        "hiking"
+      ],
+      "statedSkills": [
+        "tennis_coach",
+        "fundraising"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 40,
+      "bio": "Adaeze is a 40-year-old customer experience lead at a 35-person bicycle shop in SoMa, and she recently relocated to the Inner Sunset. She runs along quiet neighborhood streets in the evenings and enjoys conversations about startups, photography, and weekend hiking. She is interested in forming a small circle of friends who are open to board games, evening runs, or casual tennis.",
+      "voiceSample": "Good morning. Please identify two nearby Thursday evening running groups that meet before 7:30 and note whether they are suitable for a recently arrived resident."
+    },
+    "personaTexture": {
+      "occupation": "Customer Experience Lead",
+      "routine": "She wakes around 9:00, works during the day at the SoMa bike shop, and keeps Thursday, Friday, and Saturday evenings free for social activities. She usually sleeps by 11:00 and uses Sunday for light hiking or photography.",
+      "availability": "Thursday, Friday, and Saturday evenings after 6:30",
+      "voiceSamples": [
+        "Good morning. Please identify two nearby Thursday evening running groups that meet before 7:30 and note whether they are suitable for a recently arrived resident.",
+        "Could you draft a concise, polite reply expressing interest in a board-game gathering at Dolores Park this weekend, without committing to a specific time?",
+        "Please note that my Saturdays are reserved for tennis until 5:00, and suggest one low-key coffee meeting afterward, preferably near a public park."
+      ],
+      "offers": [
+        "I am happy to host a small board-game evening at my residence.",
+        "I can lead a short, beginner-friendly evening run route near the Inner Sunset.",
+        "I can arrange a casual tennis practice session for one or two interested members."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 10,
+        "interests": [
+          "board_games",
+          "photography"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0223",
+    "trueAge": 40,
+    "birth": {
+      "date": "1985-12-25",
+      "localTime": "01:25",
+      "timeZone": "America/New_York",
+      "city": "Boston, MA",
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "utc": "1985-12-25T06:25:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Libra",
+      "sunLongitude": 273.4103,
+      "ascendantLongitude": 202.5192
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0223/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68289,
+      "sha256": "eae70af2b6440df5dbc90cddc9b1cb400acdb131e81e6c9c8bea9667cc8d061b"
+    }
+  ]
+}

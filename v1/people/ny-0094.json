@@ -1,0 +1,721 @@
+{
+  "synthetic": true,
+  "id": "ny-0094",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0094",
+    "name": "Oksana Xioell",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0010",
+    "joinedAt": 1783461600000,
+    "age": 44,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1784605409407,
+        "lastSyncAt": 1791663634097,
+        "observations": 3
+      },
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "pending_confirmation",
+        "subject": "self",
+        "connectedAt": 1786883358711,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Financial District",
+      "borough": "Manhattan",
+      "bio": "I paint animals in motion. An afternoon watching dogs chase a ball has taught me more about balance than several weeks spent copying diagrams at my desk downtown.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Please find two members who can help move a three-seater couch near my Financial District apartment. My availability is Tuesday or Saturday evening."
+        ]
+      },
+      "contact": {
+        "phone": "+1-917-555-0146",
+        "email": "member+ny-0094@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 9,
+      "birth": {
+        "date": "1982-07-28",
+        "localTime": "12:46",
+        "timeZone": "America/New_York",
+        "city": "Boston, MA",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "utc": "1982-07-28T16:46:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Libra",
+        "sunLongitude": 125.2779,
+        "ascendantLongitude": 208.3698
+      },
+      "detail": {
+        "background": "Oksana, 44, lives near Financial District. Into dogs, painting.",
+        "personality": {
+          "motivation": "I love the moment when something I've made gets a laugh.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I prefer a little time to listen before I tell my own story.",
+            "facetId": "ny-0094:interview:01"
+          },
+          {
+            "question": "What part of painting draws you in?",
+            "answer": "Lately I've been into painting with just three colors and a little white.",
+            "facetId": "ny-0094:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Financial District",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10005"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0094:f00",
+      "memberId": "ny-0094",
+      "kind": "interest",
+      "value": "dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1783461600000,
+      "source": "chat",
+      "observedAt": 1783461600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0094:f01",
+      "memberId": "ny-0094",
+      "kind": "interest",
+      "value": "painting",
+      "tags": [
+        "painting",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.95,
+      "validFrom": 1783461600000,
+      "source": "chat",
+      "observedAt": 1786555836000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0094:f02",
+      "memberId": "ny-0094",
+      "kind": "skill",
+      "value": "throws pottery",
+      "tags": [
+        "pottery_wheel",
+        "ceramics"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783461600000,
+      "source": "chat",
+      "observedAt": 1789650072000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0094:f03",
+      "memberId": "ny-0094",
+      "kind": "boundary",
+      "value": "I am not available before 8:30 a.m.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783461600000,
+      "source": "chat",
+      "observedAt": 1784381507999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0094:f04",
+      "memberId": "ny-0094",
+      "kind": "fact",
+      "value": "lives near Financial District",
+      "tags": [
+        "neighborhood",
+        "financial_district"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783461600000,
+      "source": "chat",
+      "observedAt": 1787475744000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0094:s05",
+      "memberId": "ny-0094",
+      "kind": "availability_pattern",
+      "value": "calendar usually free sat evenings",
+      "tags": [
+        "evening:sat"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.56,
+      "validFrom": 1790634519955,
+      "source": "google_calendar",
+      "observedAt": 1790634519955,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0094:s06",
+      "memberId": "ny-0094",
+      "kind": "availability_pattern",
+      "value": "calendar looks free fri evenings",
+      "tags": [
+        "evening:fri"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.52,
+      "validFrom": 1780348691705,
+      "source": "google_calendar",
+      "observedAt": 1780348691705,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0094:s07",
+      "memberId": "ny-0094",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:8"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.74,
+      "validFrom": 1779827725353,
+      "source": "google_calendar",
+      "observedAt": 1779827725353,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0094:interview:01",
+      "memberId": "ny-0094",
+      "kind": "trait",
+      "value": "I prefer a little time to listen before I tell my own story.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0094:interview:02",
+      "memberId": "ny-0094",
+      "kind": "interest",
+      "value": "Lately I've been into painting with just three colors and a little white.",
+      "tags": [
+        "painting",
+        "limited_palette"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0094:i0",
+      "memberId": "ny-0094",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1784844000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0094",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Financial District",
+        "Prospect Heights"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0010",
+      "to": "ny-0094",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783461600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0010",
+      "to": "ny-0094",
+      "type": "knows",
+      "strength": 0.3,
+      "explicit": true,
+      "createdAt": 1783461600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0019",
+      "to": "ny-0094",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1785866400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0035",
+      "to": "ny-0094",
+      "type": "knows",
+      "strength": 0.4,
+      "explicit": true,
+      "createdAt": 1787695200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0041",
+      "to": "ny-0094",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783461600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0094",
+      "to": "ny-0115",
+      "type": "knows",
+      "strength": 0.46,
+      "explicit": true,
+      "createdAt": 1786611600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0094",
+      "to": "ny-0126",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1790888400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0094",
+      "to": "ny-0149",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1783461600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0094",
+      "to": "ny-0211",
+      "type": "knows",
+      "strength": 0.37,
+      "explicit": true,
+      "createdAt": 1783461600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0010",
+      "to": "ny-0094",
+      "type": "vouched_for",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1783461600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0094",
+    "name": "Oksana Xioell",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:arts",
+    "workplace": {
+      "id": "wp-nyc-08",
+      "descriptor": "a 120-person independent film production company in Prospect Heights"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        6
+      ],
+      "homeArea": "Financial District",
+      "workArea": "Prospect Heights"
+    },
+    "relationships": [
+      {
+        "to": "ny-0010",
+        "type": "coworker",
+        "closeness": 0.3
+      },
+      {
+        "to": "ny-0019",
+        "type": "friend",
+        "closeness": 0.68
+      },
+      {
+        "to": "ny-0035",
+        "type": "friend",
+        "closeness": 0.4
+      },
+      {
+        "to": "ny-0041",
+        "type": "coworker",
+        "closeness": 0.7
+      },
+      {
+        "to": "ny-0115",
+        "type": "coworker",
+        "closeness": 0.46
+      },
+      {
+        "to": "ny-0126",
+        "type": "coworker",
+        "closeness": 0.33
+      },
+      {
+        "to": "ny-0149",
+        "type": "friend",
+        "closeness": 0.55
+      },
+      {
+        "to": "ny-0211",
+        "type": "coworker",
+        "closeness": 0.37
+      }
+    ],
+    "hidden": {
+      "trueAge": 44,
+      "interests": [
+        "climate_tech",
+        "ceramics",
+        "dogs",
+        "coffee",
+        "painting",
+        "running"
+      ],
+      "skills": [
+        "climate_policy",
+        "pottery_wheel"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.94,
+          "lapsesAt": 1786390048533
+        },
+        {
+          "id": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "strength": 0.61,
+          "lapsesAt": 1803693986983
+        },
+        {
+          "id": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "strength": 0.54,
+          "lapsesAt": 1813276839154
+        }
+      ],
+      "boundaries": [
+        "no early mornings"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          39,
+          48
+        ]
+      },
+      "socialEnergy": 0.4317012286533329,
+      "preferredGroupSize": 3,
+      "capacity": 0.3509604784100666,
+      "responsiveness": {
+        "latencyMedianMin": 45,
+        "latencySigma": 1,
+        "ignoreProb": 0.09914797563106775
+      },
+      "verbosity": 0.3683690940906814,
+      "style": "formal",
+      "flakiness": 0.06630611698384713,
+      "honesty": 0.9902787834289484,
+      "openness": 0.5858638356140734,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "climate_tech",
+        "ceramics",
+        "dogs",
+        "coffee",
+        "painting",
+        "running"
+      ],
+      "statedSkills": [
+        "climate_policy",
+        "pottery_wheel"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1784844000000
+        },
+        {
+          "desireId": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "statedAt": 1784930400000
+        },
+        {
+          "desireId": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "statedAt": 1784498400000
+        }
+      ],
+      "claimedAge": 44,
+      "bio": "Oksana is a 44-year-old sustainability coordinator at a 120-person independent film production company in Prospect Heights, and she lives in Manhattan’s Financial District. She keeps a steady office routine and spends open time running near the waterfront or testing glazes on small pottery pieces. Tuesday and Saturday evenings are her main open hours.",
+      "voiceSample": "Please find two members who can help move a three-seater couch near my Financial District apartment. My availability is Tuesday or Saturday evening."
+    },
+    "personaTexture": {
+      "occupation": "Sustainability Coordinator",
+      "routine": "She wakes around 8:00 a.m., works a consistent schedule, and goes to sleep near 11:00 p.m. Her week stays steady, with Tuesday and Saturday evenings open for running, coffee, painting, or ceramics planning.",
+      "availability": "Tuesday and Saturday evenings after 7",
+      "voiceSamples": [
+        "Please find two members who can help move a three-seater couch near my Financial District apartment. My availability is Tuesday or Saturday evening.",
+        "Could you suggest a beginner ceramics class in or near Prospect Heights for one of my open evenings?",
+        "I would like to connect with climate policy or climate-tech professionals for a short conversation. My open evenings are Tuesday and Saturday."
+      ],
+      "offers": [
+        "I can review a climate-policy summary for clarity.",
+        "I can take a member’s dog on a 30-minute walk.",
+        "I can share basic glaze tips for someone learning to throw pottery."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 9,
+        "interests": [
+          "dogs",
+          "painting"
+        ],
+        "skills": [
+          "pottery_wheel"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1784605409407,
+          "lastSyncAt": 1791663634097,
+          "observations": 3
+        },
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "pending_confirmation",
+          "subject": "self",
+          "connectedAt": 1786883358711,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "ny-0094:s05": {
+          "truth": "correct"
+        },
+        "ny-0094:s06": {
+          "truth": "wrong_inference",
+          "note": "commitment never put on the calendar"
+        },
+        "ny-0094:s07": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0094",
+    "trueAge": 44,
+    "birth": {
+      "date": "1982-07-28",
+      "localTime": "12:46",
+      "timeZone": "America/New_York",
+      "city": "Boston, MA",
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "utc": "1982-07-28T16:46:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Libra",
+      "sunLongitude": 125.2779,
+      "ascendantLongitude": 208.3698
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0094/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59032,
+      "sha256": "73af0230233140717c17909ce0375423d1f66483a7cb83fee16b9ab2014812bf"
+    },
+    {
+      "path": "../images/ny-0094/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 72087,
+      "sha256": "202e3abbb0564c3e5cf3a51a1246cbd4420835272659cc7e07ec69454fa43bc6"
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "synthetic": true,
+  "id": "ny-0189",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0189",
+    "name": "Yusuf Harero",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0054",
+    "joinedAt": 1784174400000,
+    "age": 43,
+    "unansweredProactive": 2,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Flushing",
+      "borough": "Queens",
+      "bio": "My personal project in Flushing is identifying every key in the kitchen drawer. Current results suggest I've lived in several castles and owned a fleet of bicycles.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-347-555-0155",
+        "email": "member+ny-0189@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 4,
+      "birth": {
+        "date": "1983-10-08",
+        "localTime": "18:17",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1983-10-08T22:17:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Aries",
+        "sunLongitude": 195.0656,
+        "ascendantLongitude": 12.4781
+      },
+      "detail": {
+        "background": "Yusuf, 43, in New York City. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "I want everyone to have a say, even if it takes a little longer.",
+          "firstImpression": "I'll usually get things started with a suggestion."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Queens",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Flushing",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11354"
+  },
+  "facets": [],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0189",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Flushing",
+        "Chinatown"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0189",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784174400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0035",
+      "to": "ny-0189",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1787695200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0038",
+      "to": "ny-0189",
+      "type": "knows",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1787151600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0042",
+      "to": "ny-0189",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1788274800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0189",
+      "type": "knows",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1784174400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0064",
+      "to": "ny-0189",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1784174400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0074",
+      "to": "ny-0189",
+      "type": "knows",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1784836800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0087",
+      "to": "ny-0189",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1789704000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0189",
+      "type": "knows",
+      "strength": 0.39,
+      "explicit": true,
+      "createdAt": 1784174400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0189",
+      "type": "vouched_for",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1784174400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0189",
+      "to": "ny-0038",
+      "type": "vouched_for",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1787842800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0189",
+    "name": "Yusuf Harero",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "never_replies",
+    "gender": "man",
+    "community": "nyc:family",
+    "workplace": {
+      "id": "wp-nyc-20",
+      "descriptor": "a 12-person pediatric dental practice in Chinatown"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        4,
+        6
+      ],
+      "homeArea": "Flushing",
+      "workArea": "Chinatown"
+    },
+    "relationships": [
+      {
+        "to": "ny-0035",
+        "type": "coworker",
+        "closeness": 0.42
+      },
+      {
+        "to": "ny-0038",
+        "type": "friend",
+        "closeness": 0.5
+      },
+      {
+        "to": "ny-0042",
+        "type": "coworker",
+        "closeness": 0.71
+      },
+      {
+        "to": "ny-0054",
+        "type": "friend",
+        "closeness": 0.6
+      },
+      {
+        "to": "ny-0064",
+        "type": "coworker",
+        "closeness": 0.42
+      },
+      {
+        "to": "ny-0074",
+        "type": "coworker",
+        "closeness": 0.52
+      },
+      {
+        "to": "ny-0087",
+        "type": "coworker",
+        "closeness": 0.72
+      },
+      {
+        "to": "ny-0100",
+        "type": "coworker",
+        "closeness": 0.39
+      }
+    ],
+    "hidden": {
+      "trueAge": 43,
+      "interests": [
+        "parenting",
+        "rock_music",
+        "volunteering",
+        "dogs",
+        "meditation",
+        "dancing",
+        "startups"
+      ],
+      "skills": [
+        "drums"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.53,
+          "lapsesAt": 1788921070658
+        },
+        {
+          "id": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "strength": 0.5,
+          "lapsesAt": 1855575767748
+        }
+      ],
+      "boundaries": [
+        "no romantic setups unless asked",
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          38,
+          47
+        ]
+      },
+      "socialEnergy": 0.2514545898316574,
+      "preferredGroupSize": 3,
+      "capacity": 0.19370978646910034,
+      "responsiveness": {
+        "latencyMedianMin": 997,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.9367719958460499
+      },
+      "verbosity": 0.23471563142125507,
+      "style": "sarcastic",
+      "flakiness": 0.39778480232133806,
+      "honesty": 0.9572779273614287,
+      "openness": 0.3054667099162798,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "parenting",
+        "rock_music",
+        "volunteering",
+        "dogs",
+        "meditation",
+        "dancing",
+        "startups"
+      ],
+      "statedSkills": [
+        "drums"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1785729600000
+        },
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1785297600000
+        }
+      ],
+      "claimedAge": 43,
+      "bio": "Yusuf, 43, is the office manager for a small pediatric dental practice in Chinatown and lives in Flushing. He drums in a weekend rock band, meditates before work, and walks friendly dogs around a local park. He’s usually buried in office calls and volunteer projects, so his replies can be slow.",
+      "voiceSample": "Find two adults to help move a couch near Flushing. Bonus if they lift without complaining."
+    },
+    "personaTexture": {
+      "occupation": "Office manager",
+      "routine": "He wakes around 7 a.m., sleeps around 10 p.m., and keeps Mon, Thu, and Sat evenings free for messages. The rest of the week is mostly dental office, volunteering, and drum practice.",
+      "availability": "Mon, Thu, and Sat evenings after 7; slow other times",
+      "voiceSamples": [
+        "Find two adults to help move a couch near Flushing. Bonus if they lift without complaining.",
+        "Find a founder meetup that isn’t a loud venue. Quiet coffee or a walk, please.",
+        "Mark Mon, Thu, and Sat after 7 as my actual human time. The rest is chaos."
+      ],
+      "offers": [
+        "I can help brainstorm founder messaging for 30 minutes.",
+        "I can drum for a short community event or startup demo.",
+        "I can walk a friendly dog for an hour if it’s nearby."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 4,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0189",
+    "trueAge": 43,
+    "birth": {
+      "date": "1983-10-08",
+      "localTime": "18:17",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1983-10-08T22:17:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Aries",
+      "sunLongitude": 195.0656,
+      "ascendantLongitude": 12.4781
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0189/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 71915,
+      "sha256": "5681876e99b59b338a2f32eb528f48bb0266033b8d33e66dc9f71de33846f4ac"
+    }
+  ]
+}

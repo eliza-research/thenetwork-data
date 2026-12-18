@@ -1,0 +1,461 @@
+{
+  "synthetic": true,
+  "id": "ny-0161",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0161",
+    "name": "Thabo Savdell",
+    "homeCity": "nyc",
+    "state": "receiving",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0048",
+    "joinedAt": 1785870000000,
+    "age": 41,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Fort Greene",
+      "borough": "Brooklyn",
+      "bio": "I live in Fort Greene and am gradually replacing the missing buttons on a favorite coat. I decided to use a different color for each one as a small experiment.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-347-555-0119",
+        "email": "member+ny-0161@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 2,
+      "birth": {
+        "date": "1985-03-02",
+        "localTime": "04:03",
+        "timeZone": "America/Chicago",
+        "city": "Austin, TX",
+        "latitude": 30.27,
+        "longitude": -97.74,
+        "utc": "1985-03-02T10:03:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Capricorn",
+        "sunLongitude": 341.7742,
+        "ascendantLongitude": 287.8476
+      },
+      "detail": {
+        "background": "Thabo, 41, in New York City.",
+        "personality": {
+          "motivation": "A certain sound can bring a whole day back to me.",
+          "firstImpression": "I usually turn up a few minutes early with a plan."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like knowing what we'll do and roughly how long it'll take.",
+            "facetId": "ny-0161:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Fort Greene",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11205"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0161:interview:01",
+      "memberId": "ny-0161",
+      "kind": "trait",
+      "value": "I like knowing what we'll do and roughly how long it'll take.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0161:i0",
+      "memberId": "ny-0161",
+      "objective": "meet some new people",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1791486000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0161",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Fort Greene",
+        "Lower East Side"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0048",
+      "to": "ny-0161",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785870000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0006",
+      "to": "ny-0161",
+      "type": "knows",
+      "strength": 0.67,
+      "explicit": true,
+      "createdAt": 1789099200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0039",
+      "to": "ny-0161",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1786233600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0048",
+      "to": "ny-0161",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1785870000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0141",
+      "to": "ny-0161",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1791655200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0157",
+      "to": "ny-0161",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1785870000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0161",
+      "to": "ny-0165",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1790553600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0161",
+      "to": "ny-0203",
+      "type": "knows",
+      "strength": 0.39,
+      "explicit": true,
+      "createdAt": 1791255600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0048",
+      "to": "ny-0161",
+      "type": "vouched_for",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1785870000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0161",
+    "name": "Thabo Savdell",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "man",
+    "community": "nyc:music",
+    "workplace": {
+      "id": "wp-nyc-22",
+      "descriptor": "a 20-person recording studio in Lower East Side"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "homeArea": "Fort Greene",
+      "workArea": "Lower East Side"
+    },
+    "relationships": [
+      {
+        "to": "ny-0006",
+        "type": "coworker",
+        "closeness": 0.67
+      },
+      {
+        "to": "ny-0039",
+        "type": "friend",
+        "closeness": 0.56
+      },
+      {
+        "to": "ny-0048",
+        "type": "friend",
+        "closeness": 0.59
+      },
+      {
+        "to": "ny-0141",
+        "type": "coworker",
+        "closeness": 0.41
+      },
+      {
+        "to": "ny-0157",
+        "type": "coworker",
+        "closeness": 0.49
+      },
+      {
+        "to": "ny-0165",
+        "type": "friend",
+        "closeness": 0.55
+      },
+      {
+        "to": "ny-0203",
+        "type": "coworker",
+        "closeness": 0.39
+      }
+    ],
+    "hidden": {
+      "trueAge": 41,
+      "interests": [
+        "wine",
+        "board_games",
+        "yoga",
+        "electronic_music",
+        "dancing"
+      ],
+      "skills": [
+        "interview_practice"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.73,
+          "lapsesAt": 1818763778415
+        },
+        {
+          "id": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "strength": 0.86,
+          "lapsesAt": 1801206433943
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          33,
+          49
+        ]
+      },
+      "socialEnergy": 0.14588162771221777,
+      "preferredGroupSize": 2,
+      "capacity": 0.40735574158544313,
+      "responsiveness": {
+        "latencyMedianMin": 177,
+        "latencySigma": 1,
+        "ignoreProb": 0.17612146761275133
+      },
+      "verbosity": 0.4016769579582682,
+      "style": "formal",
+      "flakiness": 0.024666963964328173,
+      "honesty": 0.9514427516143769,
+      "openness": 0.6577436521946949,
+      "privateDisclosure": {
+        "fact": "is recovering from a burnout leave from work",
+        "canary": "MM-5181-ZEBRA"
+      },
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "wine",
+        "board_games",
+        "yoga",
+        "electronic_music",
+        "dancing"
+      ],
+      "statedSkills": [
+        "interview_practice"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1786302000000
+        },
+        {
+          "desireId": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "statedAt": 1785870000000
+        }
+      ],
+      "claimedAge": 41,
+      "bio": "Thabo Savdell, 41, lives in Fort Greene and coordinates recording sessions at a 20-person studio on the Lower East Side. He enjoys natural wine, board games, yoga, and electronic music, and is happiest dancing or talking with a few people rather than in a crowd.",
+      "voiceSample": "Please help me find a relaxed plan for Wednesday evening, ideally with just a few people."
+    },
+    "personaTexture": {
+      "occupation": "Studio session coordinator",
+      "routine": "He usually wakes around 8 a.m. and goes to bed around midnight. His free evenings are Sunday, Monday, Wednesday, and Friday; the rest of the week often follows the studio’s session schedule.",
+      "availability": "Sunday, Monday, Wednesday, and Friday evenings",
+      "voiceSamples": [
+        "Please help me find a relaxed plan for Wednesday evening, ideally with just a few people.",
+        "Could you suggest a board game that works well for four players and does not take too long to explain?",
+        "Please help me prepare a few thoughtful questions for a mock interview."
+      ],
+      "offers": [
+        "I would happily run a mock interview and share constructive feedback.",
+        "I would be glad to teach someone a board game over a quiet evening."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 2,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0161",
+    "trueAge": 41,
+    "birth": {
+      "date": "1985-03-02",
+      "localTime": "04:03",
+      "timeZone": "America/Chicago",
+      "city": "Austin, TX",
+      "latitude": 30.27,
+      "longitude": -97.74,
+      "utc": "1985-03-02T10:03:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Capricorn",
+      "sunLongitude": 341.7742,
+      "ascendantLongitude": 287.8476
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0161/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 61667,
+      "sha256": "cdc8b400ee0a53379be2b3cc8c4224312a4abf298c652d6375b83c1bcd765206"
+    },
+    {
+      "path": "../images/ny-0161/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68672,
+      "sha256": "b9df94e81f7f5762e9511b767af3f0d9c8ed7407699ce6dc000fdbbc829f56cb"
+    }
+  ]
+}

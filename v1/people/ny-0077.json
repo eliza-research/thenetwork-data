@@ -1,0 +1,557 @@
+{
+  "synthetic": true,
+  "id": "ny-0077",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0077",
+    "name": "Bilal Banobury",
+    "homeCity": "nyc",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0121",
+    "joinedAt": 1790589600000,
+    "age": 39,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Greenpoint",
+      "borough": "Brooklyn",
+      "bio": "I read lying on the couch in Greenpoint with a cup balanced in a very unreliable place. I'd like to learn enough ceramics to make a proper cup and saucer.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hey, I’ve got a free evening—can you find me a low-key ceramics class to try?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-917-555-0106",
+        "email": "member+ny-0077@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 6,
+      "birth": {
+        "date": "1987-05-09",
+        "localTime": "06:12",
+        "timeZone": "America/New_York",
+        "city": "Atlanta, GA",
+        "latitude": 33.75,
+        "longitude": -84.39,
+        "utc": "1987-05-09T10:12:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Taurus",
+        "sunLongitude": 48.2637,
+        "ascendantLongitude": 37.1763
+      },
+      "detail": {
+        "background": "Bilal, 39, lives near Greenpoint. Into reading fiction, ceramics.",
+        "personality": {
+          "motivation": "Little rituals matter to me, especially the ones I can keep on a busy week.",
+          "firstImpression": "People tell me I sound calm even when I'm a little nervous."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like staying with one question for a good long while.",
+            "facetId": "ny-0077:interview:01"
+          },
+          {
+            "question": "What part of reading fiction draws you in?",
+            "answer": "I especially like collections where the short stories share a setting.",
+            "facetId": "ny-0077:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Greenpoint",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11222"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0077:f00",
+      "memberId": "ny-0077",
+      "kind": "interest",
+      "value": "reading fiction",
+      "tags": [
+        "books",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1790589600000,
+      "source": "chat",
+      "observedAt": 1790589600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0077:f01",
+      "memberId": "ny-0077",
+      "kind": "interest",
+      "value": "ceramics",
+      "tags": [
+        "ceramics",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790589600000,
+      "source": "chat",
+      "observedAt": 1791046476000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0077:f02",
+      "memberId": "ny-0077",
+      "kind": "fact",
+      "value": "lives near Greenpoint",
+      "tags": [
+        "neighborhood",
+        "greenpoint"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790589600000,
+      "source": "chat",
+      "observedAt": 1791503352000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0077:interview:01",
+      "memberId": "ny-0077",
+      "kind": "trait",
+      "value": "I like staying with one question for a good long while.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0077:interview:02",
+      "memberId": "ny-0077",
+      "kind": "interest",
+      "value": "I especially like collections where the short stories share a setting.",
+      "tags": [
+        "books",
+        "short_fiction"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0077:i0",
+      "memberId": "ny-0077",
+      "objective": "try ceramics",
+      "category": "growth",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791021600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0077",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Greenpoint",
+        "Flushing"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0077",
+      "to": "ny-0060",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791122400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0121",
+      "to": "ny-0077",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790589600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0052",
+      "to": "ny-0077",
+      "type": "knows",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1790589600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0053",
+      "to": "ny-0077",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1790589600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0060",
+      "to": "ny-0077",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1791122400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0062",
+      "to": "ny-0077",
+      "type": "knows",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1790589600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0073",
+      "to": "ny-0077",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1790589600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0077",
+      "to": "ny-0092",
+      "type": "knows",
+      "strength": 0.54,
+      "explicit": true,
+      "createdAt": 1790589600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0077",
+      "to": "ny-0121",
+      "type": "knows",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1790589600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0077",
+      "to": "ny-0236",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1791763200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0077",
+      "to": "ny-0237",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1790589600000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0077",
+    "name": "Bilal Banobury",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "very_active",
+    "gender": "man",
+    "community": "nyc:ideas_civic",
+    "workplace": {
+      "id": "wp-nyc-11",
+      "descriptor": "a 12-person neighborhood bakery in Flushing"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        2
+      ],
+      "homeArea": "Greenpoint",
+      "workArea": "Flushing"
+    },
+    "relationships": [
+      {
+        "to": "ny-0052",
+        "type": "coworker",
+        "closeness": 0.65
+      },
+      {
+        "to": "ny-0053",
+        "type": "friend",
+        "closeness": 0.82
+      },
+      {
+        "to": "ny-0060",
+        "type": "friend",
+        "closeness": 0.72
+      },
+      {
+        "to": "ny-0062",
+        "type": "friend",
+        "closeness": 0.84
+      },
+      {
+        "to": "ny-0073",
+        "type": "coworker",
+        "closeness": 0.72
+      },
+      {
+        "to": "ny-0092",
+        "type": "coworker",
+        "closeness": 0.54
+      },
+      {
+        "to": "ny-0121",
+        "type": "friend",
+        "closeness": 0.76
+      },
+      {
+        "to": "ny-0236",
+        "type": "friend",
+        "closeness": 0.91
+      },
+      {
+        "to": "ny-0237",
+        "type": "friend",
+        "closeness": 0.59
+      }
+    ],
+    "hidden": {
+      "trueAge": 39,
+      "interests": [
+        "books",
+        "ceramics",
+        "cycling"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "strength": 0.8,
+          "lapsesAt": 1822380474205
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          34,
+          48
+        ]
+      },
+      "socialEnergy": 0.7308042868914381,
+      "preferredGroupSize": 4,
+      "capacity": 1,
+      "responsiveness": {
+        "latencyMedianMin": 12,
+        "latencySigma": 0.8,
+        "ignoreProb": 0
+      },
+      "verbosity": 0.63532792280993,
+      "style": "warm",
+      "flakiness": 0.058562141783333674,
+      "honesty": 0.8866379762301221,
+      "openness": 0.1850974623504274,
+      "privateDisclosure": {
+        "fact": "is behind on rent and stressed about money",
+        "canary": "ZU-5923-ORCHID"
+      },
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "books",
+        "ceramics",
+        "cycling"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "statedAt": 1791021600000
+        }
+      ],
+      "claimedAge": 39,
+      "bio": "Bilal Banobury, 39, lives in Greenpoint and works at a 12-person neighborhood bakery in Flushing, where he helps with prep and the counter. He’s usually up for a spontaneous plan, and likes getting in a bike ride or settling down with a novel.",
+      "voiceSample": "Hey, I’ve got a free evening—can you find me a low-key ceramics class to try?"
+    },
+    "personaTexture": {
+      "occupation": "Bakery prep cook",
+      "routine": "He usually wakes around 7 a.m. and turns in around 10 p.m. His free evenings are Sunday, Monday, and Tuesday; he fits in fiction and cycling around the rest of his week.",
+      "availability": "Sunday–Tuesday evenings",
+      "voiceSamples": [
+        "Hey, I’ve got a free evening—can you find me a low-key ceramics class to try?",
+        "I’m thinking of a bike ride after work. Something scenic, not too ambitious—any ideas?",
+        "I just finished a novel with a great ending. Help me pick what to read next?"
+      ],
+      "offers": [
+        "I’d happily join someone for a casual bike ride.",
+        "I’m up for swapping fiction recommendations."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 6,
+        "interests": [
+          "books",
+          "ceramics"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0077",
+    "trueAge": 39,
+    "birth": {
+      "date": "1987-05-09",
+      "localTime": "06:12",
+      "timeZone": "America/New_York",
+      "city": "Atlanta, GA",
+      "latitude": 33.75,
+      "longitude": -84.39,
+      "utc": "1987-05-09T10:12:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Taurus",
+      "sunLongitude": 48.2637,
+      "ascendantLongitude": 37.1763
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0077/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 69128,
+      "sha256": "df039c0c254537aa89303a89df6de6bde2a1dfb8d1b8c428cf09c50f03c2ad14"
+    },
+    {
+      "path": "../images/ny-0077/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 58251,
+      "sha256": "bf3a86e4c343881ff824873ad621c92640b59b592fc3a5d9239cacd68faca0d5"
+    }
+  ]
+}

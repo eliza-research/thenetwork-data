@@ -1,0 +1,707 @@
+{
+  "synthetic": true,
+  "id": "ny-0021",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0021",
+    "name": "Tariq Faraanza",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0082",
+    "joinedAt": 1790884800000,
+    "age": 23,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1791402390553,
+        "lastSyncAt": 1791402390553,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Mott Haven",
+      "borough": "Bronx",
+      "occupation": "Post-production coordinator",
+      "bio": "My favorite part of post-production is seeing what a single cut does to a dance scene. I've tried a few of the steps at home in Mott Haven with mixed results.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Can you help me think of an easy plan for Wednesday? I’m hoping to meet people without making it feel like networking.",
+          "I just watched a film with an ending I can’t stop turning over. Want to help me put my thoughts into words?"
+        ]
+      },
+      "routine": "He’s usually up around 6 a.m. and aims to be asleep by 11 p.m. His evenings are generally open on Mondays and Wednesdays.",
+      "availability": "Monday and Wednesday evenings",
+      "contact": {
+        "phone": "+1-917-555-0194",
+        "email": "member+ny-0021@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 25,
+      "birth": {
+        "date": "2003-02-21",
+        "localTime": "07:50",
+        "timeZone": "America/New_York",
+        "city": "Newark, NJ",
+        "latitude": 40.74,
+        "longitude": -74.17,
+        "utc": "2003-02-21T12:50:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Pisces",
+        "sunLongitude": 332.4748,
+        "ascendantLongitude": 358.8909
+      },
+      "detail": {
+        "background": "Tariq, 23, lives near Mott Haven. Works as Post-production coordinator. Into film and cinema, philosophy, dancing.",
+        "personality": {
+          "motivation": "I find it easier to describe a memory through color or sound.",
+          "firstImpression": "I'm a bit of a daydreamer until someone starts telling a story."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I find it easier to talk when my hands have something to do.",
+            "facetId": "ny-0021:interview:01"
+          },
+          {
+            "question": "What part of philosophy draws you in?",
+            "answer": "I especially like ethical puzzles that come up in ordinary life.",
+            "facetId": "ny-0021:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Bronx",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Mott Haven",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10454"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0021:f00",
+      "memberId": "ny-0021",
+      "kind": "interest",
+      "value": "film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1790884800000,
+      "source": "chat",
+      "observedAt": 1790884800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0021:f01",
+      "memberId": "ny-0021",
+      "kind": "interest",
+      "value": "philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1790884800000,
+      "source": "chat",
+      "observedAt": 1791232452000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0021:f02",
+      "memberId": "ny-0021",
+      "kind": "interest",
+      "value": "dancing",
+      "tags": [
+        "dancing",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1790884800000,
+      "source": "chat",
+      "observedAt": 1791580104000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0021:f03",
+      "memberId": "ny-0021",
+      "kind": "skill",
+      "value": "throws pottery",
+      "tags": [
+        "pottery_wheel",
+        "ceramics"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790884800000,
+      "source": "chat",
+      "observedAt": 1790988155999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0021:f04",
+      "memberId": "ny-0021",
+      "kind": "offer",
+      "value": "I can swap film recommendations and talk through what we loved about them.",
+      "tags": [
+        "film"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790884800000,
+      "source": "chat",
+      "observedAt": 1791335808000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0021:f05",
+      "memberId": "ny-0021",
+      "kind": "boundary",
+      "value": "Please don’t set me up romantically unless I ask.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790884800000,
+      "source": "chat",
+      "observedAt": 1791683460000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0021:f06",
+      "memberId": "ny-0021",
+      "kind": "fact",
+      "value": "lives near Mott Haven",
+      "tags": [
+        "neighborhood",
+        "mott_haven"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790884800000,
+      "source": "chat",
+      "observedAt": 1791091511999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0021:f07",
+      "memberId": "ny-0021",
+      "kind": "fact",
+      "value": "works as Post-production coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790884800000,
+      "source": "chat",
+      "observedAt": 1791439163999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0021:f08",
+      "memberId": "ny-0021",
+      "kind": "availability_pattern",
+      "value": "Monday and Wednesday evenings",
+      "tags": [
+        "evening:mon",
+        "evening:wed",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790884800000,
+      "source": "chat",
+      "observedAt": 1791786816000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0021:s09",
+      "memberId": "ny-0021",
+      "kind": "interest",
+      "value": "posts photos of dancing",
+      "tags": [
+        "dancing",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.79,
+      "validFrom": 1784050644905,
+      "source": "instagram",
+      "observedAt": 1784050644905,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0021:s10",
+      "memberId": "ny-0021",
+      "kind": "interest",
+      "value": "posts photos of hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.53,
+      "validFrom": 1774440872563,
+      "source": "instagram",
+      "observedAt": 1774440872563,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0021:s11",
+      "memberId": "ny-0021",
+      "kind": "fact",
+      "value": "often posts from around Mott Haven",
+      "tags": [
+        "place",
+        "mott_haven"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1784066851745,
+      "source": "instagram",
+      "observedAt": 1784066851745,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0021:interview:01",
+      "memberId": "ny-0021",
+      "kind": "trait",
+      "value": "I find it easier to talk when my hands have something to do.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0021:interview:02",
+      "memberId": "ny-0021",
+      "kind": "interest",
+      "value": "I especially like ethical puzzles that come up in ordinary life.",
+      "tags": [
+        "philosophy",
+        "everyday_ethics"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0021:i0",
+      "memberId": "ny-0021",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I’d like to make a few new friends in the city and find people for relaxed plans that could become a regular thing. (format: small_group; tags: friends)",
+      "desiredPeople": "People who are warm, curious, and up for low-key hangs or a good conversation.",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791662400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0021",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Mott Haven",
+        "Prospect Heights"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0082",
+      "to": "ny-0021",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790884800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0016",
+      "to": "ny-0021",
+      "type": "knows",
+      "strength": 0.38,
+      "explicit": true,
+      "createdAt": 1790884800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0021",
+      "to": "ny-0115",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1790884800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0021",
+      "to": "ny-0177",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1790884800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0021",
+      "to": "ny-0229",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1790884800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0082",
+      "to": "ny-0021",
+      "type": "vouched_for",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1790884800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0021",
+    "name": "Tariq Faraanza",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "nyc:arts",
+    "workplace": {
+      "id": "wp-nyc-08",
+      "descriptor": "a 120-person independent film production company in Prospect Heights"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        3
+      ],
+      "homeArea": "Mott Haven",
+      "workArea": "Prospect Heights"
+    },
+    "relationships": [
+      {
+        "to": "ny-0016",
+        "type": "friend",
+        "closeness": 0.38
+      },
+      {
+        "to": "ny-0115",
+        "type": "coworker",
+        "closeness": 0.73
+      },
+      {
+        "to": "ny-0177",
+        "type": "friend",
+        "closeness": 0.61
+      },
+      {
+        "to": "ny-0229",
+        "type": "coworker",
+        "closeness": 0.51
+      }
+    ],
+    "hidden": {
+      "trueAge": 23,
+      "interests": [
+        "wine",
+        "film",
+        "philosophy",
+        "dancing"
+      ],
+      "skills": [
+        "pottery_wheel"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1851882393167
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking",
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          18,
+          29
+        ]
+      },
+      "socialEnergy": 0.6276861232227496,
+      "preferredGroupSize": 4,
+      "capacity": 0.8093376129653701,
+      "responsiveness": {
+        "latencyMedianMin": 28,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.0393560130914391
+      },
+      "verbosity": 0.45069136056440606,
+      "style": "warm",
+      "flakiness": 0.07005018777001605,
+      "honesty": 0.8646231537684798,
+      "openness": 0.49771882262962797,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "wine",
+        "film",
+        "philosophy",
+        "dancing"
+      ],
+      "statedSkills": [
+        "pottery_wheel"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791662400000
+        }
+      ],
+      "claimedAge": 23,
+      "bio": "Tariq Faraanza, 23, recently moved to Mott Haven and is still getting to know the city. He coordinates post-production at an independent film company in Prospect Heights, throws pottery, and is always up for talking cinema, philosophy, dancing, or natural wine somewhere low-key.",
+      "voiceSample": "Can you help me think of an easy plan for Wednesday? I’m hoping to meet people without making it feel like networking."
+    },
+    "personaTexture": {
+      "occupation": "Post-production coordinator",
+      "routine": "He’s usually up around 6 a.m. and aims to be asleep by 11 p.m. His evenings are generally open on Mondays and Wednesdays.",
+      "availability": "Monday and Wednesday evenings",
+      "voiceSamples": [
+        "Can you help me think of an easy plan for Wednesday? I’m hoping to meet people without making it feel like networking.",
+        "I just watched a film with an ending I can’t stop turning over. Want to help me put my thoughts into words?",
+        "I’ve got Monday evening free—could you suggest something social that isn’t a bar?"
+      ],
+      "offers": [
+        "I can swap film recommendations and talk through what we loved about them.",
+        "I’d happily show someone a few beginner pottery techniques.",
+        "I’m up for dancing somewhere that isn’t centered on drinking."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 25,
+        "interests": [
+          "film",
+          "philosophy",
+          "dancing"
+        ],
+        "skills": [
+          "pottery_wheel"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1791402390553,
+          "lastSyncAt": 1791402390553,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "ny-0021:s09": {
+          "truth": "correct"
+        },
+        "ny-0021:s10": {
+          "truth": "wrong_inference",
+          "note": "a friend's hobby they appear in"
+        },
+        "ny-0021:s11": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0021",
+    "trueAge": 23,
+    "birth": {
+      "date": "2003-02-21",
+      "localTime": "07:50",
+      "timeZone": "America/New_York",
+      "city": "Newark, NJ",
+      "latitude": 40.74,
+      "longitude": -74.17,
+      "utc": "2003-02-21T12:50:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Pisces",
+      "sunLongitude": 332.4748,
+      "ascendantLongitude": 358.8909
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0021/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59539,
+      "sha256": "33dafd56bc046c196cd9588383fce01dbdab08dc6ab50e94747f0377b7e4eb94"
+    },
+    {
+      "path": "../images/ny-0021/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 69164,
+      "sha256": "70ac146ba3bdf70ba880d27056dbda647717378c02376cae01bfc68462ed890e"
+    },
+    {
+      "path": "../images/ny-0021/03.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 85660,
+      "sha256": "83ca5050c634e80c32df0842e47e4b5cc49b02fd418f4e045fe4d933a74b7fed"
+    }
+  ]
+}

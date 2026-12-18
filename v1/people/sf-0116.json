@@ -1,0 +1,404 @@
+{
+  "synthetic": true,
+  "id": "sf-0116",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0116",
+    "name": "Yuna Temski",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0052",
+    "joinedAt": 1783245600000,
+    "age": 30,
+    "unansweredProactive": 2,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Nob Hill",
+      "bio": "Nob Hill. I want to get to know a few people close enough to walk over for a short break. I know a staircase with an excellent landing for a rest.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-510-555-0166",
+        "email": "member+sf-0116@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 2,
+      "birth": {
+        "date": "1995-11-11",
+        "localTime": "05:22",
+        "timeZone": "America/Chicago",
+        "city": "Chicago, IL",
+        "latitude": 41.88,
+        "longitude": -87.63,
+        "utc": "1995-11-11T11:22:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Scorpio",
+        "sunLongitude": 228.5911,
+        "ascendantLongitude": 213.5744
+      },
+      "detail": {
+        "background": "Yuna, 30, in San Francisco.",
+        "personality": {
+          "motivation": "I keep coming back to the same puzzle until I understand why it works.",
+          "firstImpression": "I usually start with one question and stay with the answer for a while."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Nob Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0116:i0",
+      "memberId": "sf-0116",
+      "objective": "meet some new people",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1784455200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0116",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Nob Hill",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0052",
+      "to": "sf-0116",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783245600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0006",
+      "to": "sf-0116",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1790758800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0052",
+      "to": "sf-0116",
+      "type": "knows",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1783245600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0116",
+      "to": "sf-0138",
+      "type": "knows",
+      "strength": 0.26,
+      "explicit": true,
+      "createdAt": 1783245600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0116",
+      "to": "sf-0153",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1784422800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0116",
+      "to": "sf-0240",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1786312800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0052",
+      "to": "sf-0116",
+      "type": "vouched_for",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1783245600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0116",
+    "name": "Yuna Temski",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "never_replies",
+    "gender": "woman",
+    "community": "sf:sports_games",
+    "workplace": {
+      "id": "wp-sf-24",
+      "descriptor": "a 20-person board game cafe in SoMa"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        4,
+        5,
+        6
+      ],
+      "homeArea": "Nob Hill",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0006",
+        "type": "coworker",
+        "closeness": 0.72
+      },
+      {
+        "to": "sf-0052",
+        "type": "friend",
+        "closeness": 0.92
+      },
+      {
+        "to": "sf-0138",
+        "type": "friend",
+        "closeness": 0.26
+      },
+      {
+        "to": "sf-0153",
+        "type": "coworker",
+        "closeness": 0.47
+      },
+      {
+        "to": "sf-0240",
+        "type": "coworker",
+        "closeness": 0.42
+      }
+    ],
+    "hidden": {
+      "trueAge": 30,
+      "interests": [
+        "gardening",
+        "jazz",
+        "board_games",
+        "ai"
+      ],
+      "skills": [
+        "piano",
+        "moving_help"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.42,
+          "lapsesAt": 1823180805003
+        },
+        {
+          "id": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "strength": 0.62,
+          "lapsesAt": 1886860225712
+        }
+      ],
+      "boundaries": [
+        "no networking-heavy events",
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          26,
+          36
+        ]
+      },
+      "socialEnergy": 0.26693251698230513,
+      "preferredGroupSize": 3,
+      "capacity": 0.0941865136890462,
+      "responsiveness": {
+        "latencyMedianMin": 1211,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.9344116554656624
+      },
+      "verbosity": 0.14555115995134296,
+      "style": "terse",
+      "flakiness": 0.3781935482868496,
+      "honesty": 0.9839066795888357,
+      "openness": 0.3639085369040106,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "gardening",
+        "jazz",
+        "board_games",
+        "ai"
+      ],
+      "statedSkills": [
+        "piano",
+        "moving_help"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1784455200000
+        },
+        {
+          "desireId": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "statedAt": 1784282400000
+        }
+      ],
+      "claimedAge": 30,
+      "bio": "Yuna Temski, 30, lives in Nob Hill and keeps the game shelves in order at a 20-person board game cafe in SoMa. She grows herbs in window boxes, plays piano, and has a truck and strong arms for hauling oversized game boxes.",
+      "voiceSample": "Remind me to water the basil before work."
+    },
+    "personaTexture": {
+      "occupation": "Cafe floor lead",
+      "routine": "She’s usually up around 7am and turns in around midnight, with work keeping her busy and sometimes slow to reply. She’s generally free Thursday, Friday, and Saturday evenings.",
+      "availability": "Thu/Fri before 9pm; Saturday evenings",
+      "voiceSamples": [
+        "Remind me to water the basil before work.",
+        "Find a beginner-friendly jazz night, not too late.",
+        "Explain transformers in plain English. Short version."
+      ],
+      "offers": [
+        "I can teach you a board game over coffee.",
+        "I’m happy to help haul plants or furniture.",
+        "I can play a few piano tunes."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 2,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0116",
+    "trueAge": 30,
+    "birth": {
+      "date": "1995-11-11",
+      "localTime": "05:22",
+      "timeZone": "America/Chicago",
+      "city": "Chicago, IL",
+      "latitude": 41.88,
+      "longitude": -87.63,
+      "utc": "1995-11-11T11:22:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Scorpio",
+      "sunLongitude": 228.5911,
+      "ascendantLongitude": 213.5744
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0116/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 60638,
+      "sha256": "008bc6888a5b33c5fb694a931643ac39f5ed7390f75bacff81a85782fa7753e7"
+    },
+    {
+      "path": "../images/sf-0116/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 76915,
+      "sha256": "fe0e00fa8628557e2ff749ed485912fb3369282dda654aedcb750a8b1fc66b81"
+    }
+  ]
+}

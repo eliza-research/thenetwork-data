@@ -1,0 +1,574 @@
+{
+  "synthetic": true,
+  "id": "sf-0136",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0136",
+    "name": "Thandiwe Wenwick",
+    "homeCity": "sf",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        21,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0131",
+    "joinedAt": 1789182000000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "x",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790823683719,
+        "lastSyncAt": 1790823683719,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "SoMa",
+      "occupation": "Clinic Data Analyst",
+      "bio": "I analyze clinic data in SoMa. We rotate board games on family nights. The old couch has to move before there's room to open the really big box.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "Couch move. Need 2 people. SoMa."
+        ]
+      },
+      "contact": {
+        "phone": "+1-510-555-0174",
+        "email": "member+sf-0136@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 12,
+      "birth": {
+        "date": "1997-07-18",
+        "localTime": "11:27",
+        "timeZone": "America/New_York",
+        "city": "Miami, FL",
+        "latitude": 25.76,
+        "longitude": -80.19,
+        "utc": "1997-07-18T15:27:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Virgo",
+        "sunLongitude": 116.0343,
+        "ascendantLongitude": 178.2303
+      },
+      "detail": {
+        "background": "Thandiwe, 29, lives near SoMa. Works as Clinic Data Analyst. Into going to shows, board games, parenting.",
+        "personality": {
+          "motivation": "I like having small traditions to pass along.",
+          "firstImpression": "I'm the person who double-checks the directions on the way in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like figuring things out with someone who's also learning.",
+            "facetId": "sf-0136:interview:01"
+          },
+          {
+            "question": "What part of going to shows draws you in?",
+            "answer": "Lately I've been into catching the opening set when I go to a show.",
+            "facetId": "sf-0136:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "SoMa",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94103"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0136:f00",
+      "memberId": "sf-0136",
+      "kind": "interest",
+      "value": "going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1789182000000,
+      "source": "chat",
+      "observedAt": 1789182000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0136:f01",
+      "memberId": "sf-0136",
+      "kind": "interest",
+      "value": "board games",
+      "tags": [
+        "board_games",
+        "play"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1789182000000,
+      "source": "chat",
+      "observedAt": 1790159688000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0136:f02",
+      "memberId": "sf-0136",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1789182000000,
+      "source": "chat",
+      "observedAt": 1791137376000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0136:f03",
+      "memberId": "sf-0136",
+      "kind": "skill",
+      "value": "ML engineer",
+      "tags": [
+        "ml_engineering",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789182000000,
+      "source": "chat",
+      "observedAt": 1789472663999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0136:f04",
+      "memberId": "sf-0136",
+      "kind": "fact",
+      "value": "lives near SoMa",
+      "tags": [
+        "neighborhood",
+        "soma"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789182000000,
+      "source": "chat",
+      "observedAt": 1790450352000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0136:f05",
+      "memberId": "sf-0136",
+      "kind": "fact",
+      "value": "works as Clinic Data Analyst",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789182000000,
+      "source": "chat",
+      "observedAt": 1791428040000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0136:s06",
+      "memberId": "sf-0136",
+      "kind": "interest",
+      "value": "posts about AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.71,
+      "validFrom": 1781119005772,
+      "source": "x",
+      "observedAt": 1781119005772,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0136:interview:01",
+      "memberId": "sf-0136",
+      "kind": "trait",
+      "value": "I like figuring things out with someone who's also learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0136:interview:02",
+      "memberId": "sf-0136",
+      "kind": "interest",
+      "value": "Lately I've been into catching the opening set when I go to a show.",
+      "tags": [
+        "live_music",
+        "opening_acts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0136:i0",
+      "memberId": "sf-0136",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790305200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0136",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0131",
+      "to": "sf-0136",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789182000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0136",
+      "type": "knows",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1789182000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0136",
+      "to": "sf-0235",
+      "type": "knows",
+      "strength": 0.35,
+      "explicit": true,
+      "createdAt": 1789182000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0131",
+      "to": "sf-0136",
+      "type": "vouched_for",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1789182000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0136",
+    "name": "Thandiwe Wenwick",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "woman",
+    "community": "sf:family",
+    "workplace": {
+      "id": "wp-sf-17",
+      "descriptor": "a 12-person community health clinic in SoMa"
+    },
+    "routine": {
+      "wake": 5,
+      "sleep": 21,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        1
+      ],
+      "homeArea": "SoMa",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0029",
+        "type": "coworker",
+        "closeness": 0.66
+      },
+      {
+        "to": "sf-0235",
+        "type": "friend",
+        "closeness": 0.35
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "live_music",
+        "ai",
+        "board_games",
+        "crypto",
+        "parenting"
+      ],
+      "skills": [
+        "interview_practice",
+        "ml_engineering"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.99,
+          "lapsesAt": 1794756061960
+        },
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.7,
+          "lapsesAt": 1838633381246
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          25,
+          38
+        ]
+      },
+      "socialEnergy": 0.3755926357034154,
+      "preferredGroupSize": 3,
+      "capacity": 0.20427149043136303,
+      "responsiveness": {
+        "latencyMedianMin": 257,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.2827244121200926
+      },
+      "verbosity": 0.16887394185682592,
+      "style": "terse",
+      "flakiness": 0.16002677298440496,
+      "honesty": 0.9916818500030786,
+      "openness": 0.3618091152501844,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "live_music",
+        "ai",
+        "board_games",
+        "crypto",
+        "parenting"
+      ],
+      "statedSkills": [
+        "interview_practice",
+        "ml_engineering"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1790305200000
+        },
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1789268400000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Thandiwe, 29, works as a data analyst at a 12-person SoMa clinic and runs on a 5 a.m. to 9 p.m. schedule with young kids. She keeps free time tight, usually for ML, board games, or a quick local show.",
+      "voiceSample": "Couch move. Need 2 people. SoMa."
+    },
+    "personaTexture": {
+      "occupation": "Clinic Data Analyst",
+      "routine": "Wakes 5 a.m., works, handles kids, and winds down by 9 p.m.; Monday evenings are her main free block.",
+      "availability": "Monday evenings after 7 p.m.",
+      "voiceSamples": [
+        "Couch move. Need 2 people. SoMa.",
+        "Parents nearby? Quick meet.",
+        "Mock interview prep. ML eng."
+      ],
+      "offers": [
+        "I can do ML interview prep.",
+        "I'll host a board-game night for nearby parents.",
+        "I can help find a quick local show plan."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 12,
+        "interests": [
+          "live_music",
+          "board_games",
+          "parenting"
+        ],
+        "skills": [
+          "ml_engineering"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "x",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790823683719,
+          "lastSyncAt": 1790823683719,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "sf-0136:s06": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0136",
+    "trueAge": 29,
+    "birth": {
+      "date": "1997-07-18",
+      "localTime": "11:27",
+      "timeZone": "America/New_York",
+      "city": "Miami, FL",
+      "latitude": 25.76,
+      "longitude": -80.19,
+      "utc": "1997-07-18T15:27:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Virgo",
+      "sunLongitude": 116.0343,
+      "ascendantLongitude": 178.2303
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0136/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59058,
+      "sha256": "8af3ce49004dfc71b7c09c28811f3e9e085dc68d618234707874ca970316e657"
+    },
+    {
+      "path": "../images/sf-0136/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 47721,
+      "sha256": "00242ce2846d489c21593bcf8424fa0854deb918bb7a2c1d29b269eb6331cfee"
+    }
+  ]
+}

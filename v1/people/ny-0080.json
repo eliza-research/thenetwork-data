@@ -1,0 +1,628 @@
+{
+  "synthetic": true,
+  "id": "ny-0080",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0080",
+    "name": "Cyrus Yukiani",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0196",
+    "joinedAt": 1778853600000,
+    "age": 52,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Bushwick",
+      "borough": "Brooklyn",
+      "occupation": "Senior Planner",
+      "bio": "I plan things for a living in Bushwick and play a very impatient game of chess. I'd like to get a rock band going just for the joy of rehearsing 🎸",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": [
+          "hi! can u find easy chess buddies near bushwk for tues? ♟️🧠📍",
+          "remind me to grab guitar tabs + oil paint after work 🎸🎨🙌"
+        ]
+      },
+      "routine": "He wakes around 9am, works through the day, and keeps Monday-Thursday evenings open for chess, painting, or music scouting. He lights off around 12am after a short walk or a bit of practice.",
+      "availability": "Mon-Thu after 7pm, weekends when it's calm",
+      "contact": {
+        "phone": "+1-646-555-0137",
+        "email": "member+ny-0080@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 24,
+      "birth": {
+        "date": "1973-11-26",
+        "localTime": "22:48",
+        "timeZone": "America/New_York",
+        "city": "Newark, NJ",
+        "latitude": 40.74,
+        "longitude": -74.17,
+        "utc": "1973-11-27T03:48:00Z",
+        "sunSign": "Sagittarius",
+        "risingSign": "Leo",
+        "sunLongitude": 244.7573,
+        "ascendantLongitude": 147.4359
+      },
+      "detail": {
+        "background": "Cyrus, 52, lives near Bushwick. Works as Senior Planner. Into chess, rock music.",
+        "personality": {
+          "motivation": "I like a plan that leaves room for a detour.",
+          "firstImpression": "I can be a little theatrical when I'm trying to make someone laugh."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I find it easier to talk when my hands have something to do.",
+            "facetId": "ny-0080:interview:01"
+          },
+          {
+            "question": "What part of chess draws you in?",
+            "answer": "Lately I've been into chess endgames with surprisingly few pieces left.",
+            "facetId": "ny-0080:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Bushwick",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11237"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0080:f00",
+      "memberId": "ny-0080",
+      "kind": "interest",
+      "value": "chess",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1778853600000,
+      "source": "chat",
+      "observedAt": 1778853600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0080:f01",
+      "memberId": "ny-0080",
+      "kind": "interest",
+      "value": "rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1778853600000,
+      "source": "chat",
+      "observedAt": 1783652796000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0080:f02",
+      "memberId": "ny-0080",
+      "kind": "offer",
+      "value": "I can walk a few blocks with someone for a first chat and swap chess tips ♟️👟",
+      "tags": [
+        "chess"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778853600000,
+      "source": "chat",
+      "observedAt": 1788451992000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0080:f03",
+      "memberId": "ny-0080",
+      "kind": "fact",
+      "value": "lives near Bushwick",
+      "tags": [
+        "neighborhood",
+        "bushwick"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778853600000,
+      "source": "chat",
+      "observedAt": 1780280387999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0080:f04",
+      "memberId": "ny-0080",
+      "kind": "fact",
+      "value": "works as Senior Planner",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778853600000,
+      "source": "chat",
+      "observedAt": 1785079584000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0080:f05",
+      "memberId": "ny-0080",
+      "kind": "availability_pattern",
+      "value": "Mon-Thu after 7pm, weekends when it's calm",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:wed",
+        "evening:thu",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778853600000,
+      "source": "chat",
+      "observedAt": 1789878780000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0080:interview:01",
+      "memberId": "ny-0080",
+      "kind": "trait",
+      "value": "I find it easier to talk when my hands have something to do.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0080:interview:02",
+      "memberId": "ny-0080",
+      "kind": "interest",
+      "value": "Lately I've been into chess endgames with surprisingly few pieces left.",
+      "tags": [
+        "chess",
+        "endgames"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0080:i0",
+      "memberId": "ny-0080",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to find 2-3 nearby people for weekly low-key hangs like park walks or neighborhood conversations so I can make a few real friends. (format: small_group; tags: friends)",
+      "desiredPeople": "curious, steady Bushwick locals who like casual evening chats",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1781877600000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0080:i1",
+      "memberId": "ny-0080",
+      "objective": "start a rock band",
+      "category": "hobby",
+      "details": "I want to connect with 2-3 dependable players for a committed rock band that can meet once a week and write original songs. (format: small_group; tags: rock_music,guitar,drums,bass,vocals,band)",
+      "desiredPeople": "reliable guitarists or drummers who can commit to regular practice",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789999200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0080",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Bushwick",
+        "Greenpoint"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0080",
+      "to": "ny-0165",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790553600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0196",
+      "to": "ny-0080",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1778853600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0012",
+      "to": "ny-0080",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1791766800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0029",
+      "to": "ny-0080",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1783749600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0080",
+      "to": "ny-0106",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1786165200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0080",
+      "to": "ny-0165",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1790553600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0080",
+      "to": "ny-0185",
+      "type": "knows",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1778853600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0080",
+      "to": "ny-0196",
+      "type": "knows",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1778853600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0080",
+      "to": "ny-0204",
+      "type": "knows",
+      "strength": 0.35,
+      "explicit": true,
+      "createdAt": 1789290000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0080",
+      "to": "ny-0165",
+      "type": "vouched_for",
+      "strength": 0.86,
+      "explicit": true,
+      "createdAt": 1790553600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0196",
+      "to": "ny-0080",
+      "type": "vouched_for",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1778853600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0080",
+    "name": "Cyrus Yukiani",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "nyc:music",
+    "workplace": {
+      "id": "wp-nyc-14",
+      "descriptor": "a 120-person city planning office in Greenpoint"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "homeArea": "Bushwick",
+      "workArea": "Greenpoint"
+    },
+    "relationships": [
+      {
+        "to": "ny-0012",
+        "type": "coworker",
+        "closeness": 0.44
+      },
+      {
+        "to": "ny-0029",
+        "type": "friend",
+        "closeness": 0.33
+      },
+      {
+        "to": "ny-0106",
+        "type": "coworker",
+        "closeness": 0.68
+      },
+      {
+        "to": "ny-0165",
+        "type": "friend",
+        "closeness": 0.47
+      },
+      {
+        "to": "ny-0185",
+        "type": "coworker",
+        "closeness": 0.65
+      },
+      {
+        "to": "ny-0196",
+        "type": "friend",
+        "closeness": 0.85
+      },
+      {
+        "to": "ny-0204",
+        "type": "coworker",
+        "closeness": 0.35
+      }
+    ],
+    "hidden": {
+      "trueAge": 52,
+      "interests": [
+        "chess",
+        "rock_music",
+        "painting"
+      ],
+      "skills": [
+        "bass"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.53,
+          "lapsesAt": 1783609114950
+        },
+        {
+          "id": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "strength": 0.76,
+          "lapsesAt": 1841020122440
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          44,
+          56
+        ]
+      },
+      "socialEnergy": 0.6156778561077549,
+      "preferredGroupSize": 3,
+      "capacity": 0.3349688428703511,
+      "responsiveness": {
+        "latencyMedianMin": 34,
+        "latencySigma": 1,
+        "ignoreProb": 0.13319879689775554
+      },
+      "verbosity": 0.22988929467335895,
+      "style": "emoji-heavy",
+      "flakiness": 0.03597910740202822,
+      "honesty": 0.9644239279557951,
+      "openness": 0.6199326879339693,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "chess",
+        "rock_music",
+        "painting"
+      ],
+      "statedSkills": [
+        "bass"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1779285600000
+        },
+        {
+          "desireId": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "statedAt": 1779631200000
+        }
+      ],
+      "claimedAge": 52,
+      "bio": "Cyrus is a 52-year-old senior planner in Greenpoint who works for a mid-size public-sector office focused on neighborhood mobility. He lives in Bushwick, paints small watercolors of fire escapes, and keeps a bass in the corner of his living room.",
+      "voiceSample": "hi! can u find easy chess buddies near bushwk for tues? ♟️🧠📍"
+    },
+    "personaTexture": {
+      "occupation": "Senior Planner",
+      "routine": "He wakes around 9am, works through the day, and keeps Monday-Thursday evenings open for chess, painting, or music scouting. He lights off around 12am after a short walk or a bit of practice.",
+      "availability": "Mon-Thu after 7pm, weekends when it's calm",
+      "voiceSamples": [
+        "hi! can u find easy chess buddies near bushwk for tues? ♟️🧠📍",
+        "remind me to grab guitar tabs + oil paint after work 🎸🎨🙌",
+        "help me ask if anyone wants to jam in a park this month? 🎶🕊️🔥"
+      ],
+      "offers": [
+        "I can walk a few blocks with someone for a first chat and swap chess tips ♟️👟",
+        "I can help a new band pick a regular practice night and keep the schedule 📅🎸",
+        "I can trade bass basics for any instrument they’re learning 🎶🤝"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 24,
+        "interests": [
+          "chess",
+          "rock_music"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0080",
+    "trueAge": 52,
+    "birth": {
+      "date": "1973-11-26",
+      "localTime": "22:48",
+      "timeZone": "America/New_York",
+      "city": "Newark, NJ",
+      "latitude": 40.74,
+      "longitude": -74.17,
+      "utc": "1973-11-27T03:48:00Z",
+      "sunSign": "Sagittarius",
+      "risingSign": "Leo",
+      "sunLongitude": 244.7573,
+      "ascendantLongitude": 147.4359
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0080/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 60379,
+      "sha256": "69666520b7c9bb3c5db3ccf158f02265928855d1aba6c720d9550b6923b82911"
+    }
+  ]
+}

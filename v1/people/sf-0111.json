@@ -1,0 +1,873 @@
+{
+  "synthetic": true,
+  "id": "sf-0111",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0111",
+    "name": "Thandiwe Coranza",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0243",
+    "joinedAt": 1780084800000,
+    "age": 26,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1785069378361,
+        "lastSyncAt": 1791704062127,
+        "observations": 2
+      },
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1785541789828,
+        "lastSyncAt": 1791710299469,
+        "observations": 7
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "North Beach",
+      "occupation": "Climbing gym front-of-house lead",
+      "bio": "I lead the front desk at a climbing gym in North Beach. I collect little drawings of routes so I can remember the moves that finally got me past a difficult spot.",
+      "bioSource": "member",
+      "voice": {
+        "style": "non-native English",
+        "samples": [
+          "Can you make a short message for moving couch? I need 2 people in north beach, after 7.",
+          "Please remember I don't like early morning plan. If invite is before 8, say no.",
+          "I will help new person how to boulder on Tuesday. What should I tell them to bring?"
+        ]
+      },
+      "routine": "She wakes around 8, sleeps around 11, and keeps Monday, Tuesday, Friday, and Saturday evenings free in San Francisco. The rest of the week is for work, a show, or a short trip to New York.",
+      "availability": "Mon/Tue/Fri/Sat after 7 when in SF",
+      "secondaryCity": "nyc",
+      "contact": {
+        "phone": "+1-510-555-0140",
+        "email": "member+sf-0111@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 111,
+      "birth": {
+        "date": "2000-09-11",
+        "localTime": "12:05",
+        "timeZone": "America/Los_Angeles",
+        "city": "Seattle, WA",
+        "latitude": 47.61,
+        "longitude": -122.33,
+        "utc": "2000-09-11T19:05:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Scorpio",
+        "sunLongitude": 169.3406,
+        "ascendantLongitude": 227.7593
+      },
+      "detail": {
+        "background": "Thandiwe is 26, she/her, and splits most months between North Beach and Bay Ridge, New York. She works as a front-of-house lead at a neighborhood climbing gym, where she often helps first-time boulderers feel comfortable. Her evenings usually end with a play, a climbing session, or time at the pottery wheel.",
+        "personality": {
+          "motivation": "I enjoy taking something clumsy and making it easier to use.",
+          "firstImpression": "I listen for a while before I decide what to share."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like figuring things out with someone who's also learning.",
+            "facetId": "sf-0111:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "North Beach",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94133"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0111:f00",
+      "memberId": "sf-0111",
+      "kind": "interest",
+      "value": "bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1780084800000,
+      "source": "chat",
+      "observedAt": 1780084800000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0111:f01",
+      "memberId": "sf-0111",
+      "kind": "skill",
+      "value": "experienced climber who likes taking beginners",
+      "tags": [
+        "climbing_belay",
+        "climbing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780084800000,
+      "source": "chat",
+      "observedAt": 1784428452000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0111:f02",
+      "memberId": "sf-0111",
+      "kind": "offer",
+      "value": "I can be a patient belayer for someone trying bouldering for the first time.",
+      "tags": [
+        "climbing"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780084800000,
+      "source": "chat",
+      "observedAt": 1788772104000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0111:f03",
+      "memberId": "sf-0111",
+      "kind": "offer",
+      "value": "I can help carry a few boxes up stairs if it is a quick, low-key task.",
+      "tags": [
+        "moving_help"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780084800000,
+      "source": "chat",
+      "observedAt": 1781376155999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0111:f04",
+      "memberId": "sf-0111",
+      "kind": "offer",
+      "value": "I can join a small show-watching group where people just talk about the play, not work.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780084800000,
+      "source": "chat",
+      "observedAt": 1785719808000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0111:f05",
+      "memberId": "sf-0111",
+      "kind": "boundary",
+      "value": "I skip events that feel like job networking.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780084800000,
+      "source": "chat",
+      "observedAt": 1790063460000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0111:f06",
+      "memberId": "sf-0111",
+      "kind": "boundary",
+      "value": "I do not take on plans that start before 8 am.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780084800000,
+      "source": "chat",
+      "observedAt": 1782667511999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0111:f07",
+      "memberId": "sf-0111",
+      "kind": "preference",
+      "value": "Not interested in crypto pitches",
+      "tags": [
+        "dealbreaker:crypto"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780084800000,
+      "source": "chat",
+      "observedAt": 1787011163999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0111:f08",
+      "memberId": "sf-0111",
+      "kind": "fact",
+      "value": "lives near North Beach",
+      "tags": [
+        "neighborhood",
+        "north_beach"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780084800000,
+      "source": "chat",
+      "observedAt": 1791354816000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0111:f09",
+      "memberId": "sf-0111",
+      "kind": "fact",
+      "value": "works as Climbing gym front-of-house lead",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780084800000,
+      "source": "chat",
+      "observedAt": 1783958868000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0111:f10",
+      "memberId": "sf-0111",
+      "kind": "availability_pattern",
+      "value": "Mon/Tue/Fri/Sat after 7 when in SF",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:fri",
+        "evening:sat",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780084800000,
+      "source": "chat",
+      "observedAt": 1788302520000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0111:s11",
+      "memberId": "sf-0111",
+      "kind": "interest",
+      "value": "listens to a lot of going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.56,
+      "validFrom": 1780315083986,
+      "source": "spotify",
+      "observedAt": 1780315083986,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0111:s12",
+      "memberId": "sf-0111",
+      "kind": "interest",
+      "value": "listens to a lot of jazz",
+      "tags": [
+        "jazz",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1786933023985,
+      "source": "spotify",
+      "observedAt": 1786933023985,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0111:s13",
+      "memberId": "sf-0111",
+      "kind": "interest",
+      "value": "subscribes to newsletters about bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1779536807920,
+      "source": "gmail",
+      "observedAt": 1779536807920,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0111:s14",
+      "memberId": "sf-0111",
+      "kind": "interest",
+      "value": "receipts suggest a hardware hacking habit",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.46,
+      "validFrom": 1780433455682,
+      "source": "gmail",
+      "observedAt": 1780433455682,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0111:s15",
+      "memberId": "sf-0111",
+      "kind": "interest",
+      "value": "buys tickets for theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.66,
+      "validFrom": 1783021697722,
+      "source": "gmail",
+      "observedAt": 1783021697722,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0111:s16",
+      "memberId": "sf-0111",
+      "kind": "interest",
+      "value": "buys tickets for going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.72,
+      "validFrom": 1778997998871,
+      "source": "gmail",
+      "observedAt": 1778997998871,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0111:s17",
+      "memberId": "sf-0111",
+      "kind": "interest",
+      "value": "buys tickets for jazz",
+      "tags": [
+        "jazz",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.44,
+      "validFrom": 1786686408142,
+      "source": "gmail",
+      "observedAt": 1786686408142,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0111:s18",
+      "memberId": "sf-0111",
+      "kind": "fact",
+      "value": "work email domain suggests a design studio",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.63,
+      "validFrom": 1788786722355,
+      "source": "gmail",
+      "observedAt": 1788786722355,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0111:s19",
+      "memberId": "sf-0111",
+      "kind": "availability_pattern",
+      "value": "calendar invites cluster on mon/tue/fri/sat evenings",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:fri",
+        "evening:sat"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1789110521818,
+      "source": "gmail",
+      "observedAt": 1789110521818,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0111:interview:01",
+      "memberId": "sf-0111",
+      "kind": "trait",
+      "value": "I like figuring things out with someone who's also learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0111:i0",
+      "memberId": "sf-0111",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need help moving a couch in North Beach, preferably on a free evening between 7 and 10 pm. (format: small_group; tags: moving_help)",
+      "desiredPeople": "a steady person who can lift and does not mind stairs",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1786824000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0111",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "North Beach"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "sf-0111",
+      "city": "nyc",
+      "type": "routine",
+      "areas": [
+        "Bay Ridge"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0111",
+      "to": "sf-0221",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782990000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0243",
+      "to": "sf-0111",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1780084800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0111",
+      "to": "sf-0216",
+      "type": "knows",
+      "strength": 0.99,
+      "explicit": true,
+      "createdAt": 1787932800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0111",
+      "to": "sf-0239",
+      "type": "knows",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1789045200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0111",
+      "to": "sf-0243",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1780084800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0111",
+      "to": "sf-0221",
+      "type": "vouched_for",
+      "strength": 0.94,
+      "explicit": true,
+      "createdAt": 1782990000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0243",
+      "to": "sf-0111",
+      "type": "vouched_for",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1780084800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0111",
+    "name": "Thandiwe Coranza",
+    "homeCity": "sf",
+    "secondaryCity": "nyc",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "woman",
+    "community": "sf:arts",
+    "routine": {
+      "wake": 8,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "homeArea": "North Beach",
+      "workArea": "North Beach"
+    },
+    "relationships": [
+      {
+        "to": "sf-0216",
+        "type": "friend",
+        "closeness": 0.99
+      },
+      {
+        "to": "sf-0239",
+        "type": "friend",
+        "closeness": 0.75
+      },
+      {
+        "to": "sf-0243",
+        "type": "friend",
+        "closeness": 0.91
+      }
+    ],
+    "hidden": {
+      "trueAge": 26,
+      "interests": [
+        "theater",
+        "live_music",
+        "climbing"
+      ],
+      "skills": [
+        "climbing_belay",
+        "pottery_wheel"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.45,
+          "lapsesAt": 1789069323824
+        }
+      ],
+      "boundaries": [
+        "no networking-heavy events",
+        "no early mornings"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          21,
+          30
+        ]
+      },
+      "socialEnergy": 0.5134150392748896,
+      "preferredGroupSize": 3,
+      "capacity": 0.7163279264024699,
+      "responsiveness": {
+        "latencyMedianMin": 90,
+        "latencySigma": 1,
+        "ignoreProb": 0.06719942736832211
+      },
+      "verbosity": 0.37724656342876606,
+      "style": "non-native English",
+      "flakiness": 0.14465291528790805,
+      "honesty": 0.85182897670893,
+      "openness": 0.4931629772261443,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "theater",
+        "live_music",
+        "climbing"
+      ],
+      "statedSkills": [
+        "climbing_belay",
+        "pottery_wheel"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1781640000000
+        }
+      ],
+      "claimedAge": 26,
+      "bio": "Thandiwe is 26, she/her, and splits most months between North Beach and Bay Ridge, New York. She works as a front-of-house lead at a neighborhood climbing gym, where she often helps first-time boulderers feel comfortable. Her evenings usually end with a play, a climbing session, or time at the pottery wheel.",
+      "voiceSample": "Can you make a short message for moving couch? I need 2 people in north beach, after 7."
+    },
+    "personaTexture": {
+      "occupation": "Climbing gym front-of-house lead",
+      "routine": "She wakes around 8, sleeps around 11, and keeps Monday, Tuesday, Friday, and Saturday evenings free in San Francisco. The rest of the week is for work, a show, or a short trip to New York.",
+      "availability": "Mon/Tue/Fri/Sat after 7 when in SF",
+      "voiceSamples": [
+        "Can you make a short message for moving couch? I need 2 people in north beach, after 7.",
+        "Please remember I don't like early morning plan. If invite is before 8, say no.",
+        "I will help new person how to boulder on Tuesday. What should I tell them to bring?"
+      ],
+      "offers": [
+        "I can be a patient belayer for someone trying bouldering for the first time.",
+        "I can help carry a few boxes up stairs if it is a quick, low-key task.",
+        "I can join a small show-watching group where people just talk about the play, not work."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 111,
+        "interests": [
+          "climbing"
+        ],
+        "skills": [
+          "climbing_belay"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1785069378361,
+          "lastSyncAt": 1791704062127,
+          "observations": 2
+        },
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1785541789828,
+          "lastSyncAt": 1791710299469,
+          "observations": 7
+        }
+      ],
+      "observationTruth": {
+        "sf-0111:s11": {
+          "truth": "correct"
+        },
+        "sf-0111:s12": {
+          "truth": "wrong_inference",
+          "note": "shared account with a partner or family"
+        },
+        "sf-0111:s13": {
+          "truth": "correct"
+        },
+        "sf-0111:s14": {
+          "truth": "wrong_inference",
+          "note": "gift purchase read as their own hobby"
+        },
+        "sf-0111:s15": {
+          "truth": "correct"
+        },
+        "sf-0111:s16": {
+          "truth": "correct"
+        },
+        "sf-0111:s17": {
+          "truth": "wrong_inference",
+          "note": "tickets bought for someone else"
+        },
+        "sf-0111:s18": {
+          "truth": "correct"
+        },
+        "sf-0111:s19": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0111",
+    "trueAge": 26,
+    "birth": {
+      "date": "2000-09-11",
+      "localTime": "12:05",
+      "timeZone": "America/Los_Angeles",
+      "city": "Seattle, WA",
+      "latitude": 47.61,
+      "longitude": -122.33,
+      "utc": "2000-09-11T19:05:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Scorpio",
+      "sunLongitude": 169.3406,
+      "ascendantLongitude": 227.7593
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0111/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 60060,
+      "sha256": "382edbabe84a3451e28f1d4528584ffb0d8ff041ad300cf3e251016b1fc291d3"
+    },
+    {
+      "path": "../images/sf-0111/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 80871,
+      "sha256": "0d0e6dd035fe04d62ff8d832c893c95bd444774602042a125ef0f82a0fcfd202"
+    }
+  ]
+}

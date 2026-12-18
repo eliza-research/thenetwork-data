@@ -1,0 +1,860 @@
+{
+  "synthetic": true,
+  "id": "ny-0166",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0166",
+    "name": "Dakota Ekoith",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance",
+        "hobby",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0197",
+    "joinedAt": 1786669200000,
+    "age": 51,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1787164833505,
+        "lastSyncAt": 1787164833505,
+        "observations": 1
+      },
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790304158501,
+        "lastSyncAt": 1791691830693,
+        "observations": 4
+      },
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787651785725,
+        "lastSyncAt": 1791631746346,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "they/them",
+      "neighborhood": "Mott Haven",
+      "borough": "Bronx",
+      "occupation": "Film archive assistant",
+      "bio": "I assist in a film archive in Mott Haven. Tennis is my favorite subject in old newsreels, particularly the changing sounds of the crowd as a point develops.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Please suggest a public park near Mott Haven for a Saturday morning tennis session.",
+          "Could you recommend a film suitable for a quiet Friday evening?",
+          "I would like a short list of jazz events in the city this weekend."
+        ]
+      },
+      "routine": "They wake around 7 a.m., maintain a steady weekday schedule, and sleep around 10 p.m. Their free evenings are mostly Sunday and Saturday, when they may tennis, chess, or attend film or jazz.",
+      "availability": "Sunday and Saturday evenings",
+      "contact": {
+        "phone": "+1-917-555-0143",
+        "email": "member+ny-0166@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 65,
+      "birth": {
+        "date": "1975-04-04",
+        "localTime": "02:28",
+        "timeZone": "America/Los_Angeles",
+        "city": "Seattle, WA",
+        "latitude": 47.61,
+        "longitude": -122.33,
+        "utc": "1975-04-04T09:28:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Capricorn",
+        "sunLongitude": 13.9894,
+        "ascendantLongitude": 273.1565
+      },
+      "detail": {
+        "background": "Dakota, 51, lives in Mott Haven and keeps a regular week built around work, chess, and evening cinema. They often reserve Sunday and Saturday evenings for local film or jazz, keeping the routine steady and unhurried.",
+        "personality": {
+          "motivation": "I get restless talking about an idea until somebody tries it.",
+          "firstImpression": "I can sound quite serious at first, especially when I'm sorting out the details."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "Coming back to the same place each week helps me settle in.",
+            "facetId": "ny-0166:interview:01"
+          },
+          {
+            "question": "What part of film and cinema draws you in?",
+            "answer": "I especially like films that tell a whole second story through their sound design.",
+            "facetId": "ny-0166:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Bronx",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Mott Haven",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10454"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0166:f00",
+      "memberId": "ny-0166",
+      "kind": "interest",
+      "value": "film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1786669200000,
+      "source": "chat",
+      "observedAt": 1786669200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0166:f01",
+      "memberId": "ny-0166",
+      "kind": "interest",
+      "value": "tennis",
+      "tags": [
+        "tennis",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1786669200000,
+      "source": "chat",
+      "observedAt": 1788576624000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0166:f02",
+      "memberId": "ny-0166",
+      "kind": "offer",
+      "value": "I can keep a steady tennis baseline on a quiet public court.",
+      "tags": [
+        "tennis"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786669200000,
+      "source": "chat",
+      "observedAt": 1790484048000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0166:f03",
+      "memberId": "ny-0166",
+      "kind": "offer",
+      "value": "I am glad to play a calm game of chess after work.",
+      "tags": [
+        "chess"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786669200000,
+      "source": "chat",
+      "observedAt": 1787236271999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0166:f04",
+      "memberId": "ny-0166",
+      "kind": "offer",
+      "value": "I can recommend a film for a low-key evening.",
+      "tags": [
+        "film"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786669200000,
+      "source": "chat",
+      "observedAt": 1789143696000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0166:f05",
+      "memberId": "ny-0166",
+      "kind": "preference",
+      "value": "Open to dating; interested in nonbinary people and men, ages 47-55",
+      "tags": [
+        "romance:is:nonbinary",
+        "romance:seeks:nonbinary",
+        "romance:seeks:man",
+        "romance:age:47-55"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786669200000,
+      "source": "chat",
+      "observedAt": 1791051120000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0166:f06",
+      "memberId": "ny-0166",
+      "kind": "fact",
+      "value": "lives near Mott Haven",
+      "tags": [
+        "neighborhood",
+        "mott_haven"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786669200000,
+      "source": "chat",
+      "observedAt": 1787803343999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0166:f07",
+      "memberId": "ny-0166",
+      "kind": "fact",
+      "value": "works as Film archive assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786669200000,
+      "source": "chat",
+      "observedAt": 1789710767999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0166:f08",
+      "memberId": "ny-0166",
+      "kind": "availability_pattern",
+      "value": "Sunday and Saturday evenings",
+      "tags": [
+        "evening:sun",
+        "evening:sat",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786669200000,
+      "source": "chat",
+      "observedAt": 1791618192000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0166:s09",
+      "memberId": "ny-0166",
+      "kind": "fact",
+      "value": "often posts from around Mott Haven",
+      "tags": [
+        "place",
+        "mott_haven"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.83,
+      "validFrom": 1777588560555,
+      "source": "instagram",
+      "observedAt": 1777588560555,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0166:s10",
+      "memberId": "ny-0166",
+      "kind": "interest",
+      "value": "subscribes to newsletters about chess",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1779130113106,
+      "source": "gmail",
+      "observedAt": 1779130113106,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0166:s11",
+      "memberId": "ny-0166",
+      "kind": "interest",
+      "value": "subscribes to newsletters about jazz",
+      "tags": [
+        "jazz",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1781834712992,
+      "source": "gmail",
+      "observedAt": 1781834712992,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0166:s12",
+      "memberId": "ny-0166",
+      "kind": "interest",
+      "value": "buys tickets for film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.79,
+      "validFrom": 1788096224366,
+      "source": "gmail",
+      "observedAt": 1788096224366,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0166:s13",
+      "memberId": "ny-0166",
+      "kind": "interest",
+      "value": "buys tickets for jazz",
+      "tags": [
+        "jazz",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.82,
+      "validFrom": 1785900970496,
+      "source": "gmail",
+      "observedAt": 1785900970496,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0166:s14",
+      "memberId": "ny-0166",
+      "kind": "interest",
+      "value": "listens to a lot of jazz",
+      "tags": [
+        "jazz",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1791198437152,
+      "source": "spotify",
+      "observedAt": 1791198437152,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0166:interview:01",
+      "memberId": "ny-0166",
+      "kind": "trait",
+      "value": "Coming back to the same place each week helps me settle in.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0166:interview:02",
+      "memberId": "ny-0166",
+      "kind": "interest",
+      "value": "I especially like films that tell a whole second story through their sound design.",
+      "tags": [
+        "film",
+        "film_sound"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0166:i0",
+      "memberId": "ny-0166",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I would like to meet a compatible adult for a respectful, low-key date centered on film or jazz. (format: one_to_one; tags: romance)",
+      "desiredPeople": "a thoughtful film or jazz enthusiast open to casual dating",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1789347600000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0166:i1",
+      "memberId": "ny-0166",
+      "objective": "find a weekend tennis partner",
+      "category": "hobby",
+      "details": "I want to find a weekend tennis partner for casual play on a Saturday or Sunday. (format: one_to_one; tags: tennis,tennis_coach,tennis)",
+      "desiredPeople": "a reliable weekend tennis player of similar pace",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1787360400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0166",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Mott Haven"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0166",
+      "to": "ny-0020",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788656400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0197",
+      "to": "ny-0166",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786669200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0089",
+      "to": "ny-0166",
+      "type": "knows",
+      "strength": 0.83,
+      "explicit": true,
+      "createdAt": 1791068400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0095",
+      "to": "ny-0166",
+      "type": "knows",
+      "strength": 0.94,
+      "explicit": true,
+      "createdAt": 1786669200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0129",
+      "to": "ny-0166",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786669200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0166",
+      "to": "ny-0248",
+      "type": "knows",
+      "strength": 0.36,
+      "explicit": true,
+      "createdAt": 1786669200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0166",
+      "to": "sf-0153",
+      "type": "knows",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1786669200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0166",
+      "to": "ny-0089",
+      "type": "vouched_for",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1791932400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0197",
+      "to": "ny-0166",
+      "type": "vouched_for",
+      "strength": 0.9,
+      "explicit": true,
+      "createdAt": 1786669200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0166",
+    "name": "Dakota Ekoith",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "nonbinary",
+    "community": "nyc:sports_games",
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        6
+      ],
+      "homeArea": "Mott Haven",
+      "workArea": "Mott Haven"
+    },
+    "relationships": [
+      {
+        "to": "ny-0089",
+        "type": "friend",
+        "closeness": 0.83
+      },
+      {
+        "to": "ny-0095",
+        "type": "friend",
+        "closeness": 0.94
+      },
+      {
+        "to": "ny-0129",
+        "type": "friend",
+        "closeness": 0.7
+      },
+      {
+        "to": "ny-0248",
+        "type": "friend",
+        "closeness": 0.36
+      },
+      {
+        "to": "sf-0153",
+        "type": "friend",
+        "closeness": 0.76
+      }
+    ],
+    "hidden": {
+      "trueAge": 51,
+      "interests": [
+        "film",
+        "tennis",
+        "chess",
+        "jazz"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.74,
+          "lapsesAt": 1789397263740
+        },
+        {
+          "id": "tennis_partner",
+          "text": "find a weekend tennis partner",
+          "category": "hobby",
+          "strength": 0.63,
+          "lapsesAt": 1788231926270
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "nonbinary",
+          "man"
+        ],
+        "ageRange": [
+          47,
+          55
+        ]
+      },
+      "socialEnergy": 0.2986833137946251,
+      "preferredGroupSize": 3,
+      "capacity": 0.4788413464631505,
+      "responsiveness": {
+        "latencyMedianMin": 32,
+        "latencySigma": 1,
+        "ignoreProb": 0.07815002969774174
+      },
+      "verbosity": 0.332737207131379,
+      "style": "formal",
+      "flakiness": 0.10090272794280608,
+      "honesty": 0.9265336237265729,
+      "openness": 0.5537769751018305,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "film",
+        "tennis",
+        "chess",
+        "jazz"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1786755600000
+        },
+        {
+          "desireId": "tennis_partner",
+          "text": "find a weekend tennis partner",
+          "category": "hobby",
+          "statedAt": 1787360400000
+        }
+      ],
+      "claimedAge": 51,
+      "bio": "Dakota, 51, lives in Mott Haven and keeps a regular week built around work, chess, and evening cinema. They often reserve Sunday and Saturday evenings for local film or jazz, keeping the routine steady and unhurried.",
+      "voiceSample": "Please suggest a public park near Mott Haven for a Saturday morning tennis session."
+    },
+    "personaTexture": {
+      "occupation": "Film archive assistant",
+      "routine": "They wake around 7 a.m., maintain a steady weekday schedule, and sleep around 10 p.m. Their free evenings are mostly Sunday and Saturday, when they may tennis, chess, or attend film or jazz.",
+      "availability": "Sunday and Saturday evenings",
+      "voiceSamples": [
+        "Please suggest a public park near Mott Haven for a Saturday morning tennis session.",
+        "Could you recommend a film suitable for a quiet Friday evening?",
+        "I would like a short list of jazz events in the city this weekend."
+      ],
+      "offers": [
+        "I can keep a steady tennis baseline on a quiet public court.",
+        "I am glad to play a calm game of chess after work.",
+        "I can recommend a film for a low-key evening."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 65,
+        "interests": [
+          "film",
+          "tennis"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1787164833505,
+          "lastSyncAt": 1787164833505,
+          "observations": 1
+        },
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790304158501,
+          "lastSyncAt": 1791691830693,
+          "observations": 4
+        },
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787651785725,
+          "lastSyncAt": 1791631746346,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "ny-0166:s09": {
+          "truth": "correct"
+        },
+        "ny-0166:s10": {
+          "truth": "correct"
+        },
+        "ny-0166:s11": {
+          "truth": "correct"
+        },
+        "ny-0166:s12": {
+          "truth": "correct"
+        },
+        "ny-0166:s13": {
+          "truth": "correct"
+        },
+        "ny-0166:s14": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0166",
+    "trueAge": 51,
+    "birth": {
+      "date": "1975-04-04",
+      "localTime": "02:28",
+      "timeZone": "America/Los_Angeles",
+      "city": "Seattle, WA",
+      "latitude": 47.61,
+      "longitude": -122.33,
+      "utc": "1975-04-04T09:28:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Capricorn",
+      "sunLongitude": 13.9894,
+      "ascendantLongitude": 273.1565
+    }
+  },
+  "dating": {
+    "memberId": "ny-0166",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:mott_haven",
+    "maxMiles": 15,
+    "goal": "unsure",
+    "free": [
+      "sat_eve",
+      "sun_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:nonbinary",
+      "romance:seeks:nonbinary",
+      "romance:seeks:man",
+      "romance:age:47-55"
+    ],
+    "interests": [
+      "film",
+      "tennis"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0166/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 64351,
+      "sha256": "71c2798f195a4a393fcc8f5c566b3e7ef55c0d52f69019de933b7cbe620d707c"
+    }
+  ]
+}

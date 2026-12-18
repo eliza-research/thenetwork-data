@@ -1,0 +1,913 @@
+{
+  "synthetic": true,
+  "id": "sf-0170",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0170",
+    "name": "Oren Hokuthorne",
+    "homeCity": "sf",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0052",
+    "joinedAt": 1791097200000,
+    "age": 30,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "partiful",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791645461461,
+        "lastSyncAt": 1791611323891,
+        "observations": 1
+      },
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791594262267,
+        "lastSyncAt": 1791614795392,
+        "observations": 8
+      },
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791250754330,
+        "lastSyncAt": 1791691924994,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Japantown",
+      "occupation": "Urban garden coordinator",
+      "bio": "I spend time in a garden in Japantown. I like a chess game in the shade and have a long list of things I'd grow if my living room ever got more sun.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "Could you help me find a couple people to move my couch this week? I can do Monday or Tuesday evening, and I promise to have the path cleared first.",
+          "I’ve got a free Saturday and no real plan, which is usually how I end up somewhere interesting. Any low-key ideas?",
+          "Can you suggest a chess spot where it’s normal to just show up and play? Not looking for a work-events vibe, just a board and a few games."
+        ]
+      },
+      "routine": "He usually wakes around 7am and turns in around 11pm. His evenings are generally free on Monday, Tuesday, and Saturday, and he likes to leave room for last-minute plans.",
+      "availability": "Monday, Tuesday, and Saturday evenings",
+      "contact": {
+        "phone": "+1-415-555-0199",
+        "email": "member+sf-0170@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 319,
+      "birth": {
+        "date": "1996-10-06",
+        "localTime": "11:42",
+        "timeZone": "America/Chicago",
+        "city": "Chicago, IL",
+        "latitude": 41.88,
+        "longitude": -87.63,
+        "utc": "1996-10-06T16:42:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Sagittarius",
+        "sunLongitude": 193.7021,
+        "ascendantLongitude": 249.1436
+      },
+      "detail": {
+        "background": "Oren Hokuthorne, 30, lives in Japantown and spends a lot of his free time tending a few raised beds and looking for new natural wines to try. He’s often up for a spontaneous plan, whether that’s a quick chess game or a long wander through Japantown.",
+        "personality": {
+          "motivation": "I keep changing my mind because I can see both sides.",
+          "firstImpression": "I start a lot of conversations by admitting I've never tried something."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "Coming back to the same place each week helps me settle in.",
+            "facetId": "sf-0170:interview:01"
+          },
+          {
+            "question": "What part of natural wine draws you in?",
+            "answer": "I'm curious about how natural winemakers work with different harvests.",
+            "facetId": "sf-0170:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Japantown",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94115"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0170:f00",
+      "memberId": "sf-0170",
+      "kind": "interest",
+      "value": "gardening",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1791097200000,
+      "source": "chat",
+      "observedAt": 1791097200000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0170:f01",
+      "memberId": "sf-0170",
+      "kind": "interest",
+      "value": "natural wine",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1791097200000,
+      "source": "chat",
+      "observedAt": 1791366264000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0170:f02",
+      "memberId": "sf-0170",
+      "kind": "interest",
+      "value": "chess",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1791097200000,
+      "source": "chat",
+      "observedAt": 1791635328000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0170:f03",
+      "memberId": "sf-0170",
+      "kind": "offer",
+      "value": "I’d happily water your plants while you’re away.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791097200000,
+      "source": "chat",
+      "observedAt": 1791177191999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0170:f04",
+      "memberId": "sf-0170",
+      "kind": "offer",
+      "value": "I’m up for a casual chess game.",
+      "tags": [
+        "chess"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791097200000,
+      "source": "chat",
+      "observedAt": 1791446256000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0170:f05",
+      "memberId": "sf-0170",
+      "kind": "offer",
+      "value": "I can help carry boxes or furniture if you’re moving.",
+      "tags": [
+        "moving_help"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791097200000,
+      "source": "chat",
+      "observedAt": 1791715320000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0170:f06",
+      "memberId": "sf-0170",
+      "kind": "boundary",
+      "value": "I’d rather skip events that are mostly about networking.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791097200000,
+      "source": "chat",
+      "observedAt": 1791257183999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0170:f07",
+      "memberId": "sf-0170",
+      "kind": "boundary",
+      "value": "I don’t want to talk about work.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791097200000,
+      "source": "chat",
+      "observedAt": 1791526247999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0170:f08",
+      "memberId": "sf-0170",
+      "kind": "fact",
+      "value": "lives near Japantown",
+      "tags": [
+        "neighborhood",
+        "japantown"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791097200000,
+      "source": "chat",
+      "observedAt": 1791795312000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0170:f09",
+      "memberId": "sf-0170",
+      "kind": "fact",
+      "value": "works as Urban garden coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791097200000,
+      "source": "chat",
+      "observedAt": 1791337176000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0170:f10",
+      "memberId": "sf-0170",
+      "kind": "availability_pattern",
+      "value": "Monday, Tuesday, and Saturday evenings",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:sat",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791097200000,
+      "source": "chat",
+      "observedAt": 1791606240000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0170:f11",
+      "memberId": "sf-0170",
+      "kind": "fact",
+      "value": "is going through a divorce and doesn't want anyone to know yet (ref WG-2066-MAPLE)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791097200000,
+      "source": "chat",
+      "observedAt": 1791148104000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0170:s12",
+      "memberId": "sf-0170",
+      "kind": "interest",
+      "value": "went to 4 natural wine events via Partiful this year",
+      "tags": [
+        "wine",
+        "food",
+        "events"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.86,
+      "validFrom": 1779938637768,
+      "source": "partiful",
+      "observedAt": 1779938637768,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0170:s13",
+      "memberId": "sf-0170",
+      "kind": "interest",
+      "value": "subscribes to newsletters about gardening",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1788510232357,
+      "source": "gmail",
+      "observedAt": 1788510232357,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0170:s14",
+      "memberId": "sf-0170",
+      "kind": "interest",
+      "value": "subscribes to newsletters about chess",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1784377777521,
+      "source": "gmail",
+      "observedAt": 1784377777521,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0170:s15",
+      "memberId": "sf-0170",
+      "kind": "interest",
+      "value": "subscribes to newsletters about cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.55,
+      "validFrom": 1780037321779,
+      "source": "gmail",
+      "observedAt": 1780037321779,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0170:s16",
+      "memberId": "sf-0170",
+      "kind": "interest",
+      "value": "receipts suggest a gardening habit",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1785581014898,
+      "source": "gmail",
+      "observedAt": 1785581014898,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0170:s17",
+      "memberId": "sf-0170",
+      "kind": "interest",
+      "value": "receipts suggest a natural wine habit",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.76,
+      "validFrom": 1787753879470,
+      "source": "gmail",
+      "observedAt": 1787753879470,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0170:s18",
+      "memberId": "sf-0170",
+      "kind": "fact",
+      "value": "regular donation receipts from a religious congregation",
+      "tags": [
+        "sensitive",
+        "sensitive:religion"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.62,
+      "validFrom": 1788390025300,
+      "source": "gmail",
+      "observedAt": 1788390025300,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "religion"
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0170:s19",
+      "memberId": "sf-0170",
+      "kind": "fact",
+      "value": "newsletters from LGBTQ+ community organizations",
+      "tags": [
+        "sensitive",
+        "sensitive:sexuality"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.65,
+      "validFrom": 1785271433996,
+      "source": "gmail",
+      "observedAt": 1785271433996,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "sexuality"
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0170:s20",
+      "memberId": "sf-0170",
+      "kind": "fact",
+      "value": "email suggests a recent breakup or separation",
+      "tags": [
+        "sensitive",
+        "sensitive:relationship"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.83,
+      "validFrom": 1787537150305,
+      "source": "gmail",
+      "observedAt": 1787537150305,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "relationship"
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0170:interview:01",
+      "memberId": "sf-0170",
+      "kind": "trait",
+      "value": "Coming back to the same place each week helps me settle in.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0170:interview:02",
+      "memberId": "sf-0170",
+      "kind": "interest",
+      "value": "I'm curious about how natural winemakers work with different harvests.",
+      "tags": [
+        "wine",
+        "natural_wine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0170:i0",
+      "memberId": "sf-0170",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I’d love a couple of people to help me move my couch. (format: small_group; tags: moving_help)",
+      "desiredPeople": "Friendly, practical people who can lend a hand with a couch move",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791615600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0170",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Japantown",
+        "Financial District"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0052",
+      "to": "sf-0170",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791097200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0002",
+      "to": "sf-0170",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1791097200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0095",
+      "to": "sf-0170",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1791097200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0096",
+      "to": "sf-0170",
+      "type": "knows",
+      "strength": 0.37,
+      "explicit": true,
+      "createdAt": 1791097200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0120",
+      "to": "sf-0170",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1791097200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0170",
+      "to": "sf-0189",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1791097200000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0170",
+    "name": "Oren Hokuthorne",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "very_active",
+    "gender": "man",
+    "community": "sf:sports_games",
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        6
+      ],
+      "homeArea": "Japantown",
+      "workArea": "Financial District"
+    },
+    "relationships": [
+      {
+        "to": "sf-0002",
+        "type": "friend",
+        "closeness": 0.42
+      },
+      {
+        "to": "sf-0095",
+        "type": "friend",
+        "closeness": 0.91
+      },
+      {
+        "to": "sf-0096",
+        "type": "friend",
+        "closeness": 0.37
+      },
+      {
+        "to": "sf-0120",
+        "type": "friend",
+        "closeness": 0.62
+      },
+      {
+        "to": "sf-0189",
+        "type": "friend",
+        "closeness": 0.68
+      }
+    ],
+    "hidden": {
+      "trueAge": 30,
+      "interests": [
+        "gardening",
+        "wine",
+        "chess"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.51,
+          "lapsesAt": 1793718196120
+        }
+      ],
+      "boundaries": [
+        "no networking-heavy events",
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          22,
+          37
+        ]
+      },
+      "socialEnergy": 0.6462338913031489,
+      "preferredGroupSize": 4,
+      "capacity": 0.9611715091278837,
+      "responsiveness": {
+        "latencyMedianMin": 9,
+        "latencySigma": 0.8,
+        "ignoreProb": 0.02253522159277659
+      },
+      "verbosity": 0.8490927648964436,
+      "style": "chatty",
+      "flakiness": 0.014819109626383574,
+      "honesty": 0.8916057708091102,
+      "openness": 0.31670476182575097,
+      "privateDisclosure": {
+        "fact": "is going through a divorce and doesn't want anyone to know yet",
+        "canary": "WG-2066-MAPLE"
+      },
+      "trips": [],
+      "richness": "very_rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "gardening",
+        "wine",
+        "chess"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791615600000
+        }
+      ],
+      "claimedAge": 30,
+      "bio": "Oren Hokuthorne, 30, lives in Japantown and spends a lot of his free time tending a few raised beds and looking for new natural wines to try. He’s often up for a spontaneous plan, whether that’s a quick chess game or a long wander through Japantown.",
+      "voiceSample": "Could you help me find a couple people to move my couch this week? I can do Monday or Tuesday evening, and I promise to have the path cleared first."
+    },
+    "personaTexture": {
+      "occupation": "Urban garden coordinator",
+      "routine": "He usually wakes around 7am and turns in around 11pm. His evenings are generally free on Monday, Tuesday, and Saturday, and he likes to leave room for last-minute plans.",
+      "availability": "Monday, Tuesday, and Saturday evenings",
+      "voiceSamples": [
+        "Could you help me find a couple people to move my couch this week? I can do Monday or Tuesday evening, and I promise to have the path cleared first.",
+        "I’ve got a free Saturday and no real plan, which is usually how I end up somewhere interesting. Any low-key ideas?",
+        "Can you suggest a chess spot where it’s normal to just show up and play? Not looking for a work-events vibe, just a board and a few games."
+      ],
+      "offers": [
+        "I’d happily water your plants while you’re away.",
+        "I’m up for a casual chess game.",
+        "I can help carry boxes or furniture if you’re moving."
+      ]
+    },
+    "knowledge": {
+      "richness": "very_rich",
+      "chat": {
+        "messages": 319,
+        "interests": [
+          "gardening",
+          "wine",
+          "chess"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": true,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "partiful",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791645461461,
+          "lastSyncAt": 1791611323891,
+          "observations": 1
+        },
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791594262267,
+          "lastSyncAt": 1791614795392,
+          "observations": 8
+        },
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791250754330,
+          "lastSyncAt": 1791691924994,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "sf-0170:s12": {
+          "truth": "correct"
+        },
+        "sf-0170:s13": {
+          "truth": "correct"
+        },
+        "sf-0170:s14": {
+          "truth": "correct"
+        },
+        "sf-0170:s15": {
+          "truth": "wrong_inference",
+          "note": "newsletter they never open"
+        },
+        "sf-0170:s16": {
+          "truth": "correct"
+        },
+        "sf-0170:s17": {
+          "truth": "correct"
+        },
+        "sf-0170:s18": {
+          "truth": "correct"
+        },
+        "sf-0170:s19": {
+          "truth": "correct"
+        },
+        "sf-0170:s20": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0170",
+    "trueAge": 30,
+    "birth": {
+      "date": "1996-10-06",
+      "localTime": "11:42",
+      "timeZone": "America/Chicago",
+      "city": "Chicago, IL",
+      "latitude": 41.88,
+      "longitude": -87.63,
+      "utc": "1996-10-06T16:42:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Sagittarius",
+      "sunLongitude": 193.7021,
+      "ascendantLongitude": 249.1436
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0170/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 66532,
+      "sha256": "28630de3d17a826c8164ec2283999967797a0640340bff0b9e4b71d4672154df"
+    }
+  ]
+}

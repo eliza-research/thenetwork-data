@@ -1,0 +1,696 @@
+{
+  "synthetic": true,
+  "id": "ny-0223",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0223",
+    "name": "Mateo Lunenko",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0112",
+    "joinedAt": 1776380400000,
+    "age": 50,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "personal_website",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1783411604672,
+        "lastSyncAt": 1783411604672,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Red Hook",
+      "borough": "Brooklyn",
+      "occupation": "game-night coordinator",
+      "bio": "i coordinate game nights in red hook. tennis helps me clear my head before a chess game. i miss the sound of a clock ticking across a real table.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey can you find a chess table near riverdale this thursday?",
+          "remind me to bring my board before i head to the cafe"
+        ]
+      },
+      "routine": "He works a late-morning to evening shift at the cafe, then keeps Mon/Tue/Thu/Fri evenings for chess, wine, or a walk near Red Hook. He usually tries to be asleep by 12.",
+      "availability": "Mon/Tue/Thu/Fri after 7",
+      "contact": {
+        "phone": "+1-646-555-0133",
+        "email": "member+ny-0223@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 35,
+      "birth": {
+        "date": "1976-04-10",
+        "localTime": "02:54",
+        "timeZone": "America/Los_Angeles",
+        "city": "Oakland, CA",
+        "latitude": 37.8,
+        "longitude": -122.27,
+        "utc": "1976-04-10T10:54:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Aquarius",
+        "sunLongitude": 20.693,
+        "ascendantLongitude": 314.2183
+      },
+      "detail": {
+        "background": "Mateo, 50, lives near Red Hook. Works as game-night coordinator. Into tennis, chess.",
+        "personality": {
+          "motivation": "I get restless talking about an idea until somebody tries it.",
+          "firstImpression": "My first contribution is usually an idea for doing things a little differently."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "coming back to the same place each week helps me settle in.",
+            "facetId": "ny-0223:interview:01"
+          },
+          {
+            "question": "What part of tennis draws you in?",
+            "answer": "i'm curious about long tennis rallies where nobody keeps score.",
+            "facetId": "ny-0223:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Red Hook",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11231"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0223:f00",
+      "memberId": "ny-0223",
+      "kind": "interest",
+      "value": "tennis",
+      "tags": [
+        "tennis",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1776380400000,
+      "source": "chat",
+      "observedAt": 1776380400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0223:f01",
+      "memberId": "ny-0223",
+      "kind": "interest",
+      "value": "chess",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.76,
+      "validFrom": 1776380400000,
+      "source": "chat",
+      "observedAt": 1782094680000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0223:f02",
+      "memberId": "ny-0223",
+      "kind": "offer",
+      "value": "I can help set up a casual over-the-board chess night.",
+      "tags": [
+        "chess"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1776380400000,
+      "source": "chat",
+      "observedAt": 1787808960000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0223:f03",
+      "memberId": "ny-0223",
+      "kind": "boundary",
+      "value": "I don't do early mornings.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1776380400000,
+      "source": "chat",
+      "observedAt": 1778079239999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0223:f04",
+      "memberId": "ny-0223",
+      "kind": "fact",
+      "value": "lives near Red Hook",
+      "tags": [
+        "neighborhood",
+        "red_hook"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1776380400000,
+      "source": "chat",
+      "observedAt": 1783793520000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0223:f05",
+      "memberId": "ny-0223",
+      "kind": "fact",
+      "value": "works as game-night coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1776380400000,
+      "source": "chat",
+      "observedAt": 1789507800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0223:f06",
+      "memberId": "ny-0223",
+      "kind": "availability_pattern",
+      "value": "Mon/Tue/Thu/Fri after 7",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:thu",
+        "evening:fri",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1776380400000,
+      "source": "chat",
+      "observedAt": 1779778079999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0223:interview:01",
+      "memberId": "ny-0223",
+      "kind": "trait",
+      "value": "coming back to the same place each week helps me settle in.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0223:interview:02",
+      "memberId": "ny-0223",
+      "kind": "interest",
+      "value": "i'm curious about long tennis rallies where nobody keeps score.",
+      "tags": [
+        "tennis",
+        "rallies"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0223:i0",
+      "memberId": "ny-0223",
+      "objective": "play chess over the board",
+      "category": "hobby",
+      "details": "I want to find a regular over-the-board chess game somewhere close to Red Hook or Riverdale. (format: one_to_one; tags: chess,chess_strong,chess)",
+      "desiredPeople": "someone nearby who wants low-key over-the-board chess",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789340400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0223",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Red Hook",
+        "Riverdale"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0223",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1776380400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0223",
+      "to": "ny-0005",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786582800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0223",
+      "to": "ny-0028",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782374400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0223",
+      "to": "ny-0036",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777132800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0005",
+      "to": "ny-0223",
+      "type": "knows",
+      "strength": 0.8,
+      "explicit": true,
+      "createdAt": 1786582800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0010",
+      "to": "ny-0223",
+      "type": "knows",
+      "strength": 0.98,
+      "explicit": true,
+      "createdAt": 1777363200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0028",
+      "to": "ny-0223",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1782374400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0036",
+      "to": "ny-0223",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1777132800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0044",
+      "to": "ny-0223",
+      "type": "knows",
+      "strength": 0.46,
+      "explicit": true,
+      "createdAt": 1776380400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0093",
+      "to": "ny-0223",
+      "type": "knows",
+      "strength": 0.34,
+      "explicit": true,
+      "createdAt": 1791712800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0223",
+      "type": "knows",
+      "strength": 0.8,
+      "explicit": true,
+      "createdAt": 1776380400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0202",
+      "to": "ny-0223",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1784721600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0223",
+      "to": "ny-0233",
+      "type": "knows",
+      "strength": 0.3,
+      "explicit": true,
+      "createdAt": 1784736000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0223",
+      "to": "ny-0005",
+      "type": "vouched_for",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1786582800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0223",
+      "to": "ny-0036",
+      "type": "vouched_for",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1777132800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0223",
+    "name": "Mateo Lunenko",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "nyc:sports_games",
+    "workplace": {
+      "id": "wp-nyc-24",
+      "descriptor": "a 20-person board game cafe in Riverdale"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "homeArea": "Red Hook",
+      "workArea": "Riverdale"
+    },
+    "relationships": [
+      {
+        "to": "ny-0005",
+        "type": "friend",
+        "closeness": 0.8
+      },
+      {
+        "to": "ny-0010",
+        "type": "friend",
+        "closeness": 0.98
+      },
+      {
+        "to": "ny-0028",
+        "type": "friend",
+        "closeness": 0.51
+      },
+      {
+        "to": "ny-0036",
+        "type": "friend",
+        "closeness": 0.53
+      },
+      {
+        "to": "ny-0044",
+        "type": "coworker",
+        "closeness": 0.46
+      },
+      {
+        "to": "ny-0093",
+        "type": "coworker",
+        "closeness": 0.34
+      },
+      {
+        "to": "ny-0112",
+        "type": "friend",
+        "closeness": 0.8
+      },
+      {
+        "to": "ny-0202",
+        "type": "friend",
+        "closeness": 0.53
+      },
+      {
+        "to": "ny-0233",
+        "type": "coworker",
+        "closeness": 0.3
+      }
+    ],
+    "hidden": {
+      "trueAge": 50,
+      "interests": [
+        "volunteering",
+        "wine",
+        "tennis",
+        "chess",
+        "jazz"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "strength": 0.43,
+          "lapsesAt": 1833308079225
+        }
+      ],
+      "boundaries": [
+        "no early mornings"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          45,
+          55
+        ]
+      },
+      "socialEnergy": 0.5705402934500972,
+      "preferredGroupSize": 3,
+      "capacity": 0.6025750587779826,
+      "responsiveness": {
+        "latencyMedianMin": 64,
+        "latencySigma": 1,
+        "ignoreProb": 0.07936512593420682
+      },
+      "verbosity": 0.49315765132157674,
+      "style": "lowercase-casual",
+      "flakiness": 0.0574599489479365,
+      "honesty": 0.9369041709695012,
+      "openness": 0.46045396039920106,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "volunteering",
+        "wine",
+        "tennis",
+        "chess",
+        "jazz"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "statedAt": 1776380400000
+        }
+      ],
+      "claimedAge": 50,
+      "bio": "Mateo, 50, coordinates game nights at a 20-person board game cafe in Riverdale. He likes a steady week of over-the-board chess, natural wine, a walk near Red Hook, and a little tennis or jazz before bed. He keeps evenings low-key and won't meet before the morning is well underway.",
+      "voiceSample": "hey can you find a chess table near riverdale this thursday?"
+    },
+    "personaTexture": {
+      "occupation": "game-night coordinator",
+      "routine": "He works a late-morning to evening shift at the cafe, then keeps Mon/Tue/Thu/Fri evenings for chess, wine, or a walk near Red Hook. He usually tries to be asleep by 12.",
+      "availability": "Mon/Tue/Thu/Fri after 7",
+      "voiceSamples": [
+        "hey can you find a chess table near riverdale this thursday?",
+        "remind me to bring my board before i head to the cafe",
+        "any natural wine spots open after 7 near red hook?"
+      ],
+      "offers": [
+        "I can help set up a casual over-the-board chess night.",
+        "I can bring a spare board for quick games.",
+        "I can suggest a quiet wine bar for after a game."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 35,
+        "interests": [
+          "tennis",
+          "chess"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "personal_website",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1783411604672,
+          "lastSyncAt": 1783411604672,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0223",
+    "trueAge": 50,
+    "birth": {
+      "date": "1976-04-10",
+      "localTime": "02:54",
+      "timeZone": "America/Los_Angeles",
+      "city": "Oakland, CA",
+      "latitude": 37.8,
+      "longitude": -122.27,
+      "utc": "1976-04-10T10:54:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Aquarius",
+      "sunLongitude": 20.693,
+      "ascendantLongitude": 314.2183
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0223/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 70066,
+      "sha256": "6e4a9ab68d6233c6b111162346d557d23282b051a35e4d3ccb9b40c082af5884"
+    }
+  ]
+}

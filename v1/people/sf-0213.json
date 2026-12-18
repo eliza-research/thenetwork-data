@@ -1,0 +1,908 @@
+{
+  "synthetic": true,
+  "id": "sf-0213",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0213",
+    "name": "Alejandro Yaramba",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0003",
+    "joinedAt": 1784206800000,
+    "age": 32,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "x",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1790913288312,
+        "lastSyncAt": 1790913288312,
+        "observations": 1
+      },
+      {
+        "source": "instagram",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787936401080,
+        "lastSyncAt": 1791734670104,
+        "observations": 3
+      },
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1786800936880,
+        "lastSyncAt": 1791698703648,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Portola",
+      "occupation": "Embedded systems technician",
+      "bio": "i live in portola. i'm building a tiny box that turns the rocking of a boat into electronic music. i could use some help getting the timing right.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "can you help me sketch a simple parts list for a little sensor project?",
+          "give me a few low-key ideas for a friday evening, nothing too crowded",
+          "remind me to pack the spare line and headlamp for sailing"
+        ]
+      },
+      "routine": "He’s usually up around 6am and tends to stay up until about 1am. He teaches sailing and is generally free Tuesday, Thursday, and Friday evenings, but keeps weeknights quiet after 9.",
+      "availability": "Tue/Thu/Fri evenings, until 9pm",
+      "contact": {
+        "phone": "+1-510-555-0145",
+        "email": "member+sf-0213@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 299,
+      "birth": {
+        "date": "1993-12-12",
+        "localTime": "12:32",
+        "timeZone": "America/New_York",
+        "city": "Atlanta, GA",
+        "latitude": 33.75,
+        "longitude": -84.39,
+        "utc": "1993-12-12T17:32:00Z",
+        "sunSign": "Sagittarius",
+        "risingSign": "Pisces",
+        "sunLongitude": 260.7074,
+        "ascendantLongitude": 344.8159
+      },
+      "detail": {
+        "background": "Alejandro Yaramba is 32, uses he/him, and lives in Portola; he’s happiest in a one-on-one conversation or a tiny group. He tinkers with small electronics, follows crypto, and likes sailing out on the water before the day gets busy.",
+        "personality": {
+          "motivation": "I learn a lot when I get a little outside my usual routine.",
+          "firstImpression": "I'm a bit of a daydreamer until someone starts telling a story."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i like staying with one question for a good long while.",
+            "facetId": "sf-0213:interview:01"
+          },
+          {
+            "question": "What part of sailing draws you in?",
+            "answer": "lately i've been into reading the wind by watching the surface of the water.",
+            "facetId": "sf-0213:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Portola",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94134"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0213:f00",
+      "memberId": "sf-0213",
+      "kind": "interest",
+      "value": "crypto",
+      "tags": [
+        "crypto",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1784206800000,
+      "source": "chat",
+      "observedAt": 1784206800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0213:f01",
+      "memberId": "sf-0213",
+      "kind": "interest",
+      "value": "sailing",
+      "tags": [
+        "sailing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.7,
+      "validFrom": 1784206800000,
+      "source": "chat",
+      "observedAt": 1787025312000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0213:f02",
+      "memberId": "sf-0213",
+      "kind": "interest",
+      "value": "electronic music",
+      "tags": [
+        "electronic_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1784206800000,
+      "source": "chat",
+      "observedAt": 1789843824000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0213:f03",
+      "memberId": "sf-0213",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1784206800000,
+      "source": "chat",
+      "observedAt": 1785044735999,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0213:f04",
+      "memberId": "sf-0213",
+      "kind": "skill",
+      "value": "teaches sailing",
+      "tags": [
+        "sailing_instructor",
+        "sailing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784206800000,
+      "source": "chat",
+      "observedAt": 1787863248000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0213:f05",
+      "memberId": "sf-0213",
+      "kind": "offer",
+      "value": "i can teach you the basics of sailing",
+      "tags": [
+        "sailing"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784206800000,
+      "source": "chat",
+      "observedAt": 1790681760000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0213:f06",
+      "memberId": "sf-0213",
+      "kind": "offer",
+      "value": "i’m happy to help troubleshoot a small hardware build",
+      "tags": [
+        "hardware"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784206800000,
+      "source": "chat",
+      "observedAt": 1785882671999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0213:f07",
+      "memberId": "sf-0213",
+      "kind": "offer",
+      "value": "i can share a few electronic music picks",
+      "tags": [
+        "electronic_music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784206800000,
+      "source": "chat",
+      "observedAt": 1788701183999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0213:f08",
+      "memberId": "sf-0213",
+      "kind": "boundary",
+      "value": "i’d rather not talk about work",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784206800000,
+      "source": "chat",
+      "observedAt": 1791519696000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0213:f09",
+      "memberId": "sf-0213",
+      "kind": "boundary",
+      "value": "i’m not available for chats after 9pm on weeknights",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784206800000,
+      "source": "chat",
+      "observedAt": 1786720608000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0213:f10",
+      "memberId": "sf-0213",
+      "kind": "fact",
+      "value": "lives near Portola",
+      "tags": [
+        "neighborhood",
+        "portola"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784206800000,
+      "source": "chat",
+      "observedAt": 1789539120000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0213:f11",
+      "memberId": "sf-0213",
+      "kind": "fact",
+      "value": "works as Embedded systems technician",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784206800000,
+      "source": "chat",
+      "observedAt": 1784740032000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0213:f12",
+      "memberId": "sf-0213",
+      "kind": "availability_pattern",
+      "value": "Tue/Thu/Fri evenings, until 9pm",
+      "tags": [
+        "evening:tue",
+        "evening:thu",
+        "evening:fri",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784206800000,
+      "source": "chat",
+      "observedAt": 1787558543999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0213:f13",
+      "memberId": "sf-0213",
+      "kind": "fact",
+      "value": "is behind on rent and stressed about money (ref LW-3732-BRAMBLE)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784206800000,
+      "source": "chat",
+      "observedAt": 1790377055999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0213:s14",
+      "memberId": "sf-0213",
+      "kind": "interest",
+      "value": "posts about hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1782453897729,
+      "source": "x",
+      "observedAt": 1782453897729,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0213:s15",
+      "memberId": "sf-0213",
+      "kind": "interest",
+      "value": "posts photos of sailing",
+      "tags": [
+        "sailing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1787935686024,
+      "source": "instagram",
+      "observedAt": 1787935686024,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0213:s16",
+      "memberId": "sf-0213",
+      "kind": "fact",
+      "value": "often posts from around Portola",
+      "tags": [
+        "place",
+        "portola"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1790677337234,
+      "source": "instagram",
+      "observedAt": 1790677337234,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0213:s17",
+      "memberId": "sf-0213",
+      "kind": "trait",
+      "value": "desk setups and conference badges",
+      "tags": [
+        "aesthetic",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.71,
+      "validFrom": 1780869924005,
+      "source": "instagram",
+      "observedAt": 1780869924005,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0213:s18",
+      "memberId": "sf-0213",
+      "kind": "availability_pattern",
+      "value": "calendar usually free tue/thu/fri evenings",
+      "tags": [
+        "evening:tue",
+        "evening:thu",
+        "evening:fri"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.78,
+      "validFrom": 1786450036649,
+      "source": "google_calendar",
+      "observedAt": 1786450036649,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0213:s19",
+      "memberId": "sf-0213",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:6"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1791370675736,
+      "source": "google_calendar",
+      "observedAt": 1791370675736,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0213:interview:01",
+      "memberId": "sf-0213",
+      "kind": "trait",
+      "value": "i like staying with one question for a good long while.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0213:interview:02",
+      "memberId": "sf-0213",
+      "kind": "interest",
+      "value": "lately i've been into reading the wind by watching the surface of the water.",
+      "tags": [
+        "sailing",
+        "wind"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0213:i0",
+      "memberId": "sf-0213",
+      "objective": "find a hardware collaborator for a side project",
+      "category": "professional",
+      "details": "i’d like to find a hardware collaborator for a side project and start with a small prototype session. (format: one_to_one; tags: hardware,hardware_eng)",
+      "desiredPeople": "A curious, hands-on person who enjoys building and testing hardware together",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789736400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0213",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Portola",
+        "Mission"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0003",
+      "to": "sf-0213",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784206800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0019",
+      "to": "sf-0213",
+      "type": "knows",
+      "strength": 0.54,
+      "explicit": true,
+      "createdAt": 1785744000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0063",
+      "to": "sf-0213",
+      "type": "knows",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1789682400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0158",
+      "to": "sf-0213",
+      "type": "knows",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1784206800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0003",
+      "to": "sf-0213",
+      "type": "vouched_for",
+      "strength": 0.67,
+      "explicit": true,
+      "createdAt": 1784206800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0213",
+    "name": "Alejandro Yaramba",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "man",
+    "community": "sf:tech",
+    "routine": {
+      "wake": 6,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        4,
+        5
+      ],
+      "homeArea": "Portola",
+      "workArea": "Mission"
+    },
+    "relationships": [
+      {
+        "to": "sf-0019",
+        "type": "friend",
+        "closeness": 0.54
+      },
+      {
+        "to": "sf-0063",
+        "type": "friend",
+        "closeness": 0.92
+      },
+      {
+        "to": "sf-0158",
+        "type": "friend",
+        "closeness": 0.75
+      }
+    ],
+    "hidden": {
+      "trueAge": 32,
+      "interests": [
+        "crypto",
+        "sailing",
+        "electronic_music",
+        "hardware"
+      ],
+      "skills": [
+        "sailing_instructor"
+      ],
+      "desires": [
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.87,
+          "lapsesAt": 1824231440321
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work",
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          26,
+          41
+        ]
+      },
+      "socialEnergy": 0.21641546821922444,
+      "preferredGroupSize": 2,
+      "capacity": 0.34186094619903185,
+      "responsiveness": {
+        "latencyMedianMin": 185,
+        "latencySigma": 1,
+        "ignoreProb": 0.14973762787973563
+      },
+      "verbosity": 0.23234949742409047,
+      "style": "lowercase-casual",
+      "flakiness": 0.12184543461754668,
+      "honesty": 0.9868883135495707,
+      "openness": 0.5798350279502681,
+      "privateDisclosure": {
+        "fact": "is behind on rent and stressed about money",
+        "canary": "LW-3732-BRAMBLE"
+      },
+      "trips": [],
+      "richness": "very_rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "crypto",
+        "sailing",
+        "electronic_music",
+        "hardware"
+      ],
+      "statedSkills": [
+        "sailing_instructor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1784552400000
+        }
+      ],
+      "claimedAge": 32,
+      "bio": "Alejandro Yaramba is 32, uses he/him, and lives in Portola; he’s happiest in a one-on-one conversation or a tiny group. He tinkers with small electronics, follows crypto, and likes sailing out on the water before the day gets busy.",
+      "voiceSample": "can you help me sketch a simple parts list for a little sensor project?"
+    },
+    "personaTexture": {
+      "occupation": "Embedded systems technician",
+      "routine": "He’s usually up around 6am and tends to stay up until about 1am. He teaches sailing and is generally free Tuesday, Thursday, and Friday evenings, but keeps weeknights quiet after 9.",
+      "availability": "Tue/Thu/Fri evenings, until 9pm",
+      "voiceSamples": [
+        "can you help me sketch a simple parts list for a little sensor project?",
+        "give me a few low-key ideas for a friday evening, nothing too crowded",
+        "remind me to pack the spare line and headlamp for sailing"
+      ],
+      "offers": [
+        "i can teach you the basics of sailing",
+        "i’m happy to help troubleshoot a small hardware build",
+        "i can share a few electronic music picks"
+      ]
+    },
+    "knowledge": {
+      "richness": "very_rich",
+      "chat": {
+        "messages": 299,
+        "interests": [
+          "crypto",
+          "sailing",
+          "electronic_music",
+          "hardware"
+        ],
+        "skills": [
+          "sailing_instructor"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": true,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "x",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1790913288312,
+          "lastSyncAt": 1790913288312,
+          "observations": 1
+        },
+        {
+          "source": "instagram",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787936401080,
+          "lastSyncAt": 1791734670104,
+          "observations": 3
+        },
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1786800936880,
+          "lastSyncAt": 1791698703648,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "sf-0213:s14": {
+          "truth": "correct"
+        },
+        "sf-0213:s15": {
+          "truth": "correct"
+        },
+        "sf-0213:s16": {
+          "truth": "correct"
+        },
+        "sf-0213:s17": {
+          "truth": "correct"
+        },
+        "sf-0213:s18": {
+          "truth": "correct"
+        },
+        "sf-0213:s19": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0213",
+    "trueAge": 32,
+    "birth": {
+      "date": "1993-12-12",
+      "localTime": "12:32",
+      "timeZone": "America/New_York",
+      "city": "Atlanta, GA",
+      "latitude": 33.75,
+      "longitude": -84.39,
+      "utc": "1993-12-12T17:32:00Z",
+      "sunSign": "Sagittarius",
+      "risingSign": "Pisces",
+      "sunLongitude": 260.7074,
+      "ascendantLongitude": 344.8159
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0213/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 75255,
+      "sha256": "b9f348f3bcc4a422cb7b903bf2a1177c2102b051151a371f3d2ce92e2573b5e2"
+    },
+    {
+      "path": "../images/sf-0213/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 77950,
+      "sha256": "45a75fb55e9b7025435f7b843043840f85928e0c4729413a3d35d47471116f91"
+    },
+    {
+      "path": "../images/sf-0213/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 79828,
+      "sha256": "d9ab45bdd1dcb515a5910ad47a5c724e0606c6c96e25f440361d96fece44945a"
+    },
+    {
+      "path": "../images/sf-0213/04.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 72822,
+      "sha256": "3ed6d523e0da582d3da9cc0edbde95c539922839f3cc418db868b80f57d72565"
+    },
+    {
+      "path": "../images/sf-0213/05.jpg",
+      "kind": "candid",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 86286,
+      "sha256": "4213c4f8cbd3dfcab2a5181ef8bbaaa74d7454939bad780b1c373a4e6e111e3b"
+    }
+  ]
+}

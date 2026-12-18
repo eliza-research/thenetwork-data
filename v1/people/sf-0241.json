@@ -1,0 +1,623 @@
+{
+  "synthetic": true,
+  "id": "sf-0241",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0241",
+    "name": "Noor Zanemi",
+    "homeCity": "sf",
+    "state": "paused",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0133",
+    "joinedAt": 1788390000000,
+    "age": 23,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788858515038,
+        "lastSyncAt": 1791649967003,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Cow Hollow",
+      "occupation": "customer support associate",
+      "bio": "i answer customer questions in cow hollow and watch movies to switch off. i keep a list of films where somebody at a help desk gets to be the hero.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey find a quiet pottery spot near cow hollow"
+        ]
+      },
+      "contact": {
+        "phone": "+1-628-555-0184",
+        "email": "member+sf-0241@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 6,
+      "birth": {
+        "date": "2002-10-19",
+        "localTime": "16:25",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "2002-10-19T23:25:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Pisces",
+        "sunLongitude": 206.402,
+        "ascendantLongitude": 339.1346
+      },
+      "detail": {
+        "background": "Noor, 23, lives near Cow Hollow. Works as customer support associate. Into film and cinema.",
+        "personality": {
+          "motivation": "I keep changing my mind because I can see both sides.",
+          "firstImpression": "I tend to notice the mood of the room before I notice the names."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i tend to get into the details of one topic at a time.",
+            "facetId": "sf-0241:interview:01"
+          },
+          {
+            "question": "What part of film and cinema draws you in?",
+            "answer": "i keep coming back to films that tell a whole second story through their sound design.",
+            "facetId": "sf-0241:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Cow Hollow",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94123"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0241:f00",
+      "memberId": "sf-0241",
+      "kind": "interest",
+      "value": "film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1788390000000,
+      "source": "chat",
+      "observedAt": 1788390000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0241:f01",
+      "memberId": "sf-0241",
+      "kind": "boundary",
+      "value": "i don't do early mornings",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788390000000,
+      "source": "chat",
+      "observedAt": 1789660728000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0241:f02",
+      "memberId": "sf-0241",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 19-28",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:19-28"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788390000000,
+      "source": "chat",
+      "observedAt": 1790931456000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0241:f03",
+      "memberId": "sf-0241",
+      "kind": "fact",
+      "value": "lives near Cow Hollow",
+      "tags": [
+        "neighborhood",
+        "cow_hollow"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788390000000,
+      "source": "chat",
+      "observedAt": 1788767783999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0241:f04",
+      "memberId": "sf-0241",
+      "kind": "fact",
+      "value": "works as customer support associate",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788390000000,
+      "source": "chat",
+      "observedAt": 1790038512000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0241:s05",
+      "memberId": "sf-0241",
+      "kind": "interest",
+      "value": "buys tickets for film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.55,
+      "validFrom": 1783856784887,
+      "source": "gmail",
+      "observedAt": 1783856784887,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0241:s06",
+      "memberId": "sf-0241",
+      "kind": "fact",
+      "value": "work email domain suggests a 15-person consumer app company",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.68,
+      "validFrom": 1784403775506,
+      "source": "gmail",
+      "observedAt": 1784403775506,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0241:s07",
+      "memberId": "sf-0241",
+      "kind": "availability_pattern",
+      "value": "calendar invites cluster on mon/tue/fri/sat evenings",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:fri",
+        "evening:sat"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1782063126520,
+      "source": "gmail",
+      "observedAt": 1782063126520,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0241:interview:01",
+      "memberId": "sf-0241",
+      "kind": "trait",
+      "value": "i tend to get into the details of one topic at a time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0241:interview:02",
+      "memberId": "sf-0241",
+      "kind": "interest",
+      "value": "i keep coming back to films that tell a whole second story through their sound design.",
+      "tags": [
+        "film",
+        "film_sound"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0241:i0",
+      "memberId": "sf-0241",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "horizonDays": 90,
+      "status": "paused",
+      "createdAt": 1789686000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0241",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Cow Hollow",
+        "Mission"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0133",
+      "to": "sf-0241",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788390000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0105",
+      "to": "sf-0241",
+      "type": "knows",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1788390000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0162",
+      "to": "sf-0241",
+      "type": "knows",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1790348400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0183",
+      "to": "sf-0241",
+      "type": "knows",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1789088400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0228",
+      "to": "sf-0241",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1791590400000,
+      "relation": "coworker"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0241",
+    "name": "Noor Zanemi",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "sf:arts",
+    "workplace": {
+      "id": "wp-sf-06",
+      "descriptor": "a 15-person consumer app company in Mission"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "homeArea": "Cow Hollow",
+      "workArea": "Mission"
+    },
+    "relationships": [
+      {
+        "to": "sf-0105",
+        "type": "friend",
+        "closeness": 0.78
+      },
+      {
+        "to": "sf-0162",
+        "type": "friend",
+        "closeness": 0.58
+      },
+      {
+        "to": "sf-0183",
+        "type": "friend",
+        "closeness": 0.58
+      },
+      {
+        "to": "sf-0228",
+        "type": "coworker",
+        "closeness": 0.74
+      }
+    ],
+    "hidden": {
+      "trueAge": 23,
+      "interests": [
+        "climate_tech",
+        "ceramics",
+        "chess",
+        "film"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.67,
+          "lapsesAt": 1839201726625
+        },
+        {
+          "id": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "strength": 0.95,
+          "lapsesAt": 1805337015411
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking",
+        "no early mornings"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          19,
+          28
+        ]
+      },
+      "socialEnergy": 0.14460883808539374,
+      "preferredGroupSize": 2,
+      "capacity": 0.5449939151898163,
+      "responsiveness": {
+        "latencyMedianMin": 132,
+        "latencySigma": 1,
+        "ignoreProb": 0.1710713944289411
+      },
+      "verbosity": 0.1946225123342435,
+      "style": "lowercase-casual",
+      "flakiness": 0.08387102978119598,
+      "honesty": 0.9729236909537576,
+      "openness": 0.3982224880355195,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "climate_tech",
+        "ceramics",
+        "chess",
+        "film"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1789686000000
+        },
+        {
+          "desireId": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "statedAt": 1788822000000
+        }
+      ],
+      "claimedAge": 23,
+      "bio": "Noor (she/her) is a 23-year-old customer support associate in Cow Hollow who works on a 15-person consumer app team in the Mission. She likes quiet, small-group rituals like ceramics, chess, and film nights. She is looking for low-pressure dates and climate-tech connections without bars or early mornings.",
+      "voiceSample": "hey find a quiet pottery spot near cow hollow"
+    },
+    "personaTexture": {
+      "occupation": "customer support associate",
+      "routine": "she wakes around 6am, works from the mission, and sleeps near midnight. her free evenings are mon, tue, fri, and sat.",
+      "availability": "mon, tue, fri, sat after 7",
+      "voiceSamples": [
+        "hey find a quiet pottery spot near cow hollow",
+        "hey any tiny chess or film plans this week",
+        "hey check climate meetups, no mornings or drinks"
+      ],
+      "offers": [
+        "i can host a two-person chess night at my place",
+        "i can help someone prep questions for a climate tech intro chat",
+        "i'd be good at a short, low-key film walk-and-talk near the presidio"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 6,
+        "interests": [
+          "film"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788858515038,
+          "lastSyncAt": 1791649967003,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "sf-0241:s05": {
+          "truth": "correct"
+        },
+        "sf-0241:s06": {
+          "truth": "correct"
+        },
+        "sf-0241:s07": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0241",
+    "trueAge": 23,
+    "birth": {
+      "date": "2002-10-19",
+      "localTime": "16:25",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "2002-10-19T23:25:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Pisces",
+      "sunLongitude": 206.402,
+      "ascendantLongitude": 339.1346
+    }
+  },
+  "dating": {
+    "memberId": "sf-0241",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "zip:94123",
+    "maxMiles": 5,
+    "goal": "unsure",
+    "free": [
+      "sat_day",
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:19-28"
+    ],
+    "interests": [
+      "film"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0241/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 70881,
+      "sha256": "4e3ac8db36e110dd403a2564c906d0d07e1967cc6ed10287fba3e9e31ea551c2"
+    }
+  ]
+}

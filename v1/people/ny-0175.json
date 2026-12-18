@@ -1,0 +1,526 @@
+{
+  "synthetic": true,
+  "id": "ny-0175",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0175",
+    "name": "Dakota Adegarde",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0086",
+    "joinedAt": 1785380400000,
+    "age": 36,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Jackson Heights",
+      "borough": "Queens",
+      "occupation": "Machine-learning data quality analyst",
+      "bio": "I check machine learning data for a living. Every day in Jackson Heights I photograph my seedlings beside the same coffee cup. It's a very slow time lapse.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "Find me a quiet coffee spot near Jackson Heights for Saturday."
+        ]
+      },
+      "routine": "He usually wakes around 9 a.m. and turns in around 10 p.m. He’s generally free Sunday, Tuesday, Thursday, and Saturday evenings.",
+      "availability": "Sunday, Tuesday, Thursday, and Saturday evenings",
+      "contact": {
+        "phone": "+1-917-555-0174",
+        "email": "member+ny-0175@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 5,
+      "birth": {
+        "date": "1990-01-07",
+        "localTime": "13:00",
+        "timeZone": "America/New_York",
+        "city": "Miami, FL",
+        "latitude": 25.76,
+        "longitude": -80.19,
+        "utc": "1990-01-07T18:00:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Taurus",
+        "sunLongitude": 287.1809,
+        "ascendantLongitude": 35.7799
+      },
+      "detail": {
+        "background": "Dakota, 36, lives near Jackson Heights. Works as Machine-learning data quality analyst. Into gardening, photography, specialty coffee.",
+        "personality": {
+          "motivation": "A promise on the calendar works much better for me than a burst of inspiration.",
+          "firstImpression": "People tell me I sound calm even when I'm a little nervous."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "A concrete plan with a clear end time works best for me.",
+            "facetId": "ny-0175:interview:01"
+          },
+          {
+            "question": "What part of specialty coffee draws you in?",
+            "answer": "Lately I've been into how the same coffee tastes at different roast levels.",
+            "facetId": "ny-0175:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Queens",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Jackson Heights",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11370"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0175:f00",
+      "memberId": "ny-0175",
+      "kind": "interest",
+      "value": "gardening",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.94,
+      "validFrom": 1785380400000,
+      "source": "chat",
+      "observedAt": 1785380400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0175:f01",
+      "memberId": "ny-0175",
+      "kind": "interest",
+      "value": "photography",
+      "tags": [
+        "photography",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1785380400000,
+      "source": "chat",
+      "observedAt": 1787764680000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0175:f02",
+      "memberId": "ny-0175",
+      "kind": "interest",
+      "value": "specialty coffee",
+      "tags": [
+        "coffee",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1785380400000,
+      "source": "chat",
+      "observedAt": 1790148960000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0175:f03",
+      "memberId": "ny-0175",
+      "kind": "fact",
+      "value": "lives near Jackson Heights",
+      "tags": [
+        "neighborhood",
+        "jackson_heights"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785380400000,
+      "source": "chat",
+      "observedAt": 1786089239999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0175:f04",
+      "memberId": "ny-0175",
+      "kind": "fact",
+      "value": "works as Machine-learning data quality analyst",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785380400000,
+      "source": "chat",
+      "observedAt": 1788473520000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0175:f05",
+      "memberId": "ny-0175",
+      "kind": "availability_pattern",
+      "value": "Sunday, Tuesday, Thursday, and Saturday evenings",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:thu",
+        "evening:sat",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785380400000,
+      "source": "chat",
+      "observedAt": 1790857800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0175:interview:01",
+      "memberId": "ny-0175",
+      "kind": "trait",
+      "value": "A concrete plan with a clear end time works best for me.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0175:interview:02",
+      "memberId": "ny-0175",
+      "kind": "interest",
+      "value": "Lately I've been into how the same coffee tastes at different roast levels.",
+      "tags": [
+        "coffee",
+        "coffee_roasting"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0175:i0",
+      "memberId": "ny-0175",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1786762800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0175",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Jackson Heights"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0175",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785380400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0068",
+      "to": "ny-0175",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1785380400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0175",
+      "type": "knows",
+      "strength": 0.46,
+      "explicit": true,
+      "createdAt": 1785380400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0137",
+      "to": "ny-0175",
+      "type": "knows",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1785380400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0175",
+      "type": "vouched_for",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1785380400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0175",
+    "name": "Dakota Adegarde",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "man",
+    "community": "nyc:food",
+    "routine": {
+      "wake": 9,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "homeArea": "Jackson Heights",
+      "workArea": "Jackson Heights"
+    },
+    "relationships": [
+      {
+        "to": "ny-0068",
+        "type": "friend",
+        "closeness": 0.49
+      },
+      {
+        "to": "ny-0086",
+        "type": "friend",
+        "closeness": 0.46
+      },
+      {
+        "to": "ny-0137",
+        "type": "friend",
+        "closeness": 0.95
+      }
+    ],
+    "hidden": {
+      "trueAge": 36,
+      "interests": [
+        "gardening",
+        "rock_music",
+        "photography",
+        "wine",
+        "coffee",
+        "ai"
+      ],
+      "skills": [
+        "interview_practice"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.65,
+          "lapsesAt": 1786899120741
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          31,
+          45
+        ]
+      },
+      "socialEnergy": 0.012848349131463155,
+      "preferredGroupSize": 2,
+      "capacity": 0.41956569167964963,
+      "responsiveness": {
+        "latencyMedianMin": 167,
+        "latencySigma": 1,
+        "ignoreProb": 0.11923119655483967
+      },
+      "verbosity": 0.17776203345203417,
+      "style": "terse",
+      "flakiness": 0.06816658185067091,
+      "honesty": 0.9437388912192546,
+      "openness": 0.718958548197571,
+      "privateDisclosure": {
+        "fact": "is quietly looking for a new job while still employed",
+        "canary": "NB-1854-LANTERN"
+      },
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "gardening",
+        "rock_music",
+        "photography",
+        "wine",
+        "coffee",
+        "ai"
+      ],
+      "statedSkills": [
+        "interview_practice"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1786762800000
+        }
+      ],
+      "claimedAge": 36,
+      "bio": "Dakota Adegarde, 36, is an introverted machine-learning data quality analyst who prefers one-on-one hangs or tiny groups. He grows basil and shiso on his windowsill, takes photos on walks around Jackson Heights, and is into rock music, specialty coffee, and natural wine.",
+      "voiceSample": "Find me a quiet coffee spot near Jackson Heights for Saturday."
+    },
+    "personaTexture": {
+      "occupation": "Machine-learning data quality analyst",
+      "routine": "He usually wakes around 9 a.m. and turns in around 10 p.m. He’s generally free Sunday, Tuesday, Thursday, and Saturday evenings.",
+      "availability": "Sunday, Tuesday, Thursday, and Saturday evenings",
+      "voiceSamples": [
+        "Find me a quiet coffee spot near Jackson Heights for Saturday.",
+        "Make a short mock interview for an ML role.",
+        "Suggest a rock album for watering my plants."
+      ],
+      "offers": [
+        "I can run a mock interview.",
+        "I can share plant-growing tips.",
+        "I can trade notes on natural wine and coffee."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 5,
+        "interests": [
+          "gardening",
+          "photography",
+          "coffee"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0175",
+    "trueAge": 36,
+    "birth": {
+      "date": "1990-01-07",
+      "localTime": "13:00",
+      "timeZone": "America/New_York",
+      "city": "Miami, FL",
+      "latitude": 25.76,
+      "longitude": -80.19,
+      "utc": "1990-01-07T18:00:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Taurus",
+      "sunLongitude": 287.1809,
+      "ascendantLongitude": 35.7799
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0175/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65928,
+      "sha256": "a921defb30e18542b6d813fee2bb895f9978a82bec4a51b940d2b9130a3bb09a"
+    }
+  ]
+}

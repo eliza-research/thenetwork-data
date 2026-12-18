@@ -1,0 +1,873 @@
+{
+  "synthetic": true,
+  "id": "sf-0092",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0092",
+    "name": "Zeke Ilothorne",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0165",
+    "joinedAt": 1776340800000,
+    "age": 70,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "instagram",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787443358681,
+        "lastSyncAt": 1791757081178,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Pacific Heights",
+      "occupation": "Retired city planner",
+      "bio": "I live in Pacific Heights. I still study the ways families use our parks, particularly the informal routes that children and dogs discover before the planners do.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Please check sailing weather near Fort Point on Friday.",
+          "Suggest a short Golden Gate Park walk on Thursday.",
+          "What time should I leave for the theater on Tuesday?"
+        ]
+      },
+      "routine": "He wakes near 7:00, handles routine daytime responsibilities, and sleeps around 10:00. His open evenings are Tuesday, Thursday, Friday, and Saturday.",
+      "availability": "Tuesday, Thursday, Friday, and Saturday evenings after 7",
+      "secondaryCity": "nyc",
+      "contact": {
+        "phone": "+1-628-555-0135",
+        "email": "member+sf-0092@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 119,
+      "birth": {
+        "date": "1955-10-26",
+        "localTime": "23:54",
+        "timeZone": "America/Los_Angeles",
+        "city": "Los Angeles, CA",
+        "latitude": 34.05,
+        "longitude": -118.24,
+        "utc": "1955-10-27T07:54:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Leo",
+        "sunLongitude": 213.1186,
+        "ascendantLongitude": 134.2783
+      },
+      "detail": {
+        "background": "Zeke Ilothorne, 70, is a retired city planner who divides time between Pacific Heights and Washington Heights. He follows climate-tech updates, sails near Fort Point, and walks his dog in Golden Gate Park. He hopes to make a few local friends and connect with other parents nearby.",
+        "personality": {
+          "motivation": "I like getting past the easy answer, even on a tiny question.",
+          "firstImpression": "I can be a little theatrical when I'm trying to make someone laugh."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "A concrete plan with a clear end time works best for me.",
+            "facetId": "sf-0092:interview:01"
+          },
+          {
+            "question": "What part of sailing draws you in?",
+            "answer": "I'm curious about reading the wind by watching the surface of the water.",
+            "facetId": "sf-0092:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Pacific Heights",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94115"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0092:f00",
+      "memberId": "sf-0092",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1776340800000,
+      "source": "chat",
+      "observedAt": 1776340800000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0092:f01",
+      "memberId": "sf-0092",
+      "kind": "interest",
+      "value": "climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1776340800000,
+      "source": "chat",
+      "observedAt": 1782069732000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0092:f02",
+      "memberId": "sf-0092",
+      "kind": "interest",
+      "value": "sailing",
+      "tags": [
+        "sailing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1776340800000,
+      "source": "chat",
+      "observedAt": 1787798664000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0092:f03",
+      "memberId": "sf-0092",
+      "kind": "interest",
+      "value": "dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1776340800000,
+      "source": "chat",
+      "observedAt": 1778043995999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0092:f04",
+      "memberId": "sf-0092",
+      "kind": "interest",
+      "value": "theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.76,
+      "validFrom": 1776340800000,
+      "source": "chat",
+      "observedAt": 1783772928000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0092:f05",
+      "memberId": "sf-0092",
+      "kind": "offer",
+      "value": "I am glad to join a quiet evening walk near Fort Mason.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1776340800000,
+      "source": "chat",
+      "observedAt": 1789501860000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0092:f06",
+      "memberId": "sf-0092",
+      "kind": "offer",
+      "value": "I am happy to help plan a short, dog-friendly outing in Golden Gate Park.",
+      "tags": [
+        "dogs"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1776340800000,
+      "source": "chat",
+      "observedAt": 1779747191999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0092:f07",
+      "memberId": "sf-0092",
+      "kind": "boundary",
+      "value": "I would prefer not to discuss work.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1776340800000,
+      "source": "chat",
+      "observedAt": 1785476123999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0092:f08",
+      "memberId": "sf-0092",
+      "kind": "fact",
+      "value": "lives near Pacific Heights",
+      "tags": [
+        "neighborhood",
+        "pacific_heights"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1776340800000,
+      "source": "chat",
+      "observedAt": 1791205056000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0092:f09",
+      "memberId": "sf-0092",
+      "kind": "fact",
+      "value": "works as Retired city planner",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1776340800000,
+      "source": "chat",
+      "observedAt": 1781450388000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0092:f10",
+      "memberId": "sf-0092",
+      "kind": "availability_pattern",
+      "value": "Tuesday, Thursday, Friday, and Saturday evenings after 7",
+      "tags": [
+        "evening:tue",
+        "evening:thu",
+        "evening:fri",
+        "evening:sat",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1776340800000,
+      "source": "chat",
+      "observedAt": 1787179320000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0092:s11",
+      "memberId": "sf-0092",
+      "kind": "interest",
+      "value": "posts photos of dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.69,
+      "validFrom": 1782506686797,
+      "source": "instagram",
+      "observedAt": 1782506686797,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0092:s12",
+      "memberId": "sf-0092",
+      "kind": "fact",
+      "value": "often posts from around Pacific Heights",
+      "tags": [
+        "place",
+        "pacific_heights"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.68,
+      "validFrom": 1782088525256,
+      "source": "instagram",
+      "observedAt": 1782088525256,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0092:s13",
+      "memberId": "sf-0092",
+      "kind": "trait",
+      "value": "family outings and park days",
+      "tags": [
+        "aesthetic",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1781702689672,
+      "source": "instagram",
+      "observedAt": 1781702689672,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0092:interview:01",
+      "memberId": "sf-0092",
+      "kind": "trait",
+      "value": "A concrete plan with a clear end time works best for me.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0092:interview:02",
+      "memberId": "sf-0092",
+      "kind": "interest",
+      "value": "I'm curious about reading the wind by watching the surface of the water.",
+      "tags": [
+        "sailing",
+        "wind"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0092:i0",
+      "memberId": "sf-0092",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to make a few new friends in San Francisco through short walks near the waterfront or casual evening conversation. (format: small_group; tags: friends)",
+      "desiredPeople": "a few local adults who enjoy easy walks and conversation",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1776686400000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0092:i1",
+      "memberId": "sf-0092",
+      "objective": "meet other parents nearby",
+      "category": "social",
+      "details": "I want to meet other parents near Pacific Heights for simple park meetups or a brief exchange of local routines. (format: small_group; tags: parenting,parents)",
+      "desiredPeople": "other parents with young children in the neighborhood",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790078400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0092",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Pacific Heights",
+        "Dogpatch"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "sf-0092",
+      "city": "nyc",
+      "type": "routine",
+      "areas": [
+        "Washington Heights"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "sf-0092",
+      "city": "nyc",
+      "type": "temporary",
+      "areas": [],
+      "from": 1792998000000,
+      "to": 1793602800000
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0092",
+      "to": "ny-0009",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782216000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0092",
+      "to": "sf-0099",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788332400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0092",
+      "to": "sf-0147",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791691200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0092",
+      "to": "sf-0176",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788080400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0092",
+      "to": "sf-0190",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784880000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0165",
+      "to": "sf-0092",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1776340800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0009",
+      "to": "sf-0092",
+      "type": "knows",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1782216000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0065",
+      "to": "sf-0092",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1790215200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0073",
+      "to": "sf-0092",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1786528800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0092",
+      "to": "sf-0099",
+      "type": "knows",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1788332400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0092",
+      "to": "sf-0147",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1791691200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0092",
+      "to": "sf-0176",
+      "type": "knows",
+      "strength": 0.39,
+      "explicit": true,
+      "createdAt": 1788080400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0092",
+      "to": "sf-0147",
+      "type": "vouched_for",
+      "strength": 0.87,
+      "explicit": true,
+      "createdAt": 1791691200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0092",
+    "name": "Zeke Ilothorne",
+    "homeCity": "sf",
+    "secondaryCity": "nyc",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "man",
+    "community": "sf:family",
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "homeArea": "Pacific Heights",
+      "workArea": "Dogpatch"
+    },
+    "relationships": [
+      {
+        "to": "ny-0009",
+        "type": "friend",
+        "closeness": 0.66
+      },
+      {
+        "to": "ny-0065",
+        "type": "friend",
+        "closeness": 0.62
+      },
+      {
+        "to": "sf-0073",
+        "type": "friend",
+        "closeness": 0.82
+      },
+      {
+        "to": "sf-0099",
+        "type": "friend",
+        "closeness": 0.81
+      },
+      {
+        "to": "sf-0147",
+        "type": "friend",
+        "closeness": 0.55
+      },
+      {
+        "to": "sf-0176",
+        "type": "friend",
+        "closeness": 0.39
+      }
+    ],
+    "hidden": {
+      "trueAge": 70,
+      "interests": [
+        "parenting",
+        "climate_tech",
+        "sailing",
+        "dogs",
+        "theater"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.91,
+          "lapsesAt": 1779201859004
+        },
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.6,
+          "lapsesAt": 1839023138282
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          62,
+          75
+        ]
+      },
+      "socialEnergy": 0.6178879343114191,
+      "preferredGroupSize": 3,
+      "capacity": 0.6228702081075327,
+      "responsiveness": {
+        "latencyMedianMin": 66,
+        "latencySigma": 1,
+        "ignoreProb": 0.07423268188901748
+      },
+      "verbosity": 0.24272532495992194,
+      "style": "formal",
+      "flakiness": 0.06197032556441079,
+      "honesty": 0.9722808828693814,
+      "openness": 0.4448268430483919,
+      "privateDisclosure": {
+        "fact": "is behind on rent and stressed about money",
+        "canary": "XZ-3318-FERN"
+      },
+      "trips": [
+        {
+          "city": "nyc",
+          "fromDay": 14,
+          "toDay": 20
+        }
+      ],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "parenting",
+        "climate_tech",
+        "sailing",
+        "dogs",
+        "theater"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1776686400000
+        },
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1777118400000
+        }
+      ],
+      "claimedAge": 70,
+      "bio": "Zeke Ilothorne, 70, is a retired city planner who divides time between Pacific Heights and Washington Heights. He follows climate-tech updates, sails near Fort Point, and walks his dog in Golden Gate Park. He hopes to make a few local friends and connect with other parents nearby.",
+      "voiceSample": "Please check sailing weather near Fort Point on Friday."
+    },
+    "personaTexture": {
+      "occupation": "Retired city planner",
+      "routine": "He wakes near 7:00, handles routine daytime responsibilities, and sleeps around 10:00. His open evenings are Tuesday, Thursday, Friday, and Saturday.",
+      "availability": "Tuesday, Thursday, Friday, and Saturday evenings after 7",
+      "voiceSamples": [
+        "Please check sailing weather near Fort Point on Friday.",
+        "Suggest a short Golden Gate Park walk on Thursday.",
+        "What time should I leave for the theater on Tuesday?"
+      ],
+      "offers": [
+        "I am glad to join a quiet evening walk near Fort Mason.",
+        "I am happy to help plan a short, dog-friendly outing in Golden Gate Park."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 119,
+        "interests": [
+          "parenting",
+          "climate_tech",
+          "sailing",
+          "dogs",
+          "theater"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "instagram",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787443358681,
+          "lastSyncAt": 1791757081178,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "sf-0092:s11": {
+          "truth": "correct"
+        },
+        "sf-0092:s12": {
+          "truth": "correct"
+        },
+        "sf-0092:s13": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0092",
+    "trueAge": 70,
+    "birth": {
+      "date": "1955-10-26",
+      "localTime": "23:54",
+      "timeZone": "America/Los_Angeles",
+      "city": "Los Angeles, CA",
+      "latitude": 34.05,
+      "longitude": -118.24,
+      "utc": "1955-10-27T07:54:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Leo",
+      "sunLongitude": 213.1186,
+      "ascendantLongitude": 134.2783
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0092/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 64361,
+      "sha256": "2a9da0626be5f8fef8cb9cb35aa4df0a44c0c0e4fea7bb76c5f3f8493a778ed7"
+    },
+    {
+      "path": "../images/sf-0092/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68810,
+      "sha256": "0dc7dafccfe1b3fa686b060168eabb888ae8a4ab2e9c24c7b54b8720f4974225"
+    },
+    {
+      "path": "../images/sf-0092/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 90018,
+      "sha256": "edff841ccc7dacfc7ce8737781d5930854ad978eb8f2011a44a2fe6597fc9e3c"
+    }
+  ]
+}

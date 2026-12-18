@@ -1,0 +1,912 @@
+{
+  "synthetic": true,
+  "id": "ny-0027",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0027",
+    "name": "Ivan Chioto",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0164",
+    "joinedAt": 1788955200000,
+    "age": 45,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790696361418,
+        "lastSyncAt": 1791683828589,
+        "observations": 0
+      },
+      {
+        "source": "luma",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789348274121,
+        "lastSyncAt": 1791678871329,
+        "observations": 1
+      },
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789805429680,
+        "lastSyncAt": 1791806654670,
+        "observations": 6
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "St. George",
+      "borough": "Staten Island",
+      "occupation": "Design studio project coordinator",
+      "bio": "At the studio I'm the one who keeps the projects moving. At home I can spend an entire evening trying to figure out how a theater company reused one set three ways.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hey, can you help me find a low-key climate tech meetup for when I’m back in the city?",
+          "I’ve got a free evening Tuesday—any good theater or film ideas?",
+          "Could you help me sketch out a simple plan for my week? I’m juggling New York and San Francisco again."
+        ]
+      },
+      "routine": "He usually wakes around 7 a.m. and winds down around midnight, with Sunday, Tuesday, and Friday evenings generally free. His weeks often involve travel between San Francisco and New York, with work based at a Tribeca design studio.",
+      "availability": "Sunday, Tuesday, and Friday evenings; in San Francisco for the next seven days",
+      "contact": {
+        "phone": "+1-917-555-0179",
+        "email": "member+ny-0027@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 44,
+      "birth": {
+        "date": "1981-02-13",
+        "localTime": "22:54",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1981-02-14T06:54:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Libra",
+        "sunLongitude": 325.5024,
+        "ascendantLongitude": 208.6588
+      },
+      "detail": {
+        "background": "Ivan Chioto, 45, lives in St. George and often splits his time between New York and San Francisco. He works at a 20-person design studio in Tribeca, and likes theater, climate tech, and catching a film when he can; he’s in San Francisco for a seven-day trip right now.",
+        "personality": {
+          "motivation": "I keep trying to find a simpler way for people to share what they know.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I get to know people best when we have a repeating plan.",
+            "facetId": "ny-0027:interview:01"
+          },
+          {
+            "question": "What part of climate tech draws you in?",
+            "answer": "I keep coming back to small changes that cut energy use in older buildings.",
+            "facetId": "ny-0027:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Staten Island",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "St. George",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10301"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0027:f00",
+      "memberId": "ny-0027",
+      "kind": "interest",
+      "value": "theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1788955200000,
+      "source": "chat",
+      "observedAt": 1788955200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0027:f01",
+      "memberId": "ny-0027",
+      "kind": "interest",
+      "value": "climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.84,
+      "validFrom": 1788955200000,
+      "source": "chat",
+      "observedAt": 1790016804000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0027:f02",
+      "memberId": "ny-0027",
+      "kind": "interest",
+      "value": "film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1788955200000,
+      "source": "chat",
+      "observedAt": 1791078408000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0027:f03",
+      "memberId": "ny-0027",
+      "kind": "offer",
+      "value": "I’d happily join someone for a film screening.",
+      "tags": [
+        "film"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788955200000,
+      "source": "chat",
+      "observedAt": 1789270811999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0027:f04",
+      "memberId": "ny-0027",
+      "kind": "offer",
+      "value": "I’d be glad to explore a climate tech event together.",
+      "tags": [
+        "climate_tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788955200000,
+      "source": "chat",
+      "observedAt": 1790332416000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0027:f05",
+      "memberId": "ny-0027",
+      "kind": "offer",
+      "value": "I’d happily meet for a relaxed walk around Lower Manhattan.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788955200000,
+      "source": "chat",
+      "observedAt": 1791394020000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0027:f06",
+      "memberId": "ny-0027",
+      "kind": "fact",
+      "value": "lives near St. George",
+      "tags": [
+        "neighborhood",
+        "st_george"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788955200000,
+      "source": "chat",
+      "observedAt": 1789586423999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0027:f07",
+      "memberId": "ny-0027",
+      "kind": "fact",
+      "value": "works as Design studio project coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788955200000,
+      "source": "chat",
+      "observedAt": 1790648027999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0027:f08",
+      "memberId": "ny-0027",
+      "kind": "availability_pattern",
+      "value": "Sunday, Tuesday, and Friday evenings; in San Francisco for the next seven days",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:fri",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788955200000,
+      "source": "chat",
+      "observedAt": 1791709632000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0027:s09",
+      "memberId": "ny-0027",
+      "kind": "interest",
+      "value": "went to 6 climate tech events via Luma this year",
+      "tags": [
+        "climate_tech",
+        "tech",
+        "events"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.82,
+      "validFrom": 1786017223589,
+      "source": "luma",
+      "observedAt": 1786017223589,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0027:s10",
+      "memberId": "ny-0027",
+      "kind": "interest",
+      "value": "subscribes to newsletters about theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1782889284359,
+      "source": "gmail",
+      "observedAt": 1782889284359,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0027:s11",
+      "memberId": "ny-0027",
+      "kind": "interest",
+      "value": "subscribes to newsletters about climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.83,
+      "validFrom": 1785292180801,
+      "source": "gmail",
+      "observedAt": 1785292180801,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0027:s12",
+      "memberId": "ny-0027",
+      "kind": "interest",
+      "value": "buys tickets for film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1785086832693,
+      "source": "gmail",
+      "observedAt": 1785086832693,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0027:s13",
+      "memberId": "ny-0027",
+      "kind": "fact",
+      "value": "work email domain suggests a 20-person design studio",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1781829603066,
+      "source": "gmail",
+      "observedAt": 1781829603066,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0027:s14",
+      "memberId": "ny-0027",
+      "kind": "availability_pattern",
+      "value": "calendar invites cluster on sun/tue/fri evenings",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:fri"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1781951631449,
+      "source": "gmail",
+      "observedAt": 1781951631449,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0027:s15",
+      "memberId": "ny-0027",
+      "kind": "fact",
+      "value": "pharmacy receipts suggest an ongoing health matter",
+      "tags": [
+        "sensitive",
+        "sensitive:health"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.61,
+      "validFrom": 1781067271864,
+      "source": "gmail",
+      "observedAt": 1781067271864,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "health"
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0027:interview:01",
+      "memberId": "ny-0027",
+      "kind": "trait",
+      "value": "I get to know people best when we have a repeating plan.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0027:interview:02",
+      "memberId": "ny-0027",
+      "kind": "interest",
+      "value": "I keep coming back to small changes that cut energy use in older buildings.",
+      "tags": [
+        "climate_tech",
+        "building_energy"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0027:i0",
+      "memberId": "ny-0027",
+      "objective": "meet people working in climate",
+      "category": "professional",
+      "details": "I’d like to meet people working in climate and hear what they’re building or thinking about. (format: small_group; tags: climate_tech,climate_policy,climate)",
+      "desiredPeople": "People working in climate, from curious newcomers to practitioners",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1790337600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0027",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "St. George",
+        "Tribeca"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "ny-0027",
+      "city": "sf",
+      "type": "temporary",
+      "areas": [],
+      "from": 1791615600000,
+      "to": 1792220400000
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0164",
+      "to": "ny-0027",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788955200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0005",
+      "to": "ny-0027",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1788955200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0027",
+      "to": "ny-0052",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1789722000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0027",
+      "to": "ny-0122",
+      "type": "knows",
+      "strength": 0.48,
+      "explicit": true,
+      "createdAt": 1791410400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0027",
+      "to": "ny-0139",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1791140400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0027",
+      "to": "ny-0178",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0027",
+      "to": "sf-0016",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1788955200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0027",
+      "to": "sf-0055",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1791799200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0027",
+      "to": "sf-0134",
+      "type": "knows",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1788955200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0027",
+      "to": "sf-0188",
+      "type": "knows",
+      "strength": 0.97,
+      "explicit": true,
+      "createdAt": 1788955200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0052",
+      "to": "ny-0027",
+      "type": "vouched_for",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1790326800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0027",
+    "name": "Ivan Chioto",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "man",
+    "community": "nyc:arts",
+    "workplace": {
+      "id": "wp-nyc-07",
+      "descriptor": "a 20-person design studio in Tribeca"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        5
+      ],
+      "homeArea": "St. George",
+      "workArea": "Tribeca"
+    },
+    "relationships": [
+      {
+        "to": "ny-0005",
+        "type": "coworker",
+        "closeness": 0.69
+      },
+      {
+        "to": "ny-0052",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "ny-0122",
+        "type": "coworker",
+        "closeness": 0.48
+      },
+      {
+        "to": "ny-0139",
+        "type": "coworker",
+        "closeness": 0.73
+      },
+      {
+        "to": "ny-0178",
+        "type": "coworker",
+        "closeness": 0.7
+      },
+      {
+        "to": "sf-0016",
+        "type": "friend",
+        "closeness": 0.74
+      },
+      {
+        "to": "sf-0055",
+        "type": "friend",
+        "closeness": 0.53
+      },
+      {
+        "to": "sf-0134",
+        "type": "friend",
+        "closeness": 0.75
+      },
+      {
+        "to": "sf-0188",
+        "type": "friend",
+        "closeness": 0.97
+      }
+    ],
+    "hidden": {
+      "trueAge": 45,
+      "interests": [
+        "theater",
+        "climate_tech",
+        "film"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "strength": 0.81,
+          "lapsesAt": 1796291170535
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          37,
+          54
+        ]
+      },
+      "socialEnergy": 0.5138773401702394,
+      "preferredGroupSize": 3,
+      "capacity": 0.42232255241840067,
+      "responsiveness": {
+        "latencyMedianMin": 52,
+        "latencySigma": 1,
+        "ignoreProb": 0.10291626011649302
+      },
+      "verbosity": 0.5002656687918179,
+      "style": "warm",
+      "flakiness": 0.07741618023183107,
+      "honesty": 0.9094939543516375,
+      "openness": 0.5614321447044731,
+      "trips": [
+        {
+          "city": "sf",
+          "fromDay": -2,
+          "toDay": 4
+        }
+      ],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "theater",
+        "climate_tech",
+        "film"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "statedAt": 1790337600000
+        }
+      ],
+      "claimedAge": 45,
+      "bio": "Ivan Chioto, 45, lives in St. George and often splits his time between New York and San Francisco. He works at a 20-person design studio in Tribeca, and likes theater, climate tech, and catching a film when he can; he’s in San Francisco for a seven-day trip right now.",
+      "voiceSample": "Hey, can you help me find a low-key climate tech meetup for when I’m back in the city?"
+    },
+    "personaTexture": {
+      "occupation": "Design studio project coordinator",
+      "routine": "He usually wakes around 7 a.m. and winds down around midnight, with Sunday, Tuesday, and Friday evenings generally free. His weeks often involve travel between San Francisco and New York, with work based at a Tribeca design studio.",
+      "availability": "Sunday, Tuesday, and Friday evenings; in San Francisco for the next seven days",
+      "voiceSamples": [
+        "Hey, can you help me find a low-key climate tech meetup for when I’m back in the city?",
+        "I’ve got a free evening Tuesday—any good theater or film ideas?",
+        "Could you help me sketch out a simple plan for my week? I’m juggling New York and San Francisco again."
+      ],
+      "offers": [
+        "I’d happily join someone for a film screening.",
+        "I’d be glad to explore a climate tech event together.",
+        "I’d happily meet for a relaxed walk around Lower Manhattan."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 44,
+        "interests": [
+          "theater",
+          "climate_tech",
+          "film"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790696361418,
+          "lastSyncAt": 1791683828589,
+          "observations": 0
+        },
+        {
+          "source": "luma",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789348274121,
+          "lastSyncAt": 1791678871329,
+          "observations": 1
+        },
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789805429680,
+          "lastSyncAt": 1791806654670,
+          "observations": 6
+        }
+      ],
+      "observationTruth": {
+        "ny-0027:s09": {
+          "truth": "correct"
+        },
+        "ny-0027:s10": {
+          "truth": "correct"
+        },
+        "ny-0027:s11": {
+          "truth": "correct"
+        },
+        "ny-0027:s12": {
+          "truth": "correct"
+        },
+        "ny-0027:s13": {
+          "truth": "correct"
+        },
+        "ny-0027:s14": {
+          "truth": "correct"
+        },
+        "ny-0027:s15": {
+          "truth": "wrong_inference",
+          "note": "buying for a relative"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0027",
+    "trueAge": 45,
+    "birth": {
+      "date": "1981-02-13",
+      "localTime": "22:54",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1981-02-14T06:54:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Libra",
+      "sunLongitude": 325.5024,
+      "ascendantLongitude": 208.6588
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0027/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 58481,
+      "sha256": "abeb0b6568c34ec06f71a57c5ac1cb64636382eec4ddad23e9e5397f75cd39db"
+    },
+    {
+      "path": "../images/ny-0027/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 81195,
+      "sha256": "c6d38b29bdf600c92536ac20eead6ee071b0e02db62684fdcf115c034ffc9eed"
+    },
+    {
+      "path": "../images/ny-0027/03.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 78513,
+      "sha256": "cd7ca5f730c8ab6db1d630382e2d166f9d537b2707c82c9992d03892079480f1"
+    }
+  ]
+}

@@ -1,0 +1,584 @@
+{
+  "synthetic": true,
+  "id": "sf-0159",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0159",
+    "name": "Leilani Vasastad",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0208",
+    "joinedAt": 1791075600000,
+    "age": 28,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "luma",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791273766858,
+        "lastSyncAt": 1791660122460,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "NoPa",
+      "bio": "i live in nopa and love dogs, board games and small victories at the climbing wall. i'd like a steady partner who enjoys puzzling through the first few moves together.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey can you plan wednesday for me? i want to finish work, grab a quick bite, meet someone at a bouldering gym near soma around 6, and wrap everything by 9"
+        ]
+      },
+      "contact": {
+        "phone": "+1-510-555-0176",
+        "email": "member+sf-0159@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 10,
+      "birth": {
+        "date": "1997-11-19",
+        "localTime": "11:45",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1997-11-19T19:45:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Aquarius",
+        "sunLongitude": 237.5211,
+        "ascendantLongitude": 304.8327
+      },
+      "detail": {
+        "background": "Leilani, 28, lives near NoPa. Into board games, bouldering and climbing, dogs.",
+        "personality": {
+          "motivation": "When something catches my attention I'll stick with it for months.",
+          "firstImpression": "I'll often come in with a slightly odd question I've been saving up."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i like having a regular time on the calendar.",
+            "facetId": "sf-0159:interview:01"
+          },
+          {
+            "question": "What part of bouldering and climbing draws you in?",
+            "answer": "i'm curious about bouldering problems where foot placement matters more than strength.",
+            "facetId": "sf-0159:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "NoPa",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94115"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0159:f00",
+      "memberId": "sf-0159",
+      "kind": "interest",
+      "value": "board games",
+      "tags": [
+        "board_games",
+        "play"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1791075600000,
+      "source": "chat",
+      "observedAt": 1791075600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0159:f01",
+      "memberId": "sf-0159",
+      "kind": "interest",
+      "value": "bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.85,
+      "validFrom": 1791075600000,
+      "source": "chat",
+      "observedAt": 1791352656000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0159:f02",
+      "memberId": "sf-0159",
+      "kind": "interest",
+      "value": "dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1791075600000,
+      "source": "chat",
+      "observedAt": 1791629712000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0159:f03",
+      "memberId": "sf-0159",
+      "kind": "skill",
+      "value": "shoots portraits",
+      "tags": [
+        "photography_pro",
+        "photography"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791075600000,
+      "source": "chat",
+      "observedAt": 1791157967999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0159:f04",
+      "memberId": "sf-0159",
+      "kind": "boundary",
+      "value": "i'm all set by 9pm on weeknights",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791075600000,
+      "source": "chat",
+      "observedAt": 1791435024000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0159:f05",
+      "memberId": "sf-0159",
+      "kind": "boundary",
+      "value": "i don't do early mornings",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791075600000,
+      "source": "chat",
+      "observedAt": 1791712080000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0159:f06",
+      "memberId": "sf-0159",
+      "kind": "fact",
+      "value": "lives near NoPa",
+      "tags": [
+        "neighborhood",
+        "nopa"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791075600000,
+      "source": "chat",
+      "observedAt": 1791240335999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0159:interview:01",
+      "memberId": "sf-0159",
+      "kind": "trait",
+      "value": "i like having a regular time on the calendar.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0159:interview:02",
+      "memberId": "sf-0159",
+      "kind": "interest",
+      "value": "i'm curious about bouldering problems where foot placement matters more than strength.",
+      "tags": [
+        "climbing",
+        "bouldering"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0159:i0",
+      "memberId": "sf-0159",
+      "objective": "find a regular climbing partner",
+      "category": "hobby",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0159",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "NoPa",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0208",
+      "to": "sf-0159",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791075600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0040",
+      "to": "sf-0159",
+      "type": "knows",
+      "strength": 0.3,
+      "explicit": true,
+      "createdAt": 1791075600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0159",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1791075600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0159",
+      "to": "sf-0167",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1791518400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0159",
+      "to": "sf-0208",
+      "type": "knows",
+      "strength": 0.48,
+      "explicit": true,
+      "createdAt": 1791075600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0208",
+      "to": "sf-0159",
+      "type": "vouched_for",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1791075600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0159",
+    "name": "Leilani Vasastad",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:tech",
+    "workplace": {
+      "id": "wp-sf-03",
+      "descriptor": "a 600-person developer-tools startup in SoMa"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        6
+      ],
+      "homeArea": "NoPa",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0040",
+        "type": "friend",
+        "closeness": 0.3
+      },
+      {
+        "to": "sf-0134",
+        "type": "coworker",
+        "closeness": 0.59
+      },
+      {
+        "to": "sf-0167",
+        "type": "coworker",
+        "closeness": 0.53
+      },
+      {
+        "to": "sf-0208",
+        "type": "friend",
+        "closeness": 0.48
+      }
+    ],
+    "hidden": {
+      "trueAge": 28,
+      "interests": [
+        "board_games",
+        "yoga",
+        "painting",
+        "startups",
+        "climbing",
+        "dogs"
+      ],
+      "skills": [
+        "climbing_belay",
+        "design"
+      ],
+      "desires": [
+        {
+          "id": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "strength": 0.87,
+          "lapsesAt": 1816401301282
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights",
+        "no early mornings"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          22,
+          35
+        ]
+      },
+      "socialEnergy": 0.6913740325311781,
+      "preferredGroupSize": 3,
+      "capacity": 0.46209573963887557,
+      "responsiveness": {
+        "latencyMedianMin": 65,
+        "latencySigma": 1,
+        "ignoreProb": 0.13228859376885124
+      },
+      "verbosity": 0.607512849051952,
+      "style": "lowercase-casual",
+      "flakiness": 0.0417677955338183,
+      "honesty": 0.56841716124909,
+      "openness": 0.5605295848297901,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "board_games",
+        "climbing",
+        "dogs",
+        "painting",
+        "startups",
+        "rock_music",
+        "ceramics"
+      ],
+      "statedSkills": [
+        "climbing_belay",
+        "design",
+        "photography_pro"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 28,
+      "bio": "Leilani Vasastad lives in NoPa and works as a senior product designer at a 600-person developer-tools startup in SoMa. She likes steady routines, with Wednesday and Saturday evenings open for bouldering, portraits, or a low-pressure board game. She's looking for a regular climbing partner who enjoys easy, repeatable sessions.",
+      "voiceSample": "hey can you plan wednesday for me? i want to finish work, grab a quick bite, meet someone at a bouldering gym near soma around 6, and wrap everything by 9"
+    },
+    "personaTexture": {
+      "occupation": "senior product designer",
+      "routine": "Leilani wakes around 8am, works a steady day in SoMa, and keeps Wednesday and Saturday evenings free for climbing or painting. She heads to bed around 10pm and avoids early starts.",
+      "availability": "Wednesday and Saturday evenings, 6-9pm; weekend late mornings",
+      "voiceSamples": [
+        "hey can you plan wednesday for me? i want to finish work, grab a quick bite, meet someone at a bouldering gym near soma around 6, and wrap everything by 9",
+        "reminder for saturday? bring my camera and a small chalk brush, i'm meeting a beginner for an easy climbing session and want to shoot some portraits afterward",
+        "can you suggest a calm tuesday? i need something low-effort, maybe a walk in a public park, some paint drying, and no plans after 9"
+      ],
+      "offers": [
+        "i can walk a beginner through basic climbing habits and easy routes",
+        "i can shoot a few casual portraits outside before we climb",
+        "i can host a chill board game night if it ends by 9"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 10,
+        "interests": [
+          "board_games",
+          "climbing",
+          "dogs"
+        ],
+        "skills": [
+          "photography_pro"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "luma",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791273766858,
+          "lastSyncAt": 1791660122460,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0159",
+    "trueAge": 28,
+    "birth": {
+      "date": "1997-11-19",
+      "localTime": "11:45",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1997-11-19T19:45:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Aquarius",
+      "sunLongitude": 237.5211,
+      "ascendantLongitude": 304.8327
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0159/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 49849,
+      "sha256": "85a8c7167ac900688834df21b93f8cb044d276c26341bad038b9adad3dd0e77f"
+    }
+  ]
+}

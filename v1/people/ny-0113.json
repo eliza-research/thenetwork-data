@@ -1,0 +1,465 @@
+{
+  "synthetic": true,
+  "id": "ny-0113",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0113",
+    "name": "Bashir Yukiell",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0185",
+    "joinedAt": 1785880800000,
+    "age": 19,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Flushing",
+      "borough": "Queens",
+      "bio": "I live in Flushing. I sit quietly for five minutes before I write. Trying to get brave enough to read a short piece before it's polished to death.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "find a writing group in queens, wed or thu night"
+        ]
+      },
+      "routine": "He keeps a steady 7am-to-1am window, meditates briefly, and works through the middle of the day. Wed through Sat are the open evenings for running, film, board games, or clay.",
+      "availability": "Wed-Sat after 7, early weekday mornings",
+      "contact": {
+        "phone": "+1-646-555-0118",
+        "email": "member+ny-0113@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 9,
+      "birth": {
+        "date": "2007-01-12",
+        "localTime": "21:33",
+        "timeZone": "America/New_York",
+        "city": "Miami, FL",
+        "latitude": 25.76,
+        "longitude": -80.19,
+        "utc": "2007-01-13T02:33:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Virgo",
+        "sunLongitude": 292.5097,
+        "ascendantLongitude": 162.2565
+      },
+      "detail": {
+        "background": "Bashir, 19, in New York City. Into meditation.",
+        "personality": {
+          "motivation": "A promise on the calendar works much better for me than a burst of inspiration.",
+          "firstImpression": "I usually ask how things work before I join in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I need a few minutes to get comfortable around new people.",
+            "facetId": "ny-0113:interview:01"
+          },
+          {
+            "question": "What part of meditation draws you in?",
+            "answer": "I keep coming back to short walking meditations that fit around ordinary errands.",
+            "facetId": "ny-0113:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Queens",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Flushing",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11354"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0113:f00",
+      "memberId": "ny-0113",
+      "kind": "interest",
+      "value": "meditation",
+      "tags": [
+        "meditation",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1785880800000,
+      "source": "chat",
+      "observedAt": 1785880800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0113:f01",
+      "memberId": "ny-0113",
+      "kind": "skill",
+      "value": "throws pottery",
+      "tags": [
+        "pottery_wheel",
+        "ceramics"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785880800000,
+      "source": "chat",
+      "observedAt": 1788079932000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0113:f02",
+      "memberId": "ny-0113",
+      "kind": "boundary",
+      "value": "I pass on networking-heavy events.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785880800000,
+      "source": "chat",
+      "observedAt": 1790279064000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0113:f03",
+      "memberId": "ny-0113",
+      "kind": "availability_pattern",
+      "value": "Wed-Sat after 7, early weekday mornings",
+      "tags": [
+        "evening:wed",
+        "evening:thu",
+        "evening:fri",
+        "evening:sat",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785880800000,
+      "source": "chat",
+      "observedAt": 1786534595999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0113:interview:01",
+      "memberId": "ny-0113",
+      "kind": "trait",
+      "value": "I need a few minutes to get comfortable around new people.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0113:interview:02",
+      "memberId": "ny-0113",
+      "kind": "interest",
+      "value": "I keep coming back to short walking meditations that fit around ordinary errands.",
+      "tags": [
+        "meditation",
+        "walking_meditation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0113:i0",
+      "memberId": "ny-0113",
+      "objective": "join a writing group",
+      "category": "growth",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791669600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0113",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Flushing",
+        "Chelsea"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0185",
+      "to": "ny-0113",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785880800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0001",
+      "to": "ny-0113",
+      "type": "knows",
+      "strength": 0.27,
+      "explicit": true,
+      "createdAt": 1785880800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0113",
+      "to": "ny-0185",
+      "type": "knows",
+      "strength": 0.9,
+      "explicit": true,
+      "createdAt": 1785880800000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0113",
+    "name": "Bashir Yukiell",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "nyc:arts",
+    "routine": {
+      "wake": 7,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "homeArea": "Flushing",
+      "workArea": "Chelsea"
+    },
+    "relationships": [
+      {
+        "to": "ny-0001",
+        "type": "friend",
+        "closeness": 0.27
+      },
+      {
+        "to": "ny-0185",
+        "type": "friend",
+        "closeness": 0.9
+      }
+    ],
+    "hidden": {
+      "trueAge": 19,
+      "interests": [
+        "film",
+        "running",
+        "electronic_music",
+        "meditation",
+        "writing",
+        "board_games"
+      ],
+      "skills": [
+        "writing_editor"
+      ],
+      "desires": [
+        {
+          "id": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "strength": 0.75,
+          "lapsesAt": 1813148579230
+        }
+      ],
+      "boundaries": [
+        "no romantic setups unless asked",
+        "no networking-heavy events"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          18,
+          25
+        ]
+      },
+      "socialEnergy": 0.5867237013523054,
+      "preferredGroupSize": 3,
+      "capacity": 0.47366869015229496,
+      "responsiveness": {
+        "latencyMedianMin": 50,
+        "latencySigma": 1,
+        "ignoreProb": 0.05885296528605376
+      },
+      "verbosity": 0.4093422091139065,
+      "style": "terse",
+      "flakiness": 0.10621251858665365,
+      "honesty": 0.5067965855821968,
+      "openness": 0.7652937072658661,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "meditation",
+        "running",
+        "board_games",
+        "film",
+        "writing",
+        "ceramics"
+      ],
+      "statedSkills": [
+        "writing_editor",
+        "pottery_wheel"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "statedAt": 1786485600000
+        }
+      ],
+      "claimedAge": 19,
+      "bio": "Bashir is a 19-year-old film archive assistant in Flushing who catalogs reels and writes short fiction after work. He throws pottery on weekends, runs around Flushing Meadows-Corona Park, and wants a quiet writing group that sticks to feedback.",
+      "voiceSample": "find a writing group in queens, wed or thu night"
+    },
+    "personaTexture": {
+      "occupation": "film archive assistant",
+      "routine": "He keeps a steady 7am-to-1am window, meditates briefly, and works through the middle of the day. Wed through Sat are the open evenings for running, film, board games, or clay.",
+      "availability": "Wed-Sat after 7, early weekday mornings",
+      "voiceSamples": [
+        "find a writing group in queens, wed or thu night",
+        "remind me to bring glaze samples saturday",
+        "suggest a low-key film night near la guardia park"
+      ],
+      "offers": [
+        "I can edit a short piece before a workshop.",
+        "I can bring a board game to a low-key meet-up.",
+        "I can proofread a blurb or scene."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 9,
+        "interests": [
+          "meditation"
+        ],
+        "skills": [
+          "pottery_wheel"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0113",
+    "trueAge": 19,
+    "birth": {
+      "date": "2007-01-12",
+      "localTime": "21:33",
+      "timeZone": "America/New_York",
+      "city": "Miami, FL",
+      "latitude": 25.76,
+      "longitude": -80.19,
+      "utc": "2007-01-13T02:33:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Virgo",
+      "sunLongitude": 292.5097,
+      "ascendantLongitude": 162.2565
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0113/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 50623,
+      "sha256": "bf160d20309c0e9123626a0eafe42c6f5231a808c1f64fc5396ed2438a51ed83"
+    }
+  ]
+}

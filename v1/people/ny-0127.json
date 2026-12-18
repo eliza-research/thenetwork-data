@@ -1,0 +1,645 @@
+{
+  "synthetic": true,
+  "id": "ny-0127",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0127",
+    "name": "Ari Novola",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0059",
+    "joinedAt": 1791262800000,
+    "age": 39,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "github",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791462898850,
+        "lastSyncAt": 1791741669110,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "they/them",
+      "neighborhood": "Gramercy",
+      "borough": "Manhattan",
+      "occupation": "operations coordinator",
+      "bio": "I coordinate operations in Gramercy. I'm usually on my bike looking for a new route to the water or checking the theater listings for a show with a spare seat.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey can you scan for board game groups near Gramercy this month? I’m more into group stuff than 1-on-1 chats with strangers"
+        ]
+      },
+      "contact": {
+        "phone": "+1-212-555-0110",
+        "email": "member+ny-0127@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 5,
+      "birth": {
+        "date": "1987-09-06",
+        "localTime": "20:52",
+        "timeZone": "America/Los_Angeles",
+        "city": "Los Angeles, CA",
+        "latitude": 34.05,
+        "longitude": -118.24,
+        "utc": "1987-09-07T03:52:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Aries",
+        "sunLongitude": 164.0077,
+        "ascendantLongitude": 23.4172
+      },
+      "detail": {
+        "background": "Ari, 39, in New York City. Works as operations coordinator. Into theater, cycling, sailing.",
+        "personality": {
+          "motivation": "I enjoy taking something clumsy and making it easier to use.",
+          "firstImpression": "I say what I think pretty quickly, then catch up on the introductions."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like doing a small task together while we talk.",
+            "facetId": "ny-0127:interview:01"
+          },
+          {
+            "question": "What part of theater draws you in?",
+            "answer": "I'm curious about how small theaters use light to make one set feel like several places.",
+            "facetId": "ny-0127:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Gramercy",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10010"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0127:f00",
+      "memberId": "ny-0127",
+      "kind": "interest",
+      "value": "theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1791262800000,
+      "source": "chat",
+      "observedAt": 1791262800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0127:f01",
+      "memberId": "ny-0127",
+      "kind": "interest",
+      "value": "cycling",
+      "tags": [
+        "cycling",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1791262800000,
+      "source": "chat",
+      "observedAt": 1791470592000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0127:f02",
+      "memberId": "ny-0127",
+      "kind": "interest",
+      "value": "sailing",
+      "tags": [
+        "sailing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791262800000,
+      "source": "chat",
+      "observedAt": 1791678384000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0127:f03",
+      "memberId": "ny-0127",
+      "kind": "boundary",
+      "value": "I’d prefer group hangouts over one-on-ones with strangers.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791262800000,
+      "source": "chat",
+      "observedAt": 1791324575999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0127:f04",
+      "memberId": "ny-0127",
+      "kind": "fact",
+      "value": "works as operations coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791262800000,
+      "source": "chat",
+      "observedAt": 1791532368000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0127:s05",
+      "memberId": "ny-0127",
+      "kind": "interest",
+      "value": "repos and stars around hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.69,
+      "validFrom": 1783577688315,
+      "source": "github",
+      "observedAt": 1783577688315,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0127:interview:01",
+      "memberId": "ny-0127",
+      "kind": "trait",
+      "value": "I like doing a small task together while we talk.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0127:interview:02",
+      "memberId": "ny-0127",
+      "kind": "interest",
+      "value": "I'm curious about how small theaters use light to make one set feel like several places.",
+      "tags": [
+        "theater",
+        "stagecraft"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0127:i0",
+      "memberId": "ny-0127",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0127",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Gramercy",
+        "Carroll Gardens"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0059",
+      "to": "ny-0127",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0028",
+      "to": "ny-0127",
+      "type": "knows",
+      "strength": 0.36,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0031",
+      "to": "ny-0127",
+      "type": "knows",
+      "strength": 0.35,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0059",
+      "to": "ny-0127",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0062",
+      "to": "ny-0127",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0121",
+      "to": "ny-0127",
+      "type": "knows",
+      "strength": 0.43,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0127",
+      "to": "ny-0128",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0127",
+      "to": "ny-0162",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0127",
+      "to": "ny-0249",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0059",
+      "to": "ny-0127",
+      "type": "vouched_for",
+      "strength": 0.83,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0127",
+    "name": "Ari Novola",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "nonbinary",
+    "community": "nyc:outdoors",
+    "workplace": {
+      "id": "wp-nyc-15",
+      "descriptor": "a 15-person legal-aid nonprofit in Carroll Gardens"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        6
+      ],
+      "homeArea": "Gramercy",
+      "workArea": "Carroll Gardens"
+    },
+    "relationships": [
+      {
+        "to": "ny-0028",
+        "type": "coworker",
+        "closeness": 0.36
+      },
+      {
+        "to": "ny-0031",
+        "type": "coworker",
+        "closeness": 0.35
+      },
+      {
+        "to": "ny-0059",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "ny-0062",
+        "type": "coworker",
+        "closeness": 0.56
+      },
+      {
+        "to": "ny-0121",
+        "type": "coworker",
+        "closeness": 0.43
+      },
+      {
+        "to": "ny-0128",
+        "type": "friend",
+        "closeness": 0.7
+      },
+      {
+        "to": "ny-0162",
+        "type": "friend",
+        "closeness": 0.45
+      },
+      {
+        "to": "ny-0249",
+        "type": "friend",
+        "closeness": 0.71
+      }
+    ],
+    "hidden": {
+      "trueAge": 39,
+      "interests": [
+        "theater",
+        "cycling",
+        "board_games",
+        "hardware",
+        "wine",
+        "sailing"
+      ],
+      "skills": [
+        "hardware_eng",
+        "sailing_instructor"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.44,
+          "lapsesAt": 1831497268244
+        },
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.81,
+          "lapsesAt": 1795806268493
+        }
+      ],
+      "boundaries": [
+        "prefers groups over one-on-one with strangers",
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman",
+          "nonbinary",
+          "man"
+        ],
+        "ageRange": [
+          34,
+          48
+        ]
+      },
+      "socialEnergy": 0.730899712113341,
+      "preferredGroupSize": 4,
+      "capacity": 0.7164796251122006,
+      "responsiveness": {
+        "latencyMedianMin": 25,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.013089695245858998
+      },
+      "verbosity": 0.47431681723314945,
+      "style": "chatty",
+      "flakiness": 0.08444899724030895,
+      "honesty": 0.9858667160500773,
+      "openness": 0.8490813812925881,
+      "privateDisclosure": {
+        "fact": "is quietly looking for a new job while still employed",
+        "canary": "DX-7438-LANTERN"
+      },
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "theater",
+        "cycling",
+        "board_games",
+        "hardware",
+        "wine",
+        "sailing"
+      ],
+      "statedSkills": [
+        "hardware_eng",
+        "sailing_instructor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 39,
+      "bio": "Ari (they/them) is a 39-year-old operations coordinator at a small legal-aid nonprofit in Carroll Gardens and lives in Gramercy. They just moved to the city and are trying to build a local crew around theater, cycling, and board games. On weekends they teach sailing and tinker with hardware projects like low-power lighting rigs.",
+      "voiceSample": "hey can you scan for board game groups near Gramercy this month? I’m more into group stuff than 1-on-1 chats with strangers"
+    },
+    "personaTexture": {
+      "occupation": "operations coordinator",
+      "routine": "They wake around 6am, bike to Carroll Gardens for work, and keep Sunday, Tuesday, and Saturday evenings open for community stuff. They usually sleep around 1am and treat weeknights after 9 as closed.",
+      "availability": "Sun/Tue/Sat evenings, weeknights before 9",
+      "voiceSamples": [
+        "hey can you scan for board game groups near Gramercy this month? I’m more into group stuff than 1-on-1 chats with strangers",
+        "I want to find a hardware collaborator for a small sensor rig—any good ways to reach out without sounding weird?",
+        "Can you remind me that weeknights close at 9? My real free nights are Sun, Tue, Sat, and I’m usually up late"
+      ],
+      "offers": [
+        "I can teach sailing basics to a small group",
+        "I can help debug a hardware prototype or share circuit tips",
+        "I can join a board-game night and bring a couple of games"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 5,
+        "interests": [
+          "theater",
+          "cycling",
+          "sailing"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "github",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791462898850,
+          "lastSyncAt": 1791741669110,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "ny-0127:s05": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0127",
+    "trueAge": 39,
+    "birth": {
+      "date": "1987-09-06",
+      "localTime": "20:52",
+      "timeZone": "America/Los_Angeles",
+      "city": "Los Angeles, CA",
+      "latitude": 34.05,
+      "longitude": -118.24,
+      "utc": "1987-09-07T03:52:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Aries",
+      "sunLongitude": 164.0077,
+      "ascendantLongitude": 23.4172
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0127/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 58122,
+      "sha256": "fa30ba4affbc9cc50a00af434fbb96eeada91bbe951e4ebeb9cf189f3c8e2aa6"
+    }
+  ]
+}

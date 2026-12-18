@@ -1,0 +1,849 @@
+{
+  "synthetic": true,
+  "id": "ny-0103",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0103",
+    "name": "Farida Ekoamba",
+    "homeCity": "nyc",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0041",
+    "joinedAt": 1774868400000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "East Village",
+      "borough": "Manhattan",
+      "occupation": "practice coordinator",
+      "bio": "i coordinate a practice in the east village and fit short runs around family life. i keep looking for a ceramics class where a lopsided first bowl is something to celebrate.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "suggest one calm hike in central park",
+          "what should i look up for beginner pottery"
+        ]
+      },
+      "routine": "she wakes around 5, gets the kids ready, and tries to be in bed by 10. fridays are usually her only open evening for going out.",
+      "availability": "friday evenings, sunday mornings",
+      "contact": {
+        "phone": "+1-646-555-0138",
+        "email": "member+ny-0103@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 37,
+      "birth": {
+        "date": "1997-09-04",
+        "localTime": "22:13",
+        "timeZone": "America/Los_Angeles",
+        "city": "Portland, OR",
+        "latitude": 45.52,
+        "longitude": -122.68,
+        "utc": "1997-09-05T05:13:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Taurus",
+        "sunLongitude": 162.6859,
+        "ascendantLongitude": 51.9729
+      },
+      "detail": {
+        "background": "Farida, 29, lives near East Village. Works as practice coordinator. Into running, crypto, ceramics.",
+        "personality": {
+          "motivation": "I enjoy taking something clumsy and making it easier to use.",
+          "firstImpression": "I take my time settling in and usually find a comfortable spot to stay."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "a concrete plan with a clear end time works best for me.",
+            "facetId": "ny-0103:interview:01"
+          },
+          {
+            "question": "What part of running draws you in?",
+            "answer": "i keep coming back to easy runs where i can still finish a sentence.",
+            "facetId": "ny-0103:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "East Village",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10003"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0103:f00",
+      "memberId": "ny-0103",
+      "kind": "interest",
+      "value": "running",
+      "tags": [
+        "running",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.76,
+      "validFrom": 1774868400000,
+      "source": "chat",
+      "observedAt": 1774868400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0103:f01",
+      "memberId": "ny-0103",
+      "kind": "interest",
+      "value": "crypto",
+      "tags": [
+        "crypto",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1774868400000,
+      "source": "chat",
+      "observedAt": 1781142120000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0103:f02",
+      "memberId": "ny-0103",
+      "kind": "interest",
+      "value": "ceramics",
+      "tags": [
+        "ceramics",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1774868400000,
+      "source": "chat",
+      "observedAt": 1787415840000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0103:f03",
+      "memberId": "ny-0103",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1774868400000,
+      "source": "chat",
+      "observedAt": 1776733559999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0103:f04",
+      "memberId": "ny-0103",
+      "kind": "skill",
+      "value": "throws pottery",
+      "tags": [
+        "pottery_wheel",
+        "ceramics"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774868400000,
+      "source": "chat",
+      "observedAt": 1783007280000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0103:f05",
+      "memberId": "ny-0103",
+      "kind": "skill",
+      "value": "strong tennis player",
+      "tags": [
+        "tennis_coach",
+        "tennis"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774868400000,
+      "source": "chat",
+      "observedAt": 1789281000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0103:f06",
+      "memberId": "ny-0103",
+      "kind": "offer",
+      "value": "i can share a 30-minute tennis drill",
+      "tags": [
+        "tennis"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774868400000,
+      "source": "chat",
+      "observedAt": 1778598719999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0103:f07",
+      "memberId": "ny-0103",
+      "kind": "boundary",
+      "value": "i’d rather meet in places that don’t center bars or heavy drinking.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774868400000,
+      "source": "chat",
+      "observedAt": 1784872439999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0103:f08",
+      "memberId": "ny-0103",
+      "kind": "fact",
+      "value": "lives near East Village",
+      "tags": [
+        "neighborhood",
+        "east_village"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774868400000,
+      "source": "chat",
+      "observedAt": 1791146160000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0103:f09",
+      "memberId": "ny-0103",
+      "kind": "fact",
+      "value": "works as practice coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774868400000,
+      "source": "chat",
+      "observedAt": 1780463880000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0103:f10",
+      "memberId": "ny-0103",
+      "kind": "availability_pattern",
+      "value": "friday evenings, sunday mornings",
+      "tags": [
+        "evening:fri",
+        "wake:5"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774868400000,
+      "source": "chat",
+      "observedAt": 1786737600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0103:interview:01",
+      "memberId": "ny-0103",
+      "kind": "trait",
+      "value": "a concrete plan with a clear end time works best for me.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0103:interview:02",
+      "memberId": "ny-0103",
+      "kind": "interest",
+      "value": "i keep coming back to easy runs where i can still finish a sentence.",
+      "tags": [
+        "running",
+        "easy_runs"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0103:i0",
+      "memberId": "ny-0103",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "i want to make a few new friends in the city by joining a small walking or pottery meetup. (format: small_group; tags: friends)",
+      "desiredPeople": "low-key city friends who are curious and easygoing",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791716400000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0103:i1",
+      "memberId": "ny-0103",
+      "objective": "meet other parents nearby",
+      "category": "social",
+      "details": "i want to meet other parents nearby who are open to casual park time or a simple coffee. (format: small_group; tags: parenting,parents)",
+      "desiredPeople": "parents nearby with young kids",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791025200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0103",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "East Village",
+        "Chinatown"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0041",
+      "to": "ny-0103",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1774868400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0103",
+      "to": "ny-0017",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783170000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0103",
+      "to": "ny-0069",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775023200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0103",
+      "to": "ny-0087",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789704000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0103",
+      "to": "ny-0142",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1780369200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0103",
+      "to": "ny-0148",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1774911600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0103",
+      "to": "ny-0181",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789506000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0103",
+      "to": "ny-0238",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782457200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0041",
+      "to": "ny-0103",
+      "type": "knows",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1774868400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0103",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1777705200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0069",
+      "to": "ny-0103",
+      "type": "knows",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1775023200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0087",
+      "to": "ny-0103",
+      "type": "knows",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1789704000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0103",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1783393200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0103",
+      "to": "ny-0142",
+      "type": "knows",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1780369200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0103",
+      "to": "ny-0238",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1782457200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0103",
+      "to": "ny-0069",
+      "type": "vouched_for",
+      "strength": 0.94,
+      "explicit": true,
+      "createdAt": 1775023200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0103",
+      "to": "ny-0087",
+      "type": "vouched_for",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1790222400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0103",
+      "to": "ny-0142",
+      "type": "vouched_for",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1780369200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0103",
+      "to": "ny-0181",
+      "type": "vouched_for",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1789506000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0103",
+    "name": "Farida Ekoamba",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "woman",
+    "community": "nyc:family",
+    "workplace": {
+      "id": "wp-nyc-20",
+      "descriptor": "a 12-person pediatric dental practice in Chinatown"
+    },
+    "routine": {
+      "wake": 5,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        5
+      ],
+      "homeArea": "East Village",
+      "workArea": "Chinatown"
+    },
+    "relationships": [
+      {
+        "to": "ny-0041",
+        "type": "friend",
+        "closeness": 0.76
+      },
+      {
+        "to": "ny-0054",
+        "type": "coworker",
+        "closeness": 0.47
+      },
+      {
+        "to": "ny-0069",
+        "type": "friend",
+        "closeness": 0.95
+      },
+      {
+        "to": "ny-0087",
+        "type": "friend",
+        "closeness": 0.92
+      },
+      {
+        "to": "ny-0100",
+        "type": "coworker",
+        "closeness": 0.72
+      },
+      {
+        "to": "ny-0142",
+        "type": "friend",
+        "closeness": 0.84
+      },
+      {
+        "to": "ny-0238",
+        "type": "friend",
+        "closeness": 0.47
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "running",
+        "hiking",
+        "gardening",
+        "crypto",
+        "ceramics",
+        "philosophy",
+        "parenting"
+      ],
+      "skills": [
+        "pottery_wheel",
+        "tennis_coach"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.79,
+          "lapsesAt": 1815821138457
+        },
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.7,
+          "lapsesAt": 1793443859753
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          21,
+          33
+        ]
+      },
+      "socialEnergy": 0.5018294721059906,
+      "preferredGroupSize": 3,
+      "capacity": 0.3750284240397779,
+      "responsiveness": {
+        "latencyMedianMin": 226,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.25056662496420906
+      },
+      "verbosity": 0.28635721335318254,
+      "style": "lowercase-casual",
+      "flakiness": 0.1600665749741471,
+      "honesty": 0.9704420146415942,
+      "openness": 0.39909909702336993,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "running",
+        "hiking",
+        "gardening",
+        "crypto",
+        "ceramics",
+        "philosophy",
+        "parenting"
+      ],
+      "statedSkills": [
+        "pottery_wheel",
+        "tennis_coach"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1776164400000
+        },
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1775473200000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Farida is a 29-year-old East Village parent who works as a practice coordinator at a 12-person pediatric dental practice in Chinatown. She keeps a small basil pot on her windowsill and uses early mornings for short runs along the East River. Her free time is limited, so she likes low-pressure ways to socialize.",
+      "voiceSample": "suggest one calm hike in central park"
+    },
+    "personaTexture": {
+      "occupation": "practice coordinator",
+      "routine": "she wakes around 5, gets the kids ready, and tries to be in bed by 10. fridays are usually her only open evening for going out.",
+      "availability": "friday evenings, sunday mornings",
+      "voiceSamples": [
+        "suggest one calm hike in central park",
+        "what should i look up for beginner pottery",
+        "help me draft a short intro for a parents group"
+      ],
+      "offers": [
+        "i can share a 30-minute tennis drill",
+        "i can trade beginner pottery tips",
+        "i can suggest a quiet east village walking route"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 37,
+        "interests": [
+          "running",
+          "crypto",
+          "ceramics",
+          "parenting"
+        ],
+        "skills": [
+          "pottery_wheel",
+          "tennis_coach"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0103",
+    "trueAge": 29,
+    "birth": {
+      "date": "1997-09-04",
+      "localTime": "22:13",
+      "timeZone": "America/Los_Angeles",
+      "city": "Portland, OR",
+      "latitude": 45.52,
+      "longitude": -122.68,
+      "utc": "1997-09-05T05:13:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Taurus",
+      "sunLongitude": 162.6859,
+      "ascendantLongitude": 51.9729
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0103/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 53219,
+      "sha256": "3b9578df23a84afd438ff560bc06cae0ae3009cf0cddf9253b1f917072a1b424"
+    },
+    {
+      "path": "../images/ny-0103/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 57945,
+      "sha256": "88e408cacbedf8c68b57f57af0f069e664aaa9c7f44a3f45d6e372a5f600c28a"
+    },
+    {
+      "path": "../images/ny-0103/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 84104,
+      "sha256": "c2774e53a391757a06d5c66deed4cc79f150b8a9bae7d0a107385031cc40ce58"
+    },
+    {
+      "path": "../images/ny-0103/04.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67409,
+      "sha256": "8a0af383855f19ad91f72607691064893e7b6aa73aba8c223d34d26e4e3a6341"
+    }
+  ]
+}

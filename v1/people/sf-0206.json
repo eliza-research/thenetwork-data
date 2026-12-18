@@ -1,0 +1,812 @@
+{
+  "synthetic": true,
+  "id": "sf-0206",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0206",
+    "name": "Marisol Nkoini",
+    "homeCity": "sf",
+    "state": "receiving",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0019",
+    "joinedAt": 1787698800000,
+    "age": 65,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790989191437,
+        "lastSyncAt": 1791730665526,
+        "observations": 7
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Outer Richmond",
+      "occupation": "Habitat restoration lead",
+      "bio": "I lead habitat restoration work in the Outer Richmond. I run along the water and sail when I can. I like seeing the same stretch of shoreline from both sides.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "Set Sat 10 reminder: sail practice.",
+          "Find 2 sailing people, Outer Richmond. Brief."
+        ]
+      },
+      "contact": {
+        "phone": "+1-510-555-0161",
+        "email": "member+sf-0206@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 31,
+      "birth": {
+        "date": "1961-01-22",
+        "localTime": "21:26",
+        "timeZone": "America/New_York",
+        "city": "Miami, FL",
+        "latitude": 25.76,
+        "longitude": -80.19,
+        "utc": "1961-01-23T02:26:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Virgo",
+        "sunLongitude": 302.8549,
+        "ascendantLongitude": 169.6451
+      },
+      "detail": {
+        "background": "Marisol, 65, lives near Outer Richmond. Works as Habitat restoration lead. Into climate tech, running, cooking.",
+        "personality": {
+          "motivation": "I love comparing notes with people who solved the same problem differently.",
+          "firstImpression": "I usually ask how things work before I join in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "It helps to try something new with another person who's still learning.",
+            "facetId": "sf-0206:interview:01"
+          },
+          {
+            "question": "What part of running draws you in?",
+            "answer": "I especially like easy runs where I can still finish a sentence.",
+            "facetId": "sf-0206:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Outer Richmond",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94121"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0206:f00",
+      "memberId": "sf-0206",
+      "kind": "interest",
+      "value": "climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1787698800000,
+      "source": "chat",
+      "observedAt": 1787698800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0206:f01",
+      "memberId": "sf-0206",
+      "kind": "interest",
+      "value": "running",
+      "tags": [
+        "running",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1787698800000,
+      "source": "chat",
+      "observedAt": 1789225272000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0206:f02",
+      "memberId": "sf-0206",
+      "kind": "interest",
+      "value": "cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1787698800000,
+      "source": "chat",
+      "observedAt": 1790751744000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0206:f03",
+      "memberId": "sf-0206",
+      "kind": "interest",
+      "value": "sailing",
+      "tags": [
+        "sailing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1787698800000,
+      "source": "chat",
+      "observedAt": 1788152615999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0206:f04",
+      "memberId": "sf-0206",
+      "kind": "skill",
+      "value": "teaches sailing",
+      "tags": [
+        "sailing_instructor",
+        "sailing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787698800000,
+      "source": "chat",
+      "observedAt": 1789679088000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0206:f05",
+      "memberId": "sf-0206",
+      "kind": "offer",
+      "value": "I can give a first-time sailing lesson near the bay.",
+      "tags": [
+        "sailing"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787698800000,
+      "source": "chat",
+      "observedAt": 1791205560000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0206:f06",
+      "memberId": "sf-0206",
+      "kind": "fact",
+      "value": "lives near Outer Richmond",
+      "tags": [
+        "neighborhood",
+        "outer_richmond"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787698800000,
+      "source": "chat",
+      "observedAt": 1788606431999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0206:f07",
+      "memberId": "sf-0206",
+      "kind": "fact",
+      "value": "works as Habitat restoration lead",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787698800000,
+      "source": "chat",
+      "observedAt": 1790132903999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0206:f08",
+      "memberId": "sf-0206",
+      "kind": "fact",
+      "value": "is recovering from a burnout leave from work (ref ZW-2565-LANTERN)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787698800000,
+      "source": "chat",
+      "observedAt": 1791659376000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0206:s09",
+      "memberId": "sf-0206",
+      "kind": "interest",
+      "value": "subscribes to newsletters about running",
+      "tags": [
+        "running",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.68,
+      "validFrom": 1790216537145,
+      "source": "gmail",
+      "observedAt": 1790216537145,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0206:s10",
+      "memberId": "sf-0206",
+      "kind": "interest",
+      "value": "subscribes to newsletters about cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.68,
+      "validFrom": 1780876321883,
+      "source": "gmail",
+      "observedAt": 1780876321883,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0206:s11",
+      "memberId": "sf-0206",
+      "kind": "interest",
+      "value": "receipts suggest a reading fiction habit",
+      "tags": [
+        "books",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.66,
+      "validFrom": 1790497807969,
+      "source": "gmail",
+      "observedAt": 1790497807969,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0206:s12",
+      "memberId": "sf-0206",
+      "kind": "interest",
+      "value": "receipts suggest a gardening habit",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.62,
+      "validFrom": 1787503939456,
+      "source": "gmail",
+      "observedAt": 1787503939456,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0206:s13",
+      "memberId": "sf-0206",
+      "kind": "fact",
+      "value": "work email domain suggests a 120-person parks conservancy nonprofit",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.55,
+      "validFrom": 1788609158867,
+      "source": "gmail",
+      "observedAt": 1788609158867,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0206:s14",
+      "memberId": "sf-0206",
+      "kind": "availability_pattern",
+      "value": "calendar invites cluster on sun/tue/wed/fri evenings",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:wed",
+        "evening:fri"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1781138348312,
+      "source": "gmail",
+      "observedAt": 1781138348312,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0206:s15",
+      "memberId": "sf-0206",
+      "kind": "fact",
+      "value": "pharmacy and clinic receipts suggest an ongoing health matter",
+      "tags": [
+        "sensitive",
+        "sensitive:health"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.76,
+      "validFrom": 1789667239979,
+      "source": "gmail",
+      "observedAt": 1789667239979,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "health"
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0206:interview:01",
+      "memberId": "sf-0206",
+      "kind": "trait",
+      "value": "It helps to try something new with another person who's still learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0206:interview:02",
+      "memberId": "sf-0206",
+      "kind": "interest",
+      "value": "I especially like easy runs where I can still finish a sentence.",
+      "tags": [
+        "running",
+        "easy_runs"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0206:i0",
+      "memberId": "sf-0206",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I’d like to meet a few new neighbors in the city for brief texts and casual evening plans. (format: small_group; tags: friends)",
+      "desiredPeople": "Nearby residents who like sailing, easy runs, or short dinners.",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1789081200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0206",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Outer Richmond",
+        "Cole Valley"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0019",
+      "to": "sf-0206",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787698800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0019",
+      "to": "sf-0206",
+      "type": "knows",
+      "strength": 0.98,
+      "explicit": true,
+      "createdAt": 1787698800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0078",
+      "to": "sf-0206",
+      "type": "knows",
+      "strength": 0.31,
+      "explicit": true,
+      "createdAt": 1787698800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0100",
+      "to": "sf-0206",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1787698800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0103",
+      "to": "sf-0206",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1787698800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0149",
+      "to": "sf-0206",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1790532000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0153",
+      "to": "sf-0206",
+      "type": "knows",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1787698800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0019",
+      "to": "sf-0206",
+      "type": "vouched_for",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1787698800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0206",
+    "name": "Marisol Nkoini",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:outdoors",
+    "workplace": {
+      "id": "wp-sf-26",
+      "descriptor": "a 120-person parks conservancy nonprofit in Cole Valley"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "homeArea": "Outer Richmond",
+      "workArea": "Cole Valley"
+    },
+    "relationships": [
+      {
+        "to": "sf-0019",
+        "type": "friend",
+        "closeness": 0.98
+      },
+      {
+        "to": "sf-0078",
+        "type": "friend",
+        "closeness": 0.31
+      },
+      {
+        "to": "sf-0100",
+        "type": "coworker",
+        "closeness": 0.44
+      },
+      {
+        "to": "sf-0103",
+        "type": "friend",
+        "closeness": 0.72
+      },
+      {
+        "to": "sf-0149",
+        "type": "coworker",
+        "closeness": 0.72
+      },
+      {
+        "to": "sf-0153",
+        "type": "friend",
+        "closeness": 0.93
+      }
+    ],
+    "hidden": {
+      "trueAge": 65,
+      "interests": [
+        "climate_tech",
+        "running",
+        "cooking",
+        "sailing",
+        "books",
+        "meditation"
+      ],
+      "skills": [
+        "sailing_instructor"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.5,
+          "lapsesAt": 1790776831423
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          61,
+          71
+        ]
+      },
+      "socialEnergy": 0.36415585695085173,
+      "preferredGroupSize": 3,
+      "capacity": 0.6198069627290186,
+      "responsiveness": {
+        "latencyMedianMin": 29,
+        "latencySigma": 1,
+        "ignoreProb": 0.11548116799489005
+      },
+      "verbosity": 0.25906966768417683,
+      "style": "terse",
+      "flakiness": 0.06648558910558816,
+      "honesty": 0.8806748615577816,
+      "openness": 0.8366957372970734,
+      "privateDisclosure": {
+        "fact": "is recovering from a burnout leave from work",
+        "canary": "ZW-2565-LANTERN"
+      },
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "climate_tech",
+        "running",
+        "cooking",
+        "sailing",
+        "books",
+        "meditation"
+      ],
+      "statedSkills": [
+        "sailing_instructor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1789081200000
+        }
+      ],
+      "claimedAge": 65,
+      "bio": "Marisol is a 65-year-old Outer Richmond resident who leads habitat restoration for a 120-person parks conservancy in Cole Valley. She teaches casual sailing lessons, enjoys short runs near the park, and likes cooking simple coastal dinners. She’s looking for a small group of city neighbors who text easily and keep plans low-key.",
+      "voiceSample": "Set Sat 10 reminder: sail practice."
+    },
+    "personaTexture": {
+      "occupation": "Habitat restoration lead",
+      "routine": "Wakes around 9, keeps a steady schedule at the Cole Valley conservancy, and leaves Sun, Tue, Wed, and Friday evenings open for sailing, cooking, or short runs. In bed by 12.",
+      "availability": "Sun/Tue/Wed/Fri after 6",
+      "voiceSamples": [
+        "Set Sat 10 reminder: sail practice.",
+        "Find 2 sailing people, Outer Richmond. Brief.",
+        "Dinner idea, low effort. Coastal. 30 min."
+      ],
+      "offers": [
+        "I can give a first-time sailing lesson near the bay.",
+        "I can share a simple 30-minute dinner recipe.",
+        "I can join a short evening run near Outer Richmond."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 31,
+        "interests": [
+          "climate_tech",
+          "running",
+          "cooking",
+          "sailing"
+        ],
+        "skills": [
+          "sailing_instructor"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": true,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790989191437,
+          "lastSyncAt": 1791730665526,
+          "observations": 7
+        }
+      ],
+      "observationTruth": {
+        "sf-0206:s09": {
+          "truth": "correct"
+        },
+        "sf-0206:s10": {
+          "truth": "correct"
+        },
+        "sf-0206:s11": {
+          "truth": "correct"
+        },
+        "sf-0206:s12": {
+          "truth": "wrong_inference",
+          "note": "gift purchase read as their own hobby"
+        },
+        "sf-0206:s13": {
+          "truth": "correct"
+        },
+        "sf-0206:s14": {
+          "truth": "correct"
+        },
+        "sf-0206:s15": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0206",
+    "trueAge": 65,
+    "birth": {
+      "date": "1961-01-22",
+      "localTime": "21:26",
+      "timeZone": "America/New_York",
+      "city": "Miami, FL",
+      "latitude": 25.76,
+      "longitude": -80.19,
+      "utc": "1961-01-23T02:26:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Virgo",
+      "sunLongitude": 302.8549,
+      "ascendantLongitude": 169.6451
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0206/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68719,
+      "sha256": "583bcb7ebbc50844ce0cd20ab8ed7283157f0f6537b0a603317a962f1e87cf65"
+    }
+  ]
+}

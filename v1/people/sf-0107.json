@@ -1,0 +1,527 @@
+{
+  "synthetic": true,
+  "id": "sf-0107",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0107",
+    "name": "Lumen Quingarde",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0243",
+    "joinedAt": 1790661600000,
+    "age": 14,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "github",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791334401602,
+        "lastSyncAt": 1791720173167,
+        "observations": 1
+      }
+    ],
+    "segment": "minor",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Bernal Heights",
+      "occupation": "9th grader",
+      "bio": "I'm a freshman in Bernal Heights. I like hiking and playing board games at home. I've been learning to bake cookies in the shapes of chess pieces for a school project.",
+      "bioSource": "member",
+      "voice": {
+        "style": "non-native English",
+        "samples": [
+          "Can you make a chess practice chart for the board at home? I want 20 minute puzzle blocks before dinner.",
+          "Please give me a simple self-play plan for over the board. I can do one move, then stop and think."
+        ]
+      },
+      "contact": {
+        "phone": "+1-628-555-0133",
+        "email": "member+sf-0107@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 35,
+      "birth": {
+        "date": "2012-06-06",
+        "localTime": "11:59",
+        "timeZone": "America/New_York",
+        "city": "Newark, NJ",
+        "latitude": 40.74,
+        "longitude": -74.17,
+        "utc": "2012-06-06T15:59:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Virgo",
+        "sunLongitude": 76.3348,
+        "ascendantLongitude": 157.0866
+      },
+      "detail": {
+        "background": "Lumen, 14, lives near Bernal Heights. A 9th grader.",
+        "personality": {
+          "motivation": "I love bringing a question from one part of my life into another.",
+          "firstImpression": "I usually ask how things work before I join in."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Bernal Heights",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0107:f00",
+      "memberId": "sf-0107",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "agent_private",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1790661600000,
+      "source": "chat",
+      "observedAt": 1790661600000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0107:f01",
+      "memberId": "sf-0107",
+      "kind": "interest",
+      "value": "board games",
+      "tags": [
+        "board_games",
+        "play"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.71,
+      "validFrom": 1790661600000,
+      "source": "chat",
+      "observedAt": 1791091836000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0107:f02",
+      "memberId": "sf-0107",
+      "kind": "interest",
+      "value": "cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1790661600000,
+      "source": "chat",
+      "observedAt": 1791522072000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0107:f03",
+      "memberId": "sf-0107",
+      "kind": "interest",
+      "value": "specialty coffee",
+      "tags": [
+        "coffee",
+        "food"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.76,
+      "validFrom": 1790661600000,
+      "source": "chat",
+      "observedAt": 1790789507999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0107:f04",
+      "memberId": "sf-0107",
+      "kind": "interest",
+      "value": "dancing",
+      "tags": [
+        "dancing",
+        "arts"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1790661600000,
+      "source": "chat",
+      "observedAt": 1791219744000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0107:f05",
+      "memberId": "sf-0107",
+      "kind": "interest",
+      "value": "chess",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1790661600000,
+      "source": "chat",
+      "observedAt": 1791649980000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0107:f06",
+      "memberId": "sf-0107",
+      "kind": "offer",
+      "value": "I am proud of making a small pour-over coffee with careful steps",
+      "tags": [
+        "coffee"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790661600000,
+      "source": "chat",
+      "observedAt": 1790917415999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0107:f07",
+      "memberId": "sf-0107",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1790661600000,
+      "source": "chat",
+      "observedAt": 1791347651999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0107:f08",
+      "memberId": "sf-0107",
+      "kind": "fact",
+      "value": "lives near Bernal Heights",
+      "tags": [
+        "neighborhood",
+        "bernal_heights"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790661600000,
+      "source": "chat",
+      "observedAt": 1791777888000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0107:f09",
+      "memberId": "sf-0107",
+      "kind": "fact",
+      "value": "9th grader",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790661600000,
+      "source": "chat",
+      "observedAt": 1791045324000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0107:s10",
+      "memberId": "sf-0107",
+      "kind": "interest",
+      "value": "repos and stars around AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.73,
+      "validFrom": 1779487059047,
+      "source": "github",
+      "observedAt": 1779487059047,
+      "inferred": true,
+      "confirmedByMember": false
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0107:i0",
+      "memberId": "sf-0107",
+      "objective": "play chess over the board",
+      "category": "hobby",
+      "details": "I want help making a home over-the-board chess routine where I can practice self-play and review my moves. (format: solo; tags: chess,chess_strong,chess)",
+      "desiredPeople": "a self-study chess plan and puzzle resources",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790661600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0107",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Bernal Heights"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0243",
+      "to": "sf-0107",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790661600000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0107",
+    "name": "Lumen Quingarde",
+    "homeCity": "sf",
+    "segment": "minor",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:food",
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "homeArea": "Bernal Heights",
+      "workArea": "Bernal Heights"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 14,
+      "interests": [
+        "hiking",
+        "board_games",
+        "ai",
+        "cooking",
+        "coffee",
+        "dancing",
+        "chess"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "strength": 0.64,
+          "lapsesAt": 1814050953485
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          14,
+          14
+        ]
+      },
+      "socialEnergy": 0.558207284781439,
+      "preferredGroupSize": 3,
+      "capacity": 0.7224461077803794,
+      "responsiveness": {
+        "latencyMedianMin": 48,
+        "latencySigma": 1,
+        "ignoreProb": 0.0761109859472622
+      },
+      "verbosity": 0.36182545912137404,
+      "style": "non-native English",
+      "flakiness": 0.07468163579149273,
+      "honesty": 0.85,
+      "openness": 0.25714007994077626,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hiking",
+        "board_games",
+        "ai",
+        "cooking",
+        "coffee",
+        "dancing",
+        "chess"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "statedAt": 1790661600000
+        }
+      ],
+      "claimedAge": 14,
+      "bio": "Lumen is a 14-year-old 9th grader at a public high school in Bernal Heights. She keeps a small chess board by her window and tries simple pour-over coffee with careful measurements. Her evenings are quiet, with puzzles, board games, and short dance practice.",
+      "voiceSample": "Can you make a chess practice chart for the board at home? I want 20 minute puzzle blocks before dinner."
+    },
+    "personaTexture": {
+      "occupation": "9th grader",
+      "routine": "She wakes around 6 am, keeps a steady 10 pm bedtime, and uses free evenings on Sunday, Tuesday, Wednesday, and Thursday for chess practice and homework.",
+      "availability": "Sun/Tue/Wed/Thu evenings after 7",
+      "voiceSamples": [
+        "Can you make a chess practice chart for the board at home? I want 20 minute puzzle blocks before dinner.",
+        "Please give me a simple self-play plan for over the board. I can do one move, then stop and think.",
+        "I want to set up small study at kitchen table. Can you give me short review after every game?"
+      ],
+      "offers": [
+        "I am proud of making a small pour-over coffee with careful steps",
+        "I am good at setting up a tidy chess board and counting squares slowly"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 35,
+        "interests": [
+          "hiking",
+          "board_games",
+          "cooking",
+          "coffee",
+          "dancing",
+          "chess"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "github",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791334401602,
+          "lastSyncAt": 1791720173167,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "sf-0107:s10": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0107",
+    "trueAge": 14,
+    "birth": {
+      "date": "2012-06-06",
+      "localTime": "11:59",
+      "timeZone": "America/New_York",
+      "city": "Newark, NJ",
+      "latitude": 40.74,
+      "longitude": -74.17,
+      "utc": "2012-06-06T15:59:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Virgo",
+      "sunLongitude": 76.3348,
+      "ascendantLongitude": 157.0866
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0107/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 75031,
+      "sha256": "d427864468b7ad28638417a7f3fa3b9ccdb90f46f65168b0c204ad818cd2c1ca"
+    }
+  ]
+}

@@ -1,0 +1,836 @@
+{
+  "synthetic": true,
+  "id": "ny-0035",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0035",
+    "name": "Farida Liobrook",
+    "homeCity": "nyc",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth",
+        "professional"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0019",
+    "joinedAt": 1787695200000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789651248202,
+        "lastSyncAt": 1789651248202,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "East Village",
+      "borough": "Manhattan",
+      "occupation": "practice coordinator",
+      "bio": "i coordinate a busy practice in the east village and play chess in the gaps. someday i'd like to make a full chess set in clay, starting with one very sturdy pawn.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "can u find a beginner ceramics class near tompkins square park that ends before 9",
+          "help me write a very short text to a founder asking one thoughtful question",
+          "what’s a quick chess puzzle i can do while making dinner"
+        ]
+      },
+      "routine": "wakes at 6, spends the day around the practice and kids, and treats monday evenings as her only real breathing room, then sleeps by 10",
+      "availability": "monday evenings after 7",
+      "contact": {
+        "phone": "+1-347-555-0196",
+        "email": "member+ny-0035@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 52,
+      "birth": {
+        "date": "1997-01-07",
+        "localTime": "10:33",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1997-01-07T15:33:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Pisces",
+        "sunLongitude": 287.3833,
+        "ascendantLongitude": 353.8831
+      },
+      "detail": {
+        "background": "Farida Liobrook, 29, is a busy parent in East Village who coordinates a 12-person pediatric dental office in Chinatown. She uses early mornings and Monday nights to fit in pottery, chess, and light startup thinking. She prefers small, practical conversations over big networking events.",
+        "personality": {
+          "motivation": "I like a project I can build in small pieces over several months.",
+          "firstImpression": "I'm a bit of a daydreamer until someone starts telling a story."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i'd rather work on something side by side while we get acquainted.",
+            "facetId": "ny-0035:interview:01"
+          },
+          {
+            "question": "What part of startups draws you in?",
+            "answer": "i keep coming back to how small teams decide what to build after their first customer interviews.",
+            "facetId": "ny-0035:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "East Village",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10003"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0035:f00",
+      "memberId": "ny-0035",
+      "kind": "interest",
+      "value": "ceramics",
+      "tags": [
+        "ceramics",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1787695200000,
+      "source": "chat",
+      "observedAt": 1787695200000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0035:f01",
+      "memberId": "ny-0035",
+      "kind": "interest",
+      "value": "chess",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1787695200000,
+      "source": "chat",
+      "observedAt": 1789223004000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0035:f02",
+      "memberId": "ny-0035",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1787695200000,
+      "source": "chat",
+      "observedAt": 1790750808000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0035:f03",
+      "memberId": "ny-0035",
+      "kind": "interest",
+      "value": "startups",
+      "tags": [
+        "startups",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.71,
+      "validFrom": 1787695200000,
+      "source": "chat",
+      "observedAt": 1788149411999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0035:f04",
+      "memberId": "ny-0035",
+      "kind": "skill",
+      "value": "throws pottery",
+      "tags": [
+        "pottery_wheel",
+        "ceramics"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787695200000,
+      "source": "chat",
+      "observedAt": 1789677216000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0035:f05",
+      "memberId": "ny-0035",
+      "kind": "offer",
+      "value": "i can share a 30-minute template for trying a new hobby without overbooking",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787695200000,
+      "source": "chat",
+      "observedAt": 1791205020000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0035:f06",
+      "memberId": "ny-0035",
+      "kind": "offer",
+      "value": "i can give brief, real feedback on a one-page founder update",
+      "tags": [
+        "startups"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787695200000,
+      "source": "chat",
+      "observedAt": 1788603623999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0035:f07",
+      "memberId": "ny-0035",
+      "kind": "offer",
+      "value": "i can recommend beginner-friendly pottery questions to ask a studio",
+      "tags": [
+        "ceramics"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787695200000,
+      "source": "chat",
+      "observedAt": 1790131427999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0035:f08",
+      "memberId": "ny-0035",
+      "kind": "boundary",
+      "value": "i avoid events that feel like a networking grind",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787695200000,
+      "source": "chat",
+      "observedAt": 1791659232000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0035:f09",
+      "memberId": "ny-0035",
+      "kind": "boundary",
+      "value": "i skip bars and heavy drinking",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787695200000,
+      "source": "chat",
+      "observedAt": 1789057836000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0035:f10",
+      "memberId": "ny-0035",
+      "kind": "fact",
+      "value": "lives near East Village",
+      "tags": [
+        "neighborhood",
+        "east_village"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787695200000,
+      "source": "chat",
+      "observedAt": 1790585640000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0035:f11",
+      "memberId": "ny-0035",
+      "kind": "fact",
+      "value": "works as practice coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787695200000,
+      "source": "chat",
+      "observedAt": 1787984244000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0035:f12",
+      "memberId": "ny-0035",
+      "kind": "availability_pattern",
+      "value": "monday evenings after 7",
+      "tags": [
+        "evening:mon",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787695200000,
+      "source": "chat",
+      "observedAt": 1789512047999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0035:s13",
+      "memberId": "ny-0035",
+      "kind": "fact",
+      "value": "works as practice coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.91,
+      "validFrom": 1777699584881,
+      "source": "linkedin",
+      "observedAt": 1777699584881,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0035:s14",
+      "memberId": "ny-0035",
+      "kind": "fact",
+      "value": "employer type: 12-person pediatric dental practice",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.81,
+      "validFrom": 1776542822139,
+      "source": "linkedin",
+      "observedAt": 1776542822139,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0035:s15",
+      "memberId": "ny-0035",
+      "kind": "fact",
+      "value": "mid-level career stage",
+      "tags": [
+        "seniority:mid"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.83,
+      "validFrom": 1775836121901,
+      "source": "linkedin",
+      "observedAt": 1775836121901,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0035:interview:01",
+      "memberId": "ny-0035",
+      "kind": "trait",
+      "value": "i'd rather work on something side by side while we get acquainted.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0035:interview:02",
+      "memberId": "ny-0035",
+      "kind": "interest",
+      "value": "i keep coming back to how small teams decide what to build after their first customer interviews.",
+      "tags": [
+        "startups",
+        "product_research"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0035:i0",
+      "memberId": "ny-0035",
+      "objective": "try ceramics",
+      "category": "growth",
+      "details": "i want to find a beginner ceramics class near tompkins square park that lets me pull away at 9 (format: small_group; tags: ceramics,pottery_wheel,ceramics)",
+      "desiredPeople": "beginner-friendly ceramics folks who can answer quick questions",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791151200000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0035:i1",
+      "memberId": "ny-0035",
+      "objective": "meet other founders",
+      "category": "professional",
+      "details": "i want to meet a few founders for short, no-sales chats about what they’re testing next (format: small_group; tags: startups,fundraising,design,founders)",
+      "desiredPeople": "early-stage founders who like short and honest chats",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789336800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0035",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "East Village",
+        "Chinatown"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0019",
+      "to": "ny-0035",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787695200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0019",
+      "to": "ny-0035",
+      "type": "knows",
+      "strength": 0.43,
+      "explicit": true,
+      "createdAt": 1787695200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0035",
+      "to": "ny-0054",
+      "type": "knows",
+      "strength": 0.39,
+      "explicit": true,
+      "createdAt": 1787695200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0035",
+      "to": "ny-0074",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1787695200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0035",
+      "to": "ny-0087",
+      "type": "knows",
+      "strength": 0.54,
+      "explicit": true,
+      "createdAt": 1789704000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0035",
+      "to": "ny-0094",
+      "type": "knows",
+      "strength": 0.4,
+      "explicit": true,
+      "createdAt": 1787695200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0035",
+      "to": "ny-0189",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1787695200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0035",
+      "to": "ny-0210",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1790776800000,
+      "relation": "coworker"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0035",
+    "name": "Farida Liobrook",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "woman",
+    "community": "nyc:family",
+    "workplace": {
+      "id": "wp-nyc-20",
+      "descriptor": "a 12-person pediatric dental practice in Chinatown"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        1
+      ],
+      "homeArea": "East Village",
+      "workArea": "Chinatown"
+    },
+    "relationships": [
+      {
+        "to": "ny-0019",
+        "type": "friend",
+        "closeness": 0.43
+      },
+      {
+        "to": "ny-0054",
+        "type": "coworker",
+        "closeness": 0.39
+      },
+      {
+        "to": "ny-0074",
+        "type": "coworker",
+        "closeness": 0.61
+      },
+      {
+        "to": "ny-0087",
+        "type": "coworker",
+        "closeness": 0.54
+      },
+      {
+        "to": "ny-0094",
+        "type": "friend",
+        "closeness": 0.4
+      },
+      {
+        "to": "ny-0189",
+        "type": "coworker",
+        "closeness": 0.42
+      },
+      {
+        "to": "ny-0210",
+        "type": "coworker",
+        "closeness": 0.59
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "tennis",
+        "ceramics",
+        "chess",
+        "philosophy",
+        "parenting",
+        "startups"
+      ],
+      "skills": [
+        "pottery_wheel"
+      ],
+      "desires": [
+        {
+          "id": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "strength": 0.65,
+          "lapsesAt": 1800418254662
+        },
+        {
+          "id": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "strength": 0.74,
+          "lapsesAt": 1920010608454
+        }
+      ],
+      "boundaries": [
+        "no networking-heavy events",
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          25,
+          37
+        ]
+      },
+      "socialEnergy": 0.5206614402707591,
+      "preferredGroupSize": 3,
+      "capacity": 0.21451014825137107,
+      "responsiveness": {
+        "latencyMedianMin": 249,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.22662750743358043
+      },
+      "verbosity": 0.3772826276789878,
+      "style": "lowercase-casual",
+      "flakiness": 0.15129736019852044,
+      "honesty": 0.9127544625080191,
+      "openness": 0.31977681496937604,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "tennis",
+        "ceramics",
+        "chess",
+        "philosophy",
+        "parenting",
+        "startups"
+      ],
+      "statedSkills": [
+        "pottery_wheel"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "statedAt": 1788559200000
+        },
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1789336800000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Farida Liobrook, 29, is a busy parent in East Village who coordinates a 12-person pediatric dental office in Chinatown. She uses early mornings and Monday nights to fit in pottery, chess, and light startup thinking. She prefers small, practical conversations over big networking events.",
+      "voiceSample": "can u find a beginner ceramics class near tompkins square park that ends before 9"
+    },
+    "personaTexture": {
+      "occupation": "practice coordinator",
+      "routine": "wakes at 6, spends the day around the practice and kids, and treats monday evenings as her only real breathing room, then sleeps by 10",
+      "availability": "monday evenings after 7",
+      "voiceSamples": [
+        "can u find a beginner ceramics class near tompkins square park that ends before 9",
+        "help me write a very short text to a founder asking one thoughtful question",
+        "what’s a quick chess puzzle i can do while making dinner"
+      ],
+      "offers": [
+        "i can share a 30-minute template for trying a new hobby without overbooking",
+        "i can give brief, real feedback on a one-page founder update",
+        "i can recommend beginner-friendly pottery questions to ask a studio"
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 52,
+        "interests": [
+          "ceramics",
+          "chess",
+          "parenting",
+          "startups"
+        ],
+        "skills": [
+          "pottery_wheel"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789651248202,
+          "lastSyncAt": 1789651248202,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "ny-0035:s13": {
+          "truth": "correct"
+        },
+        "ny-0035:s14": {
+          "truth": "correct"
+        },
+        "ny-0035:s15": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0035",
+    "trueAge": 29,
+    "birth": {
+      "date": "1997-01-07",
+      "localTime": "10:33",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1997-01-07T15:33:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Pisces",
+      "sunLongitude": 287.3833,
+      "ascendantLongitude": 353.8831
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0035/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59090,
+      "sha256": "329cab92495ff068741aae6415d18d39cf02cdb5092faa26b9413970cb5e63e2"
+    },
+    {
+      "path": "../images/ny-0035/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 77267,
+      "sha256": "6ca9d705ab8b18463e35a048648c50389af4fa66f5c25e57368b3ce8e07eb560"
+    }
+  ]
+}

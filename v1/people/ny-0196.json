@@ -1,0 +1,805 @@
+{
+  "synthetic": true,
+  "id": "ny-0196",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0196",
+    "name": "Lior Vasadell",
+    "homeCity": "nyc",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        21,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0064",
+    "joinedAt": 1778824800000,
+    "age": 33,
+    "unansweredProactive": 1,
+    "connectedSources": [
+      {
+        "source": "x",
+        "link": "found_profile",
+        "status": "pending_confirmation",
+        "subject": "self",
+        "connectedAt": 1783438660601,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Sunset Park",
+      "borough": "Brooklyn",
+      "occupation": "Theater production assistant",
+      "bio": "I work backstage in Sunset Park. I keep a book in my pickleball bag for breaks. Looking for other parents who have found a way to make time for writing.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "Find parents near Sunset Park, Wed.",
+          "Any theater groups doing childcare?"
+        ]
+      },
+      "routine": "Wakes around 7, handles errands and kids, sleeps by 9. Wed evenings are usually clear for reading, writing, or a short walk.",
+      "availability": "Wednesday evenings after 7",
+      "contact": {
+        "phone": "+1-347-555-0175",
+        "email": "member+ny-0196@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 14,
+      "birth": {
+        "date": "1993-07-05",
+        "localTime": "06:17",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1993-07-05T10:17:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Cancer",
+        "sunLongitude": 103.399,
+        "ascendantLongitude": 111.8834
+      },
+      "detail": {
+        "background": "Lior, 33, lives near Sunset Park. Works as Theater production assistant. Into pickleball, writing, theater.",
+        "personality": {
+          "motivation": "I like to remember the small things that make people feel at home.",
+          "firstImpression": "I tend to offer someone a seat before I do anything else."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I find it easier to talk when my hands have something to do.",
+            "facetId": "ny-0196:interview:01"
+          },
+          {
+            "question": "What part of theater draws you in?",
+            "answer": "I'm curious about how small theaters use light to make one set feel like several places.",
+            "facetId": "ny-0196:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Sunset Park",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11220"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0196:f00",
+      "memberId": "ny-0196",
+      "kind": "interest",
+      "value": "pickleball",
+      "tags": [
+        "pickleball",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.85,
+      "validFrom": 1778824800000,
+      "source": "chat",
+      "observedAt": 1778824800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0196:f01",
+      "memberId": "ny-0196",
+      "kind": "interest",
+      "value": "writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1778824800000,
+      "source": "chat",
+      "observedAt": 1783634652000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0196:f02",
+      "memberId": "ny-0196",
+      "kind": "interest",
+      "value": "theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1778824800000,
+      "source": "chat",
+      "observedAt": 1788444504000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0196:f03",
+      "memberId": "ny-0196",
+      "kind": "interest",
+      "value": "reading fiction",
+      "tags": [
+        "books",
+        "ideas"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.83,
+      "validFrom": 1778824800000,
+      "source": "chat",
+      "observedAt": 1780254755999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0196:f04",
+      "memberId": "ny-0196",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1778824800000,
+      "source": "chat",
+      "observedAt": 1785064608000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0196:f05",
+      "memberId": "ny-0196",
+      "kind": "offer",
+      "value": "I can swap nearby parent meetups.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778824800000,
+      "source": "chat",
+      "observedAt": 1789874460000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0196:f06",
+      "memberId": "ny-0196",
+      "kind": "boundary",
+      "value": "I avoid bars and heavy drinking.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778824800000,
+      "source": "chat",
+      "observedAt": 1781684711999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0196:f07",
+      "memberId": "ny-0196",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 25-39",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:25-39"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778824800000,
+      "source": "chat",
+      "observedAt": 1786494563999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0196:f08",
+      "memberId": "ny-0196",
+      "kind": "fact",
+      "value": "lives near Sunset Park",
+      "tags": [
+        "neighborhood",
+        "sunset_park"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778824800000,
+      "source": "chat",
+      "observedAt": 1791304416000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0196:f09",
+      "memberId": "ny-0196",
+      "kind": "fact",
+      "value": "works as Theater production assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778824800000,
+      "source": "chat",
+      "observedAt": 1783114668000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0196:f10",
+      "memberId": "ny-0196",
+      "kind": "availability_pattern",
+      "value": "Wednesday evenings after 7",
+      "tags": [
+        "evening:wed",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778824800000,
+      "source": "chat",
+      "observedAt": 1787924520000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0196:interview:01",
+      "memberId": "ny-0196",
+      "kind": "trait",
+      "value": "I find it easier to talk when my hands have something to do.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0196:interview:02",
+      "memberId": "ny-0196",
+      "kind": "interest",
+      "value": "I'm curious about how small theaters use light to make one set feel like several places.",
+      "tags": [
+        "theater",
+        "stagecraft"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0196:i0",
+      "memberId": "ny-0196",
+      "objective": "meet other parents nearby",
+      "category": "social",
+      "details": "I want to find parents nearby who are open to low-key park play or casual pickup games. (format: small_group; tags: parenting,parents)",
+      "desiredPeople": "nearby parents with young kids who like short, easy hangs",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790575200000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0196:i1",
+      "memberId": "ny-0196",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I want to meet someone for simple, honest dates that fit around young kids. (format: one_to_one; tags: romance)",
+      "desiredPeople": "someone patient, warm, and comfortable with casual, low-pressure plans",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1787464800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0196",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Sunset Park"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0064",
+      "to": "ny-0196",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1778824800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0196",
+      "to": "ny-0029",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783749600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0196",
+      "to": "ny-0080",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1778853600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0196",
+      "to": "ny-0096",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790974800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0196",
+      "to": "ny-0110",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789178400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0196",
+      "to": "ny-0134",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1781470800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0196",
+      "to": "ny-0186",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1780599600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0029",
+      "to": "ny-0196",
+      "type": "knows",
+      "strength": 0.99,
+      "explicit": true,
+      "createdAt": 1783749600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0064",
+      "to": "ny-0196",
+      "type": "knows",
+      "strength": 0.43,
+      "explicit": true,
+      "createdAt": 1778824800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0080",
+      "to": "ny-0196",
+      "type": "knows",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1778853600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0110",
+      "to": "ny-0196",
+      "type": "knows",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1789178400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0134",
+      "to": "ny-0196",
+      "type": "knows",
+      "strength": 0.98,
+      "explicit": true,
+      "createdAt": 1781470800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0064",
+      "to": "ny-0196",
+      "type": "vouched_for",
+      "strength": 0.83,
+      "explicit": true,
+      "createdAt": 1778824800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0196",
+      "to": "ny-0080",
+      "type": "vouched_for",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1778853600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0196",
+      "to": "ny-0110",
+      "type": "vouched_for",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1789178400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0196",
+    "name": "Lior Vasadell",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "woman",
+    "community": "nyc:family",
+    "routine": {
+      "wake": 7,
+      "sleep": 21,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        3
+      ],
+      "homeArea": "Sunset Park",
+      "workArea": "Sunset Park"
+    },
+    "relationships": [
+      {
+        "to": "ny-0029",
+        "type": "friend",
+        "closeness": 0.99
+      },
+      {
+        "to": "ny-0064",
+        "type": "friend",
+        "closeness": 0.43
+      },
+      {
+        "to": "ny-0080",
+        "type": "friend",
+        "closeness": 0.85
+      },
+      {
+        "to": "ny-0110",
+        "type": "friend",
+        "closeness": 0.85
+      },
+      {
+        "to": "ny-0134",
+        "type": "friend",
+        "closeness": 0.98
+      }
+    ],
+    "hidden": {
+      "trueAge": 33,
+      "interests": [
+        "pickleball",
+        "writing",
+        "theater",
+        "gardening",
+        "books",
+        "parenting"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.48,
+          "lapsesAt": 1816070422162
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.77,
+          "lapsesAt": 1820901386536
+        }
+      ],
+      "boundaries": [
+        "no networking-heavy events",
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          25,
+          39
+        ]
+      },
+      "socialEnergy": 0.4366267052718361,
+      "preferredGroupSize": 3,
+      "capacity": 0.11773754992436329,
+      "responsiveness": {
+        "latencyMedianMin": 274,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.16863243606254127
+      },
+      "verbosity": 0.3064606801498848,
+      "style": "terse",
+      "flakiness": 0.19714706812953395,
+      "honesty": 0.945702618965879,
+      "openness": 0.7050280936183039,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "pickleball",
+        "writing",
+        "theater",
+        "gardening",
+        "books",
+        "parenting"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1780207200000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1779688800000
+        }
+      ],
+      "claimedAge": 33,
+      "bio": "Lior is a 33-year-old parent in Sunset Park who writes short scenes between kids’ activities and tends a small window box of herbs. She likes quiet walks, pickup pickleball, and finding good children’s fiction. Wednesday evenings are her main open time.",
+      "voiceSample": "Find parents near Sunset Park, Wed."
+    },
+    "personaTexture": {
+      "occupation": "Theater production assistant",
+      "routine": "Wakes around 7, handles errands and kids, sleeps by 9. Wed evenings are usually clear for reading, writing, or a short walk.",
+      "availability": "Wednesday evenings after 7",
+      "voiceSamples": [
+        "Find parents near Sunset Park, Wed.",
+        "Any theater groups doing childcare?",
+        "Pickleball 7am near home?"
+      ],
+      "offers": [
+        "I can swap nearby parent meetups.",
+        "I can recommend quiet places for a short date.",
+        "I can suggest easy fiction for busy weeks."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 14,
+        "interests": [
+          "pickleball",
+          "writing",
+          "theater",
+          "books",
+          "parenting"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "x",
+          "link": "found_profile",
+          "status": "pending_confirmation",
+          "subject": "self",
+          "connectedAt": 1783438660601,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0196",
+    "trueAge": 33,
+    "birth": {
+      "date": "1993-07-05",
+      "localTime": "06:17",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1993-07-05T10:17:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Cancer",
+      "sunLongitude": 103.399,
+      "ascendantLongitude": 111.8834
+    }
+  },
+  "dating": {
+    "memberId": "ny-0196",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:sunset_park",
+    "maxMiles": 15,
+    "goal": "long_term",
+    "free": [
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:25-39"
+    ],
+    "interests": [
+      "books",
+      "pickleball",
+      "theater",
+      "writing"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0196/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 66188,
+      "sha256": "e43d4d6b6e0168310e61b5309d41498e2421f5a6cc76c2d6b7c9da8a7c953fc4"
+    },
+    {
+      "path": "../images/ny-0196/02.jpg",
+      "kind": "candid",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 100023,
+      "sha256": "14501fa15b8491e978b5c426a45f89fefa93e9783fb5969251b6490bb04a2937"
+    }
+  ]
+}

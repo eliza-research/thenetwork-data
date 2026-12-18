@@ -1,0 +1,457 @@
+{
+  "synthetic": true,
+  "id": "ny-0024",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0024",
+    "name": "Dmitri Savond",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0140",
+    "joinedAt": 1790856000000,
+    "age": 44,
+    "unansweredProactive": 1,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Murray Hill",
+      "borough": "Manhattan",
+      "occupation": "Climate policy consultant",
+      "bio": "Most of my work is about climate policy on paper. Put me near a sailboat and suddenly I want to know exactly how the weather changed in the last fifteen minutes.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey find board-game groups in manhattan that meet wed or fri and are friendly to climate tech nerds"
+        ]
+      },
+      "contact": {
+        "phone": "+1-718-555-0103",
+        "email": "member+ny-0024@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 5,
+      "birth": {
+        "date": "1982-02-28",
+        "localTime": "13:13",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1982-02-28T18:13:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Cancer",
+        "sunLongitude": 339.8351,
+        "ascendantLongitude": 106.8152
+      },
+      "detail": {
+        "background": "Dmitri, 44, lives near Murray Hill. Works as Climate policy consultant. Into sailing.",
+        "personality": {
+          "motivation": "A certain sound can bring a whole day back to me.",
+          "firstImpression": "I usually check that everyone has what they need before I settle in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I tend to get into the details of one topic at a time.",
+            "facetId": "ny-0024:interview:01"
+          },
+          {
+            "question": "What part of sailing draws you in?",
+            "answer": "I especially like reading the wind by watching the surface of the water.",
+            "facetId": "ny-0024:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Murray Hill",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10016"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0024:f00",
+      "memberId": "ny-0024",
+      "kind": "interest",
+      "value": "sailing",
+      "tags": [
+        "sailing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1790856000000,
+      "source": "chat",
+      "observedAt": 1790856000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0024:f01",
+      "memberId": "ny-0024",
+      "kind": "preference",
+      "value": "Open to dating; interested in women, ages 37-53",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:age:37-53"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790856000000,
+      "source": "chat",
+      "observedAt": 1791214308000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0024:f02",
+      "memberId": "ny-0024",
+      "kind": "fact",
+      "value": "lives near Murray Hill",
+      "tags": [
+        "neighborhood",
+        "murray_hill"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790856000000,
+      "source": "chat",
+      "observedAt": 1791572616000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0024:f03",
+      "memberId": "ny-0024",
+      "kind": "fact",
+      "value": "works as Climate policy consultant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790856000000,
+      "source": "chat",
+      "observedAt": 1790962523999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0024:interview:01",
+      "memberId": "ny-0024",
+      "kind": "trait",
+      "value": "I tend to get into the details of one topic at a time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0024:interview:02",
+      "memberId": "ny-0024",
+      "kind": "interest",
+      "value": "I especially like reading the wind by watching the surface of the water.",
+      "tags": [
+        "sailing",
+        "wind"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0024:i0",
+      "memberId": "ny-0024",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0024",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Murray Hill",
+        "SoHo"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0140",
+      "to": "ny-0024",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790856000000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0024",
+    "name": "Dmitri Savond",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "nyc:outdoors",
+    "routine": {
+      "wake": 9,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "homeArea": "Murray Hill",
+      "workArea": "SoHo"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 44,
+      "interests": [
+        "sailing",
+        "climate_tech",
+        "board_games",
+        "electronic_music",
+        "running"
+      ],
+      "skills": [
+        "climate_policy",
+        "sailing_instructor"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.51,
+          "lapsesAt": 1839491204989
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1814476213199
+        }
+      ],
+      "boundaries": [
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          37,
+          53
+        ]
+      },
+      "socialEnergy": 0.6086382131811892,
+      "preferredGroupSize": 4,
+      "capacity": 0.7555096247070522,
+      "responsiveness": {
+        "latencyMedianMin": 34,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.0400898338640769
+      },
+      "verbosity": 0.3815837151687622,
+      "style": "chatty",
+      "flakiness": 0.10055693724942226,
+      "honesty": 0.9440455846022815,
+      "openness": 0.1451516116591416,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "sailing",
+        "climate_tech",
+        "board_games",
+        "electronic_music",
+        "running"
+      ],
+      "statedSkills": [
+        "climate_policy",
+        "sailing_instructor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791806400000
+        }
+      ],
+      "claimedAge": 44,
+      "bio": "Dmitri Savond is a 44-year-old climate policy consultant and sailing instructor who recently moved to Murray Hill. He runs near Riverside Park on clear days and is looking for low-key ways to meet people around board games, electronic music, and sailing.",
+      "voiceSample": "hey find board-game groups in manhattan that meet wed or fri and are friendly to climate tech nerds"
+    },
+    "personaTexture": {
+      "occupation": "Climate policy consultant",
+      "routine": "He usually gets up around 9, works through the day on climate policy, and tries to fit a run in before dinner. His open evenings on Sunday, Monday, Wednesday, and Friday are when he texts most, and he heads to bed around 10.",
+      "availability": "Sun/Mon/Wed/Fri evenings, usually after 7 and before 10",
+      "voiceSamples": [
+        "hey find board-game groups in manhattan that meet wed or fri and are friendly to climate tech nerds",
+        "i have wed free, can you suggest a chill run route near riverside park and a playlist for the walk?",
+        "help me draft a short message to a fellow sailor about a group river sail this weekend, keep it casual"
+      ],
+      "offers": [
+        "I can plan a casual board-game night near Riverside Park.",
+        "I can walk through basic sailing safety and boat handling for a first-timer.",
+        "I can share an electronic music playlist and a good waterfront route for a run."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 5,
+        "interests": [
+          "sailing"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0024",
+    "trueAge": 44,
+    "birth": {
+      "date": "1982-02-28",
+      "localTime": "13:13",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1982-02-28T18:13:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Cancer",
+      "sunLongitude": 339.8351,
+      "ascendantLongitude": 106.8152
+    }
+  },
+  "dating": {
+    "memberId": "ny-0024",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:murray_hill",
+    "maxMiles": 8,
+    "goal": "casual",
+    "free": [
+      "sat_day"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:age:37-53"
+    ],
+    "interests": [
+      "sailing"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0024/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 72123,
+      "sha256": "3820642c087804327195caefe3059df5214dfdaea3c3568fed2b857d573b08c0"
+    }
+  ]
+}

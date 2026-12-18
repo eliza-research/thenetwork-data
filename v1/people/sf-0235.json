@@ -1,0 +1,423 @@
+{
+  "synthetic": true,
+  "id": "sf-0235",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0235",
+    "name": "Ingrid Yarbrook",
+    "homeCity": "sf",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        21,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0083",
+    "joinedAt": 1787277600000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Duboce Triangle",
+      "bio": "Duboce Triangle. I keep an old pair of binoculars on the windowsill. I'm learning to identify birds by the way they land before I can see their colors.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-510-555-0163",
+        "email": "member+sf-0235@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 3,
+      "birth": {
+        "date": "1997-02-21",
+        "localTime": "06:05",
+        "timeZone": "America/Phoenix",
+        "city": "Phoenix, AZ",
+        "latitude": 33.45,
+        "longitude": -112.07,
+        "utc": "1997-02-21T13:05:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Aquarius",
+        "sunLongitude": 332.9441,
+        "ascendantLongitude": 311.2661
+      },
+      "detail": {
+        "background": "Ingrid, 29, in San Francisco.",
+        "personality": {
+          "motivation": "I make up stories to go with things I see from the window.",
+          "firstImpression": "My first contribution is usually an idea for doing things a little differently."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "It helps to try something new with another person who's still learning.",
+            "facetId": "sf-0235:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Duboce Triangle",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94114"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0235:f00",
+      "memberId": "sf-0235",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 24-36",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:24-36"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787277600000,
+      "source": "chat",
+      "observedAt": 1787277600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0235:interview:01",
+      "memberId": "sf-0235",
+      "kind": "trait",
+      "value": "It helps to try something new with another person who's still learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0235:i0",
+      "memberId": "sf-0235",
+      "objective": "maybe meet someone",
+      "category": "romance",
+      "horizonDays": 90,
+      "status": "paused",
+      "createdAt": 1789869600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0235",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Duboce Triangle",
+        "Marina"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0083",
+      "to": "sf-0235",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787277600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0016",
+      "to": "sf-0235",
+      "type": "knows",
+      "strength": 0.46,
+      "explicit": true,
+      "createdAt": 1788634800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0067",
+      "to": "sf-0235",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1787277600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0083",
+      "to": "sf-0235",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1787277600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0136",
+      "to": "sf-0235",
+      "type": "knows",
+      "strength": 0.35,
+      "explicit": true,
+      "createdAt": 1789182000000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0235",
+    "name": "Ingrid Yarbrook",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "woman",
+    "community": "sf:family",
+    "workplace": {
+      "id": "wp-sf-19",
+      "descriptor": "a 15-person public elementary school in Marina"
+    },
+    "routine": {
+      "wake": 5,
+      "sleep": 21,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        1
+      ],
+      "homeArea": "Duboce Triangle",
+      "workArea": "Marina"
+    },
+    "relationships": [
+      {
+        "to": "sf-0016",
+        "type": "friend",
+        "closeness": 0.46
+      },
+      {
+        "to": "sf-0067",
+        "type": "friend",
+        "closeness": 0.42
+      },
+      {
+        "to": "sf-0083",
+        "type": "friend",
+        "closeness": 0.69
+      },
+      {
+        "to": "sf-0136",
+        "type": "friend",
+        "closeness": 0.35
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "ai",
+        "climbing",
+        "rock_music",
+        "parenting"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.67,
+          "lapsesAt": 1805558364079
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          24,
+          36
+        ]
+      },
+      "socialEnergy": 0.42575999019668387,
+      "preferredGroupSize": 3,
+      "capacity": 0.27375482720445243,
+      "responsiveness": {
+        "latencyMedianMin": 234,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.23930817386183084
+      },
+      "verbosity": 0.3148192548751192,
+      "style": "terse",
+      "flakiness": 0.13353782071068143,
+      "honesty": 0.8922500417102128,
+      "openness": 0.39078845137010293,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "ai",
+        "climbing",
+        "rock_music",
+        "parenting"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1787277600000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Ingrid works in the front office of a small public elementary school in the Marina, and she lives in Duboce Triangle with young kids. She wakes around 5, keeps a tight routine, and saves Monday evenings for climbing, rock music, or quick AI reading. She prefers direct, low-stakes conversation.",
+      "voiceSample": "add 5am alarm"
+    },
+    "personaTexture": {
+      "occupation": "front office assistant",
+      "routine": "Up around 5, school mornings, and kids until late. Monday is her main clear evening for texting, climbing, or sorting matches.",
+      "availability": "Monday nights after 7",
+      "voiceSamples": [
+        "add 5am alarm",
+        "playlist: rock, 10 songs",
+        "remind me 4:30 kids pack"
+      ],
+      "offers": [
+        "I can trade quick AI reading suggestions.",
+        "I can point you to easy bouldering spots.",
+        "I can share a 10-song rock list."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 3,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0235",
+    "trueAge": 29,
+    "birth": {
+      "date": "1997-02-21",
+      "localTime": "06:05",
+      "timeZone": "America/Phoenix",
+      "city": "Phoenix, AZ",
+      "latitude": 33.45,
+      "longitude": -112.07,
+      "utc": "1997-02-21T13:05:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Aquarius",
+      "sunLongitude": 332.9441,
+      "ascendantLongitude": 311.2661
+    }
+  },
+  "dating": {
+    "memberId": "sf-0235",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "zip:94114",
+    "maxMiles": 12,
+    "goal": "long_term",
+    "free": [
+      "sun_eve",
+      "thu_eve",
+      "tue_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:24-36"
+    ],
+    "interests": []
+  },
+  "images": [
+    {
+      "path": "../images/sf-0235/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65296,
+      "sha256": "51ae962df918e885c75643c226b7291885e273a10812ef979e721554530d6d1a"
+    },
+    {
+      "path": "../images/sf-0235/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 72342,
+      "sha256": "427f606ddb2c89c31cb06889cbd0b0f29888aaab2a83bbadc25410ab4a75347d"
+    }
+  ]
+}

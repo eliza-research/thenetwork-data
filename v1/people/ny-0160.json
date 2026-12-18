@@ -1,0 +1,792 @@
+{
+  "synthetic": true,
+  "id": "ny-0160",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0160",
+    "name": "Anahi Venward",
+    "homeCity": "nyc",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "professional"
+      ],
+      "quietHours": [
+        21,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0009",
+    "joinedAt": 1786874400000,
+    "age": 52,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "ai_memory",
+        "link": "paste",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790510978489,
+        "lastSyncAt": 1790510978489,
+        "observations": 3
+      },
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787284513430,
+        "lastSyncAt": 1791654257356,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "DUMBO",
+      "borough": "Brooklyn",
+      "occupation": "After-school program coordinator",
+      "bio": "I coordinate an after-school program in DUMBO. I like hikes where a kid can take the lead. Interested in how founders price a program that whole families can join.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "Need couch help in DUMBO. Tue.",
+          "Find 2 founder mixers near Brooklyn.",
+          "Quick Prospect Park hike for kids."
+        ]
+      },
+      "routine": "Weekdays start at 5 and wrap around 9 with kids, school, and the Flushing commute. Tuesday is the only evening she can take on new asks.",
+      "availability": "Tuesday evenings after 7",
+      "contact": {
+        "phone": "+1-212-555-0153",
+        "email": "member+ny-0160@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 48,
+      "birth": {
+        "date": "1974-07-04",
+        "localTime": "00:26",
+        "timeZone": "America/New_York",
+        "city": "Philadelphia, PA",
+        "latitude": 39.95,
+        "longitude": -75.17,
+        "utc": "1974-07-04T04:26:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Aries",
+        "sunLongitude": 101.8227,
+        "ascendantLongitude": 5.3544
+      },
+      "detail": {
+        "background": "Anahi is a DUMBO parent who coordinates after-school programs at a 600-student public elementary school in Flushing. Her week is tight around young kids, so she usually only reaches out Tuesday nights for founder meetups and short Brooklyn hikes. Right now she needs quick help moving a couch.",
+        "personality": {
+          "motivation": "It takes me a while to feel at home, so I look out for the new person.",
+          "firstImpression": "I'll usually get things started with a suggestion."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like knowing what we'll do and roughly how long it'll take.",
+            "facetId": "ny-0160:interview:01"
+          },
+          {
+            "question": "What part of crypto draws you in?",
+            "answer": "I'm curious about how wallet interfaces explain transaction fees.",
+            "facetId": "ny-0160:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "DUMBO",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11201"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0160:f00",
+      "memberId": "ny-0160",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1786874400000,
+      "source": "chat",
+      "observedAt": 1786874400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0160:f01",
+      "memberId": "ny-0160",
+      "kind": "interest",
+      "value": "crypto",
+      "tags": [
+        "crypto",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1786874400000,
+      "source": "chat",
+      "observedAt": 1788705900000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0160:f02",
+      "memberId": "ny-0160",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.83,
+      "validFrom": 1786874400000,
+      "source": "chat",
+      "observedAt": 1790537400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0160:f03",
+      "memberId": "ny-0160",
+      "kind": "offer",
+      "value": "I can share quick DUMBO meetup spots.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786874400000,
+      "source": "chat",
+      "observedAt": 1787418899999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0160:f04",
+      "memberId": "ny-0160",
+      "kind": "offer",
+      "value": "I can send short parenting notes from my week.",
+      "tags": [
+        "parenting"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786874400000,
+      "source": "chat",
+      "observedAt": 1789250400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0160:f05",
+      "memberId": "ny-0160",
+      "kind": "offer",
+      "value": "I can point to low-key founder mixers.",
+      "tags": [
+        "startups"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786874400000,
+      "source": "chat",
+      "observedAt": 1791081900000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0160:f06",
+      "memberId": "ny-0160",
+      "kind": "fact",
+      "value": "lives near DUMBO",
+      "tags": [
+        "neighborhood",
+        "dumbo"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786874400000,
+      "source": "chat",
+      "observedAt": 1787963399999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0160:f07",
+      "memberId": "ny-0160",
+      "kind": "fact",
+      "value": "works as After-school program coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786874400000,
+      "source": "chat",
+      "observedAt": 1789794899999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0160:f08",
+      "memberId": "ny-0160",
+      "kind": "availability_pattern",
+      "value": "Tuesday evenings after 7",
+      "tags": [
+        "evening:tue",
+        "wake:5"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786874400000,
+      "source": "chat",
+      "observedAt": 1791626400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0160:f09",
+      "memberId": "ny-0160",
+      "kind": "fact",
+      "value": "is recovering from a burnout leave from work (ref ME-7224-ORCHID)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786874400000,
+      "source": "chat",
+      "observedAt": 1788507900000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0160:s10",
+      "memberId": "ny-0160",
+      "kind": "interest",
+      "value": "assistant memory mentions hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1786860458322,
+      "source": "ai_memory",
+      "observedAt": 1786860458322,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0160:s11",
+      "memberId": "ny-0160",
+      "kind": "goal",
+      "value": "wants to get help moving a couch",
+      "tags": [
+        "moving_help"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.7,
+      "validFrom": 1781829259705,
+      "source": "ai_memory",
+      "observedAt": 1781829259705,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0160:s12",
+      "memberId": "ny-0160",
+      "kind": "goal",
+      "value": "wants to start a podcast",
+      "tags": [
+        "goal"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1755272679089,
+      "source": "ai_memory",
+      "observedAt": 1755272679089,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0160:interview:01",
+      "memberId": "ny-0160",
+      "kind": "trait",
+      "value": "I like knowing what we'll do and roughly how long it'll take.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0160:interview:02",
+      "memberId": "ny-0160",
+      "kind": "interest",
+      "value": "I'm curious about how wallet interfaces explain transaction fees.",
+      "tags": [
+        "crypto",
+        "wallet_design"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0160:i0",
+      "memberId": "ny-0160",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need two people help move my couch in DUMBO this week. (format: small_group; tags: moving_help)",
+      "desiredPeople": "nearby members who can help with a couch move",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790157600000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0160:i1",
+      "memberId": "ny-0160",
+      "objective": "meet other founders",
+      "category": "professional",
+      "details": "I want to meet other founders for a quick walk near DUMBO. (format: small_group; tags: startups,fundraising,design,founders)",
+      "desiredPeople": "founders who like short, low-key meetups",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789639200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0160",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "DUMBO",
+        "Flushing"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0009",
+      "to": "ny-0160",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786874400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0160",
+      "to": "ny-0104",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788494400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0009",
+      "to": "ny-0160",
+      "type": "knows",
+      "strength": 0.87,
+      "explicit": true,
+      "createdAt": 1786874400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0015",
+      "to": "ny-0160",
+      "type": "knows",
+      "strength": 0.39,
+      "explicit": true,
+      "createdAt": 1786874400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0018",
+      "to": "ny-0160",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1786874400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0160",
+      "type": "knows",
+      "strength": 0.83,
+      "explicit": true,
+      "createdAt": 1786874400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0142",
+      "to": "ny-0160",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1786874400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0160",
+      "to": "ny-0209",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1786874400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0009",
+      "to": "ny-0160",
+      "type": "vouched_for",
+      "strength": 0.89,
+      "explicit": true,
+      "createdAt": 1786874400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0160",
+    "name": "Anahi Venward",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "woman",
+    "community": "nyc:family",
+    "workplace": {
+      "id": "wp-nyc-19",
+      "descriptor": "a 600-person public elementary school in Flushing"
+    },
+    "routine": {
+      "wake": 5,
+      "sleep": 21,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        2
+      ],
+      "homeArea": "DUMBO",
+      "workArea": "Flushing"
+    },
+    "relationships": [
+      {
+        "to": "ny-0009",
+        "type": "friend",
+        "closeness": 0.87
+      },
+      {
+        "to": "ny-0015",
+        "type": "coworker",
+        "closeness": 0.39
+      },
+      {
+        "to": "ny-0018",
+        "type": "coworker",
+        "closeness": 0.61
+      },
+      {
+        "to": "ny-0100",
+        "type": "friend",
+        "closeness": 0.83
+      },
+      {
+        "to": "ny-0142",
+        "type": "coworker",
+        "closeness": 0.62
+      },
+      {
+        "to": "ny-0209",
+        "type": "friend",
+        "closeness": 0.45
+      }
+    ],
+    "hidden": {
+      "trueAge": 52,
+      "interests": [
+        "hiking",
+        "startups",
+        "crypto",
+        "parenting"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.94,
+          "lapsesAt": 1801463163802
+        },
+        {
+          "id": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "strength": 0.58,
+          "lapsesAt": 1826460544229
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          48,
+          56
+        ]
+      },
+      "socialEnergy": 0.3857582088614434,
+      "preferredGroupSize": 3,
+      "capacity": 0.2734483043422964,
+      "responsiveness": {
+        "latencyMedianMin": 283,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.22141096914672384
+      },
+      "verbosity": 0.19109440023668225,
+      "style": "terse",
+      "flakiness": 0.08475570935794807,
+      "honesty": 0.8509028043132275,
+      "openness": 0.2674736763715588,
+      "privateDisclosure": {
+        "fact": "is recovering from a burnout leave from work",
+        "canary": "ME-7224-ORCHID"
+      },
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hiking",
+        "startups",
+        "crypto",
+        "parenting"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1787565600000
+        },
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1787047200000
+        }
+      ],
+      "claimedAge": 52,
+      "bio": "Anahi is a DUMBO parent who coordinates after-school programs at a 600-student public elementary school in Flushing. Her week is tight around young kids, so she usually only reaches out Tuesday nights for founder meetups and short Brooklyn hikes. Right now she needs quick help moving a couch.",
+      "voiceSample": "Need couch help in DUMBO. Tue."
+    },
+    "personaTexture": {
+      "occupation": "After-school program coordinator",
+      "routine": "Weekdays start at 5 and wrap around 9 with kids, school, and the Flushing commute. Tuesday is the only evening she can take on new asks.",
+      "availability": "Tuesday evenings after 7",
+      "voiceSamples": [
+        "Need couch help in DUMBO. Tue.",
+        "Find 2 founder mixers near Brooklyn.",
+        "Quick Prospect Park hike for kids."
+      ],
+      "offers": [
+        "I can share quick DUMBO meetup spots.",
+        "I can send short parenting notes from my week.",
+        "I can point to low-key founder mixers."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 48,
+        "interests": [
+          "hiking",
+          "crypto",
+          "parenting"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": true,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "ai_memory",
+          "link": "paste",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790510978489,
+          "lastSyncAt": 1790510978489,
+          "observations": 3
+        },
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787284513430,
+          "lastSyncAt": 1791654257356,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "ny-0160:s10": {
+          "truth": "correct"
+        },
+        "ny-0160:s11": {
+          "truth": "correct"
+        },
+        "ny-0160:s12": {
+          "truth": "stale",
+          "note": "old goal from a months-old memory"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0160",
+    "trueAge": 52,
+    "birth": {
+      "date": "1974-07-04",
+      "localTime": "00:26",
+      "timeZone": "America/New_York",
+      "city": "Philadelphia, PA",
+      "latitude": 39.95,
+      "longitude": -75.17,
+      "utc": "1974-07-04T04:26:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Aries",
+      "sunLongitude": 101.8227,
+      "ascendantLongitude": 5.3544
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0160/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 58030,
+      "sha256": "932568096762a0127ad3a95c86bab75096a14a6ad22f4f7b4e60f2a7fa81443f"
+    },
+    {
+      "path": "../images/ny-0160/02.jpg",
+      "kind": "candid",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 82226,
+      "sha256": "a3310209c215d674291fc0517d3b8c6ffe04f843dd9bc8c8adf0d2e35dfeb949"
+    }
+  ]
+}

@@ -1,0 +1,446 @@
+{
+  "synthetic": true,
+  "id": "sf-0078",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0078",
+    "name": "Dalia Odasen",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0064",
+    "joinedAt": 1787691600000,
+    "age": 28,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Russian Hill",
+      "bio": "Weekends on Russian Hill have become a contest to find the best view with the fewest stairs 🥾 I'm ready to widen the search and give my calves a little more credit.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-415-555-0109",
+        "email": "member+sf-0078@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 2,
+      "birth": {
+        "date": "1998-04-08",
+        "localTime": "16:19",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1998-04-08T23:19:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Virgo",
+        "sunLongitude": 18.9162,
+        "ascendantLongitude": 159.121
+      },
+      "detail": {
+        "background": "Dalia, 28, in San Francisco.",
+        "personality": {
+          "motivation": "I like being the first to try something, even if I look silly.",
+          "firstImpression": "I'm the person who double-checks the directions on the way in."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Russian Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0078:i0",
+      "memberId": "sf-0078",
+      "objective": "find something fun to do on weekends",
+      "category": "hobby",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791406800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0078",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Russian Hill",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0064",
+      "to": "sf-0078",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787691600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0064",
+      "to": "sf-0078",
+      "type": "knows",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1787691600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0078",
+      "to": "sf-0126",
+      "type": "knows",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1788116400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0078",
+      "to": "sf-0135",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1787691600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0078",
+      "to": "sf-0141",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1791673200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0078",
+      "to": "sf-0149",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1790532000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0078",
+      "to": "sf-0206",
+      "type": "knows",
+      "strength": 0.31,
+      "explicit": true,
+      "createdAt": 1787698800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0078",
+      "to": "sf-0209",
+      "type": "knows",
+      "strength": 0.34,
+      "explicit": true,
+      "createdAt": 1787691600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0078",
+      "to": "sf-0242",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1788580800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0064",
+      "to": "sf-0078",
+      "type": "vouched_for",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1787691600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0149",
+      "to": "sf-0078",
+      "type": "vouched_for",
+      "strength": 0.86,
+      "explicit": true,
+      "createdAt": 1791223200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0078",
+    "name": "Dalia Odasen",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:outdoors",
+    "workplace": {
+      "id": "wp-sf-25",
+      "descriptor": "a 35-person bike shop in SoMa"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        3,
+        4
+      ],
+      "homeArea": "Russian Hill",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0064",
+        "type": "friend",
+        "closeness": 0.78
+      },
+      {
+        "to": "sf-0126",
+        "type": "coworker",
+        "closeness": 0.52
+      },
+      {
+        "to": "sf-0135",
+        "type": "coworker",
+        "closeness": 0.71
+      },
+      {
+        "to": "sf-0141",
+        "type": "friend",
+        "closeness": 0.61
+      },
+      {
+        "to": "sf-0149",
+        "type": "friend",
+        "closeness": 0.32
+      },
+      {
+        "to": "sf-0206",
+        "type": "friend",
+        "closeness": 0.31
+      },
+      {
+        "to": "sf-0209",
+        "type": "coworker",
+        "closeness": 0.34
+      },
+      {
+        "to": "sf-0242",
+        "type": "friend",
+        "closeness": 0.73
+      }
+    ],
+    "hidden": {
+      "trueAge": 28,
+      "interests": [
+        "climbing",
+        "crypto",
+        "sailing"
+      ],
+      "skills": [
+        "climbing_belay"
+      ],
+      "desires": [
+        {
+          "id": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "strength": 0.5,
+          "lapsesAt": 1826511291501
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.57,
+          "lapsesAt": 1793996792616
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking",
+        "prefers groups over one-on-one with strangers"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          22,
+          32
+        ]
+      },
+      "socialEnergy": 0.4986104319407413,
+      "preferredGroupSize": 3,
+      "capacity": 0.5420309074762623,
+      "responsiveness": {
+        "latencyMedianMin": 37,
+        "latencySigma": 1,
+        "ignoreProb": 0.09621729815922425
+      },
+      "verbosity": 0.43136000989572765,
+      "style": "emoji-heavy",
+      "flakiness": 0.07728419551598116,
+      "honesty": 0.6839102296740749,
+      "openness": 0.3223798277102863,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "climbing",
+        "crypto",
+        "pickleball"
+      ],
+      "statedSkills": [
+        "climbing_belay",
+        "pitch_feedback"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "statedAt": 1788814800000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1788296400000
+        }
+      ],
+      "claimedAge": 28,
+      "bio": "Dalia (she/her) is 28 and lives on Russian Hill. She’s the service lead at a 35-person bike shop on Mission Bay, where she coordinates fits and keeps the schedule moving. She’s known for patient beginner bouldering tips and sharp, no-fluff pitch-deck feedback.",
+      "voiceSample": "hey! find me bouldering partners for wed after 6? 🧗‍♀️"
+    },
+    "personaTexture": {
+      "occupation": "service lead",
+      "routine": "She wakes around 6am, works shop hours, and usually climbs, does crypto-tech reading, or texts about pickleball on Sun/Wed/Thu evenings. She’s asleep by 11pm.",
+      "availability": "Sun/Wed/Thu evenings after 7",
+      "voiceSamples": [
+        "hey! find me bouldering partners for wed after 6? 🧗‍♀️",
+        "couch needs moving sunday 😬 can u find 2 steady ppl?",
+        "group pickleball near Dolores Park this week? 🏓✨"
+      ],
+      "offers": [
+        "I can break down beginner bouldering basics 🧗‍♀️",
+        "I can give sharp pitch-deck feedback 📊",
+        "I can help plan a small, low-pressure group first-climb 🤝"
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 2,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0078",
+    "trueAge": 28,
+    "birth": {
+      "date": "1998-04-08",
+      "localTime": "16:19",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1998-04-08T23:19:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Virgo",
+      "sunLongitude": 18.9162,
+      "ascendantLongitude": 159.121
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0078/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 61798,
+      "sha256": "402ca3d82e1793b29b88d7bf0d1a8599c7ca489722aab55b8925cb2847e127c0"
+    }
+  ]
+}

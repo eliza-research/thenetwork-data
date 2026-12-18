@@ -1,0 +1,717 @@
+{
+  "synthetic": true,
+  "id": "sf-0196",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0196",
+    "name": "Minh Dalesco",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0105",
+    "joinedAt": 1788080400000,
+    "age": 40,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1790503578642,
+        "lastSyncAt": 1790503578642,
+        "observations": 3
+      },
+      {
+        "source": "personal_website",
+        "link": "found_profile",
+        "status": "pending_confirmation",
+        "subject": "self",
+        "connectedAt": 1789285917003,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Financial District",
+      "occupation": "music technology program manager",
+      "bio": "I live downtown and come up with rock choruses on hikes. I'd like to put a band together so I can find out whether any of them survive a rehearsal.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey, can you help me brainstorm band names? i want rock energy but also a bit of natural wine vibe, not too serious",
+          "remind me on tues after 7 to ask if anyone can do bass practice, and keep it away from early mornings, i am not a sunrise person"
+        ]
+      },
+      "contact": {
+        "phone": "+1-510-555-0164",
+        "email": "member+sf-0196@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 21,
+      "birth": {
+        "date": "1985-12-05",
+        "localTime": "13:19",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1985-12-05T21:19:00Z",
+        "sunSign": "Sagittarius",
+        "risingSign": "Aries",
+        "sunLongitude": 253.6964,
+        "ascendantLongitude": 3.1926
+      },
+      "detail": {
+        "background": "Minh, 40, lives near Financial District. Works as music technology program manager. Into pickleball, rock music, hiking.",
+        "personality": {
+          "motivation": "I like a plan that leaves room for a detour.",
+          "firstImpression": "I'll usually get things started with a suggestion."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like having a regular time on the calendar.",
+            "facetId": "sf-0196:interview:01"
+          },
+          {
+            "question": "What part of rock music draws you in?",
+            "answer": "Lately I've been into comparing live rock recordings with the original studio takes.",
+            "facetId": "sf-0196:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Financial District",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "10005"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0196:f00",
+      "memberId": "sf-0196",
+      "kind": "interest",
+      "value": "pickleball",
+      "tags": [
+        "pickleball",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1788080400000,
+      "source": "chat",
+      "observedAt": 1788080400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0196:f01",
+      "memberId": "sf-0196",
+      "kind": "interest",
+      "value": "rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.74,
+      "validFrom": 1788080400000,
+      "source": "chat",
+      "observedAt": 1789465680000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0196:f02",
+      "memberId": "sf-0196",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1788080400000,
+      "source": "chat",
+      "observedAt": 1790850960000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0196:f03",
+      "memberId": "sf-0196",
+      "kind": "skill",
+      "value": "plays bass",
+      "tags": [
+        "bass",
+        "rock_music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788080400000,
+      "source": "chat",
+      "observedAt": 1788492239999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0196:f04",
+      "memberId": "sf-0196",
+      "kind": "offer",
+      "value": "I can set up a low-pressure jam session and keep it after 7.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788080400000,
+      "source": "chat",
+      "observedAt": 1789877520000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0196:f05",
+      "memberId": "sf-0196",
+      "kind": "boundary",
+      "value": "I don't want to talk about work.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788080400000,
+      "source": "chat",
+      "observedAt": 1791262800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0196:f06",
+      "memberId": "sf-0196",
+      "kind": "fact",
+      "value": "lives near Financial District",
+      "tags": [
+        "neighborhood",
+        "financial_district"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788080400000,
+      "source": "chat",
+      "observedAt": 1788904079999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0196:f07",
+      "memberId": "sf-0196",
+      "kind": "fact",
+      "value": "works as music technology program manager",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788080400000,
+      "source": "chat",
+      "observedAt": 1790289359999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0196:s08",
+      "memberId": "sf-0196",
+      "kind": "fact",
+      "value": "works as barista",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.75,
+      "validFrom": 1705917630962,
+      "source": "linkedin",
+      "observedAt": 1705917630962,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0196:s09",
+      "memberId": "sf-0196",
+      "kind": "fact",
+      "value": "employer type: bank",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.77,
+      "validFrom": 1723422763144,
+      "source": "linkedin",
+      "observedAt": 1723422763144,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0196:s10",
+      "memberId": "sf-0196",
+      "kind": "fact",
+      "value": "senior-level career stage",
+      "tags": [
+        "seniority:senior"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1778333409272,
+      "source": "linkedin",
+      "observedAt": 1778333409272,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0196:interview:01",
+      "memberId": "sf-0196",
+      "kind": "trait",
+      "value": "I like having a regular time on the calendar.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0196:interview:02",
+      "memberId": "sf-0196",
+      "kind": "interest",
+      "value": "Lately I've been into comparing live rock recordings with the original studio takes.",
+      "tags": [
+        "rock_music",
+        "live_recordings"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0196:i0",
+      "memberId": "sf-0196",
+      "objective": "start a rock band",
+      "category": "hobby",
+      "details": "I want to start a rock band by finding a few local musicians who can meet for evening rehearsals, not early mornings. (format: small_group; tags: rock_music,guitar,drums,bass,vocals,band)",
+      "desiredPeople": "local musicians who like rock and can meet after 7",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789722000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0196",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Financial District"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0105",
+      "to": "sf-0196",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788080400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0014",
+      "to": "sf-0196",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1788080400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0196",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1788080400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0105",
+      "to": "sf-0196",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1788080400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0160",
+      "to": "sf-0196",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1788080400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0196",
+      "to": "sf-0202",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1788080400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0196",
+      "to": "sf-0239",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1789045200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0105",
+      "to": "sf-0196",
+      "type": "vouched_for",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1788080400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0196",
+      "to": "sf-0202",
+      "type": "vouched_for",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1788512400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0196",
+    "name": "Minh Dalesco",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:arts",
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "homeArea": "Financial District",
+      "workArea": "Financial District"
+    },
+    "relationships": [
+      {
+        "to": "sf-0014",
+        "type": "friend",
+        "closeness": 0.33
+      },
+      {
+        "to": "sf-0029",
+        "type": "friend",
+        "closeness": 0.51
+      },
+      {
+        "to": "sf-0105",
+        "type": "friend",
+        "closeness": 0.68
+      },
+      {
+        "to": "sf-0160",
+        "type": "friend",
+        "closeness": 0.59
+      },
+      {
+        "to": "sf-0202",
+        "type": "friend",
+        "closeness": 0.56
+      },
+      {
+        "to": "sf-0239",
+        "type": "friend",
+        "closeness": 0.61
+      }
+    ],
+    "hidden": {
+      "trueAge": 40,
+      "interests": [
+        "pickleball",
+        "painting",
+        "wine",
+        "rock_music",
+        "hiking",
+        "startups"
+      ],
+      "skills": [
+        "bass"
+      ],
+      "desires": [
+        {
+          "id": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "strength": 0.7,
+          "lapsesAt": 1802325218549
+        }
+      ],
+      "boundaries": [
+        "no early mornings",
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          36,
+          46
+        ]
+      },
+      "socialEnergy": 0.6577265609896615,
+      "preferredGroupSize": 3,
+      "capacity": 0.5306416038129556,
+      "responsiveness": {
+        "latencyMedianMin": 53,
+        "latencySigma": 1,
+        "ignoreProb": 0.09426720433541022
+      },
+      "verbosity": 0.40484793699480953,
+      "style": "chatty",
+      "flakiness": 0.06737459923192095,
+      "honesty": 0.860465148545336,
+      "openness": 0.34773576533013184,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "pickleball",
+        "painting",
+        "wine",
+        "rock_music",
+        "hiking",
+        "startups"
+      ],
+      "statedSkills": [
+        "bass"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "statedAt": 1789722000000
+        }
+      ],
+      "claimedAge": 40,
+      "bio": "Minh, 40, lives in the Financial District and works as a music technology program manager. He keeps a steady routine around pickleball, watercolor painting, natural wine, and bass practice, and he is trying to form a late-evening rock band. He likes quick sketchbook drawings of street scenes and a short hike before bed.",
+      "voiceSample": "hey, can you help me brainstorm band names? i want rock energy but also a bit of natural wine vibe, not too serious"
+    },
+    "personaTexture": {
+      "occupation": "music technology program manager",
+      "routine": "I wake around 8, keep a low-key workday, and use Sun, Tue, Thu, and Sat evenings for pickleball, painting, hiking, or bass practice before bed at about 10.",
+      "availability": "Sun, Tue, Thu, Sat evenings after 7",
+      "voiceSamples": [
+        "hey, can you help me brainstorm band names? i want rock energy but also a bit of natural wine vibe, not too serious",
+        "remind me on tues after 7 to ask if anyone can do bass practice, and keep it away from early mornings, i am not a sunrise person",
+        "can you make a tiny plan for sat: pickleball first, then a short hike, then paint something quick before i sleep around 10"
+      ],
+      "offers": [
+        "I can set up a low-pressure jam session and keep it after 7.",
+        "I can share a short bass part sheet for the song we're learning.",
+        "I can draw quick band posters or doodle setlists before a meetup."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 21,
+        "interests": [
+          "pickleball",
+          "rock_music",
+          "hiking"
+        ],
+        "skills": [
+          "bass"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1790503578642,
+          "lastSyncAt": 1790503578642,
+          "observations": 3
+        },
+        {
+          "source": "personal_website",
+          "link": "found_profile",
+          "status": "pending_confirmation",
+          "subject": "self",
+          "connectedAt": 1789285917003,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "sf-0196:s08": {
+          "truth": "stale",
+          "note": "profile not updated since an old job"
+        },
+        "sf-0196:s09": {
+          "truth": "stale",
+          "note": "previous employer"
+        },
+        "sf-0196:s10": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0196",
+    "trueAge": 40,
+    "birth": {
+      "date": "1985-12-05",
+      "localTime": "13:19",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1985-12-05T21:19:00Z",
+      "sunSign": "Sagittarius",
+      "risingSign": "Aries",
+      "sunLongitude": 253.6964,
+      "ascendantLongitude": 3.1926
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0196/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 64647,
+      "sha256": "b77da6045381be0a0d2d60cae7805a2e963f4637ba32cfc9e366b38a00f348f1"
+    }
+  ]
+}

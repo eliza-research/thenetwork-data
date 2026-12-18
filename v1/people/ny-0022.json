@@ -1,0 +1,546 @@
+{
+  "synthetic": true,
+  "id": "ny-0022",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0022",
+    "name": "Esi Peraaki",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0215",
+    "joinedAt": 1790197200000,
+    "age": 24,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Tribeca",
+      "borough": "Manhattan",
+      "occupation": "production assistant",
+      "bio": "after a long production day i need ten quiet minutes before i can tell a decent story. i make a good pot of rice and miss having a regular dinner table.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey, can you help me find a dinner place near christopher park for four people this wed? i want somewhere not too loud"
+        ]
+      },
+      "routine": "it’s a loose 9am wake, 11pm sleep rhythm, with sun/tue/wed/thu evenings left open for dinner, a film, or a walk. she often uses the in-between days to cook, practice yoga, and keep a short watchlist ready.",
+      "availability": "sunday and tuesday through thursday evenings after 7",
+      "secondaryCity": "sf",
+      "contact": {
+        "phone": "+1-646-555-0177",
+        "email": "member+ny-0022@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 7,
+      "birth": {
+        "date": "2001-10-19",
+        "localTime": "16:51",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2001-10-19T20:51:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Pisces",
+        "sunLongitude": 206.5366,
+        "ascendantLongitude": 355.023
+      },
+      "detail": {
+        "background": "Esi, 24, lives near Tribeca. Works as production assistant. Into film and cinema, meditation.",
+        "personality": {
+          "motivation": "I keep changing my mind because I can see both sides.",
+          "firstImpression": "I tend to notice the mood of the room before I notice the names."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i love a conversation that keeps going where we left off last time.",
+            "facetId": "ny-0022:interview:01"
+          },
+          {
+            "question": "What part of meditation draws you in?",
+            "answer": "i'm curious about short walking meditations that fit around ordinary errands.",
+            "facetId": "ny-0022:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Tribeca",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10013"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0022:f00",
+      "memberId": "ny-0022",
+      "kind": "interest",
+      "value": "film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1790197200000,
+      "source": "chat",
+      "observedAt": 1790197200000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0022:f01",
+      "memberId": "ny-0022",
+      "kind": "interest",
+      "value": "meditation",
+      "tags": [
+        "meditation",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1790197200000,
+      "source": "chat",
+      "observedAt": 1790799264000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0022:f02",
+      "memberId": "ny-0022",
+      "kind": "fact",
+      "value": "lives near Tribeca",
+      "tags": [
+        "neighborhood",
+        "tribeca"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790197200000,
+      "source": "chat",
+      "observedAt": 1791401328000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0022:f03",
+      "memberId": "ny-0022",
+      "kind": "fact",
+      "value": "works as production assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790197200000,
+      "source": "chat",
+      "observedAt": 1790376191999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0022:f04",
+      "memberId": "ny-0022",
+      "kind": "availability_pattern",
+      "value": "sunday and tuesday through thursday evenings after 7",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:wed",
+        "evening:thu",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790197200000,
+      "source": "chat",
+      "observedAt": 1790978256000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0022:interview:01",
+      "memberId": "ny-0022",
+      "kind": "trait",
+      "value": "i love a conversation that keeps going where we left off last time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0022:interview:02",
+      "memberId": "ny-0022",
+      "kind": "interest",
+      "value": "i'm curious about short walking meditations that fit around ordinary errands.",
+      "tags": [
+        "meditation",
+        "walking_meditation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0022:i0",
+      "memberId": "ny-0022",
+      "objective": "be part of a regular dinner group",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790888400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0022",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Tribeca"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "ny-0022",
+      "city": "sf",
+      "type": "routine",
+      "areas": [
+        "Hayes Valley"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0022",
+      "to": "ny-0225",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791550800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0215",
+      "to": "ny-0022",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790197200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0007",
+      "to": "ny-0022",
+      "type": "knows",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1790197200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0022",
+      "to": "ny-0124",
+      "type": "knows",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1790197200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0022",
+      "to": "ny-0215",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1790197200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0215",
+      "to": "ny-0022",
+      "type": "vouched_for",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1790197200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0022",
+    "name": "Esi Peraaki",
+    "homeCity": "nyc",
+    "secondaryCity": "sf",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "woman",
+    "community": "nyc:wellness",
+    "routine": {
+      "wake": 9,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "homeArea": "Tribeca",
+      "workArea": "Tribeca"
+    },
+    "relationships": [
+      {
+        "to": "ny-0007",
+        "type": "friend",
+        "closeness": 0.63
+      },
+      {
+        "to": "ny-0124",
+        "type": "friend",
+        "closeness": 0.79
+      },
+      {
+        "to": "ny-0215",
+        "type": "friend",
+        "closeness": 0.72
+      }
+    ],
+    "hidden": {
+      "trueAge": 24,
+      "interests": [
+        "cooking",
+        "film",
+        "meditation",
+        "yoga"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "strength": 0.52,
+          "lapsesAt": 1818853170656
+        },
+        {
+          "id": "film_buddies",
+          "text": "find people to see films with",
+          "category": "social",
+          "strength": 0.74,
+          "lapsesAt": 1791326024220
+        }
+      ],
+      "boundaries": [
+        "no networking-heavy events",
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          28
+        ]
+      },
+      "socialEnergy": 0.623218211110268,
+      "preferredGroupSize": 3,
+      "capacity": 0.5501537664791551,
+      "responsiveness": {
+        "latencyMedianMin": 39,
+        "latencySigma": 1,
+        "ignoreProb": 0.04343469208635523
+      },
+      "verbosity": 0.401376764702678,
+      "style": "lowercase-casual",
+      "flakiness": 0.07531158902399282,
+      "honesty": 0.8548090490861796,
+      "openness": 0.5569648727627655,
+      "trips": [
+        {
+          "city": "sf",
+          "fromDay": 19,
+          "toDay": 25
+        }
+      ],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "cooking",
+        "film",
+        "meditation",
+        "yoga"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "statedAt": 1790888400000
+        },
+        {
+          "desireId": "film_buddies",
+          "text": "find people to see films with",
+          "category": "social",
+          "statedAt": 1790283600000
+        }
+      ],
+      "claimedAge": 24,
+      "bio": "Esi is a 24-year-old production assistant who keeps a small notebook of weeknight recipes and independent theaters. When she’s in New York, she’s usually in Tribeca and likes slow mornings around Christopher Park. She splits the year with long stretches in Hayes Valley, so her dinner plans tend to be flexible.",
+      "voiceSample": "hey, can you help me find a dinner place near christopher park for four people this wed? i want somewhere not too loud"
+    },
+    "personaTexture": {
+      "occupation": "production assistant",
+      "routine": "it’s a loose 9am wake, 11pm sleep rhythm, with sun/tue/wed/thu evenings left open for dinner, a film, or a walk. she often uses the in-between days to cook, practice yoga, and keep a short watchlist ready.",
+      "availability": "sunday and tuesday through thursday evenings after 7",
+      "voiceSamples": [
+        "hey, can you help me find a dinner place near christopher park for four people this wed? i want somewhere not too loud",
+        "i’m doing a quiet sit before dinner. can you check what film is showing later that’s not a big release?",
+        "make two simple recipes for a sunday group dinner that don’t need much prep, and keep them easy to share"
+      ],
+      "offers": [
+        "i can bring a simple pasta to a group dinner",
+        "i can help pick a film for a tuesday night",
+        "i can host a low-key watch evening when i’m in town"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 7,
+        "interests": [
+          "film",
+          "meditation"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0022",
+    "trueAge": 24,
+    "birth": {
+      "date": "2001-10-19",
+      "localTime": "16:51",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2001-10-19T20:51:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Pisces",
+      "sunLongitude": 206.5366,
+      "ascendantLongitude": 355.023
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0022/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 63676,
+      "sha256": "111bf951614a1f84ca9b15729313c49f32a5b9b9091b84edd782af0e25e22580"
+    },
+    {
+      "path": "../images/ny-0022/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 69290,
+      "sha256": "d72fc8d8789efa5bb855998f533644f12e0082f3e981378765f69436fc2416e3"
+    }
+  ]
+}

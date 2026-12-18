@@ -1,0 +1,965 @@
+{
+  "synthetic": true,
+  "id": "sf-0202",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0202",
+    "name": "Dalia Savith",
+    "homeCity": "sf",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "hobby",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0191",
+    "joinedAt": 1786114800000,
+    "age": 36,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "strava",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790536015486,
+        "lastSyncAt": 1791611160857,
+        "observations": 4
+      },
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1788509980559,
+        "lastSyncAt": 1788509980559,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Lower Haight",
+      "occupation": "Elementary classroom aide",
+      "bio": "I help in an elementary classroom in the Lower Haight. I like running at an easy pace, cooking a big meal and ending the day with a board game the whole family can play.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "Remind me: couch help, Fri after 6.",
+          "Find short running partners near Marina Green.",
+          "Give me one parent meetup idea near Lower Haight."
+        ]
+      },
+      "routine": "She wakes around 5am for the kids, works a packed school day in Marina, and sleeps around 10pm. Friday evenings are her main opening.",
+      "availability": "Friday evenings after 7",
+      "contact": {
+        "phone": "+1-415-555-0123",
+        "email": "member+sf-0202@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 82,
+      "birth": {
+        "date": "1990-05-23",
+        "localTime": "04:23",
+        "timeZone": "America/Chicago",
+        "city": "Austin, TX",
+        "latitude": 30.27,
+        "longitude": -97.74,
+        "utc": "1990-05-23T09:23:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Aries",
+        "sunLongitude": 61.9917,
+        "ascendantLongitude": 19.8201
+      },
+      "detail": {
+        "background": "Dalia is a 36-year-old Lower Haight parent and classroom aide at a 15-person public elementary school in Marina. Her week is packed with drop-offs, small classroom tasks, and young kids, so she keeps her free moments short and practical. On Friday nights she usually makes room for one run, a quick board game setup, or a simple dinner project.",
+        "personality": {
+          "motivation": "Learning a little about something completely unfamiliar wakes me up.",
+          "firstImpression": "I say what I think pretty quickly, then catch up on the introductions."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I get to know people best when we have a repeating plan.",
+            "facetId": "sf-0202:interview:01"
+          },
+          {
+            "question": "What part of bouldering and climbing draws you in?",
+            "answer": "I especially like bouldering problems where foot placement matters more than strength.",
+            "facetId": "sf-0202:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Lower Haight",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94117"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0202:f00",
+      "memberId": "sf-0202",
+      "kind": "interest",
+      "value": "bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786114800000,
+      "source": "chat",
+      "observedAt": 1786114800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0202:f01",
+      "memberId": "sf-0202",
+      "kind": "interest",
+      "value": "running",
+      "tags": [
+        "running",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1786114800000,
+      "source": "chat",
+      "observedAt": 1788227352000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0202:f02",
+      "memberId": "sf-0202",
+      "kind": "interest",
+      "value": "crypto",
+      "tags": [
+        "crypto",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1786114800000,
+      "source": "chat",
+      "observedAt": 1790339904000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0202:f03",
+      "memberId": "sf-0202",
+      "kind": "interest",
+      "value": "cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1786114800000,
+      "source": "chat",
+      "observedAt": 1786742855999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0202:f04",
+      "memberId": "sf-0202",
+      "kind": "interest",
+      "value": "board games",
+      "tags": [
+        "board_games",
+        "play"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.85,
+      "validFrom": 1786114800000,
+      "source": "chat",
+      "observedAt": 1788855408000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0202:f05",
+      "memberId": "sf-0202",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1786114800000,
+      "source": "chat",
+      "observedAt": 1790967960000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0202:f06",
+      "memberId": "sf-0202",
+      "kind": "offer",
+      "value": "I can help nudge a sofa for a short hour.",
+      "tags": [
+        "moving_help"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786114800000,
+      "source": "chat",
+      "observedAt": 1787370911999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0202:f07",
+      "memberId": "sf-0202",
+      "kind": "offer",
+      "value": "I can run a short 3-mile loop with someone near Marina Green.",
+      "tags": [
+        "running"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786114800000,
+      "source": "chat",
+      "observedAt": 1789483463999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0202:f08",
+      "memberId": "sf-0202",
+      "kind": "offer",
+      "value": "I can host a low-key board game night at home.",
+      "tags": [
+        "board_games",
+        "hosting",
+        "host"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786114800000,
+      "source": "chat",
+      "observedAt": 1791596016000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0202:f09",
+      "memberId": "sf-0202",
+      "kind": "boundary",
+      "value": "No early mornings for me.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786114800000,
+      "source": "chat",
+      "observedAt": 1787998968000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0202:f10",
+      "memberId": "sf-0202",
+      "kind": "fact",
+      "value": "lives near Lower Haight",
+      "tags": [
+        "neighborhood",
+        "lower_haight"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786114800000,
+      "source": "chat",
+      "observedAt": 1790111520000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0202:f11",
+      "memberId": "sf-0202",
+      "kind": "fact",
+      "value": "works as Elementary classroom aide",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786114800000,
+      "source": "chat",
+      "observedAt": 1786514472000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0202:f12",
+      "memberId": "sf-0202",
+      "kind": "availability_pattern",
+      "value": "Friday evenings after 7",
+      "tags": [
+        "evening:fri",
+        "wake:5"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786114800000,
+      "source": "chat",
+      "observedAt": 1788627023999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0202:f13",
+      "memberId": "sf-0202",
+      "kind": "fact",
+      "value": "is going through a divorce and doesn't want anyone to know yet (ref VK-7118-BRAMBLE)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786114800000,
+      "source": "chat",
+      "observedAt": 1790739575999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0202:s14",
+      "memberId": "sf-0202",
+      "kind": "interest",
+      "value": "logs bouldering and climbing activities",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1783561015803,
+      "source": "strava",
+      "observedAt": 1783561015803,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0202:s15",
+      "memberId": "sf-0202",
+      "kind": "interest",
+      "value": "logs running activities",
+      "tags": [
+        "running",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1779277588463,
+      "source": "strava",
+      "observedAt": 1779277588463,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0202:s16",
+      "memberId": "sf-0202",
+      "kind": "fact",
+      "value": "bouldering and climbing routes start around Lower Haight",
+      "tags": [
+        "place",
+        "lower_haight"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1785128114269,
+      "source": "strava",
+      "observedAt": 1785128114269,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0202:s17",
+      "memberId": "sf-0202",
+      "kind": "availability_pattern",
+      "value": "usually bouldering and climbing around 5am on weekdays",
+      "tags": [
+        "wake:5"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1780706448384,
+      "source": "strava",
+      "observedAt": 1780706448384,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0202:s18",
+      "memberId": "sf-0202",
+      "kind": "interest",
+      "value": "posts photos of cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1772157554486,
+      "source": "instagram",
+      "observedAt": 1772157554486,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0202:s19",
+      "memberId": "sf-0202",
+      "kind": "fact",
+      "value": "often posts from around Lower Haight",
+      "tags": [
+        "place",
+        "lower_haight"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1774402955861,
+      "source": "instagram",
+      "observedAt": 1774402955861,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0202:interview:01",
+      "memberId": "sf-0202",
+      "kind": "trait",
+      "value": "I get to know people best when we have a repeating plan.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0202:interview:02",
+      "memberId": "sf-0202",
+      "kind": "interest",
+      "value": "I especially like bouldering problems where foot placement matters more than strength.",
+      "tags": [
+        "climbing",
+        "bouldering"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0202:i0",
+      "memberId": "sf-0202",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need two people to help me move a couch from my car this weekend, after 11am. (format: small_group; tags: moving_help)",
+      "desiredPeople": "steady neighbors for a quick couch move",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1786978800000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0202:i1",
+      "memberId": "sf-0202",
+      "objective": "find people to run with",
+      "category": "hobby",
+      "details": "I want to find people to run easy 3-mile evening routes near Marina Green. (format: small_group; tags: running,run)",
+      "desiredPeople": "evening casual runners for short routes",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790002800000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0202:i2",
+      "memberId": "sf-0202",
+      "objective": "meet other parents nearby",
+      "category": "social",
+      "details": "I want to meet a few nearby parents who can help me set up quick after-school playdates. (format: small_group; tags: parenting,parents)",
+      "desiredPeople": "other busy parents in Lower Haight or Marina",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1791730800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0202",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Lower Haight",
+        "Marina"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0191",
+      "to": "sf-0202",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786114800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0033",
+      "to": "sf-0202",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1786114800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0160",
+      "to": "sf-0202",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1786114800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0191",
+      "to": "sf-0202",
+      "type": "knows",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1786114800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0192",
+      "to": "sf-0202",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1786114800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0196",
+      "to": "sf-0202",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1788080400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0191",
+      "to": "sf-0202",
+      "type": "vouched_for",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1786114800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0196",
+      "to": "sf-0202",
+      "type": "vouched_for",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1788512400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0202",
+      "to": "sf-0160",
+      "type": "vouched_for",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1786546800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0202",
+    "name": "Dalia Savith",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "woman",
+    "community": "sf:family",
+    "workplace": {
+      "id": "wp-sf-19",
+      "descriptor": "a 15-person public elementary school in Marina"
+    },
+    "routine": {
+      "wake": 5,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        5
+      ],
+      "homeArea": "Lower Haight",
+      "workArea": "Marina"
+    },
+    "relationships": [
+      {
+        "to": "sf-0033",
+        "type": "friend",
+        "closeness": 0.73
+      },
+      {
+        "to": "sf-0130",
+        "type": "ex",
+        "closeness": 0.25
+      },
+      {
+        "to": "sf-0160",
+        "type": "friend",
+        "closeness": 0.69
+      },
+      {
+        "to": "sf-0191",
+        "type": "friend",
+        "closeness": 0.66
+      },
+      {
+        "to": "sf-0192",
+        "type": "friend",
+        "closeness": 0.44
+      },
+      {
+        "to": "sf-0196",
+        "type": "friend",
+        "closeness": 0.56
+      }
+    ],
+    "hidden": {
+      "trueAge": 36,
+      "interests": [
+        "climbing",
+        "running",
+        "crypto",
+        "cooking",
+        "philosophy",
+        "board_games",
+        "parenting"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.78,
+          "lapsesAt": 1796670422818
+        },
+        {
+          "id": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "strength": 0.85,
+          "lapsesAt": 1801463813985
+        },
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.7,
+          "lapsesAt": 1850994852835
+        }
+      ],
+      "boundaries": [
+        "no early mornings"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          28,
+          41
+        ]
+      },
+      "socialEnergy": 0.2986446659376717,
+      "preferredGroupSize": 3,
+      "capacity": 0.13230024420173156,
+      "responsiveness": {
+        "latencyMedianMin": 206,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.23023656013258803
+      },
+      "verbosity": 0.3687001866840658,
+      "style": "terse",
+      "flakiness": 0.19106844334960643,
+      "honesty": 0.9606676477589644,
+      "openness": 0.4643077332267883,
+      "privateDisclosure": {
+        "fact": "is going through a divorce and doesn't want anyone to know yet",
+        "canary": "VK-7118-BRAMBLE"
+      },
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "climbing",
+        "running",
+        "crypto",
+        "cooking",
+        "philosophy",
+        "board_games",
+        "parenting"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1786978800000
+        },
+        {
+          "desireId": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "statedAt": 1787410800000
+        },
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1786546800000
+        }
+      ],
+      "claimedAge": 36,
+      "bio": "Dalia is a 36-year-old Lower Haight parent and classroom aide at a 15-person public elementary school in Marina. Her week is packed with drop-offs, small classroom tasks, and young kids, so she keeps her free moments short and practical. On Friday nights she usually makes room for one run, a quick board game setup, or a simple dinner project.",
+      "voiceSample": "Remind me: couch help, Fri after 6."
+    },
+    "personaTexture": {
+      "occupation": "Elementary classroom aide",
+      "routine": "She wakes around 5am for the kids, works a packed school day in Marina, and sleeps around 10pm. Friday evenings are her main opening.",
+      "availability": "Friday evenings after 7",
+      "voiceSamples": [
+        "Remind me: couch help, Fri after 6.",
+        "Find short running partners near Marina Green.",
+        "Give me one parent meetup idea near Lower Haight."
+      ],
+      "offers": [
+        "I can help nudge a sofa for a short hour.",
+        "I can run a short 3-mile loop with someone near Marina Green.",
+        "I can host a low-key board game night at home."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 82,
+        "interests": [
+          "climbing",
+          "running",
+          "crypto",
+          "cooking",
+          "board_games",
+          "parenting"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1,
+          2
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": true,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "strava",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790536015486,
+          "lastSyncAt": 1791611160857,
+          "observations": 4
+        },
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1788509980559,
+          "lastSyncAt": 1788509980559,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "sf-0202:s14": {
+          "truth": "correct"
+        },
+        "sf-0202:s15": {
+          "truth": "correct"
+        },
+        "sf-0202:s16": {
+          "truth": "correct"
+        },
+        "sf-0202:s17": {
+          "truth": "correct"
+        },
+        "sf-0202:s18": {
+          "truth": "correct"
+        },
+        "sf-0202:s19": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0202",
+    "trueAge": 36,
+    "birth": {
+      "date": "1990-05-23",
+      "localTime": "04:23",
+      "timeZone": "America/Chicago",
+      "city": "Austin, TX",
+      "latitude": 30.27,
+      "longitude": -97.74,
+      "utc": "1990-05-23T09:23:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Aries",
+      "sunLongitude": 61.9917,
+      "ascendantLongitude": 19.8201
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0202/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 57596,
+      "sha256": "e37ed6a0e1ba682d5f800947fd8c1e0b88476888a44aac52adc358409aa33666"
+    }
+  ]
+}

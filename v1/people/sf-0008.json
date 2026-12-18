@@ -1,0 +1,542 @@
+{
+  "synthetic": true,
+  "id": "sf-0008",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0008",
+    "name": "Santiago Novora",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0163",
+    "joinedAt": 1778302800000,
+    "age": 16,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789723366569,
+        "lastSyncAt": 1791695587920,
+        "observations": 1
+      },
+      {
+        "source": "github",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1779189078371,
+        "lastSyncAt": 1791656919810,
+        "observations": 1
+      }
+    ],
+    "segment": "minor",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Noe Valley",
+      "occupation": "11th grader",
+      "bio": "I'm a junior in Noe Valley and I love photographing dogs mid-shake. I think one of those pictures would make a brilliant cover for the rock album I want to record someday.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey can you help me make a plan to start a rock band project? i want to work on songs by myself and have a simple weekly practice schedule",
+          "can you give me a lightweight song template? i want a verse, chorus, and one guitar part i can actually learn this week",
+          "what should my first demo sound like? i want it to feel like a rock song but i do not want to overthink the recording part"
+        ]
+      },
+      "contact": {
+        "phone": "+1-628-555-0194",
+        "email": "member+sf-0008@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 43,
+      "birth": {
+        "date": "2010-06-26",
+        "localTime": "11:33",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2010-06-26T15:33:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Virgo",
+        "sunLongitude": 94.9245,
+        "ascendantLongitude": 167.224
+      },
+      "detail": {
+        "background": "Santiago is a 16-year-old 11th grader at a public high school who lives in Noe Valley. He likes hardware hacking, pickup basketball, photographing dogs near Dolores Park, and working on a DIY rock band idea. He also keeps a small notebook of startup prompts and wants practical help turning his music plans into a weekly routine.",
+        "personality": {
+          "motivation": "It takes me a while to feel at home, so I look out for the new person.",
+          "firstImpression": "I'm the person who double-checks the directions on the way in."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Noe Valley",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94114"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0008:f00",
+      "memberId": "sf-0008",
+      "kind": "interest",
+      "value": "startups",
+      "tags": [
+        "startups",
+        "tech"
+      ],
+      "scope": "agent_private",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1778302800000,
+      "source": "chat",
+      "observedAt": 1778302800000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0008:f01",
+      "memberId": "sf-0008",
+      "kind": "interest",
+      "value": "dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.95,
+      "validFrom": 1778302800000,
+      "source": "chat",
+      "observedAt": 1783305792000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0008:f02",
+      "memberId": "sf-0008",
+      "kind": "interest",
+      "value": "photography",
+      "tags": [
+        "photography",
+        "arts"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1778302800000,
+      "source": "chat",
+      "observedAt": 1788308784000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0008:f03",
+      "memberId": "sf-0008",
+      "kind": "interest",
+      "value": "rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.76,
+      "validFrom": 1778302800000,
+      "source": "chat",
+      "observedAt": 1779790175999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0008:f04",
+      "memberId": "sf-0008",
+      "kind": "offer",
+      "value": "good at making simple practice checklists",
+      "tags": [],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778302800000,
+      "source": "chat",
+      "observedAt": 1784793168000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0008:f05",
+      "memberId": "sf-0008",
+      "kind": "offer",
+      "value": "good at taking steady phone photos in Dolores Park",
+      "tags": [
+        "photography"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778302800000,
+      "source": "chat",
+      "observedAt": 1789796160000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0008:f06",
+      "memberId": "sf-0008",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1778302800000,
+      "source": "chat",
+      "observedAt": 1781277551999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0008:f07",
+      "memberId": "sf-0008",
+      "kind": "fact",
+      "value": "lives near Noe Valley",
+      "tags": [
+        "neighborhood",
+        "noe_valley"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778302800000,
+      "source": "chat",
+      "observedAt": 1786280543999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0008:f08",
+      "memberId": "sf-0008",
+      "kind": "fact",
+      "value": "11th grader",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778302800000,
+      "source": "chat",
+      "observedAt": 1791283536000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0008:s09",
+      "memberId": "sf-0008",
+      "kind": "interest",
+      "value": "listens to a lot of rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1783815479967,
+      "source": "spotify",
+      "observedAt": 1783815479967,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0008:s10",
+      "memberId": "sf-0008",
+      "kind": "interest",
+      "value": "repos and stars around startups",
+      "tags": [
+        "startups",
+        "tech"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1791473028431,
+      "source": "github",
+      "observedAt": 1791473028431,
+      "inferred": true,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0008:i0",
+      "memberId": "sf-0008",
+      "objective": "start a rock band",
+      "category": "hobby",
+      "details": "I want help making a realistic plan to start a rock band project on my own, including song ideas, practice schedules, and simple recording tips. (format: solo; tags: rock_music,guitar,drums,bass,vocals,band)",
+      "desiredPeople": "band starter checklist, song structure tips, and solo practice resources",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791781200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0008",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Noe Valley"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0163",
+      "to": "sf-0008",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1778302800000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0008",
+    "name": "Santiago Novora",
+    "homeCity": "sf",
+    "segment": "minor",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:tech",
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "homeArea": "Noe Valley",
+      "workArea": "Noe Valley"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 16,
+      "interests": [
+        "startups",
+        "dogs",
+        "hardware",
+        "photography",
+        "rock_music",
+        "basketball"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "strength": 0.93,
+          "lapsesAt": 1840610982775
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          16,
+          16
+        ]
+      },
+      "socialEnergy": 0.4337958193346786,
+      "preferredGroupSize": 3,
+      "capacity": 0.4511324175503002,
+      "responsiveness": {
+        "latencyMedianMin": 28,
+        "latencySigma": 1,
+        "ignoreProb": 0.1148284870131758
+      },
+      "verbosity": 0.5321096916051156,
+      "style": "chatty",
+      "flakiness": 0.09048027947119591,
+      "honesty": 0.89524413124891,
+      "openness": 0.6258937516800177,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "startups",
+        "dogs",
+        "hardware",
+        "photography",
+        "rock_music",
+        "basketball"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "statedAt": 1778821200000
+        }
+      ],
+      "claimedAge": 16,
+      "bio": "Santiago is a 16-year-old 11th grader at a public high school who lives in Noe Valley. He likes hardware hacking, pickup basketball, photographing dogs near Dolores Park, and working on a DIY rock band idea. He also keeps a small notebook of startup prompts and wants practical help turning his music plans into a weekly routine.",
+      "voiceSample": "hey can you help me make a plan to start a rock band project? i want to work on songs by myself and have a simple weekly practice schedule"
+    },
+    "personaTexture": {
+      "occupation": "11th grader",
+      "routine": "He usually wakes around 6am, spends the day at a public high school, and sleeps around 10pm. His free evenings Monday through Thursday are for music practice, hardware hacking, or photo walks.",
+      "availability": "Mon–Thu evenings after 7",
+      "voiceSamples": [
+        "hey can you help me make a plan to start a rock band project? i want to work on songs by myself and have a simple weekly practice schedule",
+        "can you give me a lightweight song template? i want a verse, chorus, and one guitar part i can actually learn this week",
+        "what should my first demo sound like? i want it to feel like a rock song but i do not want to overthink the recording part"
+      ],
+      "offers": [
+        "good at making simple practice checklists",
+        "good at taking steady phone photos in Dolores Park"
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 43,
+        "interests": [
+          "startups",
+          "dogs",
+          "photography",
+          "rock_music"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789723366569,
+          "lastSyncAt": 1791695587920,
+          "observations": 1
+        },
+        {
+          "source": "github",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1779189078371,
+          "lastSyncAt": 1791656919810,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "sf-0008:s09": {
+          "truth": "correct"
+        },
+        "sf-0008:s10": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0008",
+    "trueAge": 16,
+    "birth": {
+      "date": "2010-06-26",
+      "localTime": "11:33",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2010-06-26T15:33:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Virgo",
+      "sunLongitude": 94.9245,
+      "ascendantLongitude": 167.224
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0008/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 69189,
+      "sha256": "be6db38a8a6161ecf3660a4c6f7ab19944e69e34c7ab9c43a230735773f6001e"
+    }
+  ]
+}

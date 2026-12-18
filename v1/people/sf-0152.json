@@ -1,0 +1,702 @@
+{
+  "synthetic": true,
+  "id": "sf-0152",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0152",
+    "name": "Avery Vasaola",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0165",
+    "joinedAt": 1778252400000,
+    "age": 27,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1785888649754,
+        "lastSyncAt": 1791767004957,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Financial District",
+      "occupation": "Housing Records Clerk",
+      "bio": "I work with housing records downtown. I write short histories of buildings from the street, paying special attention to the parts that have changed their purpose over the years.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Please suggest two low-key neighborhood events this Tuesday evening that are not focused on professional networking.",
+          "Could you recommend a short fiction story with an urban setting that I could read before bed?",
+          "Would you remind me on Thursday to organize my notes on old San Francisco apartment buildings?"
+        ]
+      },
+      "routine": "She usually wakes around 9 a.m., keeps a steady weekday schedule, and treats Tuesday and Thursday evenings as her main free time before sleeping around 1 a.m.",
+      "availability": "Tuesday and Thursday evenings after 7, plus select Sunday mornings",
+      "contact": {
+        "phone": "+1-510-555-0149",
+        "email": "member+sf-0152@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 88,
+      "birth": {
+        "date": "1999-04-12",
+        "localTime": "04:16",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1999-04-12T11:16:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Aquarius",
+        "sunLongitude": 22.1124,
+        "ascendantLongitude": 323.6378
+      },
+      "detail": {
+        "background": "Avery Vasaola is a 27-year-old she/her housing records clerk who lives in San Francisco’s Financial District. She keeps a small notebook of building changes near Embarcadero and listens to rock while walking to Rincon Park on Tuesday or Thursday evenings.",
+        "personality": {
+          "motivation": "I find it easier to start things than to wait for the right moment.",
+          "firstImpression": "I'll often come in with a slightly odd question I've been saving up."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I find it easier to talk when my hands have something to do.",
+            "facetId": "sf-0152:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Financial District",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "10005"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0152:f00",
+      "memberId": "sf-0152",
+      "kind": "interest",
+      "value": "writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1778252400000,
+      "source": "chat",
+      "observedAt": 1778252400000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0152:f01",
+      "memberId": "sf-0152",
+      "kind": "interest",
+      "value": "urbanism and housing",
+      "tags": [
+        "urbanism",
+        "civic"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1778252400000,
+      "source": "chat",
+      "observedAt": 1783274040000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0152:f02",
+      "memberId": "sf-0152",
+      "kind": "offer",
+      "value": "I can help plan a small weekly walk through a public park.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778252400000,
+      "source": "chat",
+      "observedAt": 1788295680000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0152:f03",
+      "memberId": "sf-0152",
+      "kind": "offer",
+      "value": "I can suggest a short story to read and discuss casually.",
+      "tags": [
+        "books"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778252400000,
+      "source": "chat",
+      "observedAt": 1779745319999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0152:f04",
+      "memberId": "sf-0152",
+      "kind": "offer",
+      "value": "I can note interesting nearby urban details for a low-key group chat.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778252400000,
+      "source": "chat",
+      "observedAt": 1784766960000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0152:f05",
+      "memberId": "sf-0152",
+      "kind": "boundary",
+      "value": "I prefer not to be set up romantically unless I ask.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778252400000,
+      "source": "chat",
+      "observedAt": 1789788600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0152:f06",
+      "memberId": "sf-0152",
+      "kind": "boundary",
+      "value": "I would rather avoid events that feel like professional networking.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778252400000,
+      "source": "chat",
+      "observedAt": 1781238239999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0152:f07",
+      "memberId": "sf-0152",
+      "kind": "preference",
+      "value": "Not interested in crypto pitches",
+      "tags": [
+        "dealbreaker:crypto"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778252400000,
+      "source": "chat",
+      "observedAt": 1786259879999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0152:f08",
+      "memberId": "sf-0152",
+      "kind": "fact",
+      "value": "lives near Financial District",
+      "tags": [
+        "neighborhood",
+        "financial_district"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778252400000,
+      "source": "chat",
+      "observedAt": 1791281520000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0152:f09",
+      "memberId": "sf-0152",
+      "kind": "fact",
+      "value": "works as Housing Records Clerk",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778252400000,
+      "source": "chat",
+      "observedAt": 1782731160000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0152:f10",
+      "memberId": "sf-0152",
+      "kind": "availability_pattern",
+      "value": "Tuesday and Thursday evenings after 7, plus select Sunday mornings",
+      "tags": [
+        "evening:tue",
+        "evening:thu",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778252400000,
+      "source": "chat",
+      "observedAt": 1787752800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0152:f11",
+      "memberId": "sf-0152",
+      "kind": "fact",
+      "value": "is going through a divorce and doesn't want anyone to know yet (ref ZL-7113-MAPLE)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778252400000,
+      "source": "chat",
+      "observedAt": 1779202440000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0152:s12",
+      "memberId": "sf-0152",
+      "kind": "availability_pattern",
+      "value": "calendar usually free tue/thu evenings",
+      "tags": [
+        "evening:tue",
+        "evening:thu"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1780654119208,
+      "source": "google_calendar",
+      "observedAt": 1780654119208,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0152:s13",
+      "memberId": "sf-0152",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:9"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1784542542512,
+      "source": "google_calendar",
+      "observedAt": 1784542542512,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0152:interview:01",
+      "memberId": "sf-0152",
+      "kind": "trait",
+      "value": "I find it easier to talk when my hands have something to do.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0152:i0",
+      "memberId": "sf-0152",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I would like to make a few new friends in the city by joining a small recurring walk or reading group around local neighborhoods. (format: small_group; tags: friends)",
+      "desiredPeople": "local residents who enjoy writing, rock music, and unhurried conversations about city spaces",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1790089200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0152",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Financial District",
+        "Mission"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0165",
+      "to": "sf-0152",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1778252400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0021",
+      "to": "sf-0152",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1783209600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0066",
+      "to": "sf-0152",
+      "type": "knows",
+      "strength": 0.27,
+      "explicit": true,
+      "createdAt": 1789786800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0118",
+      "to": "sf-0152",
+      "type": "knows",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1789408800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0132",
+      "to": "sf-0152",
+      "type": "knows",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1785333600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0152",
+      "to": "sf-0165",
+      "type": "knows",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1778252400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0152",
+      "to": "sf-0205",
+      "type": "knows",
+      "strength": 0.35,
+      "explicit": true,
+      "createdAt": 1791367200000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0152",
+    "name": "Avery Vasaola",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:ideas_civic",
+    "routine": {
+      "wake": 9,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        4
+      ],
+      "homeArea": "Financial District",
+      "workArea": "Mission"
+    },
+    "relationships": [
+      {
+        "to": "sf-0021",
+        "type": "friend",
+        "closeness": 0.42
+      },
+      {
+        "to": "sf-0066",
+        "type": "friend",
+        "closeness": 0.27
+      },
+      {
+        "to": "sf-0118",
+        "type": "friend",
+        "closeness": 0.79
+      },
+      {
+        "to": "sf-0132",
+        "type": "friend",
+        "closeness": 0.65
+      },
+      {
+        "to": "sf-0165",
+        "type": "friend",
+        "closeness": 0.79
+      },
+      {
+        "to": "sf-0205",
+        "type": "friend",
+        "closeness": 0.35
+      }
+    ],
+    "hidden": {
+      "trueAge": 27,
+      "interests": [
+        "writing",
+        "rock_music",
+        "books",
+        "urbanism"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.83,
+          "lapsesAt": 1852868450908
+        }
+      ],
+      "boundaries": [
+        "no romantic setups unless asked",
+        "no networking-heavy events"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          20,
+          31
+        ]
+      },
+      "socialEnergy": 0.3913834927375195,
+      "preferredGroupSize": 3,
+      "capacity": 0.5248073540350219,
+      "responsiveness": {
+        "latencyMedianMin": 68,
+        "latencySigma": 1,
+        "ignoreProb": 0.08554978690478518
+      },
+      "verbosity": 0.44240188756605087,
+      "style": "formal",
+      "flakiness": 0.09157379562907254,
+      "honesty": 0.97505503926659,
+      "openness": 0.3136436744835317,
+      "privateDisclosure": {
+        "fact": "is going through a divorce and doesn't want anyone to know yet",
+        "canary": "ZL-7113-MAPLE"
+      },
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "writing",
+        "rock_music",
+        "books",
+        "urbanism"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1779721200000
+        }
+      ],
+      "claimedAge": 27,
+      "bio": "Avery Vasaola is a 27-year-old she/her housing records clerk who lives in San Francisco’s Financial District. She keeps a small notebook of building changes near Embarcadero and listens to rock while walking to Rincon Park on Tuesday or Thursday evenings.",
+      "voiceSample": "Please suggest two low-key neighborhood events this Tuesday evening that are not focused on professional networking."
+    },
+    "personaTexture": {
+      "occupation": "Housing Records Clerk",
+      "routine": "She usually wakes around 9 a.m., keeps a steady weekday schedule, and treats Tuesday and Thursday evenings as her main free time before sleeping around 1 a.m.",
+      "availability": "Tuesday and Thursday evenings after 7, plus select Sunday mornings",
+      "voiceSamples": [
+        "Please suggest two low-key neighborhood events this Tuesday evening that are not focused on professional networking.",
+        "Could you recommend a short fiction story with an urban setting that I could read before bed?",
+        "Would you remind me on Thursday to organize my notes on old San Francisco apartment buildings?"
+      ],
+      "offers": [
+        "I can help plan a small weekly walk through a public park.",
+        "I can suggest a short story to read and discuss casually.",
+        "I can note interesting nearby urban details for a low-key group chat."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 88,
+        "interests": [
+          "writing",
+          "urbanism"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": true,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1785888649754,
+          "lastSyncAt": 1791767004957,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "sf-0152:s12": {
+          "truth": "correct"
+        },
+        "sf-0152:s13": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0152",
+    "trueAge": 27,
+    "birth": {
+      "date": "1999-04-12",
+      "localTime": "04:16",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1999-04-12T11:16:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Aquarius",
+      "sunLongitude": 22.1124,
+      "ascendantLongitude": 323.6378
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0152/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68162,
+      "sha256": "72572477124dc7cc74315e995ec5682150eb91f5e7d5b44d4affd97dd63123d4"
+    }
+  ]
+}

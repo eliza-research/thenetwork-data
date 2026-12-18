@@ -1,0 +1,743 @@
+{
+  "synthetic": true,
+  "id": "ny-0145",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0145",
+    "name": "Ivan Pellamba",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0100",
+    "joinedAt": 1786802400000,
+    "age": 38,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787826097782,
+        "lastSyncAt": 1787826097782,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "East Village",
+      "borough": "Manhattan",
+      "occupation": "climate tech data analyst",
+      "bio": "i analyze climate data and read novels on the train. my favorite chessboard in the east village has a missing rook that gets replaced by a very serious bottle cap.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "find 1 chess player near east village sat",
+          "any small jazz shows this week"
+        ]
+      },
+      "routine": "Ivan wakes around 6am and sleeps around 10pm. Weekday evenings are quiet, with Saturday and Sunday open for walks, chess, or jazz.",
+      "availability": "Saturday and Sunday evenings",
+      "contact": {
+        "phone": "+1-718-555-0169",
+        "email": "member+ny-0145@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 28,
+      "birth": {
+        "date": "1988-07-19",
+        "localTime": "00:32",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1988-07-19T04:32:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Taurus",
+        "sunLongitude": 116.7211,
+        "ascendantLongitude": 35.1466
+      },
+      "detail": {
+        "background": "Ivan, 38, lives near East Village. Works as climate tech data analyst. Into hiking, going to shows, painting.",
+        "personality": {
+          "motivation": "I like to remember the small things that make people feel at home.",
+          "firstImpression": "I take my time settling in and usually find a comfortable spot to stay."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "coming back to the same place each week helps me settle in.",
+            "facetId": "ny-0145:interview:01"
+          },
+          {
+            "question": "What part of painting draws you in?",
+            "answer": "i especially like painting with just three colors and a little white.",
+            "facetId": "ny-0145:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "East Village",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10003"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0145:f00",
+      "memberId": "ny-0145",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1786802400000,
+      "source": "chat",
+      "observedAt": 1786802400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0145:f01",
+      "memberId": "ny-0145",
+      "kind": "interest",
+      "value": "going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.77,
+      "validFrom": 1786802400000,
+      "source": "chat",
+      "observedAt": 1788660540000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0145:f02",
+      "memberId": "ny-0145",
+      "kind": "interest",
+      "value": "painting",
+      "tags": [
+        "painting",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.71,
+      "validFrom": 1786802400000,
+      "source": "chat",
+      "observedAt": 1790518680000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0145:f03",
+      "memberId": "ny-0145",
+      "kind": "interest",
+      "value": "chess",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.83,
+      "validFrom": 1786802400000,
+      "source": "chat",
+      "observedAt": 1787354819999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0145:f04",
+      "memberId": "ny-0145",
+      "kind": "interest",
+      "value": "climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.74,
+      "validFrom": 1786802400000,
+      "source": "chat",
+      "observedAt": 1789212960000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0145:f05",
+      "memberId": "ny-0145",
+      "kind": "interest",
+      "value": "reading fiction",
+      "tags": [
+        "books",
+        "ideas"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1786802400000,
+      "source": "chat",
+      "observedAt": 1791071100000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0145:f06",
+      "memberId": "ny-0145",
+      "kind": "skill",
+      "value": "throws pottery",
+      "tags": [
+        "pottery_wheel",
+        "ceramics"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786802400000,
+      "source": "chat",
+      "observedAt": 1787907239999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0145:f07",
+      "memberId": "ny-0145",
+      "kind": "offer",
+      "value": "i can host a small over-the-board chess game",
+      "tags": [
+        "chess",
+        "hosting",
+        "host"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786802400000,
+      "source": "chat",
+      "observedAt": 1789765379999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0145:f08",
+      "memberId": "ny-0145",
+      "kind": "fact",
+      "value": "lives near East Village",
+      "tags": [
+        "neighborhood",
+        "east_village"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786802400000,
+      "source": "chat",
+      "observedAt": 1791623520000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0145:f09",
+      "memberId": "ny-0145",
+      "kind": "fact",
+      "value": "works as climate tech data analyst",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786802400000,
+      "source": "chat",
+      "observedAt": 1788459660000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0145:f10",
+      "memberId": "ny-0145",
+      "kind": "availability_pattern",
+      "value": "Saturday and Sunday evenings",
+      "tags": [
+        "evening:sun",
+        "evening:sat",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786802400000,
+      "source": "chat",
+      "observedAt": 1790317800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0145:s11",
+      "memberId": "ny-0145",
+      "kind": "fact",
+      "value": "works as climate tech data analyst",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.91,
+      "validFrom": 1777945013397,
+      "source": "linkedin",
+      "observedAt": 1777945013397,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0145:s12",
+      "memberId": "ny-0145",
+      "kind": "fact",
+      "value": "employer type: software company",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.83,
+      "validFrom": 1778028496425,
+      "source": "linkedin",
+      "observedAt": 1778028496425,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0145:s13",
+      "memberId": "ny-0145",
+      "kind": "fact",
+      "value": "senior-level career stage",
+      "tags": [
+        "seniority:senior"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1779512222471,
+      "source": "linkedin",
+      "observedAt": 1779512222471,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0145:interview:01",
+      "memberId": "ny-0145",
+      "kind": "trait",
+      "value": "coming back to the same place each week helps me settle in.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0145:interview:02",
+      "memberId": "ny-0145",
+      "kind": "interest",
+      "value": "i especially like painting with just three colors and a little white.",
+      "tags": [
+        "painting",
+        "limited_palette"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0145:i0",
+      "memberId": "ny-0145",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "i want to meet a few quiet locals for low-key conversations and walks (format: small_group; tags: friends)",
+      "desiredPeople": "introverted city explorers who like small groups",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790344800000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0145:i1",
+      "memberId": "ny-0145",
+      "objective": "play chess over the board",
+      "category": "hobby",
+      "details": "i want to find an opponent for casual over-the-board chess near east village (format: one_to_one; tags: chess,chess_strong,chess)",
+      "desiredPeople": "casual rated chess players who prefer in-person games",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1788012000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0145",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "East Village",
+        "SoHo"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0145",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786802400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0145",
+      "type": "knows",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1786802400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0114",
+      "to": "ny-0145",
+      "type": "knows",
+      "strength": 0.3,
+      "explicit": true,
+      "createdAt": 1788163200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0145",
+      "type": "vouched_for",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1786802400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0145",
+    "name": "Ivan Pellamba",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "man",
+    "community": "nyc:music",
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        6
+      ],
+      "homeArea": "East Village",
+      "workArea": "SoHo"
+    },
+    "relationships": [
+      {
+        "to": "ny-0100",
+        "type": "friend",
+        "closeness": 0.77
+      },
+      {
+        "to": "ny-0114",
+        "type": "friend",
+        "closeness": 0.3
+      }
+    ],
+    "hidden": {
+      "trueAge": 38,
+      "interests": [
+        "hardware",
+        "hiking",
+        "live_music",
+        "chess",
+        "painting",
+        "jazz"
+      ],
+      "skills": [
+        "piano",
+        "chess_strong"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.64,
+          "lapsesAt": 1924259266853
+        },
+        {
+          "id": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "strength": 0.41,
+          "lapsesAt": 1799273063461
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          34,
+          44
+        ]
+      },
+      "socialEnergy": 0.20056134916310522,
+      "preferredGroupSize": 2,
+      "capacity": 0.3879179634021676,
+      "responsiveness": {
+        "latencyMedianMin": 159,
+        "latencySigma": 1,
+        "ignoreProb": 0.13112663176946696
+      },
+      "verbosity": 0.14372527684619185,
+      "style": "lowercase-casual",
+      "flakiness": 0.06815359169184007,
+      "honesty": 0.7070049176574684,
+      "openness": 0.3253145458681669,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hiking",
+        "jazz",
+        "live_music",
+        "painting",
+        "chess",
+        "climate_tech",
+        "books"
+      ],
+      "statedSkills": [
+        "piano",
+        "chess_strong",
+        "pottery_wheel"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1787752800000
+        },
+        {
+          "desireId": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "statedAt": 1788012000000
+        }
+      ],
+      "claimedAge": 38,
+      "bio": "Ivan is a 38-year-old climate tech data analyst in East Village who prefers one-on-one conversations and small outings. He likes walks in Riverside Park, jazz records, and finding opponents for over-the-board chess. On free evenings he usually paints, reads fiction, or plays piano at home.",
+      "voiceSample": "find 1 chess player near east village sat"
+    },
+    "personaTexture": {
+      "occupation": "climate tech data analyst",
+      "routine": "Ivan wakes around 6am and sleeps around 10pm. Weekday evenings are quiet, with Saturday and Sunday open for walks, chess, or jazz.",
+      "availability": "Saturday and Sunday evenings",
+      "voiceSamples": [
+        "find 1 chess player near east village sat",
+        "any small jazz shows this week",
+        "plan a riverside park hike for sun"
+      ],
+      "offers": [
+        "i can host a small over-the-board chess game",
+        "i can walk a new member along riverside park",
+        "i can help plan a tiny jazz outing"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 28,
+        "interests": [
+          "hiking",
+          "live_music",
+          "painting",
+          "chess",
+          "climate_tech",
+          "books"
+        ],
+        "skills": [
+          "pottery_wheel"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787826097782,
+          "lastSyncAt": 1787826097782,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "ny-0145:s11": {
+          "truth": "correct"
+        },
+        "ny-0145:s12": {
+          "truth": "correct"
+        },
+        "ny-0145:s13": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0145",
+    "trueAge": 38,
+    "birth": {
+      "date": "1988-07-19",
+      "localTime": "00:32",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1988-07-19T04:32:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Taurus",
+      "sunLongitude": 116.7211,
+      "ascendantLongitude": 35.1466
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0145/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 69259,
+      "sha256": "39d74ec58ebbeb3e783c1b17fd7f1482b10993a028018e1fadfd58a8ab6daad5"
+    },
+    {
+      "path": "../images/ny-0145/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65782,
+      "sha256": "533055dc83bc28b9a6347d84377179018431dbc922cefda7db36798f208698ca"
+    },
+    {
+      "path": "../images/ny-0145/03.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "left",
+      "width": 512,
+      "height": 512,
+      "bytes": 81271,
+      "sha256": "810655b7dee71986d55289dcf520ba51c31fdc52d05da91820c36af4e12adbe4"
+    }
+  ]
+}

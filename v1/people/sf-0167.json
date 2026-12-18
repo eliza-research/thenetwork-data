@@ -1,0 +1,570 @@
+{
+  "synthetic": true,
+  "id": "sf-0167",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0167",
+    "name": "Kalani Junoeiro",
+    "homeCity": "sf",
+    "state": "paused",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        9
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0077",
+    "joinedAt": 1791518400000,
+    "age": 20,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Lower Haight",
+      "occupation": "Climate Policy Analyst",
+      "bio": "I analyze climate policy and live in the Lower Haight. I keep a record of how often I choose a longer cycling route for the shade it provides in the afternoon.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Please suggest a quiet evening option near Lower Haight."
+        ]
+      },
+      "contact": {
+        "phone": "+1-510-555-0184",
+        "email": "member+sf-0167@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 11,
+      "birth": {
+        "date": "2005-11-02",
+        "localTime": "11:42",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "2005-11-02T19:42:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Capricorn",
+        "sunLongitude": 220.4858,
+        "ascendantLongitude": 285.1711
+      },
+      "detail": {
+        "background": "Kalani, 20, lives near Lower Haight. Works as Climate Policy Analyst. Into cycling.",
+        "personality": {
+          "motivation": "I keep coming back to the same puzzle until I understand why it works.",
+          "firstImpression": "I usually turn up a few minutes early with a plan."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I warm up slowly and usually say more the second time.",
+            "facetId": "sf-0167:interview:01"
+          },
+          {
+            "question": "What part of cycling draws you in?",
+            "answer": "Lately I've been into bike routes that stay on quieter streets.",
+            "facetId": "sf-0167:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Lower Haight",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94117"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0167:f00",
+      "memberId": "sf-0167",
+      "kind": "interest",
+      "value": "cycling",
+      "tags": [
+        "cycling",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1791518400000,
+      "source": "chat",
+      "observedAt": 1791518400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0167:f01",
+      "memberId": "sf-0167",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 18-27",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:18-27"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791518400000,
+      "source": "chat",
+      "observedAt": 1791631620000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0167:f02",
+      "memberId": "sf-0167",
+      "kind": "fact",
+      "value": "lives near Lower Haight",
+      "tags": [
+        "neighborhood",
+        "lower_haight"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791518400000,
+      "source": "chat",
+      "observedAt": 1791744840000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0167:f03",
+      "memberId": "sf-0167",
+      "kind": "fact",
+      "value": "works as Climate Policy Analyst",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791518400000,
+      "source": "chat",
+      "observedAt": 1791552059999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0167:interview:01",
+      "memberId": "sf-0167",
+      "kind": "trait",
+      "value": "I warm up slowly and usually say more the second time.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0167:interview:02",
+      "memberId": "sf-0167",
+      "kind": "interest",
+      "value": "Lately I've been into bike routes that stay on quieter streets.",
+      "tags": [
+        "cycling",
+        "bike_routes"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0167:i0",
+      "memberId": "sf-0167",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "horizonDays": 90,
+      "status": "paused",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0167",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Lower Haight",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0077",
+      "to": "sf-0167",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791518400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0075",
+      "to": "sf-0167",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1791518400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0077",
+      "to": "sf-0167",
+      "type": "knows",
+      "strength": 0.99,
+      "explicit": true,
+      "createdAt": 1791518400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0084",
+      "to": "sf-0167",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1791518400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0093",
+      "to": "sf-0167",
+      "type": "knows",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1791518400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0167",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1791518400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0159",
+      "to": "sf-0167",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1791518400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0077",
+      "to": "sf-0167",
+      "type": "vouched_for",
+      "strength": 0.83,
+      "explicit": true,
+      "createdAt": 1791518400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0167",
+    "name": "Kalani Junoeiro",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "sf:tech",
+    "workplace": {
+      "id": "wp-sf-03",
+      "descriptor": "a 600-person developer-tools startup in SoMa"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        4
+      ],
+      "homeArea": "Lower Haight",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0075",
+        "type": "friend",
+        "closeness": 0.82
+      },
+      {
+        "to": "sf-0077",
+        "type": "friend",
+        "closeness": 0.99
+      },
+      {
+        "to": "sf-0084",
+        "type": "friend",
+        "closeness": 0.68
+      },
+      {
+        "to": "sf-0093",
+        "type": "friend",
+        "closeness": 0.75
+      },
+      {
+        "to": "sf-0134",
+        "type": "coworker",
+        "closeness": 0.64
+      },
+      {
+        "to": "sf-0159",
+        "type": "coworker",
+        "closeness": 0.53
+      }
+    ],
+    "hidden": {
+      "trueAge": 20,
+      "interests": [
+        "gardening",
+        "climate_tech",
+        "crypto",
+        "cycling",
+        "urbanism"
+      ],
+      "skills": [
+        "climate_policy"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.92,
+          "lapsesAt": 1872996253587
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.49,
+          "lapsesAt": 1792268194044
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          27
+        ]
+      },
+      "socialEnergy": 0.14984227100962996,
+      "preferredGroupSize": 2,
+      "capacity": 0.3052918722824469,
+      "responsiveness": {
+        "latencyMedianMin": 171,
+        "latencySigma": 1,
+        "ignoreProb": 0.1830477580444208
+      },
+      "verbosity": 0.260663416049408,
+      "style": "formal",
+      "flakiness": 0.08621982553226396,
+      "honesty": 0.639942723105196,
+      "openness": 0.44152629160582324,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "gardening",
+        "urbanism",
+        "cycling",
+        "climate_tech",
+        "ai",
+        "pickleball"
+      ],
+      "statedSkills": [
+        "climate_policy"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 20,
+      "bio": "Kalani is a 20-year-old climate policy analyst at a 600-person SoMa developer-tools startup, living in Lower Haight. She cycles to Dolores Park when possible and keeps Monday, Tuesday, and Thursday evenings available. She is looking for a quiet one-on-one date and help moving a couch.",
+      "voiceSample": "Please suggest a quiet evening option near Lower Haight."
+    },
+    "personaTexture": {
+      "occupation": "Climate Policy Analyst",
+      "routine": "She wakes around 8 a.m., works during the day, and sleeps near 1 a.m. She keeps Monday, Tuesday, and Thursday evenings free for small plans.",
+      "availability": "Mon/Tue/Thu evenings until 9",
+      "voiceSamples": [
+        "Please suggest a quiet evening option near Lower Haight.",
+        "Prepare a short request for couch-moving help.",
+        "Propose a simple date around a public park walk."
+      ],
+      "offers": [
+        "I can review a short housing-policy outline.",
+        "I can walk a nearby cycling route for feedback.",
+        "I can help plant a small tray of herbs."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 11,
+        "interests": [
+          "cycling"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0167",
+    "trueAge": 20,
+    "birth": {
+      "date": "2005-11-02",
+      "localTime": "11:42",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "2005-11-02T19:42:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Capricorn",
+      "sunLongitude": 220.4858,
+      "ascendantLongitude": 285.1711
+    }
+  },
+  "dating": {
+    "memberId": "sf-0167",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "zip:94117",
+    "maxMiles": 25,
+    "goal": "long_term",
+    "free": [
+      "fri_eve",
+      "sat_eve",
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:18-27"
+    ],
+    "interests": [
+      "cycling"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0167/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 61924,
+      "sha256": "a9d8c4983a2b5d9a885882e030f17e27783589a844f8e7ed501307aba2470e90"
+    },
+    {
+      "path": "../images/sf-0167/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 74659,
+      "sha256": "952810d6615398067ccd5123269ea891306a4ff8d5f6689e557205d377905cda"
+    }
+  ]
+}

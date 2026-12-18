@@ -1,0 +1,755 @@
+{
+  "synthetic": true,
+  "id": "sf-0067",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0067",
+    "name": "Niamh Jasith",
+    "homeCity": "sf",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "professional",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0243",
+    "joinedAt": 1779508800000,
+    "age": 33,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1784663268685,
+        "lastSyncAt": 1791699912789,
+        "observations": 2
+      },
+      {
+        "source": "personal_website",
+        "link": "found_profile",
+        "status": "pending_confirmation",
+        "subject": "self",
+        "connectedAt": 1780968076163,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Bernal Heights",
+      "bio": "i write little plays in bernal heights, usually in the time it takes a load of laundry to finish. i'd love to hear how other parents find room for creative work.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "find couch help for thurs 7-9",
+          "any parent meetups near the presidio this week"
+        ]
+      },
+      "contact": {
+        "phone": "+1-415-555-0100",
+        "email": "member+sf-0067@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 38,
+      "birth": {
+        "date": "1993-07-16",
+        "localTime": "10:05",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1993-07-16T17:05:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Virgo",
+        "sunLongitude": 114.1589,
+        "ascendantLongitude": 162.3883
+      },
+      "detail": {
+        "background": "Niamh, 33, lives near Bernal Heights. Into theater, writing, parenting.",
+        "personality": {
+          "motivation": "I like having small traditions to pass along.",
+          "firstImpression": "I usually ask how things work before I join in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i get to know people best when we have a repeating plan.",
+            "facetId": "sf-0067:interview:01"
+          },
+          {
+            "question": "What part of parenting draws you in?",
+            "answer": "i'm curious about free local activities that work for families with kids of different ages.",
+            "facetId": "sf-0067:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Bernal Heights",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0067:f00",
+      "memberId": "sf-0067",
+      "kind": "interest",
+      "value": "theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.76,
+      "validFrom": 1779508800000,
+      "source": "chat",
+      "observedAt": 1779508800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0067:f01",
+      "memberId": "sf-0067",
+      "kind": "interest",
+      "value": "writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1779508800000,
+      "source": "chat",
+      "observedAt": 1784065572000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0067:f02",
+      "memberId": "sf-0067",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1779508800000,
+      "source": "chat",
+      "observedAt": 1788622344000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0067:f03",
+      "memberId": "sf-0067",
+      "kind": "offer",
+      "value": "i can help move a small couch or shelf",
+      "tags": [
+        "moving_help"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779508800000,
+      "source": "chat",
+      "observedAt": 1780863515999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0067:f04",
+      "memberId": "sf-0067",
+      "kind": "boundary",
+      "value": "no early mornings for me",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779508800000,
+      "source": "chat",
+      "observedAt": 1785420288000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0067:f05",
+      "memberId": "sf-0067",
+      "kind": "boundary",
+      "value": "nothing after 9 p.m. on weeknights",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779508800000,
+      "source": "chat",
+      "observedAt": 1789977060000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0067:f06",
+      "memberId": "sf-0067",
+      "kind": "fact",
+      "value": "lives near Bernal Heights",
+      "tags": [
+        "neighborhood",
+        "bernal_heights"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779508800000,
+      "source": "chat",
+      "observedAt": 1782218231999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0067:s07",
+      "memberId": "sf-0067",
+      "kind": "interest",
+      "value": "listens to a lot of rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.62,
+      "validFrom": 1788731852037,
+      "source": "spotify",
+      "observedAt": 1788731852037,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0067:s08",
+      "memberId": "sf-0067",
+      "kind": "interest",
+      "value": "listens to a lot of electronic music",
+      "tags": [
+        "electronic_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.79,
+      "validFrom": 1789072037236,
+      "source": "spotify",
+      "observedAt": 1789072037236,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0067:interview:01",
+      "memberId": "sf-0067",
+      "kind": "trait",
+      "value": "i get to know people best when we have a repeating plan.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0067:interview:02",
+      "memberId": "sf-0067",
+      "kind": "interest",
+      "value": "i'm curious about free local activities that work for families with kids of different ages.",
+      "tags": [
+        "parenting",
+        "family_activities"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0067:i0",
+      "memberId": "sf-0067",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need a neighbor to help move a couch from my Bernal Heights building this Thursday, 7 to 9 p.m. (format: small_group; tags: moving_help)",
+      "desiredPeople": "a neighbor who can grab a couch",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1780200000000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0067:i1",
+      "memberId": "sf-0067",
+      "objective": "meet other parents nearby",
+      "category": "social",
+      "details": "I want to meet other parents nearby for a short coffee or walk around the Presidio. (format: small_group; tags: parenting,parents)",
+      "desiredPeople": "parents of young kids nearby",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790308800000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0067:i2",
+      "memberId": "sf-0067",
+      "objective": "meet other founders",
+      "category": "professional",
+      "details": "I’d like to find fellow creative startup founders for a quick chat before 9 p.m. (format: small_group; tags: startups,fundraising,design,founders)",
+      "desiredPeople": "other early-stage founders in San Francisco",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791345600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0067",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Bernal Heights"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0067",
+      "to": "sf-0081",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783191600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0067",
+      "to": "sf-0083",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784764800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0067",
+      "to": "sf-0097",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786240800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0067",
+      "to": "sf-0236",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789225200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0243",
+      "to": "sf-0067",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1779508800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0067",
+      "to": "sf-0081",
+      "type": "knows",
+      "strength": 0.83,
+      "explicit": true,
+      "createdAt": 1783191600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0067",
+      "to": "sf-0083",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1784764800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0067",
+      "to": "sf-0101",
+      "type": "knows",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1789628400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0067",
+      "to": "sf-0235",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1787277600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0067",
+      "to": "sf-0081",
+      "type": "vouched_for",
+      "strength": 0.94,
+      "explicit": true,
+      "createdAt": 1783191600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0067",
+      "to": "sf-0083",
+      "type": "vouched_for",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1784764800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0243",
+      "to": "sf-0067",
+      "type": "vouched_for",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1779508800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0067",
+    "name": "Niamh Jasith",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "woman",
+    "community": "sf:family",
+    "routine": {
+      "wake": 5,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        4
+      ],
+      "homeArea": "Bernal Heights",
+      "workArea": "Bernal Heights"
+    },
+    "relationships": [
+      {
+        "to": "sf-0081",
+        "type": "friend",
+        "closeness": 0.83
+      },
+      {
+        "to": "sf-0083",
+        "type": "friend",
+        "closeness": 0.44
+      },
+      {
+        "to": "sf-0101",
+        "type": "friend",
+        "closeness": 0.75
+      },
+      {
+        "to": "sf-0175",
+        "type": "ex",
+        "closeness": 0.3
+      },
+      {
+        "to": "sf-0235",
+        "type": "friend",
+        "closeness": 0.42
+      }
+    ],
+    "hidden": {
+      "trueAge": 33,
+      "interests": [
+        "rock_music",
+        "hiking",
+        "theater",
+        "writing",
+        "parenting",
+        "electronic_music",
+        "startups"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.4,
+          "lapsesAt": 1781179070522
+        },
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.53,
+          "lapsesAt": 1801162779598
+        },
+        {
+          "id": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "strength": 0.79,
+          "lapsesAt": 1826381129960
+        }
+      ],
+      "boundaries": [
+        "no early mornings",
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          28,
+          41
+        ]
+      },
+      "socialEnergy": 0.5018191389531432,
+      "preferredGroupSize": 3,
+      "capacity": 0.1761265697551555,
+      "responsiveness": {
+        "latencyMedianMin": 202,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.186789520809812
+      },
+      "verbosity": 0.22766768323292796,
+      "style": "lowercase-casual",
+      "flakiness": 0.180447387620776,
+      "honesty": 0.8975266319233924,
+      "openness": 0.5849407550242677,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "rock_music",
+        "hiking",
+        "theater",
+        "writing",
+        "parenting",
+        "electronic_music",
+        "startups"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1780200000000
+        },
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1779940800000
+        },
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1780977600000
+        }
+      ],
+      "claimedAge": 33,
+      "bio": "Niamh Jasith is a 33-year-old parent in Bernal Heights who works as a creative events coordinator for a small startup arts collective. Her downtime is rare, but she tries to fit in rock and electronic shows, theater, quick hikes near the Presidio, and short writing sessions. Thursday is her most open evening before she heads to bed around 10.",
+      "voiceSample": "find couch help for thurs 7-9"
+    },
+    "personaTexture": {
+      "occupation": "creative events coordinator",
+      "routine": "She wakes around 5, gets the kids through the morning, and keeps weekdays packed. Thursday evening is the only real free time she has, and she’s asleep by 10.",
+      "availability": "Thursday evenings before 9",
+      "voiceSamples": [
+        "find couch help for thurs 7-9",
+        "any parent meetups near the presidio this week",
+        "find founder coffee on thurs before 9"
+      ],
+      "offers": [
+        "i can help move a small couch or shelf",
+        "i can share a short list of parent-friendly spots near the Presidio",
+        "i can do a quick founder intro if it’s before 9"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 38,
+        "interests": [
+          "theater",
+          "writing",
+          "parenting"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1,
+          2
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1784663268685,
+          "lastSyncAt": 1791699912789,
+          "observations": 2
+        },
+        {
+          "source": "personal_website",
+          "link": "found_profile",
+          "status": "pending_confirmation",
+          "subject": "self",
+          "connectedAt": 1780968076163,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "sf-0067:s07": {
+          "truth": "correct"
+        },
+        "sf-0067:s08": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0067",
+    "trueAge": 33,
+    "birth": {
+      "date": "1993-07-16",
+      "localTime": "10:05",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1993-07-16T17:05:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Virgo",
+      "sunLongitude": 114.1589,
+      "ascendantLongitude": 162.3883
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0067/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 62717,
+      "sha256": "b80bd8253164013fc7e941fa5b7a4410ccbc4cb63ddb6d8d5b5f437010e5cfe9"
+    }
+  ]
+}

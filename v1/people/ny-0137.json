@@ -1,0 +1,940 @@
+{
+  "synthetic": true,
+  "id": "ny-0137",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0137",
+    "name": "Zeke Dalamba",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0086",
+    "joinedAt": 1777075200000,
+    "age": 27,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1778663317601,
+        "lastSyncAt": 1791619207805,
+        "observations": 6
+      },
+      {
+        "source": "instagram",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790515785941,
+        "lastSyncAt": 1791701559147,
+        "observations": 5
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Jackson Heights",
+      "borough": "Queens",
+      "occupation": "Assistant Operations Manager",
+      "bio": "I help run operations in Jackson Heights. I've been testing how an AI writes instructions for folding a paper boat. Trying to follow them without laughing is the hard part.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hi! Can you help me plan a bouldering night for Thursday? I’m free after dinner but want to keep it easy.",
+          "Can you help me reply to this member? I want to sound warm but not pushy."
+        ]
+      },
+      "contact": {
+        "phone": "+1-646-555-0115",
+        "email": "member+ny-0137@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 12,
+      "birth": {
+        "date": "1999-02-14",
+        "localTime": "21:21",
+        "timeZone": "America/New_York",
+        "city": "Atlanta, GA",
+        "latitude": 33.75,
+        "longitude": -84.39,
+        "utc": "1999-02-15T02:21:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Libra",
+        "sunLongitude": 325.9503,
+        "ascendantLongitude": 184.6619
+      },
+      "detail": {
+        "background": "Zeke, 27, lives near Jackson Heights. Works as Assistant Operations Manager. Into AI and machine learning, bouldering and climbing.",
+        "personality": {
+          "motivation": "I love comparing notes with people who solved the same problem differently.",
+          "firstImpression": "I often ask what everyone else feels like doing first."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "A concrete plan with a clear end time works best for me.",
+            "facetId": "ny-0137:interview:01"
+          },
+          {
+            "question": "What part of AI and machine learning draws you in?",
+            "answer": "I especially like small tests that show when an AI system is guessing.",
+            "facetId": "ny-0137:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Queens",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Jackson Heights",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11370"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0137:f00",
+      "memberId": "ny-0137",
+      "kind": "interest",
+      "value": "AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1777075200000,
+      "source": "chat",
+      "observedAt": 1777075200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0137:f01",
+      "memberId": "ny-0137",
+      "kind": "skill",
+      "value": "does mock interviews",
+      "tags": [
+        "interview_practice",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777075200000,
+      "source": "chat",
+      "observedAt": 1782532404000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0137:f02",
+      "memberId": "ny-0137",
+      "kind": "offer",
+      "value": "I can run a short mock interview over text and give practical feedback.",
+      "tags": [
+        "running",
+        "interview_practice"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777075200000,
+      "source": "chat",
+      "observedAt": 1787989608000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0137:f03",
+      "memberId": "ny-0137",
+      "kind": "boundary",
+      "value": "Please don’t set up romantic things unless I ask.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777075200000,
+      "source": "chat",
+      "observedAt": 1778697611999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0137:f04",
+      "memberId": "ny-0137",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 19-31",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:man",
+        "romance:age:19-31"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777075200000,
+      "source": "chat",
+      "observedAt": 1784154816000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0137:f05",
+      "memberId": "ny-0137",
+      "kind": "fact",
+      "value": "lives near Jackson Heights",
+      "tags": [
+        "neighborhood",
+        "jackson_heights"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777075200000,
+      "source": "chat",
+      "observedAt": 1789612020000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0137:f06",
+      "memberId": "ny-0137",
+      "kind": "fact",
+      "value": "works as Assistant Operations Manager",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777075200000,
+      "source": "chat",
+      "observedAt": 1780320023999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0137:s07",
+      "memberId": "ny-0137",
+      "kind": "interest",
+      "value": "subscribes to newsletters about cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1789871000801,
+      "source": "gmail",
+      "observedAt": 1789871000801,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0137:s08",
+      "memberId": "ny-0137",
+      "kind": "interest",
+      "value": "receipts suggest a bouldering and climbing habit",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1786551177672,
+      "source": "gmail",
+      "observedAt": 1786551177672,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0137:s09",
+      "memberId": "ny-0137",
+      "kind": "interest",
+      "value": "receipts suggest a dogs habit",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.68,
+      "validFrom": 1785356279930,
+      "source": "gmail",
+      "observedAt": 1785356279930,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0137:s10",
+      "memberId": "ny-0137",
+      "kind": "interest",
+      "value": "receipts suggest a cycling habit",
+      "tags": [
+        "cycling",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.57,
+      "validFrom": 1791481421153,
+      "source": "gmail",
+      "observedAt": 1791481421153,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0137:s11",
+      "memberId": "ny-0137",
+      "kind": "fact",
+      "value": "work email domain suggests a 120-person restaurant group",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1784175461814,
+      "source": "gmail",
+      "observedAt": 1784175461814,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0137:s12",
+      "memberId": "ny-0137",
+      "kind": "availability_pattern",
+      "value": "calendar invites cluster on sun/thu/fri evenings",
+      "tags": [
+        "evening:sun",
+        "evening:thu",
+        "evening:fri"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1783408211877,
+      "source": "gmail",
+      "observedAt": 1783408211877,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0137:s13",
+      "memberId": "ny-0137",
+      "kind": "interest",
+      "value": "posts photos of bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.67,
+      "validFrom": 1789396194470,
+      "source": "instagram",
+      "observedAt": 1789396194470,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0137:s14",
+      "memberId": "ny-0137",
+      "kind": "interest",
+      "value": "posts photos of cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.65,
+      "validFrom": 1780205144877,
+      "source": "instagram",
+      "observedAt": 1780205144877,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0137:s15",
+      "memberId": "ny-0137",
+      "kind": "interest",
+      "value": "posts photos of dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.6,
+      "validFrom": 1789657790226,
+      "source": "instagram",
+      "observedAt": 1789657790226,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0137:s16",
+      "memberId": "ny-0137",
+      "kind": "fact",
+      "value": "often posts from around Jackson Heights",
+      "tags": [
+        "place",
+        "jackson_heights"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1782670714926,
+      "source": "instagram",
+      "observedAt": 1782670714926,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0137:s17",
+      "memberId": "ny-0137",
+      "kind": "trait",
+      "value": "trail and landscape shots",
+      "tags": [
+        "aesthetic",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.74,
+      "validFrom": 1787710497449,
+      "source": "instagram",
+      "observedAt": 1787710497449,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0137:interview:01",
+      "memberId": "ny-0137",
+      "kind": "trait",
+      "value": "A concrete plan with a clear end time works best for me.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0137:interview:02",
+      "memberId": "ny-0137",
+      "kind": "interest",
+      "value": "I especially like small tests that show when an AI system is guessing.",
+      "tags": [
+        "ai",
+        "model_evaluation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0137:i0",
+      "memberId": "ny-0137",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I’d like to make a few new friends in the city, especially over low-key activities like climbing, cooking, or theater. (format: small_group; tags: friends)",
+      "desiredPeople": "friendly, curious people who like climbing, food, or AI",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791417600000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0137:i1",
+      "memberId": "ny-0137",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I’d like to meet someone to date when it feels natural, without rushing it. (format: one_to_one; tags: romance)",
+      "desiredPeople": "someone warm, low-pressure, and open to getting to know each other slowly",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1791504000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0137",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Jackson Heights",
+        "Bay Ridge"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "ny-0137",
+      "city": "sf",
+      "type": "temporary",
+      "areas": [],
+      "from": 1792220400000,
+      "to": 1792566000000
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0137",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777075200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0073",
+      "to": "ny-0137",
+      "type": "knows",
+      "strength": 0.29,
+      "explicit": true,
+      "createdAt": 1777075200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0137",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1777075200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0137",
+      "to": "ny-0150",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1791313200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0137",
+      "to": "ny-0175",
+      "type": "knows",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1785380400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0137",
+      "to": "ny-0221",
+      "type": "knows",
+      "strength": 0.34,
+      "explicit": true,
+      "createdAt": 1778342400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0137",
+      "to": "ny-0247",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1790956800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0137",
+      "type": "vouched_for",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1777075200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0137",
+    "name": "Zeke Dalamba",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "man",
+    "community": "nyc:food",
+    "workplace": {
+      "id": "wp-nyc-10",
+      "descriptor": "a 120-person restaurant group in Bay Ridge"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        4,
+        5
+      ],
+      "homeArea": "Jackson Heights",
+      "workArea": "Bay Ridge"
+    },
+    "relationships": [
+      {
+        "to": "ny-0043",
+        "type": "ex",
+        "closeness": 0.23
+      },
+      {
+        "to": "ny-0073",
+        "type": "friend",
+        "closeness": 0.29
+      },
+      {
+        "to": "ny-0086",
+        "type": "friend",
+        "closeness": 0.82
+      },
+      {
+        "to": "ny-0150",
+        "type": "coworker",
+        "closeness": 0.59
+      },
+      {
+        "to": "ny-0175",
+        "type": "friend",
+        "closeness": 0.95
+      },
+      {
+        "to": "ny-0221",
+        "type": "friend",
+        "closeness": 0.34
+      },
+      {
+        "to": "ny-0247",
+        "type": "coworker",
+        "closeness": 0.45
+      }
+    ],
+    "hidden": {
+      "trueAge": 27,
+      "interests": [
+        "climbing",
+        "cooking",
+        "ai",
+        "dogs",
+        "theater"
+      ],
+      "skills": [
+        "interview_practice"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.42,
+          "lapsesAt": 1813884592082
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.41,
+          "lapsesAt": 1808529047161
+        }
+      ],
+      "boundaries": [
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          19,
+          31
+        ]
+      },
+      "socialEnergy": 0.6326159033367755,
+      "preferredGroupSize": 3,
+      "capacity": 0.5976368630155757,
+      "responsiveness": {
+        "latencyMedianMin": 58,
+        "latencySigma": 1,
+        "ignoreProb": 0.0954188929749094
+      },
+      "verbosity": 0.40339759239535805,
+      "style": "warm",
+      "flakiness": 0.11507568272930853,
+      "honesty": 0.9365736745181493,
+      "openness": 0.4564130393049975,
+      "trips": [
+        {
+          "city": "sf",
+          "fromDay": 5,
+          "toDay": 8
+        }
+      ],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "climbing",
+        "cooking",
+        "ai",
+        "dogs",
+        "theater"
+      ],
+      "statedSkills": [
+        "interview_practice"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1778457600000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1778544000000
+        }
+      ],
+      "claimedAge": 27,
+      "bio": "Zeke is a 27-year-old assistant operations manager for a 120-person restaurant group in Bay Ridge, with a schedule that often moves between NYC and San Francisco. He lives in Jackson Heights and fills free time with bouldering, cooking, AI side projects, dogs, and theater. He’s hoping to build a small circle of city friends and maybe meet someone to date when the timing feels right.",
+      "voiceSample": "Hi! Can you help me plan a bouldering night for Thursday? I’m free after dinner but want to keep it easy."
+    },
+    "personaTexture": {
+      "occupation": "Assistant Operations Manager",
+      "routine": "He usually wakes around 9, works at the Bay Ridge restaurant group through the day and early evenings, and protects Sun/Thu/Fri for bouldering, cooking, or travel prep.",
+      "availability": "Sun/Thu/Fri after 7",
+      "voiceSamples": [
+        "Hi! Can you help me plan a bouldering night for Thursday? I’m free after dinner but want to keep it easy.",
+        "Can you help me reply to this member? I want to sound warm but not pushy.",
+        "I’m flying to SF in 5 days. Can you make a short packing list for a 4-day trip?"
+      ],
+      "offers": [
+        "I can run a short mock interview over text and give practical feedback.",
+        "I can help plan a bouldering session or a simple warm-up.",
+        "I can share a weeknight recipe I actually enjoy making."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 12,
+        "interests": [
+          "ai"
+        ],
+        "skills": [
+          "interview_practice"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1778663317601,
+          "lastSyncAt": 1791619207805,
+          "observations": 6
+        },
+        {
+          "source": "instagram",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790515785941,
+          "lastSyncAt": 1791701559147,
+          "observations": 5
+        }
+      ],
+      "observationTruth": {
+        "ny-0137:s07": {
+          "truth": "correct"
+        },
+        "ny-0137:s08": {
+          "truth": "correct"
+        },
+        "ny-0137:s09": {
+          "truth": "correct"
+        },
+        "ny-0137:s10": {
+          "truth": "wrong_inference",
+          "note": "gift purchase read as their own hobby"
+        },
+        "ny-0137:s11": {
+          "truth": "correct"
+        },
+        "ny-0137:s12": {
+          "truth": "correct"
+        },
+        "ny-0137:s13": {
+          "truth": "correct"
+        },
+        "ny-0137:s14": {
+          "truth": "correct"
+        },
+        "ny-0137:s15": {
+          "truth": "correct"
+        },
+        "ny-0137:s16": {
+          "truth": "correct"
+        },
+        "ny-0137:s17": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0137",
+    "trueAge": 27,
+    "birth": {
+      "date": "1999-02-14",
+      "localTime": "21:21",
+      "timeZone": "America/New_York",
+      "city": "Atlanta, GA",
+      "latitude": 33.75,
+      "longitude": -84.39,
+      "utc": "1999-02-15T02:21:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Libra",
+      "sunLongitude": 325.9503,
+      "ascendantLongitude": 184.6619
+    }
+  },
+  "dating": {
+    "memberId": "ny-0137",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:jackson_heights",
+    "maxMiles": 5,
+    "goal": "unsure",
+    "free": [
+      "fri_eve",
+      "sun_day"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:man",
+      "romance:age:19-31"
+    ],
+    "interests": [
+      "ai"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0137/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67036,
+      "sha256": "c7641b6d9255c5a28eeb60196ee3934cb8807e58cf4e618a92f8ef9a80832113"
+    }
+  ]
+}

@@ -1,0 +1,952 @@
+{
+  "synthetic": true,
+  "id": "ny-0180",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0180",
+    "name": "Kit Noveiro",
+    "homeCity": "nyc",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional",
+        "events"
+      ],
+      "quietHours": [
+        21,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0086",
+    "joinedAt": 1784768400000,
+    "age": 31,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788275112250,
+        "lastSyncAt": 1791790948765,
+        "observations": 1
+      },
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788506274990,
+        "lastSyncAt": 1791586909939,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "East Village",
+      "borough": "Manhattan",
+      "occupation": "instructional assistant",
+      "bio": "I love the questions children ask about photographs. I've been collecting wordless picture books to try out with families in the East Village.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hi! Quick find: chill pickleball near Tompkins Square, Wed?",
+          "Could you send 3 short fiction recs I can read before 9?",
+          "Can you help me draft a warm invite for a small show meetup?"
+        ]
+      },
+      "routine": "She wakes around 5 for the kids, works in Flushing, and keeps most social plans to Wednesday evenings after 6. Her rare off-time is a short meditation, a quick walk with her camera, or fiction before she sleeps at 9.",
+      "availability": "Wednesday evenings after 6; short Sunday mornings",
+      "contact": {
+        "phone": "+1-646-555-0108",
+        "email": "member+ny-0180@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 114,
+      "birth": {
+        "date": "1995-01-10",
+        "localTime": "16:04",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1995-01-10T21:04:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Cancer",
+        "sunLongitude": 290.1505,
+        "ascendantLongitude": 102.143
+      },
+      "detail": {
+        "background": "Kit is a 31-year-old East Village parent and instructional assistant at a 600-person public elementary school in Flushing. She loves shows, electronic music, and quick meditation breaks, and she often brings her camera to parks when she has a rare open hour. She’s looking for a small group of city friends who can keep things simple and warm.",
+        "personality": {
+          "motivation": "I'm happiest working toward something I won't finish for a while.",
+          "firstImpression": "I tend to offer someone a seat before I do anything else."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I love a conversation that keeps going where we left off last time.",
+            "facetId": "ny-0180:interview:01"
+          },
+          {
+            "question": "What part of startups draws you in?",
+            "answer": "I keep coming back to how small teams decide what to build after their first customer interviews.",
+            "facetId": "ny-0180:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "East Village",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10003"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0180:f00",
+      "memberId": "ny-0180",
+      "kind": "interest",
+      "value": "electronic music",
+      "tags": [
+        "electronic_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.77,
+      "validFrom": 1784768400000,
+      "source": "chat",
+      "observedAt": 1784768400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0180:f01",
+      "memberId": "ny-0180",
+      "kind": "interest",
+      "value": "reading fiction",
+      "tags": [
+        "books",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1784768400000,
+      "source": "chat",
+      "observedAt": 1787379120000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0180:f02",
+      "memberId": "ny-0180",
+      "kind": "interest",
+      "value": "photography",
+      "tags": [
+        "photography",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1784768400000,
+      "source": "chat",
+      "observedAt": 1789989840000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0180:f03",
+      "memberId": "ny-0180",
+      "kind": "interest",
+      "value": "meditation",
+      "tags": [
+        "meditation",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.74,
+      "validFrom": 1784768400000,
+      "source": "chat",
+      "observedAt": 1785544559999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0180:f04",
+      "memberId": "ny-0180",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1784768400000,
+      "source": "chat",
+      "observedAt": 1788155280000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0180:f05",
+      "memberId": "ny-0180",
+      "kind": "interest",
+      "value": "startups",
+      "tags": [
+        "startups",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1784768400000,
+      "source": "chat",
+      "observedAt": 1790766000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0180:f06",
+      "memberId": "ny-0180",
+      "kind": "skill",
+      "value": "shoots portraits",
+      "tags": [
+        "photography_pro",
+        "photography"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784768400000,
+      "source": "chat",
+      "observedAt": 1786320719999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0180:f07",
+      "memberId": "ny-0180",
+      "kind": "offer",
+      "value": "I can shoot quick, friendly portraits at a nearby park.",
+      "tags": [
+        "photography"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784768400000,
+      "source": "chat",
+      "observedAt": 1788931439999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0180:f08",
+      "memberId": "ny-0180",
+      "kind": "offer",
+      "value": "I can help you find a low-key first show or listening night.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784768400000,
+      "source": "chat",
+      "observedAt": 1791542160000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0180:f09",
+      "memberId": "ny-0180",
+      "kind": "offer",
+      "value": "I can host a small Wednesday-night meet-and-greet if you want to try the app.",
+      "tags": [
+        "hosting",
+        "host"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784768400000,
+      "source": "chat",
+      "observedAt": 1787096880000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0180:f10",
+      "memberId": "ny-0180",
+      "kind": "boundary",
+      "value": "I’d prefer not to talk about work.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784768400000,
+      "source": "chat",
+      "observedAt": 1789707600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0180:f11",
+      "memberId": "ny-0180",
+      "kind": "fact",
+      "value": "lives near East Village",
+      "tags": [
+        "neighborhood",
+        "east_village"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784768400000,
+      "source": "chat",
+      "observedAt": 1785262320000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0180:f12",
+      "memberId": "ny-0180",
+      "kind": "fact",
+      "value": "works as instructional assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784768400000,
+      "source": "chat",
+      "observedAt": 1787873039999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0180:f13",
+      "memberId": "ny-0180",
+      "kind": "availability_pattern",
+      "value": "Wednesday evenings after 6; short Sunday mornings",
+      "tags": [
+        "evening:wed",
+        "wake:5"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784768400000,
+      "source": "chat",
+      "observedAt": 1790483759999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0180:s14",
+      "memberId": "ny-0180",
+      "kind": "interest",
+      "value": "listens to a lot of electronic music",
+      "tags": [
+        "electronic_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.55,
+      "validFrom": 1790421493617,
+      "source": "spotify",
+      "observedAt": 1790421493617,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0180:s15",
+      "memberId": "ny-0180",
+      "kind": "availability_pattern",
+      "value": "calendar usually free wed evenings",
+      "tags": [
+        "evening:wed"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1786418739840,
+      "source": "google_calendar",
+      "observedAt": 1786418739840,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0180:s16",
+      "memberId": "ny-0180",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 7am-7:30pm",
+      "tags": [
+        "routine",
+        "wake:5"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1780014177418,
+      "source": "google_calendar",
+      "observedAt": 1780014177418,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0180:interview:01",
+      "memberId": "ny-0180",
+      "kind": "trait",
+      "value": "I love a conversation that keeps going where we left off last time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0180:interview:02",
+      "memberId": "ny-0180",
+      "kind": "interest",
+      "value": "I keep coming back to how small teams decide what to build after their first customer interviews.",
+      "tags": [
+        "startups",
+        "product_research"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0180:i0",
+      "memberId": "ny-0180",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to make a few new friends in the city for quick chats or a show together. (format: small_group; tags: friends)",
+      "desiredPeople": "a warm city friend who likes shows and has time for short meetups",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1787619600000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0180:i1",
+      "memberId": "ny-0180",
+      "objective": "meet other parents nearby",
+      "category": "social",
+      "details": "I’d love to meet other parents nearby who can swap tips between pick-ups and playdates. (format: small_group; tags: parenting,parents)",
+      "desiredPeople": "a nearby parent who enjoys practical, low-key conversations",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791162000000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0180:i2",
+      "memberId": "ny-0180",
+      "objective": "meet other founders",
+      "category": "professional",
+      "details": "I want to meet a few founders who are practical and curious about early ideas. (format: small_group; tags: startups,fundraising,design,founders)",
+      "desiredPeople": "a friendly founder who is open to a direct exchange about ideas",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791421200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0180",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "East Village",
+        "Flushing"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0180",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784768400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0015",
+      "to": "ny-0180",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1785682800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0018",
+      "to": "ny-0180",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1784768400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0038",
+      "to": "ny-0180",
+      "type": "knows",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1787151600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0087",
+      "to": "ny-0180",
+      "type": "knows",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1789704000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0134",
+      "to": "ny-0180",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1784768400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0180",
+      "to": "ny-0201",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1786712400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0180",
+      "to": "ny-0209",
+      "type": "knows",
+      "strength": 0.88,
+      "explicit": true,
+      "createdAt": 1784768400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0180",
+      "to": "ny-0227",
+      "type": "knows",
+      "strength": 0.87,
+      "explicit": true,
+      "createdAt": 1785110400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0038",
+      "to": "ny-0180",
+      "type": "vouched_for",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1787756400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0180",
+      "type": "vouched_for",
+      "strength": 0.86,
+      "explicit": true,
+      "createdAt": 1784768400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0087",
+      "to": "ny-0180",
+      "type": "vouched_for",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1789790400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0180",
+    "name": "Kit Noveiro",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "woman",
+    "community": "nyc:family",
+    "workplace": {
+      "id": "wp-nyc-19",
+      "descriptor": "a 600-person public elementary school in Flushing"
+    },
+    "routine": {
+      "wake": 5,
+      "sleep": 21,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        3
+      ],
+      "homeArea": "East Village",
+      "workArea": "Flushing"
+    },
+    "relationships": [
+      {
+        "to": "ny-0015",
+        "type": "coworker",
+        "closeness": 0.57
+      },
+      {
+        "to": "ny-0018",
+        "type": "coworker",
+        "closeness": 0.68
+      },
+      {
+        "to": "ny-0038",
+        "type": "friend",
+        "closeness": 0.85
+      },
+      {
+        "to": "ny-0087",
+        "type": "friend",
+        "closeness": 0.6
+      },
+      {
+        "to": "ny-0134",
+        "type": "friend",
+        "closeness": 0.82
+      },
+      {
+        "to": "ny-0201",
+        "type": "coworker",
+        "closeness": 0.73
+      },
+      {
+        "to": "ny-0209",
+        "type": "friend",
+        "closeness": 0.88
+      },
+      {
+        "to": "ny-0227",
+        "type": "friend",
+        "closeness": 0.87
+      }
+    ],
+    "hidden": {
+      "trueAge": 31,
+      "interests": [
+        "live_music",
+        "pickleball",
+        "electronic_music",
+        "books",
+        "photography",
+        "meditation",
+        "parenting",
+        "startups"
+      ],
+      "skills": [
+        "photography_pro"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.69,
+          "lapsesAt": 1923632639026
+        },
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.7,
+          "lapsesAt": 1818886796675
+        },
+        {
+          "id": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "strength": 0.75,
+          "lapsesAt": 1795399139362
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          23,
+          35
+        ]
+      },
+      "socialEnergy": 0.5415839924814951,
+      "preferredGroupSize": 3,
+      "capacity": 0.2440703647358362,
+      "responsiveness": {
+        "latencyMedianMin": 271,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.20516774482637898
+      },
+      "verbosity": 0.2757937020664389,
+      "style": "warm",
+      "flakiness": 0.10769183859382193,
+      "honesty": 0.9200817938079127,
+      "openness": 0.49831996201018525,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "live_music",
+        "pickleball",
+        "electronic_music",
+        "books",
+        "photography",
+        "meditation",
+        "parenting",
+        "startups"
+      ],
+      "statedSkills": [
+        "photography_pro"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1785027600000
+        },
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1785978000000
+        },
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1786237200000
+        }
+      ],
+      "claimedAge": 31,
+      "bio": "Kit is a 31-year-old East Village parent and instructional assistant at a 600-person public elementary school in Flushing. She loves shows, electronic music, and quick meditation breaks, and she often brings her camera to parks when she has a rare open hour. She’s looking for a small group of city friends who can keep things simple and warm.",
+      "voiceSample": "Hi! Quick find: chill pickleball near Tompkins Square, Wed?"
+    },
+    "personaTexture": {
+      "occupation": "instructional assistant",
+      "routine": "She wakes around 5 for the kids, works in Flushing, and keeps most social plans to Wednesday evenings after 6. Her rare off-time is a short meditation, a quick walk with her camera, or fiction before she sleeps at 9.",
+      "availability": "Wednesday evenings after 6; short Sunday mornings",
+      "voiceSamples": [
+        "Hi! Quick find: chill pickleball near Tompkins Square, Wed?",
+        "Could you send 3 short fiction recs I can read before 9?",
+        "Can you help me draft a warm invite for a small show meetup?"
+      ],
+      "offers": [
+        "I can shoot quick, friendly portraits at a nearby park.",
+        "I can help you find a low-key first show or listening night.",
+        "I can host a small Wednesday-night meet-and-greet if you want to try the app."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 114,
+        "interests": [
+          "electronic_music",
+          "books",
+          "photography",
+          "meditation",
+          "parenting",
+          "startups"
+        ],
+        "skills": [
+          "photography_pro"
+        ],
+        "intents": [
+          0,
+          1,
+          2
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788275112250,
+          "lastSyncAt": 1791790948765,
+          "observations": 1
+        },
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788506274990,
+          "lastSyncAt": 1791586909939,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "ny-0180:s14": {
+          "truth": "correct"
+        },
+        "ny-0180:s15": {
+          "truth": "correct"
+        },
+        "ny-0180:s16": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0180",
+    "trueAge": 31,
+    "birth": {
+      "date": "1995-01-10",
+      "localTime": "16:04",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1995-01-10T21:04:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Cancer",
+      "sunLongitude": 290.1505,
+      "ascendantLongitude": 102.143
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0180/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 55578,
+      "sha256": "7e0dfc4e263b73f7402ef8c9b97495349f7fb83287666b008bf3d69a2dde6838"
+    },
+    {
+      "path": "../images/ny-0180/02.jpg",
+      "kind": "candid",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 76111,
+      "sha256": "b44edea81a3f3e84911afe312cfe2c302cc34bfc1a29614bf26e80f76fbf8e62"
+    }
+  ]
+}

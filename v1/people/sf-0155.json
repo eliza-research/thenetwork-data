@@ -1,0 +1,623 @@
+{
+  "synthetic": true,
+  "id": "sf-0155",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0155",
+    "name": "Ahmed Kazearez",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0165",
+    "joinedAt": 1775617200000,
+    "age": 33,
+    "unansweredProactive": 2,
+    "connectedSources": [
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1785526553861,
+        "lastSyncAt": 1791701945826,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Potrero Hill",
+      "occupation": "independent filmmaker",
+      "bio": "I make independent films on Potrero Hill. I'm trying to shoot a chess match with the tension of a close basketball game and would love to study an actual game up close.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey, sorry, I’ve been buried. can you find a quiet OTC chess table for Mon or Tue after 7?",
+          "also note this: portrait shoot tomorrow, need to be near Dolores Park by 8:30."
+        ]
+      },
+      "routine": "He wakes around 7 and works through the afternoon. He keeps Mon/Tue/Wed evenings open for chess, film, or pickup basketball and usually sleeps by 10.",
+      "availability": "Mon/Tue/Wed evenings after 7",
+      "contact": {
+        "phone": "+1-510-555-0154",
+        "email": "member+sf-0155@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 22,
+      "birth": {
+        "date": "1992-10-30",
+        "localTime": "23:29",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1992-10-31T07:29:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Leo",
+        "sunLongitude": 218.1269,
+        "ascendantLongitude": 131.2724
+      },
+      "detail": {
+        "background": "Ahmed, 33, lives near Potrero Hill. Works as independent filmmaker. Into chess, pickup basketball.",
+        "personality": {
+          "motivation": "When something catches my attention I'll stick with it for months.",
+          "firstImpression": "I can be a little theatrical when I'm trying to make someone laugh."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I need a few minutes to get comfortable around new people.",
+            "facetId": "sf-0155:interview:01"
+          },
+          {
+            "question": "What part of chess draws you in?",
+            "answer": "I keep coming back to chess endgames with surprisingly few pieces left.",
+            "facetId": "sf-0155:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Potrero Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94107"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0155:f00",
+      "memberId": "sf-0155",
+      "kind": "interest",
+      "value": "chess",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1775617200000,
+      "source": "chat",
+      "observedAt": 1775617200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0155:f01",
+      "memberId": "sf-0155",
+      "kind": "interest",
+      "value": "pickup basketball",
+      "tags": [
+        "basketball",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1775617200000,
+      "source": "chat",
+      "observedAt": 1781613864000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0155:f02",
+      "memberId": "sf-0155",
+      "kind": "skill",
+      "value": "shoots portraits",
+      "tags": [
+        "photography_pro",
+        "photography"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775617200000,
+      "source": "chat",
+      "observedAt": 1787610528000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0155:f03",
+      "memberId": "sf-0155",
+      "kind": "offer",
+      "value": "I can find a quiet OTC chess table.",
+      "tags": [
+        "chess"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775617200000,
+      "source": "chat",
+      "observedAt": 1777399991999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0155:f04",
+      "memberId": "sf-0155",
+      "kind": "fact",
+      "value": "lives near Potrero Hill",
+      "tags": [
+        "neighborhood",
+        "potrero_hill"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775617200000,
+      "source": "chat",
+      "observedAt": 1783396656000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0155:f05",
+      "memberId": "sf-0155",
+      "kind": "fact",
+      "value": "works as independent filmmaker",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775617200000,
+      "source": "chat",
+      "observedAt": 1789393320000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0155:f06",
+      "memberId": "sf-0155",
+      "kind": "availability_pattern",
+      "value": "Mon/Tue/Wed evenings after 7",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:wed",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775617200000,
+      "source": "chat",
+      "observedAt": 1779182783999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0155:s07",
+      "memberId": "sf-0155",
+      "kind": "interest",
+      "value": "listens to a lot of going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.64,
+      "validFrom": 1785238737051,
+      "source": "spotify",
+      "observedAt": 1785238737051,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0155:interview:01",
+      "memberId": "sf-0155",
+      "kind": "trait",
+      "value": "I need a few minutes to get comfortable around new people.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0155:interview:02",
+      "memberId": "sf-0155",
+      "kind": "interest",
+      "value": "I keep coming back to chess endgames with surprisingly few pieces left.",
+      "tags": [
+        "chess",
+        "endgames"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0155:i0",
+      "memberId": "sf-0155",
+      "objective": "play chess over the board",
+      "category": "hobby",
+      "details": "I want to play at least one over-the-board chess game a week, preferably on a quiet Mon/Tue/Wed evening after 7. (format: one_to_one; tags: chess,chess_strong,chess)",
+      "desiredPeople": "rated local players who want quiet OTC chess",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1775876400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0155",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Potrero Hill",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0155",
+      "to": "sf-0158",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783936800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0165",
+      "to": "sf-0155",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775617200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0085",
+      "to": "sf-0155",
+      "type": "knows",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1789495200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0155",
+      "to": "sf-0158",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1783936800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0155",
+      "to": "sf-0165",
+      "type": "knows",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1775617200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0155",
+      "to": "sf-0158",
+      "type": "vouched_for",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1783936800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0165",
+      "to": "sf-0155",
+      "type": "vouched_for",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1775617200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0155",
+    "name": "Ahmed Kazearez",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "never_replies",
+    "gender": "man",
+    "community": "sf:arts",
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        3
+      ],
+      "homeArea": "Potrero Hill",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0085",
+        "type": "friend",
+        "closeness": 0.52
+      },
+      {
+        "to": "sf-0158",
+        "type": "friend",
+        "closeness": 0.49
+      },
+      {
+        "to": "sf-0165",
+        "type": "friend",
+        "closeness": 0.85
+      }
+    ],
+    "hidden": {
+      "trueAge": 33,
+      "interests": [
+        "chess",
+        "film",
+        "live_music",
+        "basketball",
+        "photography",
+        "theater"
+      ],
+      "skills": [
+        "photography_pro",
+        "chess_strong"
+      ],
+      "desires": [
+        {
+          "id": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "strength": 0.66,
+          "lapsesAt": 1785599370500
+        }
+      ],
+      "boundaries": [
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          29,
+          41
+        ]
+      },
+      "socialEnergy": 0.47655033722778095,
+      "preferredGroupSize": 3,
+      "capacity": 0.05403857841802369,
+      "responsiveness": {
+        "latencyMedianMin": 1109,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.961948723809222
+      },
+      "verbosity": 0.1845219531594305,
+      "style": "chatty",
+      "flakiness": 0.37423988113687506,
+      "honesty": 0.8981835481477901,
+      "openness": 0.5110212603132382,
+      "privateDisclosure": {
+        "fact": "is behind on rent and stressed about money",
+        "canary": "BQ-6621-THISTLE"
+      },
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "chess",
+        "film",
+        "live_music",
+        "basketball",
+        "photography",
+        "theater"
+      ],
+      "statedSkills": [
+        "photography_pro",
+        "chess_strong"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "statedAt": 1775876400000
+        }
+      ],
+      "claimedAge": 33,
+      "bio": "Ahmed is a 33-year-old independent filmmaker in Potrero Hill who edits all day and keeps a chess board in his apartment. He shoots portraits near Dolores Park on open mornings and texts in quick bursts when he’s between screenings and pickup games.",
+      "voiceSample": "hey, sorry, I’ve been buried. can you find a quiet OTC chess table for Mon or Tue after 7?"
+    },
+    "personaTexture": {
+      "occupation": "independent filmmaker",
+      "routine": "He wakes around 7 and works through the afternoon. He keeps Mon/Tue/Wed evenings open for chess, film, or pickup basketball and usually sleeps by 10.",
+      "availability": "Mon/Tue/Wed evenings after 7",
+      "voiceSamples": [
+        "hey, sorry, I’ve been buried. can you find a quiet OTC chess table for Mon or Tue after 7?",
+        "also note this: portrait shoot tomorrow, need to be near Dolores Park by 8:30.",
+        "quick favor: any low-key film or theater thing nearby? no loud venues, please."
+      ],
+      "offers": [
+        "I can find a quiet OTC chess table.",
+        "I can take a quick portrait before a show.",
+        "I can suggest a low-key film or theater option."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 22,
+        "interests": [
+          "chess",
+          "basketball"
+        ],
+        "skills": [
+          "photography_pro"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1785526553861,
+          "lastSyncAt": 1791701945826,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "sf-0155:s07": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0155",
+    "trueAge": 33,
+    "birth": {
+      "date": "1992-10-30",
+      "localTime": "23:29",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1992-10-31T07:29:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Leo",
+      "sunLongitude": 218.1269,
+      "ascendantLongitude": 131.2724
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0155/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59248,
+      "sha256": "50a4b29d16b9e8a6099f2015a2a3ea3d65f715d531845cb69f16b562bd973b6b"
+    },
+    {
+      "path": "../images/sf-0155/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 63279,
+      "sha256": "1b927e97cbcaac2b3273a8d2e5f151a6e98a89f82f748548939ca0f3fd449425"
+    }
+  ]
+}

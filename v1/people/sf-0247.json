@@ -1,0 +1,671 @@
+{
+  "synthetic": true,
+  "id": "sf-0247",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0247",
+    "name": "Alma Peracroft",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0029",
+    "joinedAt": 1777291200000,
+    "age": 33,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Russian Hill",
+      "occupation": "Machine learning engineer",
+      "bio": "I am a machine learning engineer on Russian Hill. I volunteer when I can and use photography as a quiet exercise in attention. I enjoy spending a whole walk looking for one color.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Please suggest a quiet route for a photo walk this Thursday.",
+          "Could you help me plan a beginner-friendly climbing outing for two or three people?"
+        ]
+      },
+      "routine": "She usually wakes around 7 a.m. and goes to sleep around 1 a.m. Her free evenings are Tuesday, Thursday, Friday, and Saturday; she makes time for jazz, meditation, tennis, and occasional volunteering.",
+      "availability": "Tuesday, Thursday, Friday, and Saturday evenings",
+      "contact": {
+        "phone": "+1-415-555-0135",
+        "email": "member+sf-0247@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 22,
+      "birth": {
+        "date": "1992-11-15",
+        "localTime": "23:46",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1992-11-16T07:46:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Leo",
+        "sunLongitude": 234.2062,
+        "ascendantLongitude": 147.3222
+      },
+      "detail": {
+        "background": "Alma, 33, lives near Russian Hill. Works as Machine learning engineer. Into jazz, photography, meditation.",
+        "personality": {
+          "motivation": "I keep coming back to the same puzzle until I understand why it works.",
+          "firstImpression": "I break the ice by telling a story, preferably at my own expense."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like doing a small task together while we talk.",
+            "facetId": "sf-0247:interview:01"
+          },
+          {
+            "question": "What part of photography draws you in?",
+            "answer": "I keep coming back to photographing traces of old signs on buildings.",
+            "facetId": "sf-0247:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Russian Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0247:f00",
+      "memberId": "sf-0247",
+      "kind": "interest",
+      "value": "jazz",
+      "tags": [
+        "jazz",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1777291200000,
+      "source": "chat",
+      "observedAt": 1777291200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0247:f01",
+      "memberId": "sf-0247",
+      "kind": "interest",
+      "value": "photography",
+      "tags": [
+        "photography",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1777291200000,
+      "source": "chat",
+      "observedAt": 1782668484000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0247:f02",
+      "memberId": "sf-0247",
+      "kind": "interest",
+      "value": "meditation",
+      "tags": [
+        "meditation",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1777291200000,
+      "source": "chat",
+      "observedAt": 1788045768000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0247:f03",
+      "memberId": "sf-0247",
+      "kind": "interest",
+      "value": "AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.71,
+      "validFrom": 1777291200000,
+      "source": "chat",
+      "observedAt": 1778889851999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0247:f04",
+      "memberId": "sf-0247",
+      "kind": "interest",
+      "value": "volunteering",
+      "tags": [
+        "volunteering",
+        "civic"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1777291200000,
+      "source": "chat",
+      "observedAt": 1784267136000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0247:f05",
+      "memberId": "sf-0247",
+      "kind": "skill",
+      "value": "ML engineer",
+      "tags": [
+        "ml_engineering",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777291200000,
+      "source": "chat",
+      "observedAt": 1789644420000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0247:f06",
+      "memberId": "sf-0247",
+      "kind": "skill",
+      "value": "experienced climber who likes taking beginners",
+      "tags": [
+        "climbing_belay",
+        "climbing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777291200000,
+      "source": "chat",
+      "observedAt": 1780488503999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0247:f07",
+      "memberId": "sf-0247",
+      "kind": "offer",
+      "value": "I’d happily take a beginner climbing with me.",
+      "tags": [
+        "climbing"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777291200000,
+      "source": "chat",
+      "observedAt": 1785865787999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0247:f08",
+      "memberId": "sf-0247",
+      "kind": "boundary",
+      "value": "I prefer to skip events that are mainly for networking.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777291200000,
+      "source": "chat",
+      "observedAt": 1791243072000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0247:f09",
+      "memberId": "sf-0247",
+      "kind": "fact",
+      "value": "lives near Russian Hill",
+      "tags": [
+        "neighborhood",
+        "russian_hill"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777291200000,
+      "source": "chat",
+      "observedAt": 1782087156000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0247:f10",
+      "memberId": "sf-0247",
+      "kind": "fact",
+      "value": "works as Machine learning engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777291200000,
+      "source": "chat",
+      "observedAt": 1787464440000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0247:f11",
+      "memberId": "sf-0247",
+      "kind": "availability_pattern",
+      "value": "Tuesday, Thursday, Friday, and Saturday evenings",
+      "tags": [
+        "evening:tue",
+        "evening:thu",
+        "evening:fri",
+        "evening:sat",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777291200000,
+      "source": "chat",
+      "observedAt": 1778308524000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0247:interview:01",
+      "memberId": "sf-0247",
+      "kind": "trait",
+      "value": "I like doing a small task together while we talk.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0247:interview:02",
+      "memberId": "sf-0247",
+      "kind": "interest",
+      "value": "I keep coming back to photographing traces of old signs on buildings.",
+      "tags": [
+        "photography",
+        "street_details"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0247:i0",
+      "memberId": "sf-0247",
+      "objective": "go on photo walks",
+      "category": "hobby",
+      "details": "I’d like to go on a relaxed photo walk and compare a few favorite shots afterward. (format: small_group; tags: photography,photography_pro,photo)",
+      "desiredPeople": "Someone who enjoys photography and an unhurried walk",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790683200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0247",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Russian Hill",
+        "Mission"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0247",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777291200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0247",
+      "to": "sf-0207",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1781053200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0247",
+      "type": "knows",
+      "strength": 0.9,
+      "explicit": true,
+      "createdAt": 1777291200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0037",
+      "to": "sf-0247",
+      "type": "knows",
+      "strength": 0.46,
+      "explicit": true,
+      "createdAt": 1789056000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0068",
+      "to": "sf-0247",
+      "type": "knows",
+      "strength": 0.29,
+      "explicit": true,
+      "createdAt": 1790762400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0229",
+      "to": "sf-0247",
+      "type": "knows",
+      "strength": 0.96,
+      "explicit": true,
+      "createdAt": 1777626000000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0247",
+    "name": "Alma Peracroft",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "sf:arts",
+    "routine": {
+      "wake": 7,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "homeArea": "Russian Hill",
+      "workArea": "Mission"
+    },
+    "relationships": [
+      {
+        "to": "sf-0029",
+        "type": "friend",
+        "closeness": 0.9
+      },
+      {
+        "to": "sf-0037",
+        "type": "friend",
+        "closeness": 0.46
+      },
+      {
+        "to": "sf-0068",
+        "type": "friend",
+        "closeness": 0.29
+      },
+      {
+        "to": "sf-0229",
+        "type": "friend",
+        "closeness": 0.96
+      }
+    ],
+    "hidden": {
+      "trueAge": 33,
+      "interests": [
+        "ai",
+        "jazz",
+        "meditation",
+        "photography",
+        "climbing"
+      ],
+      "skills": [
+        "ml_engineering"
+      ],
+      "desires": [
+        {
+          "id": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "strength": 0.62,
+          "lapsesAt": 1803477602712
+        }
+      ],
+      "boundaries": [
+        "no networking-heavy events",
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          28,
+          42
+        ]
+      },
+      "socialEnergy": 0.262267253986779,
+      "preferredGroupSize": 2,
+      "capacity": 0.30146854331724304,
+      "responsiveness": {
+        "latencyMedianMin": 122,
+        "latencySigma": 1,
+        "ignoreProb": 0.14627716913995487
+      },
+      "verbosity": 0.20464806169652355,
+      "style": "formal",
+      "flakiness": 0.1016515450233589,
+      "honesty": 0.5518045531003736,
+      "openness": 0.7261340281237749,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "jazz",
+        "photography",
+        "meditation",
+        "ai",
+        "volunteering",
+        "tennis"
+      ],
+      "statedSkills": [
+        "ml_engineering",
+        "climbing_belay"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "statedAt": 1777723200000
+        }
+      ],
+      "claimedAge": 33,
+      "bio": "Alma Peracroft, 33, is an introverted ML engineer in Russian Hill who prefers one-on-one conversations or very small groups. She carries a compact camera on walks near Lombard Street, listens to jazz, and enjoys taking beginners climbing.",
+      "voiceSample": "Please suggest a quiet route for a photo walk this Thursday."
+    },
+    "personaTexture": {
+      "occupation": "Machine learning engineer",
+      "routine": "She usually wakes around 7 a.m. and goes to sleep around 1 a.m. Her free evenings are Tuesday, Thursday, Friday, and Saturday; she makes time for jazz, meditation, tennis, and occasional volunteering.",
+      "availability": "Tuesday, Thursday, Friday, and Saturday evenings",
+      "voiceSamples": [
+        "Please suggest a quiet route for a photo walk this Thursday.",
+        "Could you help me plan a beginner-friendly climbing outing for two or three people?",
+        "Please find a short introduction to a recent machine learning idea."
+      ],
+      "offers": [
+        "I’d happily take a beginner climbing with me.",
+        "I can help someone think through an ML project.",
+        "I’d be glad to join a small volunteer outing."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 22,
+        "interests": [
+          "jazz",
+          "photography",
+          "meditation",
+          "ai",
+          "volunteering"
+        ],
+        "skills": [
+          "ml_engineering",
+          "climbing_belay"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0247",
+    "trueAge": 33,
+    "birth": {
+      "date": "1992-11-15",
+      "localTime": "23:46",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1992-11-16T07:46:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Leo",
+      "sunLongitude": 234.2062,
+      "ascendantLongitude": 147.3222
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0247/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 62068,
+      "sha256": "b268d48fea6183e087c9683e118f0a925833bdfa8329cad350f1c1e0f1bbb15d"
+    },
+    {
+      "path": "../images/sf-0247/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65456,
+      "sha256": "c63e956b2e42aab3a0f37159c87e178c78e93b85bc53afb63dc4d50c3c27a800"
+    }
+  ]
+}

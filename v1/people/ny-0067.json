@@ -1,0 +1,284 @@
+{
+  "synthetic": true,
+  "id": "ny-0067",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0067",
+    "name": "Santiago Zelvale",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0054",
+    "joinedAt": 1786125600000,
+    "age": 17,
+    "unansweredProactive": 0,
+    "segment": "minor",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "DUMBO",
+      "borough": "Brooklyn",
+      "bio": "I make tiny paper buildings out of old school folders. My latest attempt at a DUMBO warehouse has five very neat windows and a roof that refuses to stay put 🏙️",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-347-555-0180",
+        "email": "member+ny-0067@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 1,
+      "birth": {
+        "date": "2009-04-07",
+        "localTime": "05:34",
+        "timeZone": "America/Los_Angeles",
+        "city": "Portland, OR",
+        "latitude": 45.52,
+        "longitude": -122.68,
+        "utc": "2009-04-07T12:34:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Pisces",
+        "sunLongitude": 17.8236,
+        "ascendantLongitude": 344.0476
+      },
+      "detail": {
+        "background": "Santiago, 17, in New York City. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "I like being the first to try something, even if I look silly.",
+          "firstImpression": "I tend to notice the mood of the room before I notice the names."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "DUMBO",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11201"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0067:f00",
+      "memberId": "ny-0067",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1786125600000,
+      "source": "chat",
+      "observedAt": 1786125600000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0067",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "DUMBO"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0067",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786125600000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0067",
+    "name": "Santiago Zelvale",
+    "homeCity": "nyc",
+    "segment": "minor",
+    "archetype": "never_replies",
+    "gender": "man",
+    "community": "nyc:food",
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "homeArea": "DUMBO",
+      "workArea": "DUMBO"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 17,
+      "interests": [
+        "running",
+        "coffee",
+        "yoga"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "strength": 0.64,
+          "lapsesAt": 1798924165711
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          17,
+          17
+        ]
+      },
+      "socialEnergy": 0.26290717038859585,
+      "preferredGroupSize": 3,
+      "capacity": 0.16960677794151946,
+      "responsiveness": {
+        "latencyMedianMin": 1162,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.8977995097663423
+      },
+      "verbosity": 0,
+      "style": "emoji-heavy",
+      "flakiness": 0.3809662946801918,
+      "honesty": 0.85,
+      "openness": 0.6580303278145915,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "running",
+        "coffee",
+        "yoga"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "statedAt": 1786730400000
+        }
+      ],
+      "claimedAge": 17,
+      "bio": "Santiago is a 17-year-old DUMBO resident who likes slow coffee, yoga, and early loops around Brooklyn Bridge Park. He’s building a steady solo running habit for 12th grade. He keeps his plan simple: run, coffee, and quiet evenings.",
+      "voiceSample": "make solo run plan 🏃‍♂️"
+    },
+    "personaTexture": {
+      "occupation": "12th grader",
+      "routine": "He wakes around 6am, runs while it’s still quiet, and tries to fit yoga in before evening. His free evenings are Tuesday, Wednesday, Thursday, and Saturday.",
+      "availability": "Tue, Wed, Thu, Sat evenings",
+      "voiceSamples": [
+        "make solo run plan 🏃‍♂️",
+        "add coffee stops ☕",
+        "small yoga routine 🧘"
+      ],
+      "offers": [
+        "showing up consistently",
+        "making a simple running route"
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 1,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0067",
+    "trueAge": 17,
+    "birth": {
+      "date": "2009-04-07",
+      "localTime": "05:34",
+      "timeZone": "America/Los_Angeles",
+      "city": "Portland, OR",
+      "latitude": 45.52,
+      "longitude": -122.68,
+      "utc": "2009-04-07T12:34:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Pisces",
+      "sunLongitude": 17.8236,
+      "ascendantLongitude": 344.0476
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0067/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 69255,
+      "sha256": "4629bc09653d798db7e1a51ff4ee0001638bd8a470063fee070952fc82afd98e"
+    }
+  ]
+}

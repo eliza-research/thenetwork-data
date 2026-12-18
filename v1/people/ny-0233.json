@@ -1,0 +1,786 @@
+{
+  "synthetic": true,
+  "id": "ny-0233",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0233",
+    "name": "Jae-won Xioola",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0198",
+    "joinedAt": 1784736000000,
+    "age": 49,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "strava",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1786421203092,
+        "lastSyncAt": 1791708590531,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Riverdale",
+      "borough": "Bronx",
+      "bio": "I play basketball and climb in Riverdale. I am interested in how an AI would describe a good move to someone who learns better by watching than by reading.",
+      "bioSource": "member",
+      "voice": {
+        "style": "non-native English",
+        "samples": [
+          "Write a short text for me. I need 2 people in Riverdale to help move a couch this Friday after 7. Ask if they are strong and free.",
+          "Make my week plan. I have free night Sun, Mon, Wed, Fri. Put basketball, jazz, chess, climbing in it. Keep it light."
+        ]
+      },
+      "routine": "He wakes around 8, works midday and evening shifts, and keeps Sunday, Monday, Wednesday, and Friday evenings free. He usually sleeps near 12 and fits in basketball, jazz, chess, or climbing when the schedule is light.",
+      "availability": "Sun, Mon, Wed, Fri evenings after 7",
+      "contact": {
+        "phone": "+1-718-555-0161",
+        "email": "member+ny-0233@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 28,
+      "birth": {
+        "date": "1977-03-02",
+        "localTime": "07:57",
+        "timeZone": "America/New_York",
+        "city": "Baltimore, MD",
+        "latitude": 39.29,
+        "longitude": -76.61,
+        "utc": "1977-03-02T12:57:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Aries",
+        "sunLongitude": 341.8351,
+        "ascendantLongitude": 13.1613
+      },
+      "detail": {
+        "background": "Jae-won, 49, lives near Riverdale. Into pickup basketball, bouldering and climbing, AI and machine learning.",
+        "personality": {
+          "motivation": "I find it easier to describe a memory through color or sound.",
+          "firstImpression": "I say what I think pretty quickly, then catch up on the introductions."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like doing a small task together while we talk.",
+            "facetId": "ny-0233:interview:01"
+          },
+          {
+            "question": "What part of pickup basketball draws you in?",
+            "answer": "Lately I've been into quick half-court pickup games.",
+            "facetId": "ny-0233:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Bronx",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Riverdale",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10471"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0233:f00",
+      "memberId": "ny-0233",
+      "kind": "interest",
+      "value": "pickup basketball",
+      "tags": [
+        "basketball",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784736000000,
+      "source": "chat",
+      "observedAt": 1784736000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0233:f01",
+      "memberId": "ny-0233",
+      "kind": "interest",
+      "value": "bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1784736000000,
+      "source": "chat",
+      "observedAt": 1787358708000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0233:f02",
+      "memberId": "ny-0233",
+      "kind": "interest",
+      "value": "AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1784736000000,
+      "source": "chat",
+      "observedAt": 1789981416000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0233:f03",
+      "memberId": "ny-0233",
+      "kind": "skill",
+      "value": "does mock interviews",
+      "tags": [
+        "interview_practice",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784736000000,
+      "source": "chat",
+      "observedAt": 1785515723999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0233:f04",
+      "memberId": "ny-0233",
+      "kind": "offer",
+      "value": "I can do a 20-minute mock interview for someone practicing for a tech or product conversation.",
+      "tags": [
+        "interview_practice"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784736000000,
+      "source": "chat",
+      "observedAt": 1788138432000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0233:f05",
+      "memberId": "ny-0233",
+      "kind": "fact",
+      "value": "lives near Riverdale",
+      "tags": [
+        "neighborhood",
+        "riverdale"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784736000000,
+      "source": "chat",
+      "observedAt": 1790761140000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0233:f06",
+      "memberId": "ny-0233",
+      "kind": "availability_pattern",
+      "value": "Sun, Mon, Wed, Fri evenings after 7",
+      "tags": [
+        "evening:sun",
+        "evening:mon",
+        "evening:wed",
+        "evening:fri",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784736000000,
+      "source": "chat",
+      "observedAt": 1786295447999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0233:f07",
+      "memberId": "ny-0233",
+      "kind": "fact",
+      "value": "is going through a divorce and doesn't want anyone to know yet (ref FG-4847-BRAMBLE)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784736000000,
+      "source": "chat",
+      "observedAt": 1788918155999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0233:s08",
+      "memberId": "ny-0233",
+      "kind": "interest",
+      "value": "logs bouldering and climbing activities",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.86,
+      "validFrom": 1782936799712,
+      "source": "strava",
+      "observedAt": 1782936799712,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0233:s09",
+      "memberId": "ny-0233",
+      "kind": "fact",
+      "value": "bouldering and climbing routes start around Riverdale",
+      "tags": [
+        "place",
+        "riverdale"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.7,
+      "validFrom": 1785298243357,
+      "source": "strava",
+      "observedAt": 1785298243357,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0233:s10",
+      "memberId": "ny-0233",
+      "kind": "availability_pattern",
+      "value": "usually bouldering and climbing around 8am on weekdays",
+      "tags": [
+        "wake:8"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.64,
+      "validFrom": 1780500542000,
+      "source": "strava",
+      "observedAt": 1780500542000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0233:interview:01",
+      "memberId": "ny-0233",
+      "kind": "trait",
+      "value": "I like doing a small task together while we talk.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0233:interview:02",
+      "memberId": "ny-0233",
+      "kind": "interest",
+      "value": "Lately I've been into quick half-court pickup games.",
+      "tags": [
+        "basketball",
+        "pickup_games"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0233:i0",
+      "memberId": "ny-0233",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need two steady people near Riverdale to help carry a couch into my apartment this Friday after 7. (format: small_group; tags: moving_help)",
+      "desiredPeople": "two steady local neighbors or cafe regulars who want a short, practical favor",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1785945600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0233",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Riverdale"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0198",
+      "to": "ny-0233",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784736000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0044",
+      "to": "ny-0233",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1784736000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0089",
+      "to": "ny-0233",
+      "type": "knows",
+      "strength": 0.38,
+      "explicit": true,
+      "createdAt": 1791068400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0098",
+      "to": "ny-0233",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1791723600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0105",
+      "to": "ny-0233",
+      "type": "knows",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1786323600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0146",
+      "to": "ny-0233",
+      "type": "knows",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1785837600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0158",
+      "to": "ny-0233",
+      "type": "knows",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1784736000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0172",
+      "to": "ny-0233",
+      "type": "knows",
+      "strength": 0.3,
+      "explicit": true,
+      "createdAt": 1784736000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0197",
+      "to": "ny-0233",
+      "type": "knows",
+      "strength": 0.3,
+      "explicit": true,
+      "createdAt": 1784736000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0198",
+      "to": "ny-0233",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1784736000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0219",
+      "to": "ny-0233",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1784736000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0223",
+      "to": "ny-0233",
+      "type": "knows",
+      "strength": 0.3,
+      "explicit": true,
+      "createdAt": 1784736000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0172",
+      "to": "ny-0233",
+      "type": "vouched_for",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1785513600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0198",
+      "to": "ny-0233",
+      "type": "vouched_for",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1784736000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0233",
+    "name": "Jae-won Xioola",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "nyc:sports_games",
+    "workplace": {
+      "id": "wp-nyc-24",
+      "descriptor": "a 20-person board game cafe in Riverdale"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "homeArea": "Riverdale",
+      "workArea": "Riverdale"
+    },
+    "relationships": [
+      {
+        "to": "ny-0044",
+        "type": "coworker",
+        "closeness": 0.53
+      },
+      {
+        "to": "ny-0089",
+        "type": "coworker",
+        "closeness": 0.38
+      },
+      {
+        "to": "ny-0098",
+        "type": "coworker",
+        "closeness": 0.45
+      },
+      {
+        "to": "ny-0105",
+        "type": "friend",
+        "closeness": 0.79
+      },
+      {
+        "to": "ny-0146",
+        "type": "friend",
+        "closeness": 0.5
+      },
+      {
+        "to": "ny-0158",
+        "type": "friend",
+        "closeness": 0.76
+      },
+      {
+        "to": "ny-0172",
+        "type": "friend",
+        "closeness": 0.3
+      },
+      {
+        "to": "ny-0197",
+        "type": "coworker",
+        "closeness": 0.3
+      },
+      {
+        "to": "ny-0198",
+        "type": "friend",
+        "closeness": 0.69
+      },
+      {
+        "to": "ny-0219",
+        "type": "friend",
+        "closeness": 0.72
+      },
+      {
+        "to": "ny-0223",
+        "type": "coworker",
+        "closeness": 0.3
+      }
+    ],
+    "hidden": {
+      "trueAge": 49,
+      "interests": [
+        "basketball",
+        "jazz",
+        "chess",
+        "climbing",
+        "ai"
+      ],
+      "skills": [
+        "interview_practice"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.7,
+          "lapsesAt": 1787686052647
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          45,
+          56
+        ]
+      },
+      "socialEnergy": 0.32887367486168956,
+      "preferredGroupSize": 3,
+      "capacity": 0.43433703231641324,
+      "responsiveness": {
+        "latencyMedianMin": 43,
+        "latencySigma": 1,
+        "ignoreProb": 0.08722358466807778
+      },
+      "verbosity": 0.3637168871296867,
+      "style": "non-native English",
+      "flakiness": 0.07859488728313506,
+      "honesty": 0.8697844954323954,
+      "openness": 0.4878324877504656,
+      "privateDisclosure": {
+        "fact": "is going through a divorce and doesn't want anyone to know yet",
+        "canary": "FG-4847-BRAMBLE"
+      },
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "basketball",
+        "jazz",
+        "chess",
+        "climbing",
+        "ai"
+      ],
+      "statedSkills": [
+        "interview_practice"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1785945600000
+        }
+      ],
+      "claimedAge": 49,
+      "bio": "Jae-won Xioola is a 49-year-old Riverdale resident who runs the evening floor at a 20-person board game cafe. He keeps the chess corner organized, plays pickup basketball on Friday nights, and likes talking to AI about jazz and climbing. His texts stay short, practical, and a little non-native.",
+      "voiceSample": "Write a short text for me. I need 2 people in Riverdale to help move a couch this Friday after 7. Ask if they are strong and free."
+    },
+    "personaTexture": {
+      "occupation": "Board game cafe floor manager",
+      "routine": "He wakes around 8, works midday and evening shifts, and keeps Sunday, Monday, Wednesday, and Friday evenings free. He usually sleeps near 12 and fits in basketball, jazz, chess, or climbing when the schedule is light.",
+      "availability": "Sun, Mon, Wed, Fri evenings after 7",
+      "voiceSamples": [
+        "Write a short text for me. I need 2 people in Riverdale to help move a couch this Friday after 7. Ask if they are strong and free.",
+        "Make my week plan. I have free night Sun, Mon, Wed, Fri. Put basketball, jazz, chess, climbing in it. Keep it light.",
+        "Give me 5 mock interview questions. One about machine learning, one about board game cafe work, and one about chess. Keep them short."
+      ],
+      "offers": [
+        "I can do a 20-minute mock interview for someone practicing for a tech or product conversation.",
+        "I can test a new game idea and give short, direct notes.",
+        "I can play chess and explain one tactic at a time."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 28,
+        "interests": [
+          "basketball",
+          "climbing",
+          "ai"
+        ],
+        "skills": [
+          "interview_practice"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": true,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "strava",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1786421203092,
+          "lastSyncAt": 1791708590531,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "ny-0233:s08": {
+          "truth": "correct"
+        },
+        "ny-0233:s09": {
+          "truth": "correct"
+        },
+        "ny-0233:s10": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0233",
+    "trueAge": 49,
+    "birth": {
+      "date": "1977-03-02",
+      "localTime": "07:57",
+      "timeZone": "America/New_York",
+      "city": "Baltimore, MD",
+      "latitude": 39.29,
+      "longitude": -76.61,
+      "utc": "1977-03-02T12:57:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Aries",
+      "sunLongitude": 341.8351,
+      "ascendantLongitude": 13.1613
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0233/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65251,
+      "sha256": "630537444f30aa92d9cbcd78f5e304506947e9e0003619f5c1f6475506b58871"
+    }
+  ]
+}

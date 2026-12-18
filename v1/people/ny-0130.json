@@ -1,0 +1,743 @@
+{
+  "synthetic": true,
+  "id": "ny-0130",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0130",
+    "name": "Rosa Solond",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby",
+        "romance",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0030",
+    "joinedAt": 1785870000000,
+    "age": 21,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789110872885,
+        "lastSyncAt": 1791686241278,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Red Hook",
+      "borough": "Brooklyn",
+      "occupation": "ML prototyping engineer",
+      "bio": "I practice tennis in Red Hook. I want to start a rock band with a strict rule that the drummer gets to decide the tempo, regardless of what the computer says.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": [
+          "find a Tuesday bass rehearsal near MacDowell Park. preferably not a haunted tunnel.",
+          "set my Friday 8 to 'in a meeting' with no explanation, I’m tired."
+        ]
+      },
+      "routine": "Rosa wakes around 8, sleeps around midnight, and treats Tue, Thu, Fri, Sat evenings like the only real ones. In about 15 days she’s gone for five days in SF.",
+      "availability": "Tue/Thu/Fri/Sat after 7, before midnight",
+      "contact": {
+        "phone": "+1-718-555-0152",
+        "email": "member+ny-0130@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 14,
+      "birth": {
+        "date": "2005-03-27",
+        "localTime": "04:17",
+        "timeZone": "America/Los_Angeles",
+        "city": "Los Angeles, CA",
+        "latitude": 34.05,
+        "longitude": -118.24,
+        "utc": "2005-03-27T12:17:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Pisces",
+        "sunLongitude": 6.9303,
+        "ascendantLongitude": 331.5203
+      },
+      "detail": {
+        "background": "Rosa, 21, lives near Red Hook. Works as ML prototyping engineer. Into AI and machine learning, rock music, tennis.",
+        "personality": {
+          "motivation": "I like being the first to try something, even if I look silly.",
+          "firstImpression": "I tend to notice the mood of the room before I notice the names."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I need a few minutes to get comfortable around new people.",
+            "facetId": "ny-0130:interview:01"
+          },
+          {
+            "question": "What part of meditation draws you in?",
+            "answer": "I'm curious about short walking meditations that fit around ordinary errands.",
+            "facetId": "ny-0130:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Red Hook",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11231"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0130:f00",
+      "memberId": "ny-0130",
+      "kind": "interest",
+      "value": "AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1785870000000,
+      "source": "chat",
+      "observedAt": 1785870000000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0130:f01",
+      "memberId": "ny-0130",
+      "kind": "interest",
+      "value": "rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1785870000000,
+      "source": "chat",
+      "observedAt": 1788073128000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0130:f02",
+      "memberId": "ny-0130",
+      "kind": "interest",
+      "value": "tennis",
+      "tags": [
+        "tennis",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1785870000000,
+      "source": "chat",
+      "observedAt": 1790276256000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0130:f03",
+      "memberId": "ny-0130",
+      "kind": "interest",
+      "value": "meditation",
+      "tags": [
+        "meditation",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.74,
+      "validFrom": 1785870000000,
+      "source": "chat",
+      "observedAt": 1786524983999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0130:f04",
+      "memberId": "ny-0130",
+      "kind": "skill",
+      "value": "sings",
+      "tags": [
+        "vocals",
+        "rock_music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785870000000,
+      "source": "chat",
+      "observedAt": 1788728112000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0130:f05",
+      "memberId": "ny-0130",
+      "kind": "offer",
+      "value": "I’ll help you pick a band name that isn’t weirdly specific.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785870000000,
+      "source": "chat",
+      "observedAt": 1790931240000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0130:f06",
+      "memberId": "ny-0130",
+      "kind": "boundary",
+      "value": "I’m not doing work talk.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785870000000,
+      "source": "chat",
+      "observedAt": 1787179967999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0130:f07",
+      "memberId": "ny-0130",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 18-26",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:18-26"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785870000000,
+      "source": "chat",
+      "observedAt": 1789383095999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0130:f08",
+      "memberId": "ny-0130",
+      "kind": "fact",
+      "value": "lives near Red Hook",
+      "tags": [
+        "neighborhood",
+        "red_hook"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785870000000,
+      "source": "chat",
+      "observedAt": 1791586224000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0130:f09",
+      "memberId": "ny-0130",
+      "kind": "fact",
+      "value": "works as ML prototyping engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785870000000,
+      "source": "chat",
+      "observedAt": 1787834952000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0130:f10",
+      "memberId": "ny-0130",
+      "kind": "availability_pattern",
+      "value": "Tue/Thu/Fri/Sat after 7, before midnight",
+      "tags": [
+        "evening:tue",
+        "evening:thu",
+        "evening:fri",
+        "evening:sat",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785870000000,
+      "source": "chat",
+      "observedAt": 1790038080000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0130:s11",
+      "memberId": "ny-0130",
+      "kind": "availability_pattern",
+      "value": "calendar usually free thu/sat evenings",
+      "tags": [
+        "evening:thu",
+        "evening:sat"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.69,
+      "validFrom": 1784310556567,
+      "source": "google_calendar",
+      "observedAt": 1784310556567,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0130:interview:01",
+      "memberId": "ny-0130",
+      "kind": "trait",
+      "value": "I need a few minutes to get comfortable around new people.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0130:interview:02",
+      "memberId": "ny-0130",
+      "kind": "interest",
+      "value": "I'm curious about short walking meditations that fit around ordinary errands.",
+      "tags": [
+        "meditation",
+        "walking_meditation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0130:i0",
+      "memberId": "ny-0130",
+      "objective": "start a rock band",
+      "category": "hobby",
+      "details": "I want to start a rock band in Red Hook with a rehearsal spot that doesn’t smell like old shoes. (format: small_group; tags: rock_music,guitar,drums,bass,vocals,band)",
+      "desiredPeople": "a patient guitarist or drummer who likes messy first takes",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789498800000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0130:i1",
+      "memberId": "ny-0130",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I want to meet someone for a MacDowell Park walk and see if they can match my sarcasm. (format: one_to_one; tags: romance)",
+      "desiredPeople": "a dry, easy-going person who doesn’t make plans into a project",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1791054000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0130",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Red Hook"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0030",
+      "to": "ny-0130",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785870000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0130",
+      "to": "sf-0001",
+      "type": "knows",
+      "strength": 0.37,
+      "explicit": true,
+      "createdAt": 1785870000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0130",
+      "to": "sf-0096",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1785870000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0030",
+      "to": "ny-0130",
+      "type": "vouched_for",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1785870000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0130",
+    "name": "Rosa Solond",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "woman",
+    "community": "nyc:wellness",
+    "routine": {
+      "wake": 8,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "homeArea": "Red Hook",
+      "workArea": "Red Hook"
+    },
+    "relationships": [
+      {
+        "to": "sf-0001",
+        "type": "friend",
+        "closeness": 0.37
+      },
+      {
+        "to": "sf-0096",
+        "type": "friend",
+        "closeness": 0.64
+      }
+    ],
+    "hidden": {
+      "trueAge": 21,
+      "interests": [
+        "ai",
+        "rock_music",
+        "yoga",
+        "tennis",
+        "meditation",
+        "parenting"
+      ],
+      "skills": [
+        "bass",
+        "vocals"
+      ],
+      "desires": [
+        {
+          "id": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "strength": 0.44,
+          "lapsesAt": 1798306737686
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.93,
+          "lapsesAt": 1815915456537
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          26
+        ]
+      },
+      "socialEnergy": 0.5037802235911503,
+      "preferredGroupSize": 3,
+      "capacity": 0.5173555399286175,
+      "responsiveness": {
+        "latencyMedianMin": 55,
+        "latencySigma": 1,
+        "ignoreProb": 0.0609896666438121
+      },
+      "verbosity": 0.2477819347659199,
+      "style": "sarcastic",
+      "flakiness": 0.160413841426103,
+      "honesty": 0.8690592097700574,
+      "openness": 0.5151920929765165,
+      "trips": [
+        {
+          "city": "sf",
+          "fromDay": 15,
+          "toDay": 19
+        }
+      ],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "ai",
+        "rock_music",
+        "yoga",
+        "tennis",
+        "meditation",
+        "parenting"
+      ],
+      "statedSkills": [
+        "bass",
+        "vocals"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "statedAt": 1786906800000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1785870000000
+        }
+      ],
+      "claimedAge": 21,
+      "bio": "Rosa, 21, splits time between Red Hook and San Francisco with a battered bass case. She builds tiny ML demos near Prospect Park and keeps a sticky-note queue of band songs on her window.",
+      "voiceSample": "find a Tuesday bass rehearsal near MacDowell Park. preferably not a haunted tunnel."
+    },
+    "personaTexture": {
+      "occupation": "ML prototyping engineer",
+      "routine": "Rosa wakes around 8, sleeps around midnight, and treats Tue, Thu, Fri, Sat evenings like the only real ones. In about 15 days she’s gone for five days in SF.",
+      "availability": "Tue/Thu/Fri/Sat after 7, before midnight",
+      "voiceSamples": [
+        "find a Tuesday bass rehearsal near MacDowell Park. preferably not a haunted tunnel.",
+        "set my Friday 8 to 'in a meeting' with no explanation, I’m tired.",
+        "remind me to act normal before the SF trip, because I won’t."
+      ],
+      "offers": [
+        "I’ll help you pick a band name that isn’t weirdly specific.",
+        "I can share a Red Hook rehearsal corner if you bring snacks.",
+        "I’ll send a tennis court meetup text and a playlist that sounds like controlled chaos."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 14,
+        "interests": [
+          "ai",
+          "rock_music",
+          "tennis",
+          "meditation"
+        ],
+        "skills": [
+          "vocals"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789110872885,
+          "lastSyncAt": 1791686241278,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "ny-0130:s11": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0130",
+    "trueAge": 21,
+    "birth": {
+      "date": "2005-03-27",
+      "localTime": "04:17",
+      "timeZone": "America/Los_Angeles",
+      "city": "Los Angeles, CA",
+      "latitude": 34.05,
+      "longitude": -118.24,
+      "utc": "2005-03-27T12:17:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Pisces",
+      "sunLongitude": 6.9303,
+      "ascendantLongitude": 331.5203
+    }
+  },
+  "dating": {
+    "memberId": "ny-0130",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:red_hook",
+    "maxMiles": 8,
+    "goal": "long_term",
+    "free": [
+      "fri_eve",
+      "sat_eve",
+      "thu_eve",
+      "tue_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:18-26"
+    ],
+    "interests": [
+      "meditation",
+      "rock_music",
+      "tennis"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0130/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 57566,
+      "sha256": "08625b7a7cea1ad0074089d3272a7bf594138f3bab70d475b92b68954af309a4"
+    },
+    {
+      "path": "../images/ny-0130/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 75140,
+      "sha256": "9c3a97d30ed1c4582595d5917dd72548081b53c96199b1e2a1c992e78cb4e229"
+    },
+    {
+      "path": "../images/ny-0130/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 81544,
+      "sha256": "cf2cdb92b720fa3d4bc57b281187414143884533d693b4d5c94c412f85446676"
+    },
+    {
+      "path": "../images/ny-0130/04.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 78985,
+      "sha256": "4bdb50e3b8c322ddb4ae1d1502de9073a6605813e9f71874806c21967f5ed153"
+    }
+  ]
+}

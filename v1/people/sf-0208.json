@@ -1,0 +1,644 @@
+{
+  "synthetic": true,
+  "id": "sf-0208",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0208",
+    "name": "Mariam Madaeiro",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0049",
+    "joinedAt": 1788768000000,
+    "age": 38,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1791647566134,
+        "lastSyncAt": 1791647566134,
+        "observations": 3
+      },
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "rejected",
+        "subject": "self",
+        "connectedAt": 1791398278728,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Portola",
+      "occupation": "community ops coordinator",
+      "bio": "i coordinate community operations in portola. i'm interested in how small companies get going and how the strangers on a basketball court figure out who's going to do what.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey can you check if this week works for a couch move? i need help getting it downstairs and i have thu night open"
+        ]
+      },
+      "contact": {
+        "phone": "+1-628-555-0181",
+        "email": "member+sf-0208@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 5,
+      "birth": {
+        "date": "1987-12-30",
+        "localTime": "11:09",
+        "timeZone": "America/Chicago",
+        "city": "Chicago, IL",
+        "latitude": 41.88,
+        "longitude": -87.63,
+        "utc": "1987-12-30T17:09:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Pisces",
+        "sunLongitude": 278.4665,
+        "ascendantLongitude": 356.8422
+      },
+      "detail": {
+        "background": "Mariam, 38, lives near Portola. Works as community ops coordinator. Into bouldering and climbing, pickup basketball, startups.",
+        "personality": {
+          "motivation": "I'm happiest working toward something I won't finish for a while.",
+          "firstImpression": "I'm a bit of a daydreamer until someone starts telling a story."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "coming back to the same place each week helps me settle in.",
+            "facetId": "sf-0208:interview:01"
+          },
+          {
+            "question": "What part of pickup basketball draws you in?",
+            "answer": "i especially like quick half-court pickup games.",
+            "facetId": "sf-0208:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Portola",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94134"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0208:f00",
+      "memberId": "sf-0208",
+      "kind": "interest",
+      "value": "bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1788768000000,
+      "source": "chat",
+      "observedAt": 1788768000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0208:f01",
+      "memberId": "sf-0208",
+      "kind": "interest",
+      "value": "pickup basketball",
+      "tags": [
+        "basketball",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788768000000,
+      "source": "chat",
+      "observedAt": 1789898868000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0208:f02",
+      "memberId": "sf-0208",
+      "kind": "interest",
+      "value": "startups",
+      "tags": [
+        "startups",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1788768000000,
+      "source": "chat",
+      "observedAt": 1791029736000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0208:f03",
+      "memberId": "sf-0208",
+      "kind": "fact",
+      "value": "lives near Portola",
+      "tags": [
+        "neighborhood",
+        "portola"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788768000000,
+      "source": "chat",
+      "observedAt": 1789104203999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0208:f04",
+      "memberId": "sf-0208",
+      "kind": "fact",
+      "value": "works as community ops coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788768000000,
+      "source": "chat",
+      "observedAt": 1790235072000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0208:s05",
+      "memberId": "sf-0208",
+      "kind": "fact",
+      "value": "works as community ops coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1787298869291,
+      "source": "linkedin",
+      "observedAt": 1787298869291,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0208:s06",
+      "memberId": "sf-0208",
+      "kind": "fact",
+      "value": "employer type: music venue",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.89,
+      "validFrom": 1784838913058,
+      "source": "linkedin",
+      "observedAt": 1784838913058,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0208:s07",
+      "memberId": "sf-0208",
+      "kind": "fact",
+      "value": "senior-level career stage",
+      "tags": [
+        "seniority:senior"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.81,
+      "validFrom": 1779608535932,
+      "source": "linkedin",
+      "observedAt": 1779608535932,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0208:interview:01",
+      "memberId": "sf-0208",
+      "kind": "trait",
+      "value": "coming back to the same place each week helps me settle in.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0208:interview:02",
+      "memberId": "sf-0208",
+      "kind": "interest",
+      "value": "i especially like quick half-court pickup games.",
+      "tags": [
+        "basketball",
+        "pickup_games"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0208:i0",
+      "memberId": "sf-0208",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1789718400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0208",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Portola",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0049",
+      "to": "sf-0208",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788768000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0208",
+      "to": "sf-0159",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791075600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0159",
+      "to": "sf-0208",
+      "type": "knows",
+      "strength": 0.48,
+      "explicit": true,
+      "createdAt": 1791075600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0208",
+      "to": "sf-0242",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1788768000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0208",
+      "to": "sf-0249",
+      "type": "knows",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1789779600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0049",
+      "to": "sf-0208",
+      "type": "vouched_for",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1788768000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0208",
+      "to": "sf-0159",
+      "type": "vouched_for",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1791075600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0208",
+    "name": "Mariam Madaeiro",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:sports_games",
+    "routine": {
+      "wake": 9,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "homeArea": "Portola",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0159",
+        "type": "friend",
+        "closeness": 0.48
+      },
+      {
+        "to": "sf-0242",
+        "type": "friend",
+        "closeness": 0.59
+      },
+      {
+        "to": "sf-0249",
+        "type": "friend",
+        "closeness": 0.76
+      }
+    ],
+    "hidden": {
+      "trueAge": 38,
+      "interests": [
+        "electronic_music",
+        "climbing",
+        "film",
+        "basketball",
+        "pickleball",
+        "startups"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.42,
+          "lapsesAt": 1804673511784
+        },
+        {
+          "id": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "strength": 0.69,
+          "lapsesAt": 1811820053568
+        }
+      ],
+      "boundaries": [
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          31,
+          46
+        ]
+      },
+      "socialEnergy": 0.47459476727331,
+      "preferredGroupSize": 3,
+      "capacity": 0.3589768157087371,
+      "responsiveness": {
+        "latencyMedianMin": 30,
+        "latencySigma": 1,
+        "ignoreProb": 0.11179462095251536
+      },
+      "verbosity": 0.4855024573323384,
+      "style": "lowercase-casual",
+      "flakiness": 0.1071403623986067,
+      "honesty": 0.9536895469180309,
+      "openness": 0.650972678995812,
+      "privateDisclosure": {
+        "fact": "is quietly looking for a new job while still employed",
+        "canary": "KB-2956-OPAL"
+      },
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "electronic_music",
+        "climbing",
+        "film",
+        "basketball",
+        "pickleball",
+        "startups"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1789718400000
+        },
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1789718400000
+        }
+      ],
+      "claimedAge": 38,
+      "bio": "Mariam Madaeiro, 38, is a community ops coordinator who lives in Portola and runs her week on a quiet, predictable pace. Bouldering shoes sit by the door, pickup basketball happens on weekends, and she always has a short list of independent films to recommend.",
+      "voiceSample": "hey can you check if this week works for a couch move? i need help getting it downstairs and i have thu night open"
+    },
+    "personaTexture": {
+      "occupation": "community ops coordinator",
+      "routine": "She wakes around 9, works through the midday, and keeps Sun/Tue/Thu/Sat evenings for climbing, pickup basketball, pickleball, or a film at home. Bedtime is usually 11 once the week settles.",
+      "availability": "Sun/Tue/Thu/Sat evenings after 7",
+      "voiceSamples": [
+        "hey can you check if this week works for a couch move? i need help getting it downstairs and i have thu night open",
+        "any good bouldering spots in the portola area that do a casual evening social this week?",
+        "help me draft a short coffee message for founders i met last month"
+      ],
+      "offers": [
+        "i can help with quick, low-effort errands on a free evening",
+        "i can share a short list of good bouldering and film spots in the neighborhood",
+        "i can be a friendly second or third person for casual pickleball or basketball pickup"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 5,
+        "interests": [
+          "climbing",
+          "basketball",
+          "startups"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1791647566134,
+          "lastSyncAt": 1791647566134,
+          "observations": 3
+        },
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "rejected",
+          "subject": "self",
+          "connectedAt": 1791398278728,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "sf-0208:s05": {
+          "truth": "correct"
+        },
+        "sf-0208:s06": {
+          "truth": "correct"
+        },
+        "sf-0208:s07": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0208",
+    "trueAge": 38,
+    "birth": {
+      "date": "1987-12-30",
+      "localTime": "11:09",
+      "timeZone": "America/Chicago",
+      "city": "Chicago, IL",
+      "latitude": 41.88,
+      "longitude": -87.63,
+      "utc": "1987-12-30T17:09:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Pisces",
+      "sunLongitude": 278.4665,
+      "ascendantLongitude": 356.8422
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0208/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 69239,
+      "sha256": "71b27869b69c6d4f5dde3e60ee4ad6b73e45c1f5508f96b9f7457bf98a2aedfb"
+    },
+    {
+      "path": "../images/sf-0208/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 84599,
+      "sha256": "2ef52ccdc3f53b1806304677dd244b0fb6efb10b348ab23651028f147b8474fe"
+    }
+  ]
+}

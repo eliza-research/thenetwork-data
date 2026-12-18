@@ -1,0 +1,295 @@
+{
+  "synthetic": true,
+  "id": "sf-0117",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0117",
+    "name": "Anahi Harenko",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0182",
+    "joinedAt": 1784253600000,
+    "age": 17,
+    "unansweredProactive": 0,
+    "segment": "minor",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Portola",
+      "bio": "i'm seventeen in portola. i'm looking for a weekend project that uses up the stack of old magazines by my desk. the current plan is a collage of impossible houses.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-415-555-0172",
+        "email": "member+sf-0117@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 2,
+      "birth": {
+        "date": "2008-10-16",
+        "localTime": "19:49",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "2008-10-17T02:49:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Taurus",
+        "sunLongitude": 204.1058,
+        "ascendantLongitude": 53.3202
+      },
+      "detail": {
+        "background": "Anahi, 17, in San Francisco.",
+        "personality": {
+          "motivation": "I like finding common ground between people with very different tastes.",
+          "firstImpression": "People tell me I sound calm even when I'm a little nervous."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Portola",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94134"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0117:f00",
+      "memberId": "sf-0117",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1784253600000,
+      "source": "chat",
+      "observedAt": 1784253600000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0117:i0",
+      "memberId": "sf-0117",
+      "objective": "find something fun to do on weekends",
+      "category": "hobby",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789956000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0117",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Portola"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0182",
+      "to": "sf-0117",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784253600000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0117",
+    "name": "Anahi Harenko",
+    "homeCity": "sf",
+    "segment": "minor",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "sf:sports_games",
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "homeArea": "Portola",
+      "workArea": "Portola"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 17,
+      "interests": [
+        "hiking",
+        "startups",
+        "board_games",
+        "photography"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "strength": 0.86,
+          "lapsesAt": 1798564544075
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          17,
+          17
+        ]
+      },
+      "socialEnergy": 0.290298243234296,
+      "preferredGroupSize": 2,
+      "capacity": 0.37130923644459085,
+      "responsiveness": {
+        "latencyMedianMin": 96,
+        "latencySigma": 1,
+        "ignoreProb": 0.1553438180119569
+      },
+      "verbosity": 0.3300907555410366,
+      "style": "lowercase-casual",
+      "flakiness": 0.10153431598448909,
+      "honesty": 0.924680843774695,
+      "openness": 0.8064388126788411,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hiking",
+        "startups",
+        "board_games",
+        "photography"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "statedAt": 1784772000000
+        }
+      ],
+      "claimedAge": 17,
+      "bio": "Anahi is a 17-year-old 12th grader at a public high school in Portola. She likes hiking, startups, board games, and photography, and she usually has free evenings on Sunday, Tuesday, Thursday, and Saturday. She is looking for help planning solo photo walks and simple startup project ideas.",
+      "voiceSample": "hey can u plan a photo walk near presiding angel"
+    },
+    "personaTexture": {
+      "occupation": "12th grader",
+      "routine": "i usually wake around 7am and sleep around 11pm. sun, tue, thu, and sat evenings are mostly free.",
+      "availability": "sun/tue/thu/sat evenings",
+      "voiceSamples": [
+        "hey can u plan a photo walk near presiding angel",
+        "can u pick a golden hour spot for my phone camera",
+        "help me make a tiny startup project plan"
+      ],
+      "offers": [
+        "making simple photo captions",
+        "packing a camera bag"
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 2,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0117",
+    "trueAge": 17,
+    "birth": {
+      "date": "2008-10-16",
+      "localTime": "19:49",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "2008-10-17T02:49:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Taurus",
+      "sunLongitude": 204.1058,
+      "ascendantLongitude": 53.3202
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0117/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 73312,
+      "sha256": "67a9fd3c5e412b52e05cc45abf491e548674dbacc3fc05839f832fe6aa951271"
+    }
+  ]
+}

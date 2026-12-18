@@ -1,0 +1,477 @@
+{
+  "synthetic": true,
+  "id": "ny-0122",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0122",
+    "name": "Minh Hargarde",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0015",
+    "joinedAt": 1791410400000,
+    "age": 45,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "St. George",
+      "borough": "Staten Island",
+      "bio": "When I volunteer in St. George I'm usually happy to do the sorting and packing. I'd love to learn how local climate groups choose the projects they give their time to.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Can you help me find a low-key climate tech meetup near midtown this week? I’m hoping to meet a few people who actually work on it. I’m free Thu + Fri evenings, but Sat after 5 too."
+        ]
+      },
+      "contact": {
+        "phone": "+1-347-555-0143",
+        "email": "member+ny-0122@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 10,
+      "birth": {
+        "date": "1981-10-04",
+        "localTime": "12:31",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1981-10-04T16:31:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Sagittarius",
+        "sunLongitude": 191.3608,
+        "ascendantLongitude": 256.9419
+      },
+      "detail": {
+        "background": "Minh, 45, lives near St. George. Into volunteering, yoga.",
+        "personality": {
+          "motivation": "I want everyone to have a say, even if it takes a little longer.",
+          "firstImpression": "I'm apt to ask about the most interesting thing you saw on the way over."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "A concrete plan with a clear end time works best for me.",
+            "facetId": "ny-0122:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Staten Island",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "St. George",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10301"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0122:f00",
+      "memberId": "ny-0122",
+      "kind": "interest",
+      "value": "volunteering",
+      "tags": [
+        "volunteering",
+        "civic"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1791410400000,
+      "source": "chat",
+      "observedAt": 1791410400000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0122:f01",
+      "memberId": "ny-0122",
+      "kind": "interest",
+      "value": "yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1791410400000,
+      "source": "chat",
+      "observedAt": 1791563580000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0122:f02",
+      "memberId": "ny-0122",
+      "kind": "fact",
+      "value": "lives near St. George",
+      "tags": [
+        "neighborhood",
+        "st_george"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791410400000,
+      "source": "chat",
+      "observedAt": 1791716760000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0122:interview:01",
+      "memberId": "ny-0122",
+      "kind": "trait",
+      "value": "A concrete plan with a clear end time works best for me.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0122:i0",
+      "memberId": "ny-0122",
+      "objective": "meet people working in climate",
+      "category": "professional",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0122",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "St. George",
+        "Tribeca"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0015",
+      "to": "ny-0122",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791410400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0005",
+      "to": "ny-0122",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1791410400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0015",
+      "to": "ny-0122",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1791410400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0027",
+      "to": "ny-0122",
+      "type": "knows",
+      "strength": 0.48,
+      "explicit": true,
+      "createdAt": 1791410400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0122",
+      "to": "ny-0139",
+      "type": "knows",
+      "strength": 0.46,
+      "explicit": true,
+      "createdAt": 1791410400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0122",
+      "to": "ny-0178",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1791410400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0015",
+      "to": "ny-0122",
+      "type": "vouched_for",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1791410400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0122",
+    "name": "Minh Hargarde",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "nyc:arts",
+    "workplace": {
+      "id": "wp-nyc-07",
+      "descriptor": "a 20-person design studio in Tribeca"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        4,
+        5,
+        6
+      ],
+      "homeArea": "St. George",
+      "workArea": "Tribeca"
+    },
+    "relationships": [
+      {
+        "to": "ny-0005",
+        "type": "coworker",
+        "closeness": 0.41
+      },
+      {
+        "to": "ny-0015",
+        "type": "friend",
+        "closeness": 0.82
+      },
+      {
+        "to": "ny-0027",
+        "type": "coworker",
+        "closeness": 0.48
+      },
+      {
+        "to": "ny-0139",
+        "type": "coworker",
+        "closeness": 0.46
+      },
+      {
+        "to": "ny-0178",
+        "type": "coworker",
+        "closeness": 0.45
+      }
+    ],
+    "hidden": {
+      "trueAge": 45,
+      "interests": [
+        "volunteering",
+        "climate_tech",
+        "ceramics",
+        "yoga",
+        "rock_music"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "strength": 0.64,
+          "lapsesAt": 1800681841513
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1821510786559
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          37,
+          52
+        ]
+      },
+      "socialEnergy": 0.6174058581996745,
+      "preferredGroupSize": 4,
+      "capacity": 0.7423728244856573,
+      "responsiveness": {
+        "latencyMedianMin": 28,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.02565110388561296
+      },
+      "verbosity": 0.5262182923934406,
+      "style": "warm",
+      "flakiness": 0.0012891979236420575,
+      "honesty": 0.9158113179379143,
+      "openness": 0.3954156921075896,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "volunteering",
+        "climate_tech",
+        "ceramics",
+        "yoga",
+        "rock_music"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 45,
+      "bio": "Minh Hargarde, 45, uses he/him and recently moved to St. George after a decade in upstate New York. He works in a 20-person Tribeca design studio, handling layout, print prep, and small-client brand assets. He likes ferry sunsets, ceramics, and finding steady rock shows that don’t feel like a production.",
+      "voiceSample": "Can you help me find a low-key climate tech meetup near midtown this week? I’m hoping to meet a few people who actually work on it. I’m free Thu + Fri evenings, but Sat after 5 too."
+    },
+    "personaTexture": {
+      "occupation": "Design production assistant",
+      "routine": "He wakes around 9 a.m., keeps a late-start week in Tribeca, and saves most social energy for Thu, Fri, and Sat evenings before an 11 p.m. bedtime.",
+      "availability": "Thu, Fri, and Sat evenings; sometimes Saturday mornings",
+      "voiceSamples": [
+        "Can you help me find a low-key climate tech meetup near midtown this week? I’m hoping to meet a few people who actually work on it. I’m free Thu + Fri evenings, but Sat after 5 too.",
+        "I need a simple plan for a Saturday morning: pottery, a short ferry ride, and somewhere I can chat with one or two new people without it feeling like networking. Keep it warm and low-pressure.",
+        "What’s one nice rock show or listening room in the city this month? I’m not looking for a big festival, just a good local band and maybe a friendly bar nearby."
+      ],
+      "offers": [
+        "I can be a friendly first conversation at a small mixer.",
+        "I can help someone who just moved feel less alone at an event.",
+        "I can bring a simple playlist and keep the vibe low-key."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 10,
+        "interests": [
+          "volunteering",
+          "yoga"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0122",
+    "trueAge": 45,
+    "birth": {
+      "date": "1981-10-04",
+      "localTime": "12:31",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1981-10-04T16:31:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Sagittarius",
+      "sunLongitude": 191.3608,
+      "ascendantLongitude": 256.9419
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0122/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59059,
+      "sha256": "fd48a83a1338db6c74322b8fd7ecd41d57564372dec873eae390367bbdb756be"
+    }
+  ]
+}

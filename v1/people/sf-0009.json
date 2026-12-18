@@ -1,0 +1,590 @@
+{
+  "synthetic": true,
+  "id": "sf-0009",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0009",
+    "name": "Thabo Banoarez",
+    "homeCity": "sf",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        21,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0160",
+    "joinedAt": 1790514000000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Lower Haight",
+      "occupation": "customer service coordinator",
+      "bio": "I like reading aloud at home in the Lower Haight. Once the couch is moved I want to make a little reading corner beside the record shelf.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "hey! can you help me draft a friendly couch-move ask? keep it short.",
+          "thanks! add that I only have Wed evening free, please."
+        ]
+      },
+      "contact": {
+        "phone": "+1-628-555-0111",
+        "email": "member+sf-0009@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 19,
+      "birth": {
+        "date": "1997-07-12",
+        "localTime": "13:51",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1997-07-12T20:51:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Libra",
+        "sunLongitude": 110.5253,
+        "ascendantLongitude": 205.2897
+      },
+      "detail": {
+        "background": "Thabo, 29, lives near Lower Haight. Works as customer service coordinator. Into reading fiction, rock music, parenting.",
+        "personality": {
+          "motivation": "I like having small traditions to pass along.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I tend to get into the details of one topic at a time.",
+            "facetId": "sf-0009:interview:01"
+          },
+          {
+            "question": "What part of rock music draws you in?",
+            "answer": "I'm curious about comparing live rock recordings with the original studio takes.",
+            "facetId": "sf-0009:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Lower Haight",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94117"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0009:f00",
+      "memberId": "sf-0009",
+      "kind": "interest",
+      "value": "reading fiction",
+      "tags": [
+        "books",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1790514000000,
+      "source": "chat",
+      "observedAt": 1790514000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0009:f01",
+      "memberId": "sf-0009",
+      "kind": "interest",
+      "value": "rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1790514000000,
+      "source": "chat",
+      "observedAt": 1790998848000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0009:f02",
+      "memberId": "sf-0009",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1790514000000,
+      "source": "chat",
+      "observedAt": 1791483696000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0009:f03",
+      "memberId": "sf-0009",
+      "kind": "offer",
+      "value": "I can join a quick group furniture move if the time fits.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790514000000,
+      "source": "chat",
+      "observedAt": 1790658143999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0009:f04",
+      "memberId": "sf-0009",
+      "kind": "boundary",
+      "value": "I'm not interested in talking about work.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790514000000,
+      "source": "chat",
+      "observedAt": 1791142992000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0009:f05",
+      "memberId": "sf-0009",
+      "kind": "boundary",
+      "value": "I prefer group conversations to one-on-one chats with strangers.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790514000000,
+      "source": "chat",
+      "observedAt": 1791627840000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0009:f06",
+      "memberId": "sf-0009",
+      "kind": "fact",
+      "value": "lives near Lower Haight",
+      "tags": [
+        "neighborhood",
+        "lower_haight"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790514000000,
+      "source": "chat",
+      "observedAt": 1790802287999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0009:f07",
+      "memberId": "sf-0009",
+      "kind": "fact",
+      "value": "works as customer service coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790514000000,
+      "source": "chat",
+      "observedAt": 1791287135999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0009:interview:01",
+      "memberId": "sf-0009",
+      "kind": "trait",
+      "value": "I tend to get into the details of one topic at a time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0009:interview:02",
+      "memberId": "sf-0009",
+      "kind": "interest",
+      "value": "I'm curious about comparing live rock recordings with the original studio takes.",
+      "tags": [
+        "rock_music",
+        "live_recordings"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0009:i0",
+      "memberId": "sf-0009",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need a few nearby neighbors to help me move a couch into my Lower Haight apartment on a Wednesday evening next month. (format: small_group; tags: moving_help)",
+      "desiredPeople": "a small group of friendly nearby neighbors",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790946000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0009",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Lower Haight"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0227",
+      "to": "sf-0009",
+      "type": "blocked",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1791738000000,
+      "relation": "block"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0160",
+      "to": "sf-0009",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790514000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0040",
+      "to": "sf-0009",
+      "type": "knows",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1790514000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0009",
+      "to": "sf-0016",
+      "type": "knows",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1790514000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0009",
+      "to": "sf-0033",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1790514000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0009",
+      "to": "sf-0065",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1790514000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0009",
+      "to": "sf-0191",
+      "type": "knows",
+      "strength": 0.48,
+      "explicit": true,
+      "createdAt": 1790514000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0160",
+      "to": "sf-0009",
+      "type": "vouched_for",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1790514000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0009",
+    "name": "Thabo Banoarez",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "man",
+    "community": "sf:family",
+    "routine": {
+      "wake": 6,
+      "sleep": 21,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        3
+      ],
+      "homeArea": "Lower Haight",
+      "workArea": "Lower Haight"
+    },
+    "relationships": [
+      {
+        "to": "ny-0040",
+        "type": "friend",
+        "closeness": 0.84
+      },
+      {
+        "to": "sf-0016",
+        "type": "friend",
+        "closeness": 0.65
+      },
+      {
+        "to": "sf-0033",
+        "type": "friend",
+        "closeness": 0.55
+      },
+      {
+        "to": "sf-0065",
+        "type": "friend",
+        "closeness": 0.91
+      },
+      {
+        "to": "sf-0191",
+        "type": "friend",
+        "closeness": 0.48
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "photography",
+        "books",
+        "rock_music",
+        "parenting"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.8,
+          "lapsesAt": 1791326580517
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work",
+        "prefers groups over one-on-one with strangers"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          24,
+          38
+        ]
+      },
+      "socialEnergy": 0.4072667295995857,
+      "preferredGroupSize": 3,
+      "capacity": 0.18279202182609172,
+      "responsiveness": {
+        "latencyMedianMin": 121,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.2283922929046682
+      },
+      "verbosity": 0.33325851181091626,
+      "style": "warm",
+      "flakiness": 0.17450950170693172,
+      "honesty": 0.8779000144568272,
+      "openness": 0.14873498443460048,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "photography",
+        "books",
+        "rock_music",
+        "parenting"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1790946000000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Thabo is a 29-year-old customer service coordinator in Lower Haight who fills spare minutes with fiction, rock music, and quick neighborhood walks. He's a busy parent with two young kids, so his rare free time is usually spent between bedtime and a short read. He's hoping to find a small group of nearby neighbors for a simple furniture move.",
+      "voiceSample": "hey! can you help me draft a friendly couch-move ask? keep it short."
+    },
+    "personaTexture": {
+      "occupation": "customer service coordinator",
+      "routine": "Most days start around 6am and end around 9pm, with parenting, work, and errands filling the middle. Wednesday evening is his main free stretch, often used for reading, listening to rock, or a walk near Washington Square Park.",
+      "availability": "Wednesday evenings after 7",
+      "voiceSamples": [
+        "hey! can you help me draft a friendly couch-move ask? keep it short.",
+        "thanks! add that I only have Wed evening free, please.",
+        "Okay, send this to a group, not one-on-one."
+      ],
+      "offers": [
+        "I can join a quick group furniture move if the time fits.",
+        "I can swap fiction and rock recs in a small group chat.",
+        "I can keep an eye on a neighborhood pickup when I'm out."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 19,
+        "interests": [
+          "books",
+          "rock_music",
+          "parenting"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0009",
+    "trueAge": 29,
+    "birth": {
+      "date": "1997-07-12",
+      "localTime": "13:51",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1997-07-12T20:51:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Libra",
+      "sunLongitude": 110.5253,
+      "ascendantLongitude": 205.2897
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0009/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 46595,
+      "sha256": "1d7147517bb4b21d6bb48e56dd3dd447d515fbd342be10654e38970c21cb52d1"
+    }
+  ]
+}

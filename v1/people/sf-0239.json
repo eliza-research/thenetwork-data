@@ -1,0 +1,690 @@
+{
+  "synthetic": true,
+  "id": "sf-0239",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0239",
+    "name": "Dmitri Coremi",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0031",
+    "joinedAt": 1789045200000,
+    "age": 42,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "partiful",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791154425089,
+        "lastSyncAt": 1791790678655,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Japantown",
+      "occupation": "freelance copy editor",
+      "bio": "I edit copy in Japantown. I like films about dance and want to see more of them with somebody who enjoys talking about what the characters could say without words.",
+      "bioSource": "member",
+      "voice": {
+        "style": "non-native English",
+        "samples": [
+          "Can you check if there is a small film event near Japantown after six? I like to bring notebook and ask people about cinema, not too loud.",
+          "Please make my Tuesday easy. I want board game, natural wine, and a slow walk home before eleven, no long detours."
+        ]
+      },
+      "routine": "He wakes around 9, edits through the day, and goes to sleep near 11. He keeps Sunday, Tuesday, and Wednesday evenings open for film choices, dancing, and small board games.",
+      "availability": "Sun/Tue/Wed evenings after 7, before 11",
+      "contact": {
+        "phone": "+1-628-555-0156",
+        "email": "member+sf-0239@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 28,
+      "birth": {
+        "date": "1984-02-25",
+        "localTime": "11:22",
+        "timeZone": "America/Los_Angeles",
+        "city": "Portland, OR",
+        "latitude": 45.52,
+        "longitude": -122.68,
+        "utc": "1984-02-25T19:22:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Gemini",
+        "sunLongitude": 336.3813,
+        "ascendantLongitude": 79.2297
+      },
+      "detail": {
+        "background": "Dmitri, 42, lives near Japantown. Works as freelance copy editor. Into philosophy, dancing, film and cinema.",
+        "personality": {
+          "motivation": "I find it easier to describe a memory through color or sound.",
+          "firstImpression": "I'll happily follow a conversation through three changes of subject."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I love a conversation that keeps going where we left off last time.",
+            "facetId": "sf-0239:interview:01"
+          },
+          {
+            "question": "What part of film and cinema draws you in?",
+            "answer": "I keep coming back to films that tell a whole second story through their sound design.",
+            "facetId": "sf-0239:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Japantown",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94115"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0239:f00",
+      "memberId": "sf-0239",
+      "kind": "interest",
+      "value": "philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1789045200000,
+      "source": "chat",
+      "observedAt": 1789045200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0239:f01",
+      "memberId": "sf-0239",
+      "kind": "interest",
+      "value": "dancing",
+      "tags": [
+        "dancing",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.74,
+      "validFrom": 1789045200000,
+      "source": "chat",
+      "observedAt": 1790073504000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0239:f02",
+      "memberId": "sf-0239",
+      "kind": "interest",
+      "value": "film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1789045200000,
+      "source": "chat",
+      "observedAt": 1791101808000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0239:f03",
+      "memberId": "sf-0239",
+      "kind": "skill",
+      "value": "edits writing",
+      "tags": [
+        "writing_editor",
+        "writing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789045200000,
+      "source": "chat",
+      "observedAt": 1789350911999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0239:f04",
+      "memberId": "sf-0239",
+      "kind": "offer",
+      "value": "I can help edit a short event note or personal description.",
+      "tags": [
+        "writing_editor"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789045200000,
+      "source": "chat",
+      "observedAt": 1790379216000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0239:f05",
+      "memberId": "sf-0239",
+      "kind": "fact",
+      "value": "lives near Japantown",
+      "tags": [
+        "neighborhood",
+        "japantown"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789045200000,
+      "source": "chat",
+      "observedAt": 1791407520000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0239:f06",
+      "memberId": "sf-0239",
+      "kind": "fact",
+      "value": "works as freelance copy editor",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789045200000,
+      "source": "chat",
+      "observedAt": 1789656623999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0239:f07",
+      "memberId": "sf-0239",
+      "kind": "availability_pattern",
+      "value": "Sun/Tue/Wed evenings after 7, before 11",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:wed",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789045200000,
+      "source": "chat",
+      "observedAt": 1790684927999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0239:f08",
+      "memberId": "sf-0239",
+      "kind": "fact",
+      "value": "has a chronic illness that limits late nights (ref KQ-9994-OPAL)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789045200000,
+      "source": "chat",
+      "observedAt": 1791713232000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0239:s09",
+      "memberId": "sf-0239",
+      "kind": "interest",
+      "value": "went to 4 board games events via Partiful this year",
+      "tags": [
+        "board_games",
+        "play",
+        "events"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.82,
+      "validFrom": 1791162870008,
+      "source": "partiful",
+      "observedAt": 1791162870008,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0239:s10",
+      "memberId": "sf-0239",
+      "kind": "interest",
+      "value": "went to 1 electronic music event via Partiful this year",
+      "tags": [
+        "electronic_music",
+        "music",
+        "events"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.42,
+      "validFrom": 1790900293992,
+      "source": "partiful",
+      "observedAt": 1790900293992,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0239:interview:01",
+      "memberId": "sf-0239",
+      "kind": "trait",
+      "value": "I love a conversation that keeps going where we left off last time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0239:interview:02",
+      "memberId": "sf-0239",
+      "kind": "interest",
+      "value": "I keep coming back to films that tell a whole second story through their sound design.",
+      "tags": [
+        "film",
+        "film_sound"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0239:i0",
+      "memberId": "sf-0239",
+      "objective": "find people to see films with",
+      "category": "social",
+      "details": "I want to meet nearby people who also want to choose films together and talk about them after. (format: event; tags: film,film)",
+      "desiredPeople": "curious film friends in San Francisco who like small cinema conversations",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791723600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0239",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Japantown",
+        "Hayes Valley"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0239",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789045200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0239",
+      "type": "knows",
+      "strength": 0.88,
+      "explicit": true,
+      "createdAt": 1789045200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0105",
+      "to": "sf-0239",
+      "type": "knows",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1789045200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0111",
+      "to": "sf-0239",
+      "type": "knows",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1789045200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0162",
+      "to": "sf-0239",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1790348400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0196",
+      "to": "sf-0239",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1789045200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0239",
+      "type": "vouched_for",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1789045200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0239",
+    "name": "Dmitri Coremi",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:arts",
+    "routine": {
+      "wake": 9,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        3
+      ],
+      "homeArea": "Japantown",
+      "workArea": "Hayes Valley"
+    },
+    "relationships": [
+      {
+        "to": "sf-0031",
+        "type": "friend",
+        "closeness": 0.88
+      },
+      {
+        "to": "sf-0105",
+        "type": "friend",
+        "closeness": 0.52
+      },
+      {
+        "to": "sf-0111",
+        "type": "friend",
+        "closeness": 0.75
+      },
+      {
+        "to": "sf-0162",
+        "type": "friend",
+        "closeness": 0.47
+      },
+      {
+        "to": "sf-0196",
+        "type": "friend",
+        "closeness": 0.61
+      }
+    ],
+    "hidden": {
+      "trueAge": 42,
+      "interests": [
+        "philosophy",
+        "dancing",
+        "wine",
+        "board_games",
+        "film"
+      ],
+      "skills": [
+        "writing_editor"
+      ],
+      "desires": [
+        {
+          "id": "film_buddies",
+          "text": "find people to see films with",
+          "category": "social",
+          "strength": 0.79,
+          "lapsesAt": 1792955481600
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          37,
+          47
+        ]
+      },
+      "socialEnergy": 0.5953439691764605,
+      "preferredGroupSize": 3,
+      "capacity": 0.45477671557110866,
+      "responsiveness": {
+        "latencyMedianMin": 56,
+        "latencySigma": 1,
+        "ignoreProb": 0.07554747543602137
+      },
+      "verbosity": 0.4509863019866298,
+      "style": "non-native English",
+      "flakiness": 0.07279840960184664,
+      "honesty": 0.9219193640281447,
+      "openness": 0.22912307378607571,
+      "privateDisclosure": {
+        "fact": "has a chronic illness that limits late nights",
+        "canary": "KQ-9994-OPAL"
+      },
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "philosophy",
+        "dancing",
+        "wine",
+        "board_games",
+        "film"
+      ],
+      "statedSkills": [
+        "writing_editor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "film_buddies",
+          "text": "find people to see films with",
+          "category": "social",
+          "statedAt": 1789131600000
+        }
+      ],
+      "claimedAge": 42,
+      "bio": "Dmitri Coremi, 42, is a settled Japantown resident who edits books, scripts, and short essays for independent writers. He keeps a calm week, often walks near Washington Square Park, and leaves room for rare film ideas and quiet dancing practice.",
+      "voiceSample": "Can you check if there is a small film event near Japantown after six? I like to bring notebook and ask people about cinema, not too loud."
+    },
+    "personaTexture": {
+      "occupation": "freelance copy editor",
+      "routine": "He wakes around 9, edits through the day, and goes to sleep near 11. He keeps Sunday, Tuesday, and Wednesday evenings open for film choices, dancing, and small board games.",
+      "availability": "Sun/Tue/Wed evenings after 7, before 11",
+      "voiceSamples": [
+        "Can you check if there is a small film event near Japantown after six? I like to bring notebook and ask people about cinema, not too loud.",
+        "Please make my Tuesday easy. I want board game, natural wine, and a slow walk home before eleven, no long detours.",
+        "My editing is done. Can you choose one short film quote for group chat? I want warm, philosophical, not too famous."
+      ],
+      "offers": [
+        "I can help edit a short event note or personal description.",
+        "I can plan a one-film evening and explain the context in simple words.",
+        "I can bring a board game for a quiet gathering."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 28,
+        "interests": [
+          "philosophy",
+          "dancing",
+          "film"
+        ],
+        "skills": [
+          "writing_editor"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": true,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "partiful",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791154425089,
+          "lastSyncAt": 1791790678655,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "sf-0239:s09": {
+          "truth": "correct"
+        },
+        "sf-0239:s10": {
+          "truth": "wrong_inference",
+          "note": "tagged along with a friend once"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0239",
+    "trueAge": 42,
+    "birth": {
+      "date": "1984-02-25",
+      "localTime": "11:22",
+      "timeZone": "America/Los_Angeles",
+      "city": "Portland, OR",
+      "latitude": 45.52,
+      "longitude": -122.68,
+      "utc": "1984-02-25T19:22:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Gemini",
+      "sunLongitude": 336.3813,
+      "ascendantLongitude": 79.2297
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0239/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 71393,
+      "sha256": "45c0fa70b44389a6b0da10e4f3e6e6e1740b16c2e7bf83df9066671955bd7a89"
+    },
+    {
+      "path": "../images/sf-0239/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 61648,
+      "sha256": "2a0d79746612cf261ed1848a0c07cf0a09c18fdfc52b2fe2cf2b353f5072da3e"
+    }
+  ]
+}

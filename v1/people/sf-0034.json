@@ -1,0 +1,761 @@
+{
+  "synthetic": true,
+  "id": "sf-0034",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0034",
+    "name": "Ama Ulford",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0243",
+    "joinedAt": 1778673600000,
+    "age": 33,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1785311704813,
+        "lastSyncAt": 1791610452974,
+        "observations": 2
+      },
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1785647616543,
+        "lastSyncAt": 1785647616543,
+        "observations": 3
+      },
+      {
+        "source": "personal_website",
+        "link": "profile_url",
+        "status": "revoked",
+        "subject": "self",
+        "connectedAt": 1782959021580,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Bayview",
+      "occupation": "Community garden assistant",
+      "bio": "I help out in a Bayview community garden. I love finding jobs that give even the littlest visitors a real part in the harvest. Counting beans is always popular.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Could you help me write a quick, friendly note asking a neighbor about moving a couch?",
+          "Remind me to water the herbs before I head out tomorrow, please."
+        ]
+      },
+      "routine": "Ama is usually up around 6am and winds down near 10pm, with a steady rhythm of work and parenting during the week. Her free evenings are Sunday, Friday, and Saturday.",
+      "availability": "Sunday, Friday, and Saturday evenings",
+      "contact": {
+        "phone": "+1-510-555-0105",
+        "email": "member+sf-0034@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 34,
+      "birth": {
+        "date": "1992-12-18",
+        "localTime": "02:37",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1992-12-18T10:37:00Z",
+        "sunSign": "Sagittarius",
+        "risingSign": "Libra",
+        "sunLongitude": 266.7657,
+        "ascendantLongitude": 207.7142
+      },
+      "detail": {
+        "background": "Ama, 33, lives near Bayview. Works as Community garden assistant. Into gardening, dancing, parenting.",
+        "personality": {
+          "motivation": "My favorite way to learn a place is to take a different route back.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I tend to get into the details of one topic at a time.",
+            "facetId": "sf-0034:interview:01"
+          },
+          {
+            "question": "What part of gardening draws you in?",
+            "answer": "I especially like growing herbs in small containers.",
+            "facetId": "sf-0034:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Bayview",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94124"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0034:f00",
+      "memberId": "sf-0034",
+      "kind": "interest",
+      "value": "gardening",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1778673600000,
+      "source": "chat",
+      "observedAt": 1778673600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0034:f01",
+      "memberId": "sf-0034",
+      "kind": "interest",
+      "value": "dancing",
+      "tags": [
+        "dancing",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1778673600000,
+      "source": "chat",
+      "observedAt": 1783539396000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0034:f02",
+      "memberId": "sf-0034",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1778673600000,
+      "source": "chat",
+      "observedAt": 1788405192000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0034:f03",
+      "memberId": "sf-0034",
+      "kind": "offer",
+      "value": "I’d be happy to water your plants while you’re away.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778673600000,
+      "source": "chat",
+      "observedAt": 1780120187999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0034:f04",
+      "memberId": "sf-0034",
+      "kind": "fact",
+      "value": "lives near Bayview",
+      "tags": [
+        "neighborhood",
+        "bayview"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778673600000,
+      "source": "chat",
+      "observedAt": 1784985984000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0034:f05",
+      "memberId": "sf-0034",
+      "kind": "fact",
+      "value": "works as Community garden assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778673600000,
+      "source": "chat",
+      "observedAt": 1789851780000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0034:f06",
+      "memberId": "sf-0034",
+      "kind": "availability_pattern",
+      "value": "Sunday, Friday, and Saturday evenings",
+      "tags": [
+        "evening:sun",
+        "evening:fri",
+        "evening:sat",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778673600000,
+      "source": "chat",
+      "observedAt": 1781566775999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0034:s07",
+      "memberId": "sf-0034",
+      "kind": "availability_pattern",
+      "value": "calendar usually free sun/fri/sat evenings",
+      "tags": [
+        "evening:sun",
+        "evening:fri",
+        "evening:sat"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.74,
+      "validFrom": 1791575547080,
+      "source": "google_calendar",
+      "observedAt": 1791575547080,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0034:s08",
+      "memberId": "sf-0034",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:6"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.63,
+      "validFrom": 1789604445131,
+      "source": "google_calendar",
+      "observedAt": 1789604445131,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0034:s09",
+      "memberId": "sf-0034",
+      "kind": "fact",
+      "value": "works as Community garden assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.86,
+      "validFrom": 1774794865379,
+      "source": "linkedin",
+      "observedAt": 1774794865379,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0034:s10",
+      "memberId": "sf-0034",
+      "kind": "fact",
+      "value": "employer type: parks nonprofit",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1770024253435,
+      "source": "linkedin",
+      "observedAt": 1770024253435,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0034:s11",
+      "memberId": "sf-0034",
+      "kind": "fact",
+      "value": "senior-level career stage",
+      "tags": [
+        "seniority:senior"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.61,
+      "validFrom": 1782899390291,
+      "source": "linkedin",
+      "observedAt": 1782899390291,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0034:interview:01",
+      "memberId": "sf-0034",
+      "kind": "trait",
+      "value": "I tend to get into the details of one topic at a time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0034:interview:02",
+      "memberId": "sf-0034",
+      "kind": "interest",
+      "value": "I especially like growing herbs in small containers.",
+      "tags": [
+        "gardening",
+        "container_gardening"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0034:i0",
+      "memberId": "sf-0034",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I’d like help moving a couch. (format: small_group; tags: moving_help)",
+      "desiredPeople": "A neighbor who can lend a hand shifting a couch.",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1781784000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0034",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Bayview"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0034",
+      "to": "sf-0096",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783015200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0034",
+      "to": "sf-0141",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791673200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0243",
+      "to": "sf-0034",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1778673600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0028",
+      "to": "sf-0034",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1787302800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0034",
+      "to": "sf-0065",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1786395600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0034",
+      "to": "sf-0161",
+      "type": "knows",
+      "strength": 0.97,
+      "explicit": true,
+      "createdAt": 1789408800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0034",
+      "to": "sf-0190",
+      "type": "knows",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1784880000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0034",
+      "to": "sf-0248",
+      "type": "knows",
+      "strength": 0.94,
+      "explicit": true,
+      "createdAt": 1778673600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0034",
+      "to": "sf-0096",
+      "type": "vouched_for",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1783015200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0034",
+      "to": "sf-0141",
+      "type": "vouched_for",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1791673200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0243",
+      "to": "sf-0034",
+      "type": "vouched_for",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1778673600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0034",
+    "name": "Ama Ulford",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:family",
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        5,
+        6
+      ],
+      "homeArea": "Bayview",
+      "workArea": "Bayview"
+    },
+    "relationships": [
+      {
+        "to": "sf-0028",
+        "type": "friend",
+        "closeness": 0.74
+      },
+      {
+        "to": "sf-0065",
+        "type": "friend",
+        "closeness": 0.55
+      },
+      {
+        "to": "sf-0161",
+        "type": "friend",
+        "closeness": 0.97
+      },
+      {
+        "to": "sf-0190",
+        "type": "friend",
+        "closeness": 0.93
+      },
+      {
+        "to": "sf-0248",
+        "type": "friend",
+        "closeness": 0.94
+      }
+    ],
+    "hidden": {
+      "trueAge": 33,
+      "interests": [
+        "gardening",
+        "dancing",
+        "parenting"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.45,
+          "lapsesAt": 1782562323385
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          27,
+          41
+        ]
+      },
+      "socialEnergy": 0.23258595719673159,
+      "preferredGroupSize": 3,
+      "capacity": 0.5572860254811781,
+      "responsiveness": {
+        "latencyMedianMin": 61,
+        "latencySigma": 1,
+        "ignoreProb": 0.06708609054167886
+      },
+      "verbosity": 0.31007545913092344,
+      "style": "warm",
+      "flakiness": 0.06673894166649862,
+      "honesty": 0.874934079661034,
+      "openness": 0.5059319718445542,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "gardening",
+        "dancing",
+        "parenting"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1779192000000
+        }
+      ],
+      "claimedAge": 33,
+      "bio": "Ama Ulford, 33, lives in Bayview and helps with the everyday upkeep of a neighborhood community garden. At home, she tends a few herb pots, enjoys dancing to upbeat playlists, and makes time for parenting.",
+      "voiceSample": "Could you help me write a quick, friendly note asking a neighbor about moving a couch?"
+    },
+    "personaTexture": {
+      "occupation": "Community garden assistant",
+      "routine": "Ama is usually up around 6am and winds down near 10pm, with a steady rhythm of work and parenting during the week. Her free evenings are Sunday, Friday, and Saturday.",
+      "availability": "Sunday, Friday, and Saturday evenings",
+      "voiceSamples": [
+        "Could you help me write a quick, friendly note asking a neighbor about moving a couch?",
+        "Remind me to water the herbs before I head out tomorrow, please.",
+        "Can you suggest a few cheerful songs for a little dancing tonight?"
+      ],
+      "offers": [
+        "I’d be happy to water your plants while you’re away.",
+        "I can share a few easy dance songs for a living-room break."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 34,
+        "interests": [
+          "gardening",
+          "dancing",
+          "parenting"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1785311704813,
+          "lastSyncAt": 1791610452974,
+          "observations": 2
+        },
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1785647616543,
+          "lastSyncAt": 1785647616543,
+          "observations": 3
+        },
+        {
+          "source": "personal_website",
+          "link": "profile_url",
+          "status": "revoked",
+          "subject": "self",
+          "connectedAt": 1782959021580,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "sf-0034:s07": {
+          "truth": "correct"
+        },
+        "sf-0034:s08": {
+          "truth": "correct"
+        },
+        "sf-0034:s09": {
+          "truth": "correct"
+        },
+        "sf-0034:s10": {
+          "truth": "correct"
+        },
+        "sf-0034:s11": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0034",
+    "trueAge": 33,
+    "birth": {
+      "date": "1992-12-18",
+      "localTime": "02:37",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1992-12-18T10:37:00Z",
+      "sunSign": "Sagittarius",
+      "risingSign": "Libra",
+      "sunLongitude": 266.7657,
+      "ascendantLongitude": 207.7142
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0034/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 66150,
+      "sha256": "aa6d0adc8167510a1091f8dcf10b53f79ab614dee67bffea75c8f369b5de0a31"
+    }
+  ]
+}

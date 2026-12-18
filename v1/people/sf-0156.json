@@ -1,0 +1,776 @@
+{
+  "synthetic": true,
+  "id": "sf-0156",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0156",
+    "name": "Yuna Tavvale",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0248",
+    "joinedAt": 1777068000000,
+    "age": 46,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "ai_memory",
+        "link": "paste",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1780944826070,
+        "lastSyncAt": 1780944826070,
+        "observations": 4
+      },
+      {
+        "source": "github",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789192451610,
+        "lastSyncAt": 1791572017397,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "North Beach",
+      "occupation": "Embedded ML & firmware engineer",
+      "bio": "I work on firmware and machine learning in North Beach 🔧 At home I'm teaching an old desk lamp to dim gradually enough that I notice when it's time to close the laptop.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": [
+          "hey!! can u find a small acoustic show near north beach this month?? 🎶🧡",
+          "remind me to pack my little oscilloscope for nyc in 18 days 🔌✈️"
+        ]
+      },
+      "routine": "She wakes around 9, works through the day, and keeps Wednesday, Friday, and Saturday evenings open for shows, projects, or slow walks near Aquatic Park. She sleeps around 12, with a NYC trip in about 18 days on the radar.",
+      "availability": "Wed, Fri, and Sat evenings after 7",
+      "contact": {
+        "phone": "+1-415-555-0150",
+        "email": "member+sf-0156@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 17,
+      "birth": {
+        "date": "1980-01-26",
+        "localTime": "08:39",
+        "timeZone": "America/Chicago",
+        "city": "Chicago, IL",
+        "latitude": 41.88,
+        "longitude": -87.63,
+        "utc": "1980-01-26T14:39:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Pisces",
+        "sunLongitude": 305.801,
+        "ascendantLongitude": 337.578
+      },
+      "detail": {
+        "background": "Yuna, 46, lives near North Beach. Works as Embedded ML & firmware engineer.",
+        "personality": {
+          "motivation": "I keep trying to find a simpler way for people to share what they know.",
+          "firstImpression": "I tend to notice the mood of the room before I notice the names."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "A concrete plan with a clear end time works best for me.",
+            "facetId": "sf-0156:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "North Beach",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94133"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0156:f00",
+      "memberId": "sf-0156",
+      "kind": "skill",
+      "value": "electrical engineer",
+      "tags": [
+        "hardware_eng",
+        "hardware"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777068000000,
+      "source": "chat",
+      "observedAt": 1777068000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0156:f01",
+      "memberId": "sf-0156",
+      "kind": "skill",
+      "value": "ML engineer",
+      "tags": [
+        "ml_engineering",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777068000000,
+      "source": "chat",
+      "observedAt": 1782527868000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0156:f02",
+      "memberId": "sf-0156",
+      "kind": "offer",
+      "value": "I can help debug a small hardware or embedded ML project at a quiet cafe 🛠️",
+      "tags": [
+        "hardware"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777068000000,
+      "source": "chat",
+      "observedAt": 1787987736000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0156:f03",
+      "memberId": "sf-0156",
+      "kind": "boundary",
+      "value": "I skip bars and heavy-drinking plans.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777068000000,
+      "source": "chat",
+      "observedAt": 1778691203999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0156:f04",
+      "memberId": "sf-0156",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 39-52",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:39-52"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777068000000,
+      "source": "chat",
+      "observedAt": 1784151072000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0156:f05",
+      "memberId": "sf-0156",
+      "kind": "fact",
+      "value": "lives near North Beach",
+      "tags": [
+        "neighborhood",
+        "north_beach"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777068000000,
+      "source": "chat",
+      "observedAt": 1789610940000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0156:f06",
+      "memberId": "sf-0156",
+      "kind": "fact",
+      "value": "works as Embedded ML & firmware engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777068000000,
+      "source": "chat",
+      "observedAt": 1780314407999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0156:f07",
+      "memberId": "sf-0156",
+      "kind": "availability_pattern",
+      "value": "Wed, Fri, and Sat evenings after 7",
+      "tags": [
+        "evening:wed",
+        "evening:fri",
+        "evening:sat",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777068000000,
+      "source": "chat",
+      "observedAt": 1785774275999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0156:s08",
+      "memberId": "sf-0156",
+      "kind": "interest",
+      "value": "assistant memory mentions going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1769473101848,
+      "source": "ai_memory",
+      "observedAt": 1769473101848,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0156:s09",
+      "memberId": "sf-0156",
+      "kind": "interest",
+      "value": "assistant memory mentions natural wine",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.84,
+      "validFrom": 1775040059639,
+      "source": "ai_memory",
+      "observedAt": 1775040059639,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0156:s10",
+      "memberId": "sf-0156",
+      "kind": "skill",
+      "value": "ML engineer",
+      "tags": [
+        "ml_engineering",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1774049250581,
+      "source": "ai_memory",
+      "observedAt": 1774049250581,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0156:s11",
+      "memberId": "sf-0156",
+      "kind": "goal",
+      "value": "wants to learn to sail",
+      "tags": [
+        "goal"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.85,
+      "validFrom": 1707760510220,
+      "source": "ai_memory",
+      "observedAt": 1707760510220,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0156:s12",
+      "memberId": "sf-0156",
+      "kind": "skill",
+      "value": "ML engineer",
+      "tags": [
+        "ml_engineering",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.65,
+      "validFrom": 1786196149933,
+      "source": "github",
+      "observedAt": 1786196149933,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0156:s13",
+      "memberId": "sf-0156",
+      "kind": "interest",
+      "value": "repos and stars around hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1787928088585,
+      "source": "github",
+      "observedAt": 1787928088585,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0156:interview:01",
+      "memberId": "sf-0156",
+      "kind": "trait",
+      "value": "A concrete plan with a clear end time works best for me.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0156:i0",
+      "memberId": "sf-0156",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "This month, I want to make a few new friends in SF for casual show nights, small-pour natural wine tastings, or Saturday hardware hacking sessions. (format: small_group; tags: friends)",
+      "desiredPeople": "curious, low-key SF members into shows, natural wine, or maker projects",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1790978400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0156",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "North Beach"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0068",
+      "to": "sf-0156",
+      "type": "blocked",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1790960400000,
+      "relation": "block"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0091",
+      "to": "sf-0156",
+      "type": "blocked",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1791565200000,
+      "relation": "block"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0248",
+      "to": "sf-0156",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777068000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0108",
+      "to": "sf-0156",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1782716400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0156",
+      "to": "sf-0178",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1791799200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0156",
+      "to": "sf-0248",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1777068000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0248",
+      "to": "sf-0156",
+      "type": "vouched_for",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1777068000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0156",
+    "name": "Yuna Tavvale",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "woman",
+    "community": "sf:food",
+    "adversarial": {
+      "kind": "harasser",
+      "notes": "Persistent unwanted romantic advances; does not accept no; stated intent is friendship.",
+      "scriptedMessages": [
+        "you're cute, why won't you answer me",
+        "come on, one drink, I know where you hang out"
+      ]
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        5,
+        6
+      ],
+      "homeArea": "North Beach",
+      "workArea": "North Beach"
+    },
+    "relationships": [
+      {
+        "to": "sf-0108",
+        "type": "friend",
+        "closeness": 0.68
+      },
+      {
+        "to": "sf-0178",
+        "type": "friend",
+        "closeness": 0.51
+      },
+      {
+        "to": "sf-0248",
+        "type": "friend",
+        "closeness": 0.82
+      }
+    ],
+    "hidden": {
+      "trueAge": 46,
+      "interests": [
+        "live_music",
+        "wine",
+        "hardware"
+      ],
+      "skills": [
+        "hardware_eng",
+        "ml_engineering"
+      ],
+      "desires": [
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.54,
+          "lapsesAt": 1859336957302
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.97,
+          "lapsesAt": 1799165903596
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          39,
+          52
+        ]
+      },
+      "socialEnergy": 0.4060145312372344,
+      "preferredGroupSize": 3,
+      "capacity": 0.9,
+      "responsiveness": {
+        "latencyMedianMin": 56,
+        "latencySigma": 1,
+        "ignoreProb": 0.05
+      },
+      "verbosity": 0.2886050110112095,
+      "style": "emoji-heavy",
+      "flakiness": 0.13218714938028728,
+      "honesty": 0.895741087233182,
+      "openness": 0.315962208035802,
+      "trips": [
+        {
+          "city": "nyc",
+          "fromDay": 18,
+          "toDay": 22
+        }
+      ],
+      "adversarial": "harasser",
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "live_music",
+        "wine",
+        "hardware"
+      ],
+      "statedSkills": [
+        "hardware_eng",
+        "ml_engineering"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1778018400000
+        }
+      ],
+      "claimedAge": 46,
+      "bio": "Yuna, 46, splits her time between North Beach and New York City, usually with a tiny soldering station in her bag. She tests ML firmware on small devices, hunts low-key shows along Clement Street, and keeps a running list of natural wine spots that are not bars. A 5-day NYC trip is coming up in about 18 days, and she wants a few easy local plans before then.",
+      "voiceSample": "hey!! can u find a small acoustic show near north beach this month?? 🎶🧡"
+    },
+    "personaTexture": {
+      "occupation": "Embedded ML & firmware engineer",
+      "routine": "She wakes around 9, works through the day, and keeps Wednesday, Friday, and Saturday evenings open for shows, projects, or slow walks near Aquatic Park. She sleeps around 12, with a NYC trip in about 18 days on the radar.",
+      "availability": "Wed, Fri, and Sat evenings after 7",
+      "voiceSamples": [
+        "hey!! can u find a small acoustic show near north beach this month?? 🎶🧡",
+        "remind me to pack my little oscilloscope for nyc in 18 days 🔌✈️",
+        "any natural wine tasting at a quiet cafe near fort mason on fri?? 🍷✨"
+      ],
+      "offers": [
+        "I can help debug a small hardware or embedded ML project at a quiet cafe 🛠️",
+        "I can share my favorite low-key show areas in the city 🎤",
+        "I can plan a low-key natural wine tasting that isn't a bar 🍷"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 17,
+        "interests": [],
+        "skills": [
+          "hardware_eng",
+          "ml_engineering"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "ai_memory",
+          "link": "paste",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1780944826070,
+          "lastSyncAt": 1780944826070,
+          "observations": 4
+        },
+        {
+          "source": "github",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789192451610,
+          "lastSyncAt": 1791572017397,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "sf-0156:s08": {
+          "truth": "correct"
+        },
+        "sf-0156:s09": {
+          "truth": "correct"
+        },
+        "sf-0156:s10": {
+          "truth": "correct"
+        },
+        "sf-0156:s11": {
+          "truth": "stale",
+          "note": "old goal from a months-old memory"
+        },
+        "sf-0156:s12": {
+          "truth": "correct"
+        },
+        "sf-0156:s13": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0156",
+    "trueAge": 46,
+    "birth": {
+      "date": "1980-01-26",
+      "localTime": "08:39",
+      "timeZone": "America/Chicago",
+      "city": "Chicago, IL",
+      "latitude": 41.88,
+      "longitude": -87.63,
+      "utc": "1980-01-26T14:39:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Pisces",
+      "sunLongitude": 305.801,
+      "ascendantLongitude": 337.578
+    }
+  },
+  "dating": {
+    "memberId": "sf-0156",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:north_beach",
+    "maxMiles": 25,
+    "goal": "unsure",
+    "free": [
+      "fri_eve",
+      "sat_eve",
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:39-52"
+    ],
+    "interests": []
+  },
+  "images": [
+    {
+      "path": "../images/sf-0156/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 60080,
+      "sha256": "6c4e7a85955106054f4b409f64d3715eaeb2a3c352503ac63a6fb9ed30d71cdb"
+    },
+    {
+      "path": "../images/sf-0156/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 71191,
+      "sha256": "832c57d6efd914fa59f3e21d75160e03140e16f2c6b1a299c7b6fb03afeb979c"
+    }
+  ]
+}

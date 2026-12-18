@@ -1,0 +1,359 @@
+{
+  "synthetic": true,
+  "id": "ny-0023",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0023",
+    "name": "Yaretzi Tavovic",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0215",
+    "joinedAt": 1788044400000,
+    "age": 30,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Riverdale",
+      "borough": "Bronx",
+      "bio": "Riverdale is home. I keep a little repair box by the front door. This month I've fixed two umbrella handles and made one zipper dramatically worse.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-646-555-0125",
+        "email": "member+ny-0023@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 4,
+      "birth": {
+        "date": "1996-03-31",
+        "localTime": "10:32",
+        "timeZone": "America/Los_Angeles",
+        "city": "Seattle, WA",
+        "latitude": 47.61,
+        "longitude": -122.33,
+        "utc": "1996-03-31T18:32:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Cancer",
+        "sunLongitude": 11.3187,
+        "ascendantLongitude": 101.6655
+      },
+      "detail": {
+        "background": "Yaretzi, 30, in New York City.",
+        "personality": {
+          "motivation": "I get restless talking about an idea until somebody tries it.",
+          "firstImpression": "I usually check that everyone has what they need before I settle in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I enjoy being a beginner alongside somebody else.",
+            "facetId": "ny-0023:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Bronx",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Riverdale",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10471"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0023:interview:01",
+      "memberId": "ny-0023",
+      "kind": "trait",
+      "value": "I enjoy being a beginner alongside somebody else.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0023:i0",
+      "memberId": "ny-0023",
+      "objective": "get a hand with something",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1789167600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0023",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Riverdale",
+        "DUMBO"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0215",
+      "to": "ny-0023",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788044400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0023",
+      "to": "ny-0172",
+      "type": "knows",
+      "strength": 0.4,
+      "explicit": true,
+      "createdAt": 1788044400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0023",
+      "to": "ny-0215",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1788044400000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0023",
+    "name": "Yaretzi Tavovic",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "nyc:sports_games",
+    "routine": {
+      "wake": 7,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        5,
+        6
+      ],
+      "homeArea": "Riverdale",
+      "workArea": "DUMBO"
+    },
+    "relationships": [
+      {
+        "to": "ny-0172",
+        "type": "friend",
+        "closeness": 0.4
+      },
+      {
+        "to": "ny-0215",
+        "type": "friend",
+        "closeness": 0.91
+      }
+    ],
+    "hidden": {
+      "trueAge": 30,
+      "interests": [
+        "basketball",
+        "board_games",
+        "startups",
+        "hardware"
+      ],
+      "skills": [
+        "hardware_eng",
+        "fundraising"
+      ],
+      "desires": [
+        {
+          "id": "pitch_feedback",
+          "text": "get feedback on a pitch deck",
+          "category": "help",
+          "strength": 0.87,
+          "lapsesAt": 1791453239665
+        },
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.78,
+          "lapsesAt": 1800504875013
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          24,
+          35
+        ]
+      },
+      "socialEnergy": 0.21765577543010145,
+      "preferredGroupSize": 2,
+      "capacity": 0.4386684294071176,
+      "responsiveness": {
+        "latencyMedianMin": 85,
+        "latencySigma": 1,
+        "ignoreProb": 0.13534974342871642
+      },
+      "verbosity": 0.3565937640059521,
+      "style": "terse",
+      "flakiness": 0.1055251809844447,
+      "honesty": 0.9096195776364766,
+      "openness": 0.5219033308379171,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "basketball",
+        "board_games",
+        "startups",
+        "hardware"
+      ],
+      "statedSkills": [
+        "hardware_eng",
+        "fundraising"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "pitch_feedback",
+          "text": "get feedback on a pitch deck",
+          "category": "help",
+          "statedAt": 1789167600000
+        },
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1788649200000
+        }
+      ],
+      "claimedAge": 30,
+      "bio": "Yaretzi is a 30-year-old electrical engineer in Riverdale, Bronx, who works on low-power sensor products for a small NYC startup. She keeps her social circle tiny, favors one-on-one conversations, and spends off-time on pickup basketball, board games, and PCB projects. She is careful, direct, and more comfortable in small, structured settings.",
+      "voiceSample": "Scan my deck for weak slides."
+    },
+    "personaTexture": {
+      "occupation": "Lead hardware engineer",
+      "routine": "She wakes around 7am and sleeps around 12am, with Wed, Fri, and Sat evenings mostly open. Those evenings are for pickup basketball, small board-game sessions, or focused deck and hardware work.",
+      "availability": "Wed, Fri, Sat after 7:30; Sunday mornings if needed",
+      "voiceSamples": [
+        "Scan my deck for weak slides.",
+        "What should I ask a possible hardware collab?",
+        "Find 2 low-power sensor ideas for a side project."
+      ],
+      "offers": [
+        "I can do a 20-minute 1:1 deck review with direct notes.",
+        "I can swap PCB debug tips in a group capped at 4.",
+        "I can meet for pickup basketball, small teams only."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 4,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0023",
+    "trueAge": 30,
+    "birth": {
+      "date": "1996-03-31",
+      "localTime": "10:32",
+      "timeZone": "America/Los_Angeles",
+      "city": "Seattle, WA",
+      "latitude": 47.61,
+      "longitude": -122.33,
+      "utc": "1996-03-31T18:32:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Cancer",
+      "sunLongitude": 11.3187,
+      "ascendantLongitude": 101.6655
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0023/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 61545,
+      "sha256": "fde45b4e73e030083a1c763604ea86564ee0bb7b459becf034427232e5af707c"
+    }
+  ]
+}

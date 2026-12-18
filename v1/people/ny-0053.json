@@ -1,0 +1,662 @@
+{
+  "synthetic": true,
+  "id": "ny-0053",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0053",
+    "name": "Jamila Yarulu",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0086",
+    "joinedAt": 1789772400000,
+    "age": 72,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790085428054,
+        "lastSyncAt": 1791810256324,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Tribeca",
+      "borough": "Manhattan",
+      "bio": "I still practice dance steps in the kitchen in Tribeca. My favorite dinners run long enough for a second record and a story about where the wine came from 💃",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": [
+          "Hi! Can you help me plan Mon + Thu evenings? I want 1 regular dinner group, 1 writing group, and 1 founder coffee that stays light and useful 🍷📝😊"
+        ]
+      },
+      "routine": "She wakes around 8 and keeps a calm, repeatable week: mornings for writing and music, midday for volunteering or a cycling loop, and evenings reserved mostly for dinners, calls, and reading until around 12. She saves Mon and Thu evenings for group dinners or writing-group chats.",
+      "availability": "Monday and Thursday evenings after 7, plus Sunday mornings",
+      "contact": {
+        "phone": "+1-917-555-0180",
+        "email": "member+ny-0053@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 6,
+      "birth": {
+        "date": "1954-08-03",
+        "localTime": "05:46",
+        "timeZone": "America/Los_Angeles",
+        "city": "Los Angeles, CA",
+        "latitude": 34.05,
+        "longitude": -118.24,
+        "utc": "1954-08-03T12:46:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Leo",
+        "sunLongitude": 130.6345,
+        "ascendantLongitude": 125.7736
+      },
+      "detail": {
+        "background": "Jamila, 72, lives near Tribeca. Into dancing, natural wine.",
+        "personality": {
+          "motivation": "I take silly creative challenges surprisingly seriously.",
+          "firstImpression": "I can be a little theatrical when I'm trying to make someone laugh."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I warm up slowly and usually say more the second time.",
+            "facetId": "ny-0053:interview:01"
+          },
+          {
+            "question": "What part of dancing draws you in?",
+            "answer": "I'm curious about social dancing where it's fine to miss a step.",
+            "facetId": "ny-0053:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Tribeca",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10013"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0053:f00",
+      "memberId": "ny-0053",
+      "kind": "interest",
+      "value": "dancing",
+      "tags": [
+        "dancing",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789772400000,
+      "source": "chat",
+      "observedAt": 1789772400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0053:f01",
+      "memberId": "ny-0053",
+      "kind": "interest",
+      "value": "natural wine",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1789772400000,
+      "source": "chat",
+      "observedAt": 1790531640000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0053:f02",
+      "memberId": "ny-0053",
+      "kind": "skill",
+      "value": "gives sharp pitch-deck feedback",
+      "tags": [
+        "pitch_feedback",
+        "startups"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789772400000,
+      "source": "chat",
+      "observedAt": 1791290880000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0053:f03",
+      "memberId": "ny-0053",
+      "kind": "skill",
+      "value": "sings",
+      "tags": [
+        "vocals",
+        "rock_music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789772400000,
+      "source": "chat",
+      "observedAt": 1789998119999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0053:f04",
+      "memberId": "ny-0053",
+      "kind": "fact",
+      "value": "lives near Tribeca",
+      "tags": [
+        "neighborhood",
+        "tribeca"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789772400000,
+      "source": "chat",
+      "observedAt": 1790757360000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0053:f05",
+      "memberId": "ny-0053",
+      "kind": "availability_pattern",
+      "value": "Monday and Thursday evenings after 7, plus Sunday mornings",
+      "tags": [
+        "evening:mon",
+        "evening:thu",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789772400000,
+      "source": "chat",
+      "observedAt": 1791516600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0053:s06",
+      "memberId": "ny-0053",
+      "kind": "interest",
+      "value": "listens to a lot of rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.53,
+      "validFrom": 1787788977062,
+      "source": "spotify",
+      "observedAt": 1787788977062,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0053:interview:01",
+      "memberId": "ny-0053",
+      "kind": "trait",
+      "value": "I warm up slowly and usually say more the second time.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0053:interview:02",
+      "memberId": "ny-0053",
+      "kind": "interest",
+      "value": "I'm curious about social dancing where it's fine to miss a step.",
+      "tags": [
+        "dancing",
+        "social_dance"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0053:i0",
+      "memberId": "ny-0053",
+      "objective": "be part of a regular dinner group",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790031600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0053",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Tribeca",
+        "Financial District"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0053",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789772400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0053",
+      "to": "ny-0077",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1790589600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0053",
+      "to": "ny-0084",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1789772400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0053",
+      "to": "ny-0086",
+      "type": "knows",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1789772400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0053",
+      "to": "ny-0106",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1789772400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0053",
+      "to": "ny-0108",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1789772400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0053",
+      "to": "ny-0174",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1791680400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0053",
+      "type": "vouched_for",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1789772400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0053",
+    "name": "Jamila Yarulu",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:ideas_civic",
+    "routine": {
+      "wake": 8,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        4
+      ],
+      "homeArea": "Tribeca",
+      "workArea": "Financial District"
+    },
+    "relationships": [
+      {
+        "to": "ny-0077",
+        "type": "friend",
+        "closeness": 0.82
+      },
+      {
+        "to": "ny-0084",
+        "type": "friend",
+        "closeness": 0.42
+      },
+      {
+        "to": "ny-0086",
+        "type": "friend",
+        "closeness": 0.75
+      },
+      {
+        "to": "ny-0106",
+        "type": "friend",
+        "closeness": 0.56
+      },
+      {
+        "to": "ny-0108",
+        "type": "friend",
+        "closeness": 0.72
+      },
+      {
+        "to": "ny-0174",
+        "type": "friend",
+        "closeness": 0.64
+      }
+    ],
+    "hidden": {
+      "trueAge": 72,
+      "interests": [
+        "volunteering",
+        "writing",
+        "tennis",
+        "dancing",
+        "startups",
+        "wine"
+      ],
+      "skills": [
+        "pitch_feedback"
+      ],
+      "desires": [
+        {
+          "id": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "strength": 0.73,
+          "lapsesAt": 1891027806846
+        },
+        {
+          "id": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "strength": 0.61,
+          "lapsesAt": 1791256297269
+        },
+        {
+          "id": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "strength": 0.88,
+          "lapsesAt": 1861795689520
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          66,
+          78
+        ]
+      },
+      "socialEnergy": 0.2911526123745002,
+      "preferredGroupSize": 3,
+      "capacity": 0.46976944665347575,
+      "responsiveness": {
+        "latencyMedianMin": 55,
+        "latencySigma": 1,
+        "ignoreProb": 0.11444880842086408
+      },
+      "verbosity": 0.5956642503090028,
+      "style": "emoji-heavy",
+      "flakiness": 0.05467878955998323,
+      "honesty": 0.7335740425740369,
+      "openness": 0.3231576005210839,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "dancing",
+        "volunteering",
+        "wine",
+        "writing",
+        "tennis",
+        "rock_music",
+        "cycling",
+        "startups"
+      ],
+      "statedSkills": [
+        "pitch_feedback",
+        "vocals"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "statedAt": 1790031600000
+        },
+        {
+          "desireId": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "statedAt": 1790550000000
+        },
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1790636400000
+        }
+      ],
+      "claimedAge": 72,
+      "bio": "Jamila Yarulu (she/her), 72, lives in Tribeca and keeps a steady rhythm around dancing, natural wine, and a notebook full of half-finished songs. She often plans evening meetups near Washington Square Park and looks for groups that feel warm, lively, and regular.",
+      "voiceSample": "Hi! Can you help me plan Mon + Thu evenings? I want 1 regular dinner group, 1 writing group, and 1 founder coffee that stays light and useful 🍷📝😊"
+    },
+    "personaTexture": {
+      "occupation": "independent arts mentor",
+      "routine": "She wakes around 8 and keeps a calm, repeatable week: mornings for writing and music, midday for volunteering or a cycling loop, and evenings reserved mostly for dinners, calls, and reading until around 12. She saves Mon and Thu evenings for group dinners or writing-group chats.",
+      "availability": "Monday and Thursday evenings after 7, plus Sunday mornings",
+      "voiceSamples": [
+        "Hi! Can you help me plan Mon + Thu evenings? I want 1 regular dinner group, 1 writing group, and 1 founder coffee that stays light and useful 🍷📝😊",
+        "Please keep my week steady: wake around 8, sleep around 12, and leave room for dancing, tennis, cycling, rock music, and a short writing session 🎸🚴‍♀️🎾📖💃",
+        "I need a quick prep: 3 natural wine ideas, 1 writing prompt, and 1 way to give pitch-deck feedback that’s sharp but kind ✨🍇📄. Can you draft short replies?"
+      ],
+      "offers": [
+        "I can give short, sharp pitch-deck feedback before a founder’s next meeting.",
+        "I’ll help turn a rough dinner idea into a simple, doable plan.",
+        "I can sing a few lines at a cozy group event and keep the energy friendly."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 6,
+        "interests": [
+          "dancing",
+          "wine"
+        ],
+        "skills": [
+          "pitch_feedback",
+          "vocals"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790085428054,
+          "lastSyncAt": 1791810256324,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "ny-0053:s06": {
+          "truth": "wrong_inference",
+          "note": "shared account with a partner or family"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0053",
+    "trueAge": 72,
+    "birth": {
+      "date": "1954-08-03",
+      "localTime": "05:46",
+      "timeZone": "America/Los_Angeles",
+      "city": "Los Angeles, CA",
+      "latitude": 34.05,
+      "longitude": -118.24,
+      "utc": "1954-08-03T12:46:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Leo",
+      "sunLongitude": 130.6345,
+      "ascendantLongitude": 125.7736
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0053/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 70148,
+      "sha256": "57d6727b3d77b36a93c3b93ed3ddbe96b293897a5371e32568c1d70c00dfa5e6"
+    },
+    {
+      "path": "../images/ny-0053/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 83590,
+      "sha256": "ecdac353ca0189a8e7a4d1231175a8ea686a313975f9f60c82674ba104560ffc"
+    },
+    {
+      "path": "../images/ny-0053/03.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 60897,
+      "sha256": "54935038aac85e6a787882deb66f2693c64e321b3f775f1d211756a2d97a586c"
+    }
+  ]
+}

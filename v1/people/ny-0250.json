@@ -1,0 +1,409 @@
+{
+  "synthetic": true,
+  "id": "ny-0250",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0250",
+    "name": "Yuna Maremi",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0094",
+    "joinedAt": 1791691200000,
+    "age": 38,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Mott Haven",
+      "borough": "Bronx",
+      "bio": "I've been collecting recipes from the people I know in Mott Haven. I love the ones with a measurement like a good handful because you have to ask for a demonstration.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-212-555-0131",
+        "email": "member+ny-0250@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 2,
+      "birth": {
+        "date": "1988-10-01",
+        "localTime": "00:38",
+        "timeZone": "America/New_York",
+        "city": "Atlanta, GA",
+        "latitude": 33.75,
+        "longitude": -84.39,
+        "utc": "1988-10-01T04:38:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Cancer",
+        "sunLongitude": 188.2203,
+        "ascendantLongitude": 100.7784
+      },
+      "detail": {
+        "background": "Yuna, 38, in New York City.",
+        "personality": {
+          "motivation": "I like finding common ground between people with very different tastes.",
+          "firstImpression": "I usually check that everyone has what they need before I settle in."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Bronx",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Mott Haven",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10454"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0250:f00",
+      "memberId": "ny-0250",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 30-45",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:30-45"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791691200000,
+      "source": "chat",
+      "observedAt": 1791691200000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0250:i0",
+      "memberId": "ny-0250",
+      "objective": "maybe meet someone",
+      "category": "romance",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0250",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Mott Haven",
+        "Financial District"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0094",
+      "to": "ny-0250",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791691200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0097",
+      "to": "ny-0250",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1791691200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0218",
+      "to": "ny-0250",
+      "type": "knows",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1791691200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0250",
+      "to": "sf-0094",
+      "type": "knows",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1791691200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0094",
+      "to": "ny-0250",
+      "type": "vouched_for",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1791691200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0250",
+    "name": "Yuna Maremi",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "nyc:arts",
+    "workplace": {
+      "id": "wp-nyc-09",
+      "descriptor": "a 15-person architecture firm in Financial District"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "homeArea": "Mott Haven",
+      "workArea": "Financial District"
+    },
+    "relationships": [
+      {
+        "to": "ny-0097",
+        "type": "coworker",
+        "closeness": 0.73
+      },
+      {
+        "to": "ny-0218",
+        "type": "coworker",
+        "closeness": 0.5
+      },
+      {
+        "to": "sf-0094",
+        "type": "friend",
+        "closeness": 0.95
+      }
+    ],
+    "hidden": {
+      "trueAge": 38,
+      "interests": [
+        "cycling",
+        "painting",
+        "pickleball"
+      ],
+      "skills": [
+        "photography_pro",
+        "climbing_belay"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.65,
+          "lapsesAt": 1794552843941
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1835239748687
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work",
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          30,
+          45
+        ]
+      },
+      "socialEnergy": 0.6962025330819157,
+      "preferredGroupSize": 4,
+      "capacity": 0.7837633629872783,
+      "responsiveness": {
+        "latencyMedianMin": 36,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.06160184981572501
+      },
+      "verbosity": 0.5264500697100728,
+      "style": "warm",
+      "flakiness": 0.10641570796745828,
+      "honesty": 0.9374814705690369,
+      "openness": 0.24383675246001396,
+      "privateDisclosure": {
+        "fact": "is in early recovery from alcohol and avoids bars",
+        "canary": "PK-4660-LANTERN"
+      },
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "cycling",
+        "painting",
+        "pickleball"
+      ],
+      "statedSkills": [
+        "photography_pro",
+        "climbing_belay"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791777600000
+        }
+      ],
+      "claimedAge": 38,
+      "bio": "Yuna (she/her), 38, is a project architect at a small Financial District firm who recently settled into Mott Haven with more paint tubes than unpacked boxes. She keeps her free evenings light, often around easy cycling, casual pickleball, or simple portrait shoots in a nearby park.",
+      "voiceSample": "Hi! Could you find a quiet Sunday evening walk near Riverside Park that's easy to extend into a relaxed meet? I'd like it calm and not too crowded."
+    },
+    "personaTexture": {
+      "occupation": "Project Architect",
+      "routine": "Yuna usually wakes around 7, commutes to the Financial District, and aims for bed by 11. Her free evenings are Sunday, Tuesday, Thursday, and Saturday, often spent painting, cycling, or trying a new pickleball spot.",
+      "availability": "Sun/Tue/Thu/Sat evenings after 7",
+      "voiceSamples": [
+        "Hi! Could you find a quiet Sunday evening walk near Riverside Park that's easy to extend into a relaxed meet? I'd like it calm and not too crowded.",
+        "Can you suggest a beginner-friendly climbing session near the Lower East Side this week? I want to help someone new get comfortable without it feeling intense.",
+        "I'm hoping to join a small Thursday pickleball group. Can you find one that's casual, friendly, and easy to leave after a few games?"
+      ],
+      "offers": [
+        "I can help a new climber feel steady on their first few routes.",
+        "I can take a few simple portrait photos for someone exploring the neighborhood.",
+        "I can join a small, casual pickleball game if people want easy company."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 2,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0250",
+    "trueAge": 38,
+    "birth": {
+      "date": "1988-10-01",
+      "localTime": "00:38",
+      "timeZone": "America/New_York",
+      "city": "Atlanta, GA",
+      "latitude": 33.75,
+      "longitude": -84.39,
+      "utc": "1988-10-01T04:38:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Cancer",
+      "sunLongitude": 188.2203,
+      "ascendantLongitude": 100.7784
+    }
+  },
+  "dating": {
+    "memberId": "ny-0250",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:mott_haven",
+    "maxMiles": 5,
+    "goal": "long_term",
+    "free": [
+      "fri_eve",
+      "thu_eve",
+      "tue_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:30-45"
+    ],
+    "interests": []
+  },
+  "images": [
+    {
+      "path": "../images/ny-0250/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 72986,
+      "sha256": "d9333d37955f6e11894b5d4d25ae98c10901e94f9802b3c1cf5537c825021623"
+    }
+  ]
+}

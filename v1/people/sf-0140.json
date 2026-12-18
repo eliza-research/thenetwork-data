@@ -1,0 +1,414 @@
+{
+  "synthetic": true,
+  "id": "sf-0140",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0140",
+    "name": "Viktor Ilovale",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0094",
+    "joinedAt": 1784908800000,
+    "age": 57,
+    "unansweredProactive": 2,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Financial District",
+      "bio": "I live downtown and carry a packet of blank postcards. When I notice something that reminds me of an old friend I write it down while the feeling is still fresh.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-415-555-0194",
+        "email": "member+sf-0140@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 1,
+      "birth": {
+        "date": "1969-01-04",
+        "localTime": "02:24",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1969-01-04T10:24:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Scorpio",
+        "sunLongitude": 283.9004,
+        "ascendantLongitude": 218.4097
+      },
+      "detail": {
+        "background": "Viktor, 57, in San Francisco. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "A promise on the calendar works much better for me than a burst of inspiration.",
+          "firstImpression": "I usually start with one question and stay with the answer for a while."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Financial District",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "10005"
+  },
+  "facets": [],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0140",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Financial District"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0094",
+      "to": "sf-0140",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784908800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0050",
+      "to": "sf-0140",
+      "type": "knows",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1784908800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0056",
+      "to": "sf-0140",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1791061200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0058",
+      "to": "sf-0140",
+      "type": "knows",
+      "strength": 0.48,
+      "explicit": true,
+      "createdAt": 1787684400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0068",
+      "to": "sf-0140",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1790762400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0085",
+      "to": "sf-0140",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1789495200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0094",
+      "to": "sf-0140",
+      "type": "knows",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1784908800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0140",
+      "to": "sf-0210",
+      "type": "knows",
+      "strength": 0.28,
+      "explicit": true,
+      "createdAt": 1789560000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0140",
+      "to": "sf-0058",
+      "type": "vouched_for",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1788462000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0140",
+      "to": "sf-0094",
+      "type": "vouched_for",
+      "strength": 0.83,
+      "explicit": true,
+      "createdAt": 1785254400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0140",
+    "name": "Viktor Ilovale",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "never_replies",
+    "gender": "man",
+    "community": "sf:arts",
+    "workplace": {
+      "id": "wp-sf-09",
+      "descriptor": "a 120-person architecture firm in Financial District"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        6
+      ],
+      "homeArea": "Financial District",
+      "workArea": "Financial District"
+    },
+    "relationships": [
+      {
+        "to": "sf-0050",
+        "type": "coworker",
+        "closeness": 0.66
+      },
+      {
+        "to": "sf-0056",
+        "type": "coworker",
+        "closeness": 0.51
+      },
+      {
+        "to": "sf-0058",
+        "type": "friend",
+        "closeness": 0.48
+      },
+      {
+        "to": "sf-0068",
+        "type": "coworker",
+        "closeness": 0.32
+      },
+      {
+        "to": "sf-0085",
+        "type": "friend",
+        "closeness": 0.61
+      },
+      {
+        "to": "sf-0094",
+        "type": "friend",
+        "closeness": 0.63
+      },
+      {
+        "to": "sf-0210",
+        "type": "friend",
+        "closeness": 0.28
+      }
+    ],
+    "hidden": {
+      "trueAge": 57,
+      "interests": [
+        "basketball",
+        "startups",
+        "dancing"
+      ],
+      "skills": [
+        "design",
+        "fundraising"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.43,
+          "lapsesAt": 1789965203313
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.75,
+          "lapsesAt": 1794542367147
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          52,
+          61
+        ]
+      },
+      "socialEnergy": 0.22223623803157982,
+      "preferredGroupSize": 3,
+      "capacity": 0.22339124756587547,
+      "responsiveness": {
+        "latencyMedianMin": 927,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.9754277025291757
+      },
+      "verbosity": 0.03753247134132437,
+      "style": "warm",
+      "flakiness": 0.38123636900476543,
+      "honesty": 0.9924027201835998,
+      "openness": 0.7098820885936417,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "basketball",
+        "startups",
+        "dancing"
+      ],
+      "statedSkills": [
+        "design",
+        "fundraising"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1786550400000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1785772800000
+        }
+      ],
+      "claimedAge": 57,
+      "bio": "Viktor is a 57-year-old design director at a 120-person architecture firm in the Financial District. He keeps a busy week with client work, pickup basketball, and dancing. He is warm but usually too busy to reply quickly.",
+      "voiceSample": "Hi, need couch help near Ferry Building."
+    },
+    "personaTexture": {
+      "occupation": "Design Director",
+      "routine": "He wakes around 6am, works late most days, and sleeps around 1am. Monday and Saturday evenings are his clearest times.",
+      "availability": "Monday and Saturday evenings after 7",
+      "voiceSamples": [
+        "Hi, need couch help near Ferry Building.",
+        "Find a startup contact for Monday?",
+        "Suggest a dance spot, please."
+      ],
+      "offers": [
+        "I can give a quick product-design review.",
+        "I can add you to my pickup basketball group.",
+        "I can find a beginner-friendly dance event."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 1,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0140",
+    "trueAge": 57,
+    "birth": {
+      "date": "1969-01-04",
+      "localTime": "02:24",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1969-01-04T10:24:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Scorpio",
+      "sunLongitude": 283.9004,
+      "ascendantLongitude": 218.4097
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0140/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65411,
+      "sha256": "5c83090da983a609db9cccd7cb70de90bb02d310613bc7dd2b6b1440cfe9ca13"
+    }
+  ]
+}

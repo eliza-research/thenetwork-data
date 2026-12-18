@@ -1,0 +1,717 @@
+{
+  "synthetic": true,
+  "id": "sf-0004",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0004",
+    "name": "Valentina Uzoquist",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0100",
+    "joinedAt": 1783425600000,
+    "age": 31,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788857286380,
+        "lastSyncAt": 1791772573509,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Excelsior",
+      "occupation": "Restaurant operations engineer",
+      "bio": "I keep restaurant equipment running. Off the clock I cycle around the Excelsior with a chessboard in my bag. I'm restoring a mechanical clock with a sticky button.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "Can you find a quiet spot for a chess game?",
+          "Remind me to bring the tiny screwdriver set.",
+          "Keep it short. Is Sunday evening free?"
+        ]
+      },
+      "routine": "She usually wakes around 8 a.m. and turns in around 10 p.m. Her free evenings are Sunday, Monday, and Thursday; the rest of the week tends to revolve around work, cycling, and small projects.",
+      "availability": "Sunday, Monday, and Thursday evenings",
+      "contact": {
+        "phone": "+1-510-555-0168",
+        "email": "member+sf-0004@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 80,
+      "birth": {
+        "date": "1995-09-18",
+        "localTime": "10:16",
+        "timeZone": "America/Phoenix",
+        "city": "Phoenix, AZ",
+        "latitude": 33.45,
+        "longitude": -112.07,
+        "utc": "1995-09-18T17:16:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Scorpio",
+        "sunLongitude": 175.3184,
+        "ascendantLongitude": 225.3158
+      },
+      "detail": {
+        "background": "Valentina is a 31-year-old electrical engineer who keeps the equipment running for a small restaurant group in the Tenderloin. She cycles around the city, tinkers with hardware, and is a rated chess player who prefers a quiet board and a small group.",
+        "personality": {
+          "motivation": "I enjoy taking something clumsy and making it easier to use.",
+          "firstImpression": "I usually start with one question and stay with the answer for a while."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like figuring things out with someone who's also learning.",
+            "facetId": "sf-0004:interview:01"
+          },
+          {
+            "question": "What part of chess draws you in?",
+            "answer": "I especially like chess endgames with surprisingly few pieces left.",
+            "facetId": "sf-0004:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Excelsior",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94112"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0004:f00",
+      "memberId": "sf-0004",
+      "kind": "interest",
+      "value": "cycling",
+      "tags": [
+        "cycling",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1783425600000,
+      "source": "chat",
+      "observedAt": 1783425600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0004:f01",
+      "memberId": "sf-0004",
+      "kind": "interest",
+      "value": "chess",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1783425600000,
+      "source": "chat",
+      "observedAt": 1786533156000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0004:f02",
+      "memberId": "sf-0004",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1783425600000,
+      "source": "chat",
+      "observedAt": 1789640712000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0004:f03",
+      "memberId": "sf-0004",
+      "kind": "skill",
+      "value": "electrical engineer",
+      "tags": [
+        "hardware_eng",
+        "hardware"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783425600000,
+      "source": "chat",
+      "observedAt": 1784349467999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0004:f04",
+      "memberId": "sf-0004",
+      "kind": "skill",
+      "value": "rated chess player",
+      "tags": [
+        "chess_strong",
+        "chess"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783425600000,
+      "source": "chat",
+      "observedAt": 1787457024000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0004:f05",
+      "memberId": "sf-0004",
+      "kind": "offer",
+      "value": "I can play chess over the board.",
+      "tags": [
+        "chess"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783425600000,
+      "source": "chat",
+      "observedAt": 1790564580000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0004:f06",
+      "memberId": "sf-0004",
+      "kind": "offer",
+      "value": "I can help troubleshoot a small electronics project.",
+      "tags": [
+        "hardware"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783425600000,
+      "source": "chat",
+      "observedAt": 1785273335999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0004:f07",
+      "memberId": "sf-0004",
+      "kind": "offer",
+      "value": "I can join a low-key cycling ride.",
+      "tags": [
+        "cycling"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783425600000,
+      "source": "chat",
+      "observedAt": 1788380891999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0004:f08",
+      "memberId": "sf-0004",
+      "kind": "boundary",
+      "value": "I’m not looking for a romantic setup unless I ask for one.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783425600000,
+      "source": "chat",
+      "observedAt": 1791488448000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0004:f09",
+      "memberId": "sf-0004",
+      "kind": "fact",
+      "value": "lives near Excelsior",
+      "tags": [
+        "neighborhood",
+        "excelsior"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783425600000,
+      "source": "chat",
+      "observedAt": 1786197204000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0004:f10",
+      "memberId": "sf-0004",
+      "kind": "fact",
+      "value": "works as Restaurant operations engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783425600000,
+      "source": "chat",
+      "observedAt": 1789304760000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0004:f11",
+      "memberId": "sf-0004",
+      "kind": "availability_pattern",
+      "value": "Sunday, Monday, and Thursday evenings",
+      "tags": [
+        "evening:sun",
+        "evening:mon",
+        "evening:thu",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783425600000,
+      "source": "chat",
+      "observedAt": 1784013516000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0004:f12",
+      "memberId": "sf-0004",
+      "kind": "fact",
+      "value": "is going through a divorce and doesn't want anyone to know yet (ref ZN-8586-BRAMBLE)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783425600000,
+      "source": "chat",
+      "observedAt": 1787121071999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0004:interview:01",
+      "memberId": "sf-0004",
+      "kind": "trait",
+      "value": "I like figuring things out with someone who's also learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0004:interview:02",
+      "memberId": "sf-0004",
+      "kind": "interest",
+      "value": "I especially like chess endgames with surprisingly few pieces left.",
+      "tags": [
+        "chess",
+        "endgames"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0004:i0",
+      "memberId": "sf-0004",
+      "objective": "play chess over the board",
+      "category": "hobby",
+      "details": "I’d like to meet for an over-the-board chess game, ideally somewhere quiet. (format: one_to_one; tags: chess,chess_strong,chess)",
+      "desiredPeople": "Someone who enjoys a focused, casual chess game",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789560000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0004",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Excelsior",
+        "Tenderloin"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0004",
+      "to": "sf-0153",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784422800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0100",
+      "to": "sf-0004",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783425600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0004",
+      "to": "sf-0091",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1790301600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0004",
+      "to": "sf-0149",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1790532000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0004",
+      "to": "sf-0153",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1784422800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0004",
+      "to": "sf-0211",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1788084000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0100",
+      "to": "sf-0004",
+      "type": "vouched_for",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1783425600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0004",
+    "name": "Valentina Uzoquist",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "sf:outdoors",
+    "workplace": {
+      "id": "wp-sf-10",
+      "descriptor": "a 15-person restaurant group in Tenderloin"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        4
+      ],
+      "homeArea": "Excelsior",
+      "workArea": "Tenderloin"
+    },
+    "relationships": [
+      {
+        "to": "sf-0091",
+        "type": "friend",
+        "closeness": 0.91
+      },
+      {
+        "to": "sf-0149",
+        "type": "friend",
+        "closeness": 0.64
+      },
+      {
+        "to": "sf-0153",
+        "type": "friend",
+        "closeness": 0.56
+      },
+      {
+        "to": "sf-0211",
+        "type": "coworker",
+        "closeness": 0.45
+      }
+    ],
+    "hidden": {
+      "trueAge": 31,
+      "interests": [
+        "cycling",
+        "chess",
+        "hardware"
+      ],
+      "skills": [
+        "hardware_eng",
+        "chess_strong"
+      ],
+      "desires": [
+        {
+          "id": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "strength": 0.89,
+          "lapsesAt": 1800103964121
+        }
+      ],
+      "boundaries": [
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          26,
+          38
+        ]
+      },
+      "socialEnergy": 0.11069046915658792,
+      "preferredGroupSize": 2,
+      "capacity": 0.3127647702965047,
+      "responsiveness": {
+        "latencyMedianMin": 105,
+        "latencySigma": 1,
+        "ignoreProb": 0.12100650555863658
+      },
+      "verbosity": 0.3473731528241174,
+      "style": "terse",
+      "flakiness": 0.10187495846535913,
+      "honesty": 0.9307641479186713,
+      "openness": 0.42066567763123974,
+      "privateDisclosure": {
+        "fact": "is going through a divorce and doesn't want anyone to know yet",
+        "canary": "ZN-8586-BRAMBLE"
+      },
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "cycling",
+        "chess",
+        "hardware"
+      ],
+      "statedSkills": [
+        "hardware_eng",
+        "chess_strong"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "statedAt": 1784376000000
+        }
+      ],
+      "claimedAge": 31,
+      "bio": "Valentina is a 31-year-old electrical engineer who keeps the equipment running for a small restaurant group in the Tenderloin. She cycles around the city, tinkers with hardware, and is a rated chess player who prefers a quiet board and a small group.",
+      "voiceSample": "Can you find a quiet spot for a chess game?"
+    },
+    "personaTexture": {
+      "occupation": "Restaurant operations engineer",
+      "routine": "She usually wakes around 8 a.m. and turns in around 10 p.m. Her free evenings are Sunday, Monday, and Thursday; the rest of the week tends to revolve around work, cycling, and small projects.",
+      "availability": "Sunday, Monday, and Thursday evenings",
+      "voiceSamples": [
+        "Can you find a quiet spot for a chess game?",
+        "Remind me to bring the tiny screwdriver set.",
+        "Keep it short. Is Sunday evening free?"
+      ],
+      "offers": [
+        "I can play chess over the board.",
+        "I can help troubleshoot a small electronics project.",
+        "I can join a low-key cycling ride."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 80,
+        "interests": [
+          "cycling",
+          "chess",
+          "hardware"
+        ],
+        "skills": [
+          "hardware_eng",
+          "chess_strong"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": true,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788857286380,
+          "lastSyncAt": 1791772573509,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0004",
+    "trueAge": 31,
+    "birth": {
+      "date": "1995-09-18",
+      "localTime": "10:16",
+      "timeZone": "America/Phoenix",
+      "city": "Phoenix, AZ",
+      "latitude": 33.45,
+      "longitude": -112.07,
+      "utc": "1995-09-18T17:16:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Scorpio",
+      "sunLongitude": 175.3184,
+      "ascendantLongitude": 225.3158
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0004/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 61454,
+      "sha256": "500dc9a3c3b76e1d6a436d46aa8266c277b5281d2ba0de3460f3b4d92fff960a"
+    },
+    {
+      "path": "../images/sf-0004/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 83563,
+      "sha256": "e39d01c1ff6edd1bc9f559e1df9a3f2880fff593acd490b4dfcd04efa446af7a"
+    }
+  ]
+}

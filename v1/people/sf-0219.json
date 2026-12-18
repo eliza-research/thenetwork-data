@@ -1,0 +1,456 @@
+{
+  "synthetic": true,
+  "id": "sf-0219",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0219",
+    "name": "Hamza Solbury",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0077",
+    "joinedAt": 1791421200000,
+    "age": 28,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Japantown",
+      "bio": "I live in Japantown and love the family stories behind small wineries. I'd like to hear how other founders balance the demands of a young business with being home for dinner.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hey, can you find 2 founder chats near Japantown this week?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-415-555-0136",
+        "email": "member+sf-0219@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 11,
+      "birth": {
+        "date": "1998-05-31",
+        "localTime": "07:02",
+        "timeZone": "America/New_York",
+        "city": "Newark, NJ",
+        "latitude": 40.74,
+        "longitude": -74.17,
+        "utc": "1998-05-31T11:02:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Cancer",
+        "sunLongitude": 69.8005,
+        "ascendantLongitude": 91.8254
+      },
+      "detail": {
+        "background": "Hamza, 28, lives near Japantown. Into natural wine, parenting.",
+        "personality": {
+          "motivation": "Learning a little about something completely unfamiliar wakes me up.",
+          "firstImpression": "I usually check that everyone has what they need before I settle in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like figuring things out with someone who's also learning.",
+            "facetId": "sf-0219:interview:01"
+          },
+          {
+            "question": "What part of natural wine draws you in?",
+            "answer": "I keep coming back to how natural winemakers work with different harvests.",
+            "facetId": "sf-0219:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Japantown",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94115"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0219:f00",
+      "memberId": "sf-0219",
+      "kind": "interest",
+      "value": "natural wine",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1791421200000,
+      "source": "chat",
+      "observedAt": 1791421200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0219:f01",
+      "memberId": "sf-0219",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1791421200000,
+      "source": "chat",
+      "observedAt": 1791570384000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0219:f02",
+      "memberId": "sf-0219",
+      "kind": "fact",
+      "value": "lives near Japantown",
+      "tags": [
+        "neighborhood",
+        "japantown"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791421200000,
+      "source": "chat",
+      "observedAt": 1791719568000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0219:interview:01",
+      "memberId": "sf-0219",
+      "kind": "trait",
+      "value": "I like figuring things out with someone who's also learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0219:interview:02",
+      "memberId": "sf-0219",
+      "kind": "interest",
+      "value": "I keep coming back to how natural winemakers work with different harvests.",
+      "tags": [
+        "wine",
+        "natural_wine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0219:i0",
+      "memberId": "sf-0219",
+      "objective": "meet other founders",
+      "category": "professional",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791680400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0219",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Japantown",
+        "Mission Bay"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0077",
+      "to": "sf-0219",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791421200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0077",
+      "to": "sf-0219",
+      "type": "knows",
+      "strength": 0.97,
+      "explicit": true,
+      "createdAt": 1791421200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0203",
+      "to": "sf-0219",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1791421200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0077",
+      "to": "sf-0219",
+      "type": "vouched_for",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1791421200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0219",
+    "name": "Hamza Solbury",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:arts",
+    "routine": {
+      "wake": 9,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        3
+      ],
+      "homeArea": "Japantown",
+      "workArea": "Mission Bay"
+    },
+    "relationships": [
+      {
+        "to": "sf-0077",
+        "type": "friend",
+        "closeness": 0.97
+      },
+      {
+        "to": "sf-0203",
+        "type": "friend",
+        "closeness": 0.49
+      }
+    ],
+    "hidden": {
+      "trueAge": 28,
+      "interests": [
+        "wine",
+        "startups",
+        "parenting",
+        "film",
+        "photography"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "strength": 0.42,
+          "lapsesAt": 1816299184207
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          22,
+          35
+        ]
+      },
+      "socialEnergy": 0.6190326956906628,
+      "preferredGroupSize": 3,
+      "capacity": 0.44880182380269035,
+      "responsiveness": {
+        "latencyMedianMin": 28,
+        "latencySigma": 1,
+        "ignoreProb": 0.11414088726105635
+      },
+      "verbosity": 0.1505061317785721,
+      "style": "warm",
+      "flakiness": 0.08274553518657814,
+      "honesty": 0.9181640973780304,
+      "openness": 1,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "wine",
+        "startups",
+        "parenting",
+        "film",
+        "photography"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1791680400000
+        }
+      ],
+      "claimedAge": 28,
+      "bio": "Hamza is a 28-year-old product operations associate in Japantown with a settled week around a 9am start and bedtime near 12. He spends quiet evenings watching indie cinema, shooting 35mm neighborhood frames, and keeping a small shelf of natural wine labels. He’s also drawn to startup conversations and low-key parenting meetups.",
+      "voiceSample": "Hey, can you find 2 founder chats near Japantown this week?"
+    },
+    "personaTexture": {
+      "occupation": "Product operations associate",
+      "routine": "He starts around 9, works focused blocks through the day, and keeps Monday and Wednesday evenings for founder chats, a natural wine stop, or a short film screening. He usually finishes the day by 12.",
+      "availability": "Mon/Wed after 7",
+      "voiceSamples": [
+        "Hey, can you find 2 founder chats near Japantown this week?",
+        "Could you remind me to message the film-club lead after work?",
+        "Any natural wine tastings open Mon or Wed?"
+      ],
+      "offers": [
+        "I can do a short founder coffee chat and swap notes.",
+        "I can help draft a simple intro to another founder.",
+        "I can share a low-key natural wine and indie-film evening plan."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 11,
+        "interests": [
+          "wine",
+          "parenting"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0219",
+    "trueAge": 28,
+    "birth": {
+      "date": "1998-05-31",
+      "localTime": "07:02",
+      "timeZone": "America/New_York",
+      "city": "Newark, NJ",
+      "latitude": 40.74,
+      "longitude": -74.17,
+      "utc": "1998-05-31T11:02:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Cancer",
+      "sunLongitude": 69.8005,
+      "ascendantLongitude": 91.8254
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0219/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 70245,
+      "sha256": "28774ff8a7ce876d6c28d6ed474d7acdf76d1ce60564288cf8a8043d4748f6be"
+    },
+    {
+      "path": "../images/sf-0219/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 76781,
+      "sha256": "089d46108c813aeb16895568f2e69112f836635b52b4b54914ab443cede0db3a"
+    },
+    {
+      "path": "../images/sf-0219/03.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 57619,
+      "sha256": "d101b865ced4a508ae519ad3ee9b5e460f0daf68f9c24cedf3437174dd866325"
+    }
+  ]
+}

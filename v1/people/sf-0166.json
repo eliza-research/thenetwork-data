@@ -1,0 +1,757 @@
+{
+  "synthetic": true,
+  "id": "sf-0166",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0166",
+    "name": "Javier Quinanza",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0007",
+    "joinedAt": 1791399600000,
+    "age": 33,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "personal_website",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791625053816,
+        "lastSyncAt": 1791625053816,
+        "observations": 1
+      },
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "pending_confirmation",
+        "subject": "self",
+        "connectedAt": 1791703731776,
+        "observations": 0
+      },
+      {
+        "source": "strava",
+        "link": "found_profile",
+        "status": "rejected",
+        "subject": "self",
+        "connectedAt": 1791751578685,
+        "observations": 0
+      },
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "revoked",
+        "subject": "self",
+        "connectedAt": 1791545525369,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "North Beach",
+      "occupation": "Production Coordinator",
+      "bio": "I coordinate production in North Beach. When I paint I look for open space. Climbing has taught me to look just as carefully at the small holds around it.",
+      "bioSource": "member",
+      "voice": {
+        "style": "non-native English",
+        "samples": [
+          "Make message to climbing group: I need regular Tuesday partner, boulder with me, easy to moderate.",
+          "What can I do Saturday tonight near North Beach? I want natural wine and walk, not too loud."
+        ]
+      },
+      "routine": "He wakes around 7, works weekdays in Mission Bay, and keeps Tuesday and Saturday evenings free for climbing, wine, or pottery. He usually rests by 11 so the week stays light.",
+      "availability": "Tuesday and Saturday evenings after 7",
+      "contact": {
+        "phone": "+1-415-555-0121",
+        "email": "member+sf-0166@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 28,
+      "birth": {
+        "date": "1993-02-24",
+        "localTime": "08:12",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1993-02-24T16:12:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Aries",
+        "sunLongitude": 336.0647,
+        "ascendantLongitude": 8.3884
+      },
+      "detail": {
+        "background": "Javier, 33, lives near North Beach. Works as Production Coordinator. Into natural wine, tennis, bouldering and climbing.",
+        "personality": {
+          "motivation": "I find it easier to describe a memory through color or sound.",
+          "firstImpression": "I'll usually get things started with a suggestion."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "A concrete plan with a clear end time works best for me.",
+            "facetId": "sf-0166:interview:01"
+          },
+          {
+            "question": "What part of natural wine draws you in?",
+            "answer": "I'm curious about how natural winemakers work with different harvests.",
+            "facetId": "sf-0166:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "North Beach",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94133"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0166:f00",
+      "memberId": "sf-0166",
+      "kind": "interest",
+      "value": "natural wine",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1791399600000,
+      "source": "chat",
+      "observedAt": 1791399600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0166:f01",
+      "memberId": "sf-0166",
+      "kind": "interest",
+      "value": "tennis",
+      "tags": [
+        "tennis",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1791399600000,
+      "source": "chat",
+      "observedAt": 1791556776000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0166:f02",
+      "memberId": "sf-0166",
+      "kind": "interest",
+      "value": "bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1791399600000,
+      "source": "chat",
+      "observedAt": 1791713952000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0166:f03",
+      "memberId": "sf-0166",
+      "kind": "interest",
+      "value": "ceramics",
+      "tags": [
+        "ceramics",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1791399600000,
+      "source": "chat",
+      "observedAt": 1791446327999,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0166:f04",
+      "memberId": "sf-0166",
+      "kind": "interest",
+      "value": "painting",
+      "tags": [
+        "painting",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.84,
+      "validFrom": 1791399600000,
+      "source": "chat",
+      "observedAt": 1791603504000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0166:f05",
+      "memberId": "sf-0166",
+      "kind": "offer",
+      "value": "I can bring new climbers through warm-up and easy problems.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791399600000,
+      "source": "chat",
+      "observedAt": 1791760680000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0166:f06",
+      "memberId": "sf-0166",
+      "kind": "fact",
+      "value": "lives near North Beach",
+      "tags": [
+        "neighborhood",
+        "north_beach"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791399600000,
+      "source": "chat",
+      "observedAt": 1791493055999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0166:f07",
+      "memberId": "sf-0166",
+      "kind": "fact",
+      "value": "works as Production Coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791399600000,
+      "source": "chat",
+      "observedAt": 1791650231999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0166:f08",
+      "memberId": "sf-0166",
+      "kind": "availability_pattern",
+      "value": "Tuesday and Saturday evenings after 7",
+      "tags": [
+        "evening:tue",
+        "evening:sat",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791399600000,
+      "source": "chat",
+      "observedAt": 1791807408000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0166:s09",
+      "memberId": "sf-0166",
+      "kind": "skill",
+      "value": "throws pottery",
+      "tags": [
+        "pottery_wheel",
+        "ceramics"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1777958750502,
+      "source": "personal_website",
+      "observedAt": 1777958750502,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0166:interview:01",
+      "memberId": "sf-0166",
+      "kind": "trait",
+      "value": "A concrete plan with a clear end time works best for me.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0166:interview:02",
+      "memberId": "sf-0166",
+      "kind": "interest",
+      "value": "I'm curious about how natural winemakers work with different harvests.",
+      "tags": [
+        "wine",
+        "natural_wine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0166:i0",
+      "memberId": "sf-0166",
+      "objective": "find a regular climbing partner",
+      "category": "hobby",
+      "details": "I want a regular climbing partner who can meet me on Tuesday evenings and work on bouldering consistency. (format: one_to_one; tags: climbing,climbing_belay,climb)",
+      "desiredPeople": "A regular Tuesday-evening boulderer, beginner or intermediate, who likes short group sessions",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0166:i1",
+      "memberId": "sf-0166",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to make two or three new friends in the city for casual walks, pottery, or natural wine after work. (format: small_group; tags: friends)",
+      "desiredPeople": "A friendly local who is open to low-key creative hangouts",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0166",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "North Beach",
+        "Mission Bay"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0007",
+      "to": "sf-0166",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0007",
+      "to": "sf-0166",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0037",
+      "to": "sf-0166",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0080",
+      "to": "sf-0166",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0089",
+      "to": "sf-0166",
+      "type": "knows",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0162",
+      "to": "sf-0166",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0166",
+      "to": "sf-0203",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0166",
+      "to": "sf-0230",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0007",
+      "to": "sf-0166",
+      "type": "vouched_for",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0166",
+    "name": "Javier Quinanza",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "sf:arts",
+    "workplace": {
+      "id": "wp-sf-08",
+      "descriptor": "a 600-person independent film production company in Mission Bay"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        6
+      ],
+      "homeArea": "North Beach",
+      "workArea": "Mission Bay"
+    },
+    "relationships": [
+      {
+        "to": "sf-0007",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "sf-0037",
+        "type": "coworker",
+        "closeness": 0.56
+      },
+      {
+        "to": "sf-0080",
+        "type": "coworker",
+        "closeness": 0.33
+      },
+      {
+        "to": "sf-0089",
+        "type": "friend",
+        "closeness": 0.63
+      },
+      {
+        "to": "sf-0162",
+        "type": "coworker",
+        "closeness": 0.47
+      },
+      {
+        "to": "sf-0203",
+        "type": "coworker",
+        "closeness": 0.32
+      },
+      {
+        "to": "sf-0230",
+        "type": "coworker",
+        "closeness": 0.61
+      }
+    ],
+    "hidden": {
+      "trueAge": 33,
+      "interests": [
+        "wine",
+        "tennis",
+        "climbing",
+        "ceramics",
+        "painting"
+      ],
+      "skills": [
+        "pottery_wheel"
+      ],
+      "desires": [
+        {
+          "id": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "strength": 0.71,
+          "lapsesAt": 1825076565671
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1821525630272
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          26,
+          40
+        ]
+      },
+      "socialEnergy": 0.48625176756651456,
+      "preferredGroupSize": 4,
+      "capacity": 0.7830357308297986,
+      "responsiveness": {
+        "latencyMedianMin": 39,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.12555978159277642
+      },
+      "verbosity": 0.34443205924129094,
+      "style": "non-native English",
+      "flakiness": 0.1054956956023662,
+      "honesty": 0.934580323449336,
+      "openness": 0.6904513240353175,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "wine",
+        "tennis",
+        "climbing",
+        "ceramics",
+        "painting"
+      ],
+      "statedSkills": [
+        "pottery_wheel"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 33,
+      "bio": "Javier, 33, is a production coordinator at a 600-person independent film company in Mission Bay and has been in North Beach only a few months. He likes Tuesday evening bouldering near Dolores Park, Saturday natural wine walks, and shaping small pottery pieces at a shared studio. He is trying to build a small circle of people he can climb, paint, or talk with after work.",
+      "voiceSample": "Make message to climbing group: I need regular Tuesday partner, boulder with me, easy to moderate."
+    },
+    "personaTexture": {
+      "occupation": "Production Coordinator",
+      "routine": "He wakes around 7, works weekdays in Mission Bay, and keeps Tuesday and Saturday evenings free for climbing, wine, or pottery. He usually rests by 11 so the week stays light.",
+      "availability": "Tuesday and Saturday evenings after 7",
+      "voiceSamples": [
+        "Make message to climbing group: I need regular Tuesday partner, boulder with me, easy to moderate.",
+        "What can I do Saturday tonight near North Beach? I want natural wine and walk, not too loud.",
+        "Help me ask friend if he want to try ceramics first time, keep short and polite."
+      ],
+      "offers": [
+        "I can bring new climbers through warm-up and easy problems.",
+        "I can share a short list of natural wine places I like.",
+        "I can sit for a quick sketch or painting reference."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 28,
+        "interests": [
+          "wine",
+          "tennis",
+          "climbing",
+          "ceramics",
+          "painting"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "personal_website",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791625053816,
+          "lastSyncAt": 1791625053816,
+          "observations": 1
+        },
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "pending_confirmation",
+          "subject": "self",
+          "connectedAt": 1791703731776,
+          "observations": 0
+        },
+        {
+          "source": "strava",
+          "link": "found_profile",
+          "status": "rejected",
+          "subject": "self",
+          "connectedAt": 1791751578685,
+          "observations": 0
+        },
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "revoked",
+          "subject": "self",
+          "connectedAt": 1791545525369,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "sf-0166:s09": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0166",
+    "trueAge": 33,
+    "birth": {
+      "date": "1993-02-24",
+      "localTime": "08:12",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1993-02-24T16:12:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Aries",
+      "sunLongitude": 336.0647,
+      "ascendantLongitude": 8.3884
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0166/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 57608,
+      "sha256": "dd31eb17f2b4a9a14ce1d8c386bfa6150b56065bfe99b875b9b0610d49fb18dd"
+    }
+  ]
+}

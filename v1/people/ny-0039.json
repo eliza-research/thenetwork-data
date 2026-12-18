@@ -1,0 +1,653 @@
+{
+  "synthetic": true,
+  "id": "ny-0039",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0039",
+    "name": "Nalani Banooto",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0044",
+    "joinedAt": 1786233600000,
+    "age": 18,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788326628401,
+        "lastSyncAt": 1788326628401,
+        "observations": 4
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "East Village",
+      "borough": "Manhattan",
+      "bio": "i know a surprising amount about the history of fruit growing from reading old bottle labels. my more immediate concern is whether this couch can make the turn on the landing.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey find a couch-moving buddy for sat after 7"
+        ]
+      },
+      "contact": {
+        "phone": "+1-718-555-0125",
+        "email": "member+ny-0039@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 11,
+      "birth": {
+        "date": "2007-12-19",
+        "localTime": "11:33",
+        "timeZone": "America/New_York",
+        "city": "Newark, NJ",
+        "latitude": 40.74,
+        "longitude": -74.17,
+        "utc": "2007-12-19T16:33:00Z",
+        "sunSign": "Sagittarius",
+        "risingSign": "Pisces",
+        "sunLongitude": 267.3827,
+        "ascendantLongitude": 346.1432
+      },
+      "detail": {
+        "background": "Nalani, 18, in New York City. Into natural wine.",
+        "personality": {
+          "motivation": "My favorite way to learn a place is to take a different route back.",
+          "firstImpression": "I'm a bit of a daydreamer until someone starts telling a story."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i tend to get into the details of one topic at a time.",
+            "facetId": "ny-0039:interview:01"
+          },
+          {
+            "question": "What part of natural wine draws you in?",
+            "answer": "i especially like how natural winemakers work with different harvests.",
+            "facetId": "ny-0039:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "East Village",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10003"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0039:f00",
+      "memberId": "ny-0039",
+      "kind": "interest",
+      "value": "natural wine",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.76,
+      "validFrom": 1786233600000,
+      "source": "chat",
+      "observedAt": 1786233600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0039:f01",
+      "memberId": "ny-0039",
+      "kind": "boundary",
+      "value": "i skip networking-heavy events.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786233600000,
+      "source": "chat",
+      "observedAt": 1788302196000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0039:f02",
+      "memberId": "ny-0039",
+      "kind": "boundary",
+      "value": "i don't do romantic setups unless i ask first.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786233600000,
+      "source": "chat",
+      "observedAt": 1790370792000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0039:s03",
+      "memberId": "ny-0039",
+      "kind": "fact",
+      "value": "works as studio assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1787866003746,
+      "source": "linkedin",
+      "observedAt": 1787866003746,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0039:s04",
+      "memberId": "ny-0039",
+      "kind": "fact",
+      "value": "employer type: 20-person recording studio",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.82,
+      "validFrom": 1785800663856,
+      "source": "linkedin",
+      "observedAt": 1785800663856,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0039:s05",
+      "memberId": "ny-0039",
+      "kind": "fact",
+      "value": "junior-level career stage",
+      "tags": [
+        "seniority:junior"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.71,
+      "validFrom": 1772922923265,
+      "source": "linkedin",
+      "observedAt": 1772922923265,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0039:s06",
+      "memberId": "ny-0039",
+      "kind": "skill",
+      "value": "edits writing",
+      "tags": [
+        "writing_editor",
+        "writing"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.58,
+      "validFrom": 1779177173120,
+      "source": "linkedin",
+      "observedAt": 1779177173120,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0039:interview:01",
+      "memberId": "ny-0039",
+      "kind": "trait",
+      "value": "i tend to get into the details of one topic at a time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0039:interview:02",
+      "memberId": "ny-0039",
+      "kind": "interest",
+      "value": "i especially like how natural winemakers work with different harvests.",
+      "tags": [
+        "wine",
+        "natural_wine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0039:i0",
+      "memberId": "ny-0039",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789171200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0039",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "East Village",
+        "Lower East Side"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0044",
+      "to": "ny-0039",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786233600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0006",
+      "to": "ny-0039",
+      "type": "knows",
+      "strength": 0.35,
+      "explicit": true,
+      "createdAt": 1789099200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0039",
+      "to": "ny-0044",
+      "type": "knows",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1786233600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0039",
+      "to": "ny-0051",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1786233600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0039",
+      "to": "ny-0157",
+      "type": "knows",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1786233600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0039",
+      "to": "ny-0161",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1786233600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0039",
+      "to": "ny-0183",
+      "type": "knows",
+      "strength": 0.36,
+      "explicit": true,
+      "createdAt": 1786233600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0039",
+      "to": "ny-0203",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1791255600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0039",
+      "to": "ny-0051",
+      "type": "vouched_for",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1786579200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0044",
+      "to": "ny-0039",
+      "type": "vouched_for",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1786233600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0039",
+    "name": "Nalani Banooto",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:music",
+    "workplace": {
+      "id": "wp-nyc-22",
+      "descriptor": "a 20-person recording studio in Lower East Side"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "homeArea": "East Village",
+      "workArea": "Lower East Side"
+    },
+    "relationships": [
+      {
+        "to": "ny-0006",
+        "type": "friend",
+        "closeness": 0.35
+      },
+      {
+        "to": "ny-0044",
+        "type": "friend",
+        "closeness": 0.58
+      },
+      {
+        "to": "ny-0051",
+        "type": "friend",
+        "closeness": 0.55
+      },
+      {
+        "to": "ny-0157",
+        "type": "coworker",
+        "closeness": 0.58
+      },
+      {
+        "to": "ny-0161",
+        "type": "friend",
+        "closeness": 0.56
+      },
+      {
+        "to": "ny-0183",
+        "type": "friend",
+        "closeness": 0.36
+      },
+      {
+        "to": "ny-0203",
+        "type": "coworker",
+        "closeness": 0.53
+      }
+    ],
+    "hidden": {
+      "trueAge": 18,
+      "interests": [
+        "live_music",
+        "sailing",
+        "ceramics",
+        "electronic_music"
+      ],
+      "skills": [
+        "sailing_instructor",
+        "pottery_wheel"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.94,
+          "lapsesAt": 1789675179920
+        }
+      ],
+      "boundaries": [
+        "no networking-heavy events",
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          27
+        ]
+      },
+      "socialEnergy": 0.6931181361756947,
+      "preferredGroupSize": 3,
+      "capacity": 0.6797074008826569,
+      "responsiveness": {
+        "latencyMedianMin": 47,
+        "latencySigma": 1,
+        "ignoreProb": 0.10352721221211308
+      },
+      "verbosity": 0.3508672039179285,
+      "style": "lowercase-casual",
+      "flakiness": 0.06095467330824866,
+      "honesty": 0.7409569873823785,
+      "openness": 0.7256201542094199,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "sailing",
+        "live_music",
+        "electronic_music",
+        "wine"
+      ],
+      "statedSkills": [
+        "sailing_instructor",
+        "pottery_wheel"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1786579200000
+        }
+      ],
+      "claimedAge": 18,
+      "bio": "She works as a studio assistant at a 20-person recording studio in the Lower East Side, tagging stems and setting up microphones for sessions. In East Village, she keeps a steady evening block for electronic shows and plans small sailing practice on the Hudson. She also follows natural wine lists before choosing a post-show stop.",
+      "voiceSample": "hey find a couch-moving buddy for sat after 7"
+    },
+    "personaTexture": {
+      "occupation": "studio assistant",
+      "routine": "Wakes around 6, works at the Lower East Side studio most days, and keeps wed–sat evenings open for shows or pottery. Sleeps around 10.",
+      "availability": "wed–sat after 7",
+      "voiceSamples": [
+        "hey find a couch-moving buddy for sat after 7",
+        "any electronic shows wed–fri near the high line?",
+        "remind me to practice pottery wed night before a show"
+      ],
+      "offers": [
+        "i can help tie basic sailing knots",
+        "i can show someone pottery wheel basics",
+        "i can spot a small move if u have moving straps"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 11,
+        "interests": [
+          "wine"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788326628401,
+          "lastSyncAt": 1788326628401,
+          "observations": 4
+        }
+      ],
+      "observationTruth": {
+        "ny-0039:s03": {
+          "truth": "correct"
+        },
+        "ny-0039:s04": {
+          "truth": "correct"
+        },
+        "ny-0039:s05": {
+          "truth": "correct"
+        },
+        "ny-0039:s06": {
+          "truth": "wrong_inference",
+          "note": "endorsement from a colleague, not a real skill"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0039",
+    "trueAge": 18,
+    "birth": {
+      "date": "2007-12-19",
+      "localTime": "11:33",
+      "timeZone": "America/New_York",
+      "city": "Newark, NJ",
+      "latitude": 40.74,
+      "longitude": -74.17,
+      "utc": "2007-12-19T16:33:00Z",
+      "sunSign": "Sagittarius",
+      "risingSign": "Pisces",
+      "sunLongitude": 267.3827,
+      "ascendantLongitude": 346.1432
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0039/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59561,
+      "sha256": "8b904bfb4bc3d75b0c1474526c787bbc04f99fdb0df41e288b3284e6646bfb59"
+    },
+    {
+      "path": "../images/ny-0039/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 89391,
+      "sha256": "0ddafccf58f714b3782c9fc8ffd942149e65f71ef7d90d4e02bd58ed6d81d885"
+    }
+  ]
+}

@@ -1,0 +1,866 @@
+{
+  "synthetic": true,
+  "id": "ny-0040",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0040",
+    "name": "Ezra Corovic",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "professional"
+      ],
+      "quietHours": [
+        1,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0249",
+    "joinedAt": 1785402000000,
+    "age": 25,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "instagram",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787230605551,
+        "lastSyncAt": 1791638730717,
+        "observations": 4
+      },
+      {
+        "source": "x",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1786104207596,
+        "lastSyncAt": 1786104207596,
+        "observations": 4
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Chelsea",
+      "borough": "Manhattan",
+      "occupation": "Product designer",
+      "bio": "I climb, play pickleball and write down scraps of conversation outside Chelsea shows. At work I design products. I'm curious which early ideas other founders decided to throw out.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "tighten slide 4 less fluff",
+          "what is the clearest why now line"
+        ]
+      },
+      "routine": "Wakes around 8am, works mornings, boulders or writes after lunch, and leaves for a San Francisco trip about two weeks out. Mon/Tue/Thu/Fri evenings are usually free in Chelsea.",
+      "availability": "Mon/Tue/Thu/Fri after 7",
+      "contact": {
+        "phone": "+1-347-555-0151",
+        "email": "member+ny-0040@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 23,
+      "birth": {
+        "date": "2000-12-29",
+        "localTime": "12:35",
+        "timeZone": "America/New_York",
+        "city": "Miami, FL",
+        "latitude": 25.76,
+        "longitude": -80.19,
+        "utc": "2000-12-29T17:35:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Aries",
+        "sunLongitude": 278.326,
+        "ascendantLongitude": 16.4744
+      },
+      "detail": {
+        "background": "Ezra, 25, lives near Chelsea. Works as Product designer. Into writing, pickleball, bouldering and climbing.",
+        "personality": {
+          "motivation": "I like a project I can build in small pieces over several months.",
+          "firstImpression": "I say what I think pretty quickly, then catch up on the introductions."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I enjoy being a beginner alongside somebody else.",
+            "facetId": "ny-0040:interview:01"
+          },
+          {
+            "question": "What part of pickleball draws you in?",
+            "answer": "I keep coming back to casual doubles pickleball where teams rotate.",
+            "facetId": "ny-0040:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Chelsea",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10011"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0040:f00",
+      "memberId": "ny-0040",
+      "kind": "interest",
+      "value": "writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1785402000000,
+      "source": "chat",
+      "observedAt": 1785402000000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0040:f01",
+      "memberId": "ny-0040",
+      "kind": "interest",
+      "value": "pickleball",
+      "tags": [
+        "pickleball",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785402000000,
+      "source": "chat",
+      "observedAt": 1787778288000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0040:f02",
+      "memberId": "ny-0040",
+      "kind": "interest",
+      "value": "bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.71,
+      "validFrom": 1785402000000,
+      "source": "chat",
+      "observedAt": 1790154576000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0040:f03",
+      "memberId": "ny-0040",
+      "kind": "interest",
+      "value": "going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.83,
+      "validFrom": 1785402000000,
+      "source": "chat",
+      "observedAt": 1786108463999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0040:f04",
+      "memberId": "ny-0040",
+      "kind": "skill",
+      "value": "product designer",
+      "tags": [
+        "design",
+        "startups"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785402000000,
+      "source": "chat",
+      "observedAt": 1788484752000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0040:f05",
+      "memberId": "ny-0040",
+      "kind": "offer",
+      "value": "I can cut a pitch deck down to its strongest 8 slides.",
+      "tags": [
+        "pitch_feedback"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785402000000,
+      "source": "chat",
+      "observedAt": 1790861040000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0040:f06",
+      "memberId": "ny-0040",
+      "kind": "fact",
+      "value": "lives near Chelsea",
+      "tags": [
+        "neighborhood",
+        "chelsea"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785402000000,
+      "source": "chat",
+      "observedAt": 1786814927999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0040:f07",
+      "memberId": "ny-0040",
+      "kind": "fact",
+      "value": "works as Product designer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785402000000,
+      "source": "chat",
+      "observedAt": 1789191215999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0040:f08",
+      "memberId": "ny-0040",
+      "kind": "availability_pattern",
+      "value": "Mon/Tue/Thu/Fri after 7",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:thu",
+        "evening:fri",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785402000000,
+      "source": "chat",
+      "observedAt": 1791567504000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0040:s09",
+      "memberId": "ny-0040",
+      "kind": "interest",
+      "value": "posts photos of hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.78,
+      "validFrom": 1788936080029,
+      "source": "instagram",
+      "observedAt": 1788936080029,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0040:s10",
+      "memberId": "ny-0040",
+      "kind": "interest",
+      "value": "posts photos of gardening",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.43,
+      "validFrom": 1786464575879,
+      "source": "instagram",
+      "observedAt": 1786464575879,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0040:s11",
+      "memberId": "ny-0040",
+      "kind": "fact",
+      "value": "often posts from around Chelsea",
+      "tags": [
+        "place",
+        "chelsea"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1781500560696,
+      "source": "instagram",
+      "observedAt": 1781500560696,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0040:s12",
+      "memberId": "ny-0040",
+      "kind": "trait",
+      "value": "desk setups and conference badges",
+      "tags": [
+        "aesthetic",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.67,
+      "validFrom": 1789579948486,
+      "source": "instagram",
+      "observedAt": 1789579948486,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0040:s13",
+      "memberId": "ny-0040",
+      "kind": "interest",
+      "value": "posts about startups",
+      "tags": [
+        "startups",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.74,
+      "validFrom": 1785475067098,
+      "source": "x",
+      "observedAt": 1785475067098,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0040:s14",
+      "memberId": "ny-0040",
+      "kind": "interest",
+      "value": "posts about writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1779817448366,
+      "source": "x",
+      "observedAt": 1779817448366,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0040:s15",
+      "memberId": "ny-0040",
+      "kind": "interest",
+      "value": "posts about film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.82,
+      "validFrom": 1768932224584,
+      "source": "x",
+      "observedAt": 1768932224584,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0040:s16",
+      "memberId": "ny-0040",
+      "kind": "interest",
+      "value": "posts about reading fiction",
+      "tags": [
+        "books",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1785242236045,
+      "source": "x",
+      "observedAt": 1785242236045,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0040:interview:01",
+      "memberId": "ny-0040",
+      "kind": "trait",
+      "value": "I enjoy being a beginner alongside somebody else.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0040:interview:02",
+      "memberId": "ny-0040",
+      "kind": "interest",
+      "value": "I keep coming back to casual doubles pickleball where teams rotate.",
+      "tags": [
+        "pickleball",
+        "doubles"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0040:i0",
+      "memberId": "ny-0040",
+      "objective": "get feedback on a pitch deck",
+      "category": "help",
+      "details": "I want feedback on my pitch deck, especially how the problem and why-now slides land. (format: one_to_one; tags: startups,pitch_feedback,fundraising)",
+      "desiredPeople": "founders who can critique pitch decks",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1786093200000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0040:i1",
+      "memberId": "ny-0040",
+      "objective": "meet other founders",
+      "category": "professional",
+      "details": "I'd like to meet other founders building writing or product tools to compare notes on early workflows. (format: small_group; tags: startups,fundraising,design,founders)",
+      "desiredPeople": "founders building writing or product tools",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791536400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0040",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Chelsea"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0040",
+      "to": "ny-0194",
+      "type": "blocked",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1791046800000,
+      "relation": "block"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0249",
+      "to": "ny-0040",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785402000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0040",
+      "to": "ny-0124",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1785402000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0040",
+      "to": "sf-0009",
+      "type": "knows",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1790514000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0040",
+      "to": "sf-0025",
+      "type": "knows",
+      "strength": 0.36,
+      "explicit": true,
+      "createdAt": 1789776000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0040",
+      "to": "sf-0059",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1790809200000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0040",
+    "name": "Ezra Corovic",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "man",
+    "community": "nyc:outdoors",
+    "routine": {
+      "wake": 8,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "homeArea": "Chelsea",
+      "workArea": "Chelsea"
+    },
+    "relationships": [
+      {
+        "to": "ny-0124",
+        "type": "friend",
+        "closeness": 0.72
+      },
+      {
+        "to": "sf-0009",
+        "type": "friend",
+        "closeness": 0.84
+      },
+      {
+        "to": "sf-0025",
+        "type": "friend",
+        "closeness": 0.36
+      },
+      {
+        "to": "sf-0059",
+        "type": "friend",
+        "closeness": 0.71
+      }
+    ],
+    "hidden": {
+      "trueAge": 25,
+      "interests": [
+        "startups",
+        "hiking",
+        "writing",
+        "film",
+        "climbing",
+        "pickleball"
+      ],
+      "skills": [
+        "design",
+        "writing_editor"
+      ],
+      "desires": [
+        {
+          "id": "pitch_feedback",
+          "text": "get feedback on a pitch deck",
+          "category": "help",
+          "strength": 0.93,
+          "lapsesAt": 1787206565858
+        },
+        {
+          "id": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "strength": 0.94,
+          "lapsesAt": 1858629486835
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          21,
+          32
+        ]
+      },
+      "socialEnergy": 0.4826943814436328,
+      "preferredGroupSize": 3,
+      "capacity": 0.5737187829098038,
+      "responsiveness": {
+        "latencyMedianMin": 86,
+        "latencySigma": 1,
+        "ignoreProb": 0.09632961432542098
+      },
+      "verbosity": 0.3253840363756075,
+      "style": "terse",
+      "flakiness": 0.1151055976066073,
+      "honesty": 0.6824243266484701,
+      "openness": 0.6435432950280872,
+      "privateDisclosure": {
+        "fact": "has a chronic illness that limits late nights",
+        "canary": "CL-4372-QUILL"
+      },
+      "trips": [
+        {
+          "city": "sf",
+          "fromDay": 15,
+          "toDay": 21
+        }
+      ],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "writing",
+        "startups",
+        "pickleball",
+        "film",
+        "climbing",
+        "live_music"
+      ],
+      "statedSkills": [
+        "design",
+        "writing_editor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "pitch_feedback",
+          "text": "get feedback on a pitch deck",
+          "category": "help",
+          "statedAt": 1786093200000
+        },
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1786352400000
+        }
+      ],
+      "claimedAge": 25,
+      "bio": "Ezra Corovic is a 25-year-old product designer in Chelsea who builds interfaces for early-stage startup ideas and edits founder copy. He splits time between Manhattan and San Francisco, often working near his Chelsea base and using evenings for bouldering, film, or shows near the High Line. He is currently sharpening a pitch deck before a trip to the West Coast.",
+      "voiceSample": "tighten slide 4 less fluff"
+    },
+    "personaTexture": {
+      "occupation": "Product designer",
+      "routine": "Wakes around 8am, works mornings, boulders or writes after lunch, and leaves for a San Francisco trip about two weeks out. Mon/Tue/Thu/Fri evenings are usually free in Chelsea.",
+      "availability": "Mon/Tue/Thu/Fri after 7",
+      "voiceSamples": [
+        "tighten slide 4 less fluff",
+        "what is the clearest why now line",
+        "make founder intro 25 words max"
+      ],
+      "offers": [
+        "I can cut a pitch deck down to its strongest 8 slides.",
+        "I can edit a founder bio until it sounds human.",
+        "I can meet for a short bouldering session in Chelsea."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 23,
+        "interests": [
+          "writing",
+          "pickleball",
+          "climbing",
+          "live_music"
+        ],
+        "skills": [
+          "design"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "instagram",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787230605551,
+          "lastSyncAt": 1791638730717,
+          "observations": 4
+        },
+        {
+          "source": "x",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1786104207596,
+          "lastSyncAt": 1786104207596,
+          "observations": 4
+        }
+      ],
+      "observationTruth": {
+        "ny-0040:s09": {
+          "truth": "correct"
+        },
+        "ny-0040:s10": {
+          "truth": "wrong_inference",
+          "note": "a friend's hobby they appear in"
+        },
+        "ny-0040:s11": {
+          "truth": "correct"
+        },
+        "ny-0040:s12": {
+          "truth": "correct"
+        },
+        "ny-0040:s13": {
+          "truth": "correct"
+        },
+        "ny-0040:s14": {
+          "truth": "correct"
+        },
+        "ny-0040:s15": {
+          "truth": "correct"
+        },
+        "ny-0040:s16": {
+          "truth": "wrong_inference",
+          "note": "replies to friends' threads, not their own interest"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0040",
+    "trueAge": 25,
+    "birth": {
+      "date": "2000-12-29",
+      "localTime": "12:35",
+      "timeZone": "America/New_York",
+      "city": "Miami, FL",
+      "latitude": 25.76,
+      "longitude": -80.19,
+      "utc": "2000-12-29T17:35:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Aries",
+      "sunLongitude": 278.326,
+      "ascendantLongitude": 16.4744
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0040/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 58940,
+      "sha256": "0920a0722ca53156166ea6c0719b1eb681c8c826cf290a3180fbfae20861ee07"
+    },
+    {
+      "path": "../images/ny-0040/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 78587,
+      "sha256": "978d06008b3cf6339d7f4662b6916cb3a6caf5f71a2e2dbbab806078c06d0628"
+    }
+  ]
+}

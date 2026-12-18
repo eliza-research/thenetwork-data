@@ -1,0 +1,706 @@
+{
+  "synthetic": true,
+  "id": "sf-0154",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0154",
+    "name": "Leif Zelani",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0165",
+    "joinedAt": 1786024800000,
+    "age": 39,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791105425418,
+        "lastSyncAt": 1791627767163,
+        "observations": 1
+      },
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "pending_confirmation",
+        "subject": "self",
+        "connectedAt": 1788294358328,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Chinatown",
+      "occupation": "security engineer",
+      "bio": "i'm a security engineer in chinatown. i read about old city layouts when the house gets quiet. right now a floor plan showing how the couch got inside would be useful.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "remind me to text about the couch move before sunday",
+          "find a quiet spot near dolores park for an evening walk"
+        ]
+      },
+      "routine": "He wakes around 6, works in Mission Bay most weekdays, and keeps Sunday and Thursday evenings open for errands, climbing, or reading. He usually sleeps around 10.",
+      "availability": "Sunday and Thursday evenings after 6, or other weeknights after 7",
+      "contact": {
+        "phone": "+1-415-555-0156",
+        "email": "member+sf-0154@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 12,
+      "birth": {
+        "date": "1987-03-11",
+        "localTime": "05:29",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1987-03-11T13:29:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Aquarius",
+        "sunLongitude": 350.4398,
+        "ascendantLongitude": 326.1105
+      },
+      "detail": {
+        "background": "Leif, 39, lives near Chinatown. Works as security engineer. Into hardware hacking, urbanism and housing, parenting.",
+        "personality": {
+          "motivation": "I find it easier to describe a memory through color or sound.",
+          "firstImpression": "My first contribution is usually an idea for doing things a little differently."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i like staying with one question for a good long while.",
+            "facetId": "sf-0154:interview:01"
+          },
+          {
+            "question": "What part of urbanism and housing draws you in?",
+            "answer": "lately i've been into how street design changes a walk to the bus stop.",
+            "facetId": "sf-0154:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Chinatown",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "10013"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0154:f00",
+      "memberId": "sf-0154",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1786024800000,
+      "source": "chat",
+      "observedAt": 1786024800000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0154:f01",
+      "memberId": "sf-0154",
+      "kind": "interest",
+      "value": "urbanism and housing",
+      "tags": [
+        "urbanism",
+        "civic"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.83,
+      "validFrom": 1786024800000,
+      "source": "chat",
+      "observedAt": 1788170652000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0154:f02",
+      "memberId": "sf-0154",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.77,
+      "validFrom": 1786024800000,
+      "source": "chat",
+      "observedAt": 1790316504000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0154:f03",
+      "memberId": "sf-0154",
+      "kind": "interest",
+      "value": "reading fiction",
+      "tags": [
+        "books",
+        "ideas"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1786024800000,
+      "source": "chat",
+      "observedAt": 1786662755999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0154:f04",
+      "memberId": "sf-0154",
+      "kind": "offer",
+      "value": "i can help a beginner feel steadier on their first boulder problems",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786024800000,
+      "source": "chat",
+      "observedAt": 1788808608000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0154:f05",
+      "memberId": "sf-0154",
+      "kind": "boundary",
+      "value": "i don't do early mornings, so keep things after my usual routine.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786024800000,
+      "source": "chat",
+      "observedAt": 1790954460000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0154:f06",
+      "memberId": "sf-0154",
+      "kind": "fact",
+      "value": "lives near Chinatown",
+      "tags": [
+        "neighborhood",
+        "chinatown"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786024800000,
+      "source": "chat",
+      "observedAt": 1787300711999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0154:f07",
+      "memberId": "sf-0154",
+      "kind": "fact",
+      "value": "works as security engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786024800000,
+      "source": "chat",
+      "observedAt": 1789446563999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0154:f08",
+      "memberId": "sf-0154",
+      "kind": "availability_pattern",
+      "value": "Sunday and Thursday evenings after 6, or other weeknights after 7",
+      "tags": [
+        "evening:sun",
+        "evening:thu",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786024800000,
+      "source": "chat",
+      "observedAt": 1791592416000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0154:s09",
+      "memberId": "sf-0154",
+      "kind": "availability_pattern",
+      "value": "calendar usually free thu evenings",
+      "tags": [
+        "evening:thu"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1786000883917,
+      "source": "google_calendar",
+      "observedAt": 1786000883917,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0154:interview:01",
+      "memberId": "sf-0154",
+      "kind": "trait",
+      "value": "i like staying with one question for a good long while.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0154:interview:02",
+      "memberId": "sf-0154",
+      "kind": "interest",
+      "value": "lately i've been into how street design changes a walk to the bus stop.",
+      "tags": [
+        "urbanism",
+        "pedestrian_design"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0154:i0",
+      "memberId": "sf-0154",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "i need a couple of quick people to help me move a couch upstairs to my chinatown apartment. (format: small_group; tags: moving_help)",
+      "desiredPeople": "someone available for a sunday or thursday evening couch move",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789653600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0154",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Chinatown",
+        "Mission Bay"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0154",
+      "to": "sf-0101",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789628400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0165",
+      "to": "sf-0154",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786024800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0046",
+      "to": "sf-0154",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1786024800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0070",
+      "to": "sf-0154",
+      "type": "knows",
+      "strength": 0.26,
+      "explicit": true,
+      "createdAt": 1786024800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0154",
+      "to": "sf-0182",
+      "type": "knows",
+      "strength": 0.35,
+      "explicit": true,
+      "createdAt": 1786024800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0154",
+      "to": "sf-0183",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1789088400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0154",
+      "to": "sf-0186",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1786024800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0154",
+      "to": "sf-0238",
+      "type": "knows",
+      "strength": 0.27,
+      "explicit": true,
+      "createdAt": 1786024800000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0154",
+    "name": "Leif Zelani",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:ideas_civic",
+    "workplace": {
+      "id": "wp-sf-02",
+      "descriptor": "a 15-person fintech company in Mission Bay"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        4
+      ],
+      "homeArea": "Chinatown",
+      "workArea": "Mission Bay"
+    },
+    "relationships": [
+      {
+        "to": "sf-0046",
+        "type": "coworker",
+        "closeness": 0.41
+      },
+      {
+        "to": "sf-0070",
+        "type": "friend",
+        "closeness": 0.26
+      },
+      {
+        "to": "sf-0182",
+        "type": "friend",
+        "closeness": 0.35
+      },
+      {
+        "to": "sf-0183",
+        "type": "friend",
+        "closeness": 0.56
+      },
+      {
+        "to": "sf-0186",
+        "type": "coworker",
+        "closeness": 0.32
+      },
+      {
+        "to": "sf-0238",
+        "type": "friend",
+        "closeness": 0.27
+      }
+    ],
+    "hidden": {
+      "trueAge": 39,
+      "interests": [
+        "hardware",
+        "urbanism",
+        "climbing",
+        "parenting",
+        "books"
+      ],
+      "skills": [
+        "climbing_belay"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.8,
+          "lapsesAt": 1790845890988
+        }
+      ],
+      "boundaries": [
+        "no networking-heavy events",
+        "no early mornings"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          31,
+          45
+        ]
+      },
+      "socialEnergy": 0.5940215812239823,
+      "preferredGroupSize": 3,
+      "capacity": 0.44555576255566137,
+      "responsiveness": {
+        "latencyMedianMin": 68,
+        "latencySigma": 1,
+        "ignoreProb": 0.056371107904073736
+      },
+      "verbosity": 0.5819855024479896,
+      "style": "lowercase-casual",
+      "flakiness": 0.059844983727266474,
+      "honesty": 0.8906678641680628,
+      "openness": 0.7355135277288596,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hardware",
+        "urbanism",
+        "climbing",
+        "parenting",
+        "books"
+      ],
+      "statedSkills": [
+        "climbing_belay"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1787061600000
+        }
+      ],
+      "claimedAge": 39,
+      "bio": "Leif is a 39-year-old security engineer at a fifteen-person fintech team in Mission Bay. He lives in Chinatown, keeps a steady week around work, bouldering, and his kid, and likes reading fiction in the evening.",
+      "voiceSample": "remind me to text about the couch move before sunday"
+    },
+    "personaTexture": {
+      "occupation": "security engineer",
+      "routine": "He wakes around 6, works in Mission Bay most weekdays, and keeps Sunday and Thursday evenings open for errands, climbing, or reading. He usually sleeps around 10.",
+      "availability": "Sunday and Thursday evenings after 6, or other weeknights after 7",
+      "voiceSamples": [
+        "remind me to text about the couch move before sunday",
+        "find a quiet spot near dolores park for an evening walk",
+        "can you pick two easy boulder problems for a beginner"
+      ],
+      "offers": [
+        "i can help a beginner feel steadier on their first boulder problems",
+        "i can walk someone through a simple hardware hack for their space",
+        "i can help carry or maneuver furniture around chinatown"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 12,
+        "interests": [
+          "hardware",
+          "urbanism",
+          "parenting",
+          "books"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791105425418,
+          "lastSyncAt": 1791627767163,
+          "observations": 1
+        },
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "pending_confirmation",
+          "subject": "self",
+          "connectedAt": 1788294358328,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "sf-0154:s09": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0154",
+    "trueAge": 39,
+    "birth": {
+      "date": "1987-03-11",
+      "localTime": "05:29",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1987-03-11T13:29:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Aquarius",
+      "sunLongitude": 350.4398,
+      "ascendantLongitude": 326.1105
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0154/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 70336,
+      "sha256": "57d57017c76a2de10045b6e95fea98e6e877775d46cf24d9a04e4abbd338d008"
+    },
+    {
+      "path": "../images/sf-0154/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 94614,
+      "sha256": "42001cc135c4583c1e4cab611e75dc5afdb6398a941c28cb216042f559359109"
+    },
+    {
+      "path": "../images/sf-0154/03.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 77202,
+      "sha256": "de9abe986b6086f507f4f042bd44bb821228aa5b1a7405dee63af1d463b125b3"
+    }
+  ]
+}

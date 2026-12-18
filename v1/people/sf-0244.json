@@ -1,0 +1,830 @@
+{
+  "synthetic": true,
+  "id": "sf-0244",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0244",
+    "name": "Haven Odaero",
+    "homeCity": "sf",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth",
+        "help"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0169",
+    "joinedAt": 1785499200000,
+    "age": 33,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1791459274479,
+        "lastSyncAt": 1791459274479,
+        "observations": 1
+      },
+      {
+        "source": "x",
+        "link": "found_profile",
+        "status": "pending_confirmation",
+        "subject": "self",
+        "connectedAt": 1787523817645,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Nob Hill",
+      "occupation": "Studio Program Coordinator",
+      "bio": "I coordinate studio programs on Nob Hill 🎵 Lately I've been tapping the rhythms I hear at live shows into the rims of little clay pots before they dry.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": [
+          "hey! could you find a beginner ceramics class near mission this week? 🏺✨ i really wanna try the wheel but i don't know if i'm allowed to mess up a bowl yet 😅",
+          "what's a chill show on sat? 🎟️ i’d love a small live music thing, but not a bar after 🙏 maybe something near union square where we can just chat? 🌸",
+          "can you help me ask in a friendly neighborhood group about couch help?? 🛋️ i need maybe 2-3 people for this weekend, no big lift drama just vibes 🙌"
+        ]
+      },
+      "contact": {
+        "phone": "+1-415-555-0191",
+        "email": "member+sf-0244@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 59,
+      "birth": {
+        "date": "1992-11-06",
+        "localTime": "22:40",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1992-11-07T03:40:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Leo",
+        "sunLongitude": 224.9814,
+        "ascendantLongitude": 130.875
+      },
+      "detail": {
+        "background": "Haven helps run class schedules and member events at a small yoga and pilates studio near the Castro. She loves turning casual conversations into meetups, from ceramics open studios to live shows around Nob Hill.",
+        "personality": {
+          "motivation": "I keep coming back to the same puzzle until I understand why it works.",
+          "firstImpression": "I break the ice by telling a story, preferably at my own expense."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I'd rather work on something side by side while we get acquainted.",
+            "facetId": "sf-0244:interview:01"
+          },
+          {
+            "question": "What part of meditation draws you in?",
+            "answer": "I especially like short walking meditations that fit around ordinary errands.",
+            "facetId": "sf-0244:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Nob Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0244:f00",
+      "memberId": "sf-0244",
+      "kind": "interest",
+      "value": "meditation",
+      "tags": [
+        "meditation",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1785499200000,
+      "source": "chat",
+      "observedAt": 1785499200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0244:f01",
+      "memberId": "sf-0244",
+      "kind": "interest",
+      "value": "ceramics",
+      "tags": [
+        "ceramics",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1785499200000,
+      "source": "chat",
+      "observedAt": 1787839524000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0244:f02",
+      "memberId": "sf-0244",
+      "kind": "interest",
+      "value": "tennis",
+      "tags": [
+        "tennis",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1785499200000,
+      "source": "chat",
+      "observedAt": 1790179848000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0244:f03",
+      "memberId": "sf-0244",
+      "kind": "interest",
+      "value": "going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1785499200000,
+      "source": "chat",
+      "observedAt": 1786194971999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0244:f04",
+      "memberId": "sf-0244",
+      "kind": "skill",
+      "value": "throws pottery",
+      "tags": [
+        "pottery_wheel",
+        "ceramics"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785499200000,
+      "source": "chat",
+      "observedAt": 1788535296000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0244:f05",
+      "memberId": "sf-0244",
+      "kind": "offer",
+      "value": "I'll introduce you to a ceramics buddy I know from a weekend workshop 🏺",
+      "tags": [
+        "ceramics"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785499200000,
+      "source": "chat",
+      "observedAt": 1790875620000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0244:f06",
+      "memberId": "sf-0244",
+      "kind": "offer",
+      "value": "I can help you plan a post-show coffee meetup that stays low-key ☕",
+      "tags": [
+        "coffee"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785499200000,
+      "source": "chat",
+      "observedAt": 1786890743999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0244:f07",
+      "memberId": "sf-0244",
+      "kind": "offer",
+      "value": "I'll share a couple of my go-to live music spots in the city 🎶",
+      "tags": [
+        "live_music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785499200000,
+      "source": "chat",
+      "observedAt": 1789231067999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0244:f08",
+      "memberId": "sf-0244",
+      "kind": "boundary",
+      "value": "I keep things away from bars and heavy drinking.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785499200000,
+      "source": "chat",
+      "observedAt": 1791571392000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0244:f09",
+      "memberId": "sf-0244",
+      "kind": "boundary",
+      "value": "I skip networking-heavy events.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785499200000,
+      "source": "chat",
+      "observedAt": 1787586516000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0244:f10",
+      "memberId": "sf-0244",
+      "kind": "fact",
+      "value": "lives near Nob Hill",
+      "tags": [
+        "neighborhood",
+        "nob_hill"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785499200000,
+      "source": "chat",
+      "observedAt": 1789926840000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0244:f11",
+      "memberId": "sf-0244",
+      "kind": "fact",
+      "value": "works as Studio Program Coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785499200000,
+      "source": "chat",
+      "observedAt": 1785941964000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0244:s12",
+      "memberId": "sf-0244",
+      "kind": "fact",
+      "value": "often posts from around Nob Hill",
+      "tags": [
+        "place",
+        "nob_hill"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.74,
+      "validFrom": 1786906928928,
+      "source": "instagram",
+      "observedAt": 1786906928928,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0244:interview:01",
+      "memberId": "sf-0244",
+      "kind": "trait",
+      "value": "I'd rather work on something side by side while we get acquainted.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0244:interview:02",
+      "memberId": "sf-0244",
+      "kind": "interest",
+      "value": "I especially like short walking meditations that fit around ordinary errands.",
+      "tags": [
+        "meditation",
+        "walking_meditation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0244:i0",
+      "memberId": "sf-0244",
+      "objective": "try ceramics",
+      "category": "growth",
+      "details": "I want to try throwing pottery at a beginner-friendly ceramics class this month. (format: small_group; tags: ceramics,pottery_wheel,ceramics)",
+      "desiredPeople": "curious ceramics beginner",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1786104000000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0244:i1",
+      "memberId": "sf-0244",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I want to find friendly neighbors who can help me move a couch this weekend. (format: small_group; tags: moving_help)",
+      "desiredPeople": "steady couch-moving neighbor",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1785672000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0244",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Nob Hill",
+        "Castro"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0169",
+      "to": "sf-0244",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785499200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0244",
+      "to": "sf-0016",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788634800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0012",
+      "to": "sf-0244",
+      "type": "knows",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1788966000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0044",
+      "to": "sf-0244",
+      "type": "knows",
+      "strength": 0.38,
+      "explicit": true,
+      "createdAt": 1786183200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0045",
+      "to": "sf-0244",
+      "type": "knows",
+      "strength": 0.67,
+      "explicit": true,
+      "createdAt": 1785499200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0070",
+      "to": "sf-0244",
+      "type": "knows",
+      "strength": 0.9,
+      "explicit": true,
+      "createdAt": 1785499200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0077",
+      "to": "sf-0244",
+      "type": "knows",
+      "strength": 0.96,
+      "explicit": true,
+      "createdAt": 1785499200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0084",
+      "to": "sf-0244",
+      "type": "knows",
+      "strength": 0.35,
+      "explicit": true,
+      "createdAt": 1789020000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0174",
+      "to": "sf-0244",
+      "type": "knows",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1787752800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0238",
+      "to": "sf-0244",
+      "type": "knows",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1785499200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0244",
+      "to": "sf-0245",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1791745200000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0244",
+    "name": "Haven Odaero",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "connector",
+    "gender": "woman",
+    "community": "sf:wellness",
+    "workplace": {
+      "id": "wp-sf-18",
+      "descriptor": "a 20-person yoga and pilates studio in Castro"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        4,
+        5,
+        6
+      ],
+      "homeArea": "Nob Hill",
+      "workArea": "Castro"
+    },
+    "relationships": [
+      {
+        "to": "sf-0012",
+        "type": "friend",
+        "closeness": 0.84
+      },
+      {
+        "to": "sf-0044",
+        "type": "friend",
+        "closeness": 0.38
+      },
+      {
+        "to": "sf-0045",
+        "type": "friend",
+        "closeness": 0.67
+      },
+      {
+        "to": "sf-0070",
+        "type": "friend",
+        "closeness": 0.9
+      },
+      {
+        "to": "sf-0077",
+        "type": "friend",
+        "closeness": 0.96
+      },
+      {
+        "to": "sf-0084",
+        "type": "friend",
+        "closeness": 0.35
+      },
+      {
+        "to": "sf-0174",
+        "type": "friend",
+        "closeness": 0.75
+      },
+      {
+        "to": "sf-0238",
+        "type": "coworker",
+        "closeness": 0.58
+      },
+      {
+        "to": "sf-0245",
+        "type": "friend",
+        "closeness": 0.73
+      }
+    ],
+    "hidden": {
+      "trueAge": 33,
+      "interests": [
+        "meditation",
+        "ceramics",
+        "tennis",
+        "live_music"
+      ],
+      "skills": [
+        "pottery_wheel",
+        "tennis_coach"
+      ],
+      "desires": [
+        {
+          "id": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "strength": 0.54,
+          "lapsesAt": 1786654311948
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.91,
+          "lapsesAt": 1786037269834
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking",
+        "no networking-heavy events"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          25,
+          38
+        ]
+      },
+      "socialEnergy": 0.8986629106230236,
+      "preferredGroupSize": 5,
+      "capacity": 0.5214741167845648,
+      "responsiveness": {
+        "latencyMedianMin": 26,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.04181961788597507
+      },
+      "verbosity": 0.6670802133206131,
+      "style": "emoji-heavy",
+      "flakiness": 0.10601271783651578,
+      "honesty": 0.8808288628235459,
+      "openness": 0.3646876507802146,
+      "privateDisclosure": {
+        "fact": "has a chronic illness that limits late nights",
+        "canary": "XS-9055-FERN"
+      },
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "meditation",
+        "ceramics",
+        "tennis",
+        "live_music"
+      ],
+      "statedSkills": [
+        "pottery_wheel",
+        "tennis_coach"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "statedAt": 1786104000000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1785672000000
+        }
+      ],
+      "claimedAge": 33,
+      "bio": "Haven helps run class schedules and member events at a small yoga and pilates studio near the Castro. She loves turning casual conversations into meetups, from ceramics open studios to live shows around Nob Hill.",
+      "voiceSample": "hey! could you find a beginner ceramics class near mission this week? 🏺✨ i really wanna try the wheel but i don't know if i'm allowed to mess up a bowl yet 😅"
+    },
+    "personaTexture": {
+      "occupation": "Studio Program Coordinator",
+      "routine": "She wakes up around 8am and usually stays busy at the studio through the day. She keeps Thursday, Friday, and Saturday evenings free for classes, shows, and low-key hangouts, then sleeps around 11pm.",
+      "availability": "Thu-Fri-Sat after 6",
+      "voiceSamples": [
+        "hey! could you find a beginner ceramics class near mission this week? 🏺✨ i really wanna try the wheel but i don't know if i'm allowed to mess up a bowl yet 😅",
+        "what's a chill show on sat? 🎟️ i’d love a small live music thing, but not a bar after 🙏 maybe something near union square where we can just chat? 🌸",
+        "can you help me ask in a friendly neighborhood group about couch help?? 🛋️ i need maybe 2-3 people for this weekend, no big lift drama just vibes 🙌"
+      ],
+      "offers": [
+        "I'll introduce you to a ceramics buddy I know from a weekend workshop 🏺",
+        "I can help you plan a post-show coffee meetup that stays low-key ☕",
+        "I'll share a couple of my go-to live music spots in the city 🎶"
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 59,
+        "interests": [
+          "meditation",
+          "ceramics",
+          "tennis",
+          "live_music"
+        ],
+        "skills": [
+          "pottery_wheel"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1791459274479,
+          "lastSyncAt": 1791459274479,
+          "observations": 1
+        },
+        {
+          "source": "x",
+          "link": "found_profile",
+          "status": "pending_confirmation",
+          "subject": "self",
+          "connectedAt": 1787523817645,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "sf-0244:s12": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0244",
+    "trueAge": 33,
+    "birth": {
+      "date": "1992-11-06",
+      "localTime": "22:40",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1992-11-07T03:40:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Leo",
+      "sunLongitude": 224.9814,
+      "ascendantLongitude": 130.875
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0244/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 71592,
+      "sha256": "420adbc60500c38d603e12928412ac2f932e3f6d68cff31e0454ac1879d03be2"
+    },
+    {
+      "path": "../images/sf-0244/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 74383,
+      "sha256": "873b167649d071fed33cd9fbe3672cb3cfbe74cc0e29b9742b5100ecb1d84ecf"
+    }
+  ]
+}

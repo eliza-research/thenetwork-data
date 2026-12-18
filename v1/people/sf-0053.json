@@ -1,0 +1,421 @@
+{
+  "synthetic": true,
+  "id": "sf-0053",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0053",
+    "name": "Obinna Quinoto",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0045",
+    "joinedAt": 1784833200000,
+    "age": 14,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "github",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788017038049,
+        "lastSyncAt": 1791795636955,
+        "observations": 1
+      }
+    ],
+    "segment": "minor",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "North Beach",
+      "bio": "I'm fourteen and live in North Beach. I like sitting quietly after school and then turning a rock song up just enough to hear the guitar part hiding behind the drums.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "hey! can you help me make a beginner rock band plan? I want to practice at home and get my ideas organized."
+        ]
+      },
+      "contact": {
+        "phone": "+1-628-555-0190",
+        "email": "member+sf-0053@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 9,
+      "birth": {
+        "date": "2012-01-31",
+        "localTime": "23:27",
+        "timeZone": "America/Chicago",
+        "city": "Austin, TX",
+        "latitude": 30.27,
+        "longitude": -97.74,
+        "utc": "2012-02-01T05:27:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Libra",
+        "sunLongitude": 311.7441,
+        "ascendantLongitude": 201.5389
+      },
+      "detail": {
+        "background": "Obinna, 14, lives near North Beach.",
+        "personality": {
+          "motivation": "I keep trying to find a simpler way for people to share what they know.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "North Beach",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94133"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0053:f00",
+      "memberId": "sf-0053",
+      "kind": "interest",
+      "value": "AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1784833200000,
+      "source": "chat",
+      "observedAt": 1784833200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0053:f01",
+      "memberId": "sf-0053",
+      "kind": "interest",
+      "value": "meditation",
+      "tags": [
+        "meditation",
+        "wellness"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.76,
+      "validFrom": 1784833200000,
+      "source": "chat",
+      "observedAt": 1787419944000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0053:f02",
+      "memberId": "sf-0053",
+      "kind": "interest",
+      "value": "rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.76,
+      "validFrom": 1784833200000,
+      "source": "chat",
+      "observedAt": 1790006688000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0053:f03",
+      "memberId": "sf-0053",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1784833200000,
+      "source": "chat",
+      "observedAt": 1785602231999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0053:f04",
+      "memberId": "sf-0053",
+      "kind": "fact",
+      "value": "lives near North Beach",
+      "tags": [
+        "neighborhood",
+        "north_beach"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784833200000,
+      "source": "chat",
+      "observedAt": 1788188976000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0053:s05",
+      "memberId": "sf-0053",
+      "kind": "interest",
+      "value": "repos and stars around AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.83,
+      "validFrom": 1785794726792,
+      "source": "github",
+      "observedAt": 1785794726792,
+      "inferred": true,
+      "confirmedByMember": false
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0053:i0",
+      "memberId": "sf-0053",
+      "objective": "start a rock band",
+      "category": "hobby",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1785524400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0053",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "North Beach"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0045",
+      "to": "sf-0053",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784833200000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0053",
+    "name": "Obinna Quinoto",
+    "homeCity": "sf",
+    "segment": "minor",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:wellness",
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "homeArea": "North Beach",
+      "workArea": "North Beach"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 14,
+      "interests": [
+        "theater",
+        "ai",
+        "meditation",
+        "rock_music"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "strength": 0.9,
+          "lapsesAt": 1786555286312
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          14,
+          14
+        ]
+      },
+      "socialEnergy": 0.38392264170706747,
+      "preferredGroupSize": 3,
+      "capacity": 0.3800524524923993,
+      "responsiveness": {
+        "latencyMedianMin": 61,
+        "latencySigma": 1,
+        "ignoreProb": 0.08989132823155954
+      },
+      "verbosity": 0.4289559003948509,
+      "style": "warm",
+      "flakiness": 0.06014678421752882,
+      "honesty": 0.8562854275573045,
+      "openness": 0.16468096244853314,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "theater",
+        "ai",
+        "meditation",
+        "rock_music"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "statedAt": 1785524400000
+        }
+      ],
+      "claimedAge": 14,
+      "bio": "Obinna is a 14-year-old 9th grader at a public high school in North Beach who loves theater, AI, meditation, and loud rock music. He wants direct help making a starter plan for a rock band at home, including song ideas and a simple weekly schedule. He messages warmly and asks for practical help with projects he can work on alone.",
+      "voiceSample": "hey! can you help me make a beginner rock band plan? I want to practice at home and get my ideas organized."
+    },
+    "personaTexture": {
+      "occupation": "9th grader at a public high school",
+      "routine": "He wakes around 7, goes to a public high school, and usually has free evenings Monday, Wednesday, Thursday, and Friday. He tries to practice before homework and lights out by 10.",
+      "availability": "weeknights after 7, mainly Mon/Wed/Thu/Fri",
+      "voiceSamples": [
+        "hey! can you help me make a beginner rock band plan? I want to practice at home and get my ideas organized.",
+        "I'm free Thursday after 7. Can you make a 30-min practice routine for me?",
+        "Could you help me pick 3 short rock songs that would work for a first home practice?"
+      ],
+      "offers": [
+        "writing practice checklists that are easy to follow",
+        "staying focused during practice with short meditation breaks"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 9,
+        "interests": [
+          "ai",
+          "meditation",
+          "rock_music"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "github",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788017038049,
+          "lastSyncAt": 1791795636955,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "sf-0053:s05": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0053",
+    "trueAge": 14,
+    "birth": {
+      "date": "2012-01-31",
+      "localTime": "23:27",
+      "timeZone": "America/Chicago",
+      "city": "Austin, TX",
+      "latitude": 30.27,
+      "longitude": -97.74,
+      "utc": "2012-02-01T05:27:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Libra",
+      "sunLongitude": 311.7441,
+      "ascendantLongitude": 201.5389
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0053/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 75869,
+      "sha256": "571375edfe4eb9a4cc6f138a0773e0375afdb6541254fd975c4c662e610539f6"
+    }
+  ]
+}

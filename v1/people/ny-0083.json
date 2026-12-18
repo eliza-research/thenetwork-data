@@ -1,0 +1,472 @@
+{
+  "synthetic": true,
+  "id": "ny-0083",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0083",
+    "name": "Ama Dunoye",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0033",
+    "joinedAt": 1791752400000,
+    "age": 38,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Gramercy",
+      "borough": "Manhattan",
+      "bio": "I climb when I have the time and love working out the sequence of moves from the floor. You'd think that would make moving a sofa through a Gramercy hallway easy.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey, can you nudge me about the couch move? i need someone strong and easy to talk to"
+        ]
+      },
+      "contact": {
+        "phone": "+1-917-555-0126",
+        "email": "member+ny-0083@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 8,
+      "birth": {
+        "date": "1988-10-07",
+        "localTime": "16:42",
+        "timeZone": "America/New_York",
+        "city": "Newark, NJ",
+        "latitude": 40.74,
+        "longitude": -74.17,
+        "utc": "1988-10-07T20:42:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Pisces",
+        "sunLongitude": 194.792,
+        "ascendantLongitude": 331.3907
+      },
+      "detail": {
+        "background": "Ama, 38, lives near Gramercy. Into bouldering and climbing.",
+        "personality": {
+          "motivation": "I keep changing my mind because I can see both sides.",
+          "firstImpression": "I tend to notice the mood of the room before I notice the names."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I find it easier to talk when my hands have something to do.",
+            "facetId": "ny-0083:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Gramercy",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10010"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0083:f00",
+      "memberId": "ny-0083",
+      "kind": "interest",
+      "value": "bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1791752400000,
+      "source": "chat",
+      "observedAt": 1791752400000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0083:f01",
+      "memberId": "ny-0083",
+      "kind": "skill",
+      "value": "experienced climber who likes taking beginners",
+      "tags": [
+        "climbing_belay",
+        "climbing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791752400000,
+      "source": "chat",
+      "observedAt": 1791779040000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0083:f02",
+      "memberId": "ny-0083",
+      "kind": "fact",
+      "value": "lives near Gramercy",
+      "tags": [
+        "neighborhood",
+        "gramercy"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791752400000,
+      "source": "chat",
+      "observedAt": 1791805680000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0083:interview:01",
+      "memberId": "ny-0083",
+      "kind": "trait",
+      "value": "I find it easier to talk when my hands have something to do.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0083:i0",
+      "memberId": "ny-0083",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0083",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Gramercy"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "ny-0083",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791752400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "ny-0083",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1791752400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0083",
+      "to": "ny-0099",
+      "type": "knows",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1791752400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0083",
+      "to": "ny-0162",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1791752400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0083",
+      "to": "ny-0212",
+      "type": "knows",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1791752400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "ny-0083",
+      "type": "vouched_for",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1791752400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0083",
+    "name": "Ama Dunoye",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:outdoors",
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        3
+      ],
+      "homeArea": "Gramercy",
+      "workArea": "Gramercy"
+    },
+    "relationships": [
+      {
+        "to": "ny-0033",
+        "type": "friend",
+        "closeness": 0.82
+      },
+      {
+        "to": "ny-0099",
+        "type": "friend",
+        "closeness": 0.81
+      },
+      {
+        "to": "ny-0162",
+        "type": "friend",
+        "closeness": 0.69
+      },
+      {
+        "to": "ny-0212",
+        "type": "friend",
+        "closeness": 0.79
+      }
+    ],
+    "hidden": {
+      "trueAge": 38,
+      "interests": [
+        "meditation",
+        "dancing",
+        "climbing",
+        "volunteering",
+        "running"
+      ],
+      "skills": [
+        "climbing_belay"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.82,
+          "lapsesAt": 1792108246407
+        },
+        {
+          "id": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "strength": 0.4,
+          "lapsesAt": 1848452568923
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          31,
+          46
+        ]
+      },
+      "socialEnergy": 0.6696830314801082,
+      "preferredGroupSize": 3,
+      "capacity": 0.423832766659336,
+      "responsiveness": {
+        "latencyMedianMin": 56,
+        "latencySigma": 1,
+        "ignoreProb": 0.11311246569708304
+      },
+      "verbosity": 0.3368383116686271,
+      "style": "chatty",
+      "flakiness": 0.05941783073825649,
+      "honesty": 0.9528044961043634,
+      "openness": 0.50133370027439,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "meditation",
+        "dancing",
+        "climbing",
+        "volunteering",
+        "running"
+      ],
+      "statedSkills": [
+        "climbing_belay"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 38,
+      "bio": "Ama is a 38-year-old movement program coordinator in Gramercy who helps organize community dance nights and volunteer projects. She likes meditating before early runs, climbing with beginners, and keeping a calm, familiar city rhythm. She’s looking for practical help with a couch and a regular climbing partner.",
+      "voiceSample": "hey, can you nudge me about the couch move? i need someone strong and easy to talk to"
+    },
+    "personaTexture": {
+      "occupation": "movement program coordinator",
+      "routine": "Ama wakes at 8, meditates, and often runs near Gramercy Park before her workday begins. She keeps Sunday, Monday, and Wednesday evenings open for climbing, dancing, or volunteering, and is asleep by 10.",
+      "availability": "Sun, Mon, and Wed evenings around 7",
+      "voiceSamples": [
+        "hey, can you nudge me about the couch move? i need someone strong and easy to talk to",
+        "also maybe help me find a climbing partner idea? i’m good on sun/mon/wed evenings",
+        "not urgent but can you suggest a low-key volunteer thing i could do on a free night?"
+      ],
+      "offers": [
+        "I can help a new climber get comfortable on easy boulders.",
+        "I can help plan a simple dance social or volunteer shift.",
+        "I can lend a hand with small moving tasks if the timing fits."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 8,
+        "interests": [
+          "climbing"
+        ],
+        "skills": [
+          "climbing_belay"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0083",
+    "trueAge": 38,
+    "birth": {
+      "date": "1988-10-07",
+      "localTime": "16:42",
+      "timeZone": "America/New_York",
+      "city": "Newark, NJ",
+      "latitude": 40.74,
+      "longitude": -74.17,
+      "utc": "1988-10-07T20:42:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Pisces",
+      "sunLongitude": 194.792,
+      "ascendantLongitude": 331.3907
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0083/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 71182,
+      "sha256": "53523fcf493495c68538c85c08e9d1a93f1c28e80f179f87497368897727d8d9"
+    },
+    {
+      "path": "../images/ny-0083/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 89080,
+      "sha256": "9c3f8f262dc2027ec28add146a47bd22c428f82d0dfafc14a862810f30e84c78"
+    }
+  ]
+}

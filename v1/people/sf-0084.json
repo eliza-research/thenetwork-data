@@ -1,0 +1,842 @@
+{
+  "synthetic": true,
+  "id": "sf-0084",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0084",
+    "name": "Hamza Adehollow",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0077",
+    "joinedAt": 1789020000000,
+    "age": 32,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "partiful",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791261266967,
+        "lastSyncAt": 1791725397072,
+        "observations": 1
+      },
+      {
+        "source": "eventbrite",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790779001726,
+        "lastSyncAt": 1791729597384,
+        "observations": 1
+      },
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791290149167,
+        "lastSyncAt": 1791290149167,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Financial District",
+      "occupation": "supper club chef",
+      "bio": "I cook for a supper club downtown. A good night for me is a couple of pickleball games followed by a dinner where someone else decides what we're eating for a change.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey, can you line up 6 easy hosting ideas for a Fri night dinner? I want it spicy but not too spicy, and I’ve got one sauce already simmering",
+          "reminder for Thu pickleball after work! also drop a note to ask if anyone wants to bring bread or a tiny green salad",
+          "brainstorm 3 conversation-starters for a dinner table, please — I want it chill, no bar vibe, maybe one funny food question"
+        ]
+      },
+      "routine": "Hamza wakes around 8am, keeps a steady workday anchored around the Financial District, and uses his free evenings for cooking, painting, or pickleball. He keeps Tue/Thu/Fri/Sat open for hosting or showing up to a good table.",
+      "availability": "Tue/Thu/Fri/Sat after 7",
+      "contact": {
+        "phone": "+1-415-555-0122",
+        "email": "member+sf-0084@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 91,
+      "birth": {
+        "date": "1994-05-10",
+        "localTime": "19:31",
+        "timeZone": "America/Los_Angeles",
+        "city": "Los Angeles, CA",
+        "latitude": 34.05,
+        "longitude": -118.24,
+        "utc": "1994-05-11T02:31:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Scorpio",
+        "sunLongitude": 50.1842,
+        "ascendantLongitude": 228.455
+      },
+      "detail": {
+        "background": "Hamza, 32, works as a supper club chef and keeps a steady Financial District routine centered on weekday cooking and weekend hosting. He often spends slow afternoons testing small-batch sauces, sketching at a paint class, or hitting pickleball near Marina Green. His favorite part of the week is turning a shared table into a low-key, food-first hangout.",
+        "personality": {
+          "motivation": "I love finding one small thing worth doing slowly.",
+          "firstImpression": "I listen for a while before I decide what to share."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I'd rather work on something side by side while we get acquainted.",
+            "facetId": "sf-0084:interview:01"
+          },
+          {
+            "question": "What part of pickleball draws you in?",
+            "answer": "Lately I've been into casual doubles pickleball where teams rotate.",
+            "facetId": "sf-0084:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Financial District",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "10005"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0084:f00",
+      "memberId": "sf-0084",
+      "kind": "interest",
+      "value": "cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1789020000000,
+      "source": "chat",
+      "observedAt": 1789020000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0084:f01",
+      "memberId": "sf-0084",
+      "kind": "interest",
+      "value": "pickleball",
+      "tags": [
+        "pickleball",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1789020000000,
+      "source": "chat",
+      "observedAt": 1790057628000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0084:f02",
+      "memberId": "sf-0084",
+      "kind": "skill",
+      "value": "loves hosting dinners",
+      "tags": [
+        "hosting",
+        "cooking",
+        "host"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789020000000,
+      "source": "chat",
+      "observedAt": 1791095256000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0084:f03",
+      "memberId": "sf-0084",
+      "kind": "offer",
+      "value": "I'll cook a simple shared menu and set the table for your group.",
+      "tags": [
+        "cooking"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789020000000,
+      "source": "chat",
+      "observedAt": 1789328483999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0084:f04",
+      "memberId": "sf-0084",
+      "kind": "offer",
+      "value": "I can bring a small painting corner or a jar of homemade confetti for your dinner.",
+      "tags": [
+        "painting"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789020000000,
+      "source": "chat",
+      "observedAt": 1790366112000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0084:f05",
+      "memberId": "sf-0084",
+      "kind": "offer",
+      "value": "I’m happy to run a chill pickleball warm-up before a get-together.",
+      "tags": [
+        "pickleball",
+        "running"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789020000000,
+      "source": "chat",
+      "observedAt": 1791403740000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0084:f06",
+      "memberId": "sf-0084",
+      "kind": "boundary",
+      "value": "I don't do bars or heavy drinking.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789020000000,
+      "source": "chat",
+      "observedAt": 1789636967999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0084:f07",
+      "memberId": "sf-0084",
+      "kind": "fact",
+      "value": "lives near Financial District",
+      "tags": [
+        "neighborhood",
+        "financial_district"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789020000000,
+      "source": "chat",
+      "observedAt": 1790674595999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0084:f08",
+      "memberId": "sf-0084",
+      "kind": "fact",
+      "value": "works as supper club chef",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789020000000,
+      "source": "chat",
+      "observedAt": 1791712224000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0084:f09",
+      "memberId": "sf-0084",
+      "kind": "availability_pattern",
+      "value": "Tue/Thu/Fri/Sat after 7",
+      "tags": [
+        "evening:tue",
+        "evening:thu",
+        "evening:fri",
+        "evening:sat",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789020000000,
+      "source": "chat",
+      "observedAt": 1789945452000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0084:s10",
+      "memberId": "sf-0084",
+      "kind": "interest",
+      "value": "went to 6 cooking events via Partiful this year",
+      "tags": [
+        "cooking",
+        "food",
+        "events"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1786332071354,
+      "source": "partiful",
+      "observedAt": 1786332071354,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0084:s11",
+      "memberId": "sf-0084",
+      "kind": "interest",
+      "value": "went to 1 film and cinema event via Eventbrite this year",
+      "tags": [
+        "film",
+        "arts",
+        "events"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.56,
+      "validFrom": 1790037142175,
+      "source": "eventbrite",
+      "observedAt": 1790037142175,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0084:s12",
+      "memberId": "sf-0084",
+      "kind": "fact",
+      "value": "works as paralegal",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.77,
+      "validFrom": 1746753243424,
+      "source": "linkedin",
+      "observedAt": 1746753243424,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0084:s13",
+      "memberId": "sf-0084",
+      "kind": "fact",
+      "value": "employer type: consulting firm",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1744539647867,
+      "source": "linkedin",
+      "observedAt": 1744539647867,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0084:s14",
+      "memberId": "sf-0084",
+      "kind": "fact",
+      "value": "mid-level career stage",
+      "tags": [
+        "seniority:mid"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1776986212176,
+      "source": "linkedin",
+      "observedAt": 1776986212176,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0084:interview:01",
+      "memberId": "sf-0084",
+      "kind": "trait",
+      "value": "I'd rather work on something side by side while we get acquainted.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0084:interview:02",
+      "memberId": "sf-0084",
+      "kind": "interest",
+      "value": "Lately I've been into casual doubles pickleball where teams rotate.",
+      "tags": [
+        "pickleball",
+        "doubles"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0084:i0",
+      "memberId": "sf-0084",
+      "objective": "be part of a regular dinner group",
+      "category": "social",
+      "details": "I want to be part of a regular dinner group where I can bring a dish and stay for the whole table. (format: small_group; tags: cooking,wine,chef,hosting,dinner)",
+      "desiredPeople": "hosts and guests who enjoy long dinners, small plates, and after-dinner conversation",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789365600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0084",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Financial District"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0077",
+      "to": "sf-0084",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789020000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0084",
+      "to": "sf-0056",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791061200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0044",
+      "to": "sf-0084",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1789020000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0058",
+      "to": "sf-0084",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1789020000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0060",
+      "to": "sf-0084",
+      "type": "knows",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1789020000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0077",
+      "to": "sf-0084",
+      "type": "knows",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1789020000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0084",
+      "to": "sf-0167",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1791518400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0084",
+      "to": "sf-0244",
+      "type": "knows",
+      "strength": 0.35,
+      "explicit": true,
+      "createdAt": 1789020000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0060",
+      "to": "sf-0084",
+      "type": "vouched_for",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1789711200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0077",
+      "to": "sf-0084",
+      "type": "vouched_for",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1789020000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0084",
+      "to": "sf-0056",
+      "type": "vouched_for",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1791061200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0084",
+    "name": "Hamza Adehollow",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:arts",
+    "routine": {
+      "wake": 8,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "homeArea": "Financial District",
+      "workArea": "Financial District"
+    },
+    "relationships": [
+      {
+        "to": "sf-0044",
+        "type": "friend",
+        "closeness": 0.49
+      },
+      {
+        "to": "sf-0058",
+        "type": "friend",
+        "closeness": 0.61
+      },
+      {
+        "to": "sf-0060",
+        "type": "friend",
+        "closeness": 0.93
+      },
+      {
+        "to": "sf-0077",
+        "type": "friend",
+        "closeness": 0.66
+      },
+      {
+        "to": "sf-0167",
+        "type": "friend",
+        "closeness": 0.68
+      },
+      {
+        "to": "sf-0244",
+        "type": "friend",
+        "closeness": 0.35
+      }
+    ],
+    "hidden": {
+      "trueAge": 32,
+      "interests": [
+        "cooking",
+        "painting",
+        "pickleball"
+      ],
+      "skills": [
+        "hosting"
+      ],
+      "desires": [
+        {
+          "id": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "strength": 0.74,
+          "lapsesAt": 1824301525198
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          25,
+          37
+        ]
+      },
+      "socialEnergy": 0.7464023065348043,
+      "preferredGroupSize": 3,
+      "capacity": 0.44459496117009445,
+      "responsiveness": {
+        "latencyMedianMin": 42,
+        "latencySigma": 1,
+        "ignoreProb": 0.139689458285652
+      },
+      "verbosity": 0.42930071454303825,
+      "style": "chatty",
+      "flakiness": 0.07360453217321261,
+      "honesty": 0.8971923358505591,
+      "openness": 0.32565113380997446,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "cooking",
+        "painting",
+        "pickleball"
+      ],
+      "statedSkills": [
+        "hosting"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "statedAt": 1789365600000
+        }
+      ],
+      "claimedAge": 32,
+      "bio": "Hamza, 32, works as a supper club chef and keeps a steady Financial District routine centered on weekday cooking and weekend hosting. He often spends slow afternoons testing small-batch sauces, sketching at a paint class, or hitting pickleball near Marina Green. His favorite part of the week is turning a shared table into a low-key, food-first hangout.",
+      "voiceSample": "hey, can you line up 6 easy hosting ideas for a Fri night dinner? I want it spicy but not too spicy, and I’ve got one sauce already simmering"
+    },
+    "personaTexture": {
+      "occupation": "supper club chef",
+      "routine": "Hamza wakes around 8am, keeps a steady workday anchored around the Financial District, and uses his free evenings for cooking, painting, or pickleball. He keeps Tue/Thu/Fri/Sat open for hosting or showing up to a good table.",
+      "availability": "Tue/Thu/Fri/Sat after 7",
+      "voiceSamples": [
+        "hey, can you line up 6 easy hosting ideas for a Fri night dinner? I want it spicy but not too spicy, and I’ve got one sauce already simmering",
+        "reminder for Thu pickleball after work! also drop a note to ask if anyone wants to bring bread or a tiny green salad",
+        "brainstorm 3 conversation-starters for a dinner table, please — I want it chill, no bar vibe, maybe one funny food question"
+      ],
+      "offers": [
+        "I'll cook a simple shared menu and set the table for your group.",
+        "I can bring a small painting corner or a jar of homemade confetti for your dinner.",
+        "I’m happy to run a chill pickleball warm-up before a get-together."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 91,
+        "interests": [
+          "cooking",
+          "pickleball"
+        ],
+        "skills": [
+          "hosting"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "partiful",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791261266967,
+          "lastSyncAt": 1791725397072,
+          "observations": 1
+        },
+        {
+          "source": "eventbrite",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790779001726,
+          "lastSyncAt": 1791729597384,
+          "observations": 1
+        },
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791290149167,
+          "lastSyncAt": 1791290149167,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "sf-0084:s10": {
+          "truth": "correct"
+        },
+        "sf-0084:s11": {
+          "truth": "wrong_inference",
+          "note": "tagged along with a friend once"
+        },
+        "sf-0084:s12": {
+          "truth": "stale",
+          "note": "profile not updated since an old job"
+        },
+        "sf-0084:s13": {
+          "truth": "stale",
+          "note": "previous employer"
+        },
+        "sf-0084:s14": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0084",
+    "trueAge": 32,
+    "birth": {
+      "date": "1994-05-10",
+      "localTime": "19:31",
+      "timeZone": "America/Los_Angeles",
+      "city": "Los Angeles, CA",
+      "latitude": 34.05,
+      "longitude": -118.24,
+      "utc": "1994-05-11T02:31:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Scorpio",
+      "sunLongitude": 50.1842,
+      "ascendantLongitude": 228.455
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0084/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 60285,
+      "sha256": "1e8e888f9452cb726925848c71656934c798ee3fbd78e571a088d27268705b0c"
+    }
+  ]
+}

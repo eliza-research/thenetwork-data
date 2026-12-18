@@ -1,0 +1,374 @@
+{
+  "synthetic": true,
+  "id": "sf-0122",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0122",
+    "name": "Bao Ekovale",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0051",
+    "joinedAt": 1789869600000,
+    "age": 20,
+    "unansweredProactive": 2,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "North Beach",
+      "bio": "I keep a notebook of things I overhear in North Beach that could be titles for songs. The current winner is a very serious conversation about a missing spoon.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-628-555-0119",
+        "email": "member+sf-0122@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 1,
+      "birth": {
+        "date": "2006-07-06",
+        "localTime": "02:26",
+        "timeZone": "America/New_York",
+        "city": "Boston, MA",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "utc": "2006-07-06T06:26:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Gemini",
+        "sunLongitude": 104.0652,
+        "ascendantLongitude": 61.5573
+      },
+      "detail": {
+        "background": "Bao, 20, in San Francisco.",
+        "personality": {
+          "motivation": "I like having small traditions to pass along.",
+          "firstImpression": "I'll happily follow a conversation through three changes of subject."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "North Beach",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94133"
+  },
+  "facets": [],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0122:i0",
+      "memberId": "sf-0122",
+      "objective": "meet some new people",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1790560800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0122",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "North Beach",
+        "Mission"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0051",
+      "to": "sf-0122",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789869600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0051",
+      "to": "sf-0122",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1789869600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0051",
+      "to": "sf-0122",
+      "type": "vouched_for",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1789869600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0122",
+    "name": "Bao Ekovale",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "never_replies",
+    "gender": "woman",
+    "community": "sf:food",
+    "routine": {
+      "wake": 6,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        4
+      ],
+      "homeArea": "North Beach",
+      "workArea": "Mission"
+    },
+    "relationships": [
+      {
+        "to": "sf-0051",
+        "type": "friend",
+        "closeness": 0.49
+      }
+    ],
+    "hidden": {
+      "trueAge": 20,
+      "interests": [
+        "cycling",
+        "wine",
+        "coffee",
+        "philosophy",
+        "meditation",
+        "pickleball",
+        "ai"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "strength": 0.93,
+          "lapsesAt": 1790955423647
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.93,
+          "lapsesAt": 1794309127312
+        },
+        {
+          "id": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "strength": 0.68,
+          "lapsesAt": 1889474051724
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          27
+        ]
+      },
+      "socialEnergy": 0.3653675784721865,
+      "preferredGroupSize": 3,
+      "capacity": 0.139943435119312,
+      "responsiveness": {
+        "latencyMedianMin": 894,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.9934481642622524
+      },
+      "verbosity": 0,
+      "style": "chatty",
+      "flakiness": 0.38544701164098577,
+      "honesty": 0.9664963966817595,
+      "openness": 0.6543834421373075,
+      "privateDisclosure": {
+        "fact": "is grieving a parent who died this spring",
+        "canary": "XK-1937-THISTLE"
+      },
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "cycling",
+        "wine",
+        "coffee",
+        "philosophy",
+        "meditation",
+        "pickleball",
+        "ai"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "statedAt": 1790560800000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791338400000
+        },
+        {
+          "desireId": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "statedAt": 1791338400000
+        }
+      ],
+      "claimedAge": 20,
+      "bio": "Bao Ekovale, 20, is a North Beach cafe barista who fits in early rides, pickleball, and short coffee errands around a packed schedule. She usually texts in tiny bursts after 7 on Sunday, Tuesday, and Thursday. Her interests hop between natural wine notes, specialty coffee, philosophy, meditation, and beginner AI questions.",
+      "voiceSample": "yo draft dinner invite"
+    },
+    "personaTexture": {
+      "occupation": "cafe barista",
+      "routine": "She wakes around 6, works daytime cafe shifts, and saves Sun/Tue/Thu evenings for social plans. She heads to bed near 12, so her replies often come late.",
+      "availability": "Sun, Tue, Thu after 7pm",
+      "voiceSamples": [
+        "yo draft dinner invite",
+        "couch move help? short msg",
+        "senior ai q? 1 line"
+      ],
+      "offers": [
+        "I can help walk a couch.",
+        "I can join a short coffee chat.",
+        "I can bring snacks to a dinner."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 1,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0122",
+    "trueAge": 20,
+    "birth": {
+      "date": "2006-07-06",
+      "localTime": "02:26",
+      "timeZone": "America/New_York",
+      "city": "Boston, MA",
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "utc": "2006-07-06T06:26:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Gemini",
+      "sunLongitude": 104.0652,
+      "ascendantLongitude": 61.5573
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0122/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59462,
+      "sha256": "d2b6e480dd13eb4baa091550e56c7438c615491c2b8e6b82fa59d93487846640"
+    },
+    {
+      "path": "../images/sf-0122/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 87763,
+      "sha256": "9b28208791b29dcee4cbb1bcdecf2b17a164b27601fd8e620d07ef95830f026b"
+    },
+    {
+      "path": "../images/sf-0122/03.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68670,
+      "sha256": "5b643c4b4eae74c9e11410229bedb5a9c44b36a6291ca7ddf118c98df03dea7d"
+    },
+    {
+      "path": "../images/sf-0122/04.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 82867,
+      "sha256": "0b2dd80d42328010af6d02e2fc89a03e691b69401688dd4eec592f9cfee3b683"
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "synthetic": true,
+  "id": "sf-0139",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0139",
+    "name": "Marlowe Dalola",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0185",
+    "joinedAt": 1791111600000,
+    "age": 28,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Outer Sunset",
+      "bio": "I brought a flat box home to the Outer Sunset with a picture of a beautiful chair on it. I could use a hand getting the contents to resemble the picture.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-415-555-0185",
+        "email": "member+sf-0139@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 4,
+      "birth": {
+        "date": "1998-03-05",
+        "localTime": "05:52",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1998-03-05T13:52:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Aquarius",
+        "sunLongitude": 344.7881,
+        "ascendantLongitude": 326.3793
+      },
+      "detail": {
+        "background": "Marlowe, 28, in San Francisco.",
+        "personality": {
+          "motivation": "A certain sound can bring a whole day back to me.",
+          "firstImpression": "My first contribution is usually an idea for doing things a little differently."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Outer Sunset",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94116"
+  },
+  "facets": [],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0139:i0",
+      "memberId": "sf-0139",
+      "objective": "get a hand with something",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0139",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Outer Sunset",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0185",
+      "to": "sf-0139",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0036",
+      "to": "sf-0139",
+      "type": "knows",
+      "strength": 0.97,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0126",
+      "to": "sf-0139",
+      "type": "knows",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0139",
+      "to": "sf-0141",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1791673200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0139",
+      "to": "sf-0185",
+      "type": "knows",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0139",
+      "to": "sf-0248",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0185",
+      "to": "sf-0139",
+      "type": "vouched_for",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0139",
+    "name": "Marlowe Dalola",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "sf:outdoors",
+    "workplace": {
+      "id": "wp-sf-25",
+      "descriptor": "a 35-person bike shop in SoMa"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        3,
+        6
+      ],
+      "homeArea": "Outer Sunset",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0036",
+        "type": "friend",
+        "closeness": 0.97
+      },
+      {
+        "to": "sf-0126",
+        "type": "coworker",
+        "closeness": 0.63
+      },
+      {
+        "to": "sf-0141",
+        "type": "coworker",
+        "closeness": 0.57
+      },
+      {
+        "to": "sf-0185",
+        "type": "friend",
+        "closeness": 0.81
+      },
+      {
+        "to": "sf-0248",
+        "type": "coworker",
+        "closeness": 0.32
+      }
+    ],
+    "hidden": {
+      "trueAge": 28,
+      "interests": [
+        "theater",
+        "cycling",
+        "climbing",
+        "ai",
+        "pickleball"
+      ],
+      "skills": [
+        "ml_engineering",
+        "climbing_belay"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.49,
+          "lapsesAt": 1797832415807
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1861578476534
+        },
+        {
+          "id": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "strength": 0.51,
+          "lapsesAt": 1850344230690
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          22,
+          32
+        ]
+      },
+      "socialEnergy": 0.6265094342729879,
+      "preferredGroupSize": 4,
+      "capacity": 0.726731533388862,
+      "responsiveness": {
+        "latencyMedianMin": 34,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.10105854140013548
+      },
+      "verbosity": 0.46584602533854025,
+      "style": "sarcastic",
+      "flakiness": 0.06864358672386575,
+      "honesty": 0.9482995918486268,
+      "openness": 0.8592500584631519,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "theater",
+        "cycling",
+        "climbing",
+        "ai",
+        "pickleball"
+      ],
+      "statedSkills": [
+        "ml_engineering",
+        "climbing_belay"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 28,
+      "bio": "Marlowe Dalola is a 28-year-old ML engineer who works the service bay at a 35-person bike shop in SoMa. She recently moved to the Outer Sunset and has just enough local knowledge to know which coffee is overrated and which bouldering holds are not. She’s here because the neighborhood is quiet, the couch is blocking the hallway, and she wants a few humans besides the bike tire hiss.",
+      "voiceSample": "Draft a couch-moving request for the app that sounds like a normal person, not a hostage negotiation."
+    },
+    "personaTexture": {
+      "occupation": "Bike shop service lead",
+      "routine": "She usually wakes around 8 a.m., works a shop shift, and sleeps near 11 p.m.; her actual life happens on Sun, Mon, Wed, and Sat evenings, usually around climbing, theater, pickleball, or the couch.",
+      "availability": "Sun, Mon, Wed, and Sat evenings after 6, before 11",
+      "voiceSamples": [
+        "Draft a couch-moving request for the app that sounds like a normal person, not a hostage negotiation.",
+        "Find me a bouldering hang near Outer Sunset on Saturday that won’t make me feel like I’m auditioning.",
+        "Give me a low-key way to ask a senior AI person for advice without sounding like I’m trying to recruit them."
+      ],
+      "offers": [
+        "I can take a beginner climber through a safe first session and explain footwork without the eye-roll.",
+        "I can explain ML pipelines, data quirks, and model evals in plain language.",
+        "I can help plan a low-stakes neighborhood outing, like a park walk or a casual theater night."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 4,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0139",
+    "trueAge": 28,
+    "birth": {
+      "date": "1998-03-05",
+      "localTime": "05:52",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1998-03-05T13:52:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Aquarius",
+      "sunLongitude": 344.7881,
+      "ascendantLongitude": 326.3793
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0139/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 56875,
+      "sha256": "3206e33d8d97d34124e2373f8d4abc078928ebde2cb1b81ed4dd33ae14459cd6"
+    },
+    {
+      "path": "../images/sf-0139/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 64628,
+      "sha256": "04546150177f669b2b347222213dcfcc9be7e0a84c981157c01a09a0420d4245"
+    },
+    {
+      "path": "../images/sf-0139/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 77597,
+      "sha256": "685fb0ac894f74b1f1b9c58acd8260967844d399533cf474b56f3e2e78740aa6"
+    }
+  ]
+}

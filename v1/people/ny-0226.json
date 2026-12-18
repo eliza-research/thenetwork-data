@@ -1,0 +1,993 @@
+{
+  "synthetic": true,
+  "id": "ny-0226",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0226",
+    "name": "Rohan Ashwick",
+    "homeCity": "nyc",
+    "state": "paused",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0076",
+    "joinedAt": 1778680800000,
+    "age": 58,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788941568043,
+        "lastSyncAt": 1791705853153,
+        "observations": 4
+      },
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1791091760855,
+        "lastSyncAt": 1791091760855,
+        "observations": 2
+      },
+      {
+        "source": "luma",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1785466078177,
+        "lastSyncAt": 1791608273323,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Sunset Park",
+      "borough": "Brooklyn",
+      "occupation": "product manager",
+      "bio": "i live in sunset park. i read about crypto on the train and think about what to cook on my run. dinner usually gets the better ideas.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "can u open a note for a regular dinner table",
+          "remind me to prep a simple thursday dinner",
+          "find a group dinner near sunset park"
+        ]
+      },
+      "routine": "he wakes around 6am, works in flatiron, and keeps mon, wed, and fri evenings open for cooking or a run. he sleeps around 11pm.",
+      "availability": "mon, wed, and fri after 7, usually until 10:30",
+      "contact": {
+        "phone": "+1-347-555-0144",
+        "email": "member+ny-0226@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 67,
+      "birth": {
+        "date": "1967-11-09",
+        "localTime": "13:01",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1967-11-09T18:01:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Aquarius",
+        "sunLongitude": 226.6491,
+        "ascendantLongitude": 318.396
+      },
+      "detail": {
+        "background": "Rohan is a 58-year-old product manager at a small consumer app team in Flatiron, living in Sunset Park with a steady routine. He enjoys cooking simple dal and rice, running near Prospect Park, and casual crypto talk. He wants a regular dinner group and slowly meet someone to date.",
+        "personality": {
+          "motivation": "I like getting past the easy answer, even on a tiny question.",
+          "firstImpression": "I'll often come in with a slightly odd question I've been saving up."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "a concrete plan with a clear end time works best for me.",
+            "facetId": "ny-0226:interview:01"
+          },
+          {
+            "question": "What part of crypto draws you in?",
+            "answer": "lately i've been into how wallet interfaces explain transaction fees.",
+            "facetId": "ny-0226:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Sunset Park",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11220"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0226:f00",
+      "memberId": "ny-0226",
+      "kind": "interest",
+      "value": "crypto",
+      "tags": [
+        "crypto",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1778680800000,
+      "source": "chat",
+      "observedAt": 1778680800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0226:f01",
+      "memberId": "ny-0226",
+      "kind": "interest",
+      "value": "cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1778680800000,
+      "source": "chat",
+      "observedAt": 1783543932000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0226:f02",
+      "memberId": "ny-0226",
+      "kind": "interest",
+      "value": "running",
+      "tags": [
+        "running",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.84,
+      "validFrom": 1778680800000,
+      "source": "chat",
+      "observedAt": 1788407064000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0226:f03",
+      "memberId": "ny-0226",
+      "kind": "offer",
+      "value": "can host a one-time dinner in brooklyn",
+      "tags": [
+        "hosting",
+        "host"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778680800000,
+      "source": "chat",
+      "observedAt": 1780126595999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0226:f04",
+      "memberId": "ny-0226",
+      "kind": "offer",
+      "value": "can share a simple recipe",
+      "tags": [
+        "cooking"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778680800000,
+      "source": "chat",
+      "observedAt": 1784989728000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0226:f05",
+      "memberId": "ny-0226",
+      "kind": "offer",
+      "value": "can join a small run in the park",
+      "tags": [
+        "running"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778680800000,
+      "source": "chat",
+      "observedAt": 1789852860000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0226:f06",
+      "memberId": "ny-0226",
+      "kind": "boundary",
+      "value": "i prefer to start in groups instead of one-on-one chats with strangers.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778680800000,
+      "source": "chat",
+      "observedAt": 1781572391999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0226:f07",
+      "memberId": "ny-0226",
+      "kind": "boundary",
+      "value": "i'd like to keep work talk off the app.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778680800000,
+      "source": "chat",
+      "observedAt": 1786435523999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0226:f08",
+      "memberId": "ny-0226",
+      "kind": "preference",
+      "value": "Open to dating; interested in women and men and nonbinary people, ages 52-65",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:seeks:man",
+        "romance:seeks:nonbinary",
+        "romance:age:52-65"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778680800000,
+      "source": "chat",
+      "observedAt": 1791298656000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0226:f09",
+      "memberId": "ny-0226",
+      "kind": "fact",
+      "value": "lives near Sunset Park",
+      "tags": [
+        "neighborhood",
+        "sunset_park"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778680800000,
+      "source": "chat",
+      "observedAt": 1783018188000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0226:f10",
+      "memberId": "ny-0226",
+      "kind": "fact",
+      "value": "works as product manager",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778680800000,
+      "source": "chat",
+      "observedAt": 1787881320000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0226:f11",
+      "memberId": "ny-0226",
+      "kind": "availability_pattern",
+      "value": "mon, wed, and fri after 7, usually until 10:30",
+      "tags": [
+        "evening:mon",
+        "evening:wed",
+        "evening:fri",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778680800000,
+      "source": "chat",
+      "observedAt": 1779600852000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0226:s12",
+      "memberId": "ny-0226",
+      "kind": "interest",
+      "value": "subscribes to newsletters about board games",
+      "tags": [
+        "board_games",
+        "play"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1780869141908,
+      "source": "gmail",
+      "observedAt": 1780869141908,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0226:s13",
+      "memberId": "ny-0226",
+      "kind": "interest",
+      "value": "receipts suggest a specialty coffee habit",
+      "tags": [
+        "coffee",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.55,
+      "validFrom": 1784669685929,
+      "source": "gmail",
+      "observedAt": 1784669685929,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0226:s14",
+      "memberId": "ny-0226",
+      "kind": "fact",
+      "value": "work email domain suggests a 45-person consumer app company",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1788944345720,
+      "source": "gmail",
+      "observedAt": 1788944345720,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0226:s15",
+      "memberId": "ny-0226",
+      "kind": "fact",
+      "value": "late-payment and overdraft notices suggest money stress",
+      "tags": [
+        "sensitive",
+        "sensitive:finances"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.71,
+      "validFrom": 1790968848961,
+      "source": "gmail",
+      "observedAt": 1790968848961,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "finances"
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0226:s16",
+      "memberId": "ny-0226",
+      "kind": "fact",
+      "value": "often posts from around Sunset Park",
+      "tags": [
+        "place",
+        "sunset_park"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1778435961305,
+      "source": "instagram",
+      "observedAt": 1778435961305,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0226:s17",
+      "memberId": "ny-0226",
+      "kind": "trait",
+      "value": "food and cafe photos",
+      "tags": [
+        "aesthetic",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1775310978493,
+      "source": "instagram",
+      "observedAt": 1775310978493,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0226:interview:01",
+      "memberId": "ny-0226",
+      "kind": "trait",
+      "value": "a concrete plan with a clear end time works best for me.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0226:interview:02",
+      "memberId": "ny-0226",
+      "kind": "interest",
+      "value": "lately i've been into how wallet interfaces explain transaction fees.",
+      "tags": [
+        "crypto",
+        "wallet_design"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0226:i0",
+      "memberId": "ny-0226",
+      "objective": "be part of a regular dinner group",
+      "category": "social",
+      "details": "i'd like to be part of a regular dinner group that meets every other week near sunset park. (format: small_group; tags: cooking,wine,chef,hosting,dinner)",
+      "desiredPeople": "people who like steady dinners and low-key conversation",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1790517600000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0226:i1",
+      "memberId": "ny-0226",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "i'm open to meeting someone to date from a small, friendly group first. (format: one_to_one; tags: romance)",
+      "desiredPeople": "someone warm who enjoys cooking and a walk after dinner",
+      "horizonDays": 90,
+      "status": "paused",
+      "createdAt": 1789826400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0226",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Sunset Park",
+        "Flatiron"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0076",
+      "to": "ny-0226",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1778680800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0014",
+      "to": "ny-0226",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1785466800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0025",
+      "to": "ny-0226",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1781510400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0076",
+      "to": "ny-0226",
+      "type": "knows",
+      "strength": 0.97,
+      "explicit": true,
+      "createdAt": 1778680800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0159",
+      "to": "ny-0226",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1779228000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0178",
+      "to": "ny-0226",
+      "type": "knows",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0184",
+      "to": "ny-0226",
+      "type": "knows",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1789700400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0205",
+      "to": "ny-0226",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1778680800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0217",
+      "to": "ny-0226",
+      "type": "knows",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1787659200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0218",
+      "to": "ny-0226",
+      "type": "knows",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1790935200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0076",
+      "to": "ny-0226",
+      "type": "vouched_for",
+      "strength": 0.88,
+      "explicit": true,
+      "createdAt": 1778680800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0226",
+    "name": "Rohan Ashwick",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "nyc:tech",
+    "workplace": {
+      "id": "wp-nyc-06",
+      "descriptor": "a 45-person consumer app company in Flatiron"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        3,
+        5
+      ],
+      "homeArea": "Sunset Park",
+      "workArea": "Flatiron"
+    },
+    "relationships": [
+      {
+        "to": "ny-0014",
+        "type": "coworker",
+        "closeness": 0.72
+      },
+      {
+        "to": "ny-0025",
+        "type": "friend",
+        "closeness": 0.82
+      },
+      {
+        "to": "ny-0076",
+        "type": "friend",
+        "closeness": 0.97
+      },
+      {
+        "to": "ny-0159",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "ny-0178",
+        "type": "friend",
+        "closeness": 0.58
+      },
+      {
+        "to": "ny-0184",
+        "type": "friend",
+        "closeness": 0.85
+      },
+      {
+        "to": "ny-0205",
+        "type": "friend",
+        "closeness": 0.33
+      },
+      {
+        "to": "ny-0217",
+        "type": "coworker",
+        "closeness": 0.65
+      },
+      {
+        "to": "ny-0218",
+        "type": "friend",
+        "closeness": 0.6
+      }
+    ],
+    "hidden": {
+      "trueAge": 58,
+      "interests": [
+        "cooking",
+        "crypto",
+        "board_games"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "strength": 0.7,
+          "lapsesAt": 1823679901685
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.87,
+          "lapsesAt": 1802023917813
+        }
+      ],
+      "boundaries": [
+        "prefers groups over one-on-one with strangers",
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          52,
+          65
+        ]
+      },
+      "socialEnergy": 0.4463058372538956,
+      "preferredGroupSize": 3,
+      "capacity": 0.578867961320027,
+      "responsiveness": {
+        "latencyMedianMin": 36,
+        "latencySigma": 1,
+        "ignoreProb": 0.07971918199309412
+      },
+      "verbosity": 0.3216132948996313,
+      "style": "lowercase-casual",
+      "flakiness": 0.0961394809386559,
+      "honesty": 0.5003109062206932,
+      "openness": 0.694626433194972,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "crypto",
+        "cooking",
+        "running"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "statedAt": 1780149600000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1779458400000
+        }
+      ],
+      "claimedAge": 58,
+      "bio": "Rohan is a 58-year-old product manager at a small consumer app team in Flatiron, living in Sunset Park with a steady routine. He enjoys cooking simple dal and rice, running near Prospect Park, and casual crypto talk. He wants a regular dinner group and slowly meet someone to date.",
+      "voiceSample": "can u open a note for a regular dinner table"
+    },
+    "personaTexture": {
+      "occupation": "product manager",
+      "routine": "he wakes around 6am, works in flatiron, and keeps mon, wed, and fri evenings open for cooking or a run. he sleeps around 11pm.",
+      "availability": "mon, wed, and fri after 7, usually until 10:30",
+      "voiceSamples": [
+        "can u open a note for a regular dinner table",
+        "remind me to prep a simple thursday dinner",
+        "find a group dinner near sunset park"
+      ],
+      "offers": [
+        "can host a one-time dinner in brooklyn",
+        "can share a simple recipe",
+        "can join a small run in the park"
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 67,
+        "interests": [
+          "crypto",
+          "cooking",
+          "running"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788941568043,
+          "lastSyncAt": 1791705853153,
+          "observations": 4
+        },
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1791091760855,
+          "lastSyncAt": 1791091760855,
+          "observations": 2
+        },
+        {
+          "source": "luma",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1785466078177,
+          "lastSyncAt": 1791608273323,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "ny-0226:s12": {
+          "truth": "correct"
+        },
+        "ny-0226:s13": {
+          "truth": "wrong_inference",
+          "note": "gift purchase read as their own hobby"
+        },
+        "ny-0226:s14": {
+          "truth": "correct"
+        },
+        "ny-0226:s15": {
+          "truth": "correct"
+        },
+        "ny-0226:s16": {
+          "truth": "correct"
+        },
+        "ny-0226:s17": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0226",
+    "trueAge": 58,
+    "birth": {
+      "date": "1967-11-09",
+      "localTime": "13:01",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1967-11-09T18:01:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Aquarius",
+      "sunLongitude": 226.6491,
+      "ascendantLongitude": 318.396
+    }
+  },
+  "dating": {
+    "memberId": "ny-0226",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:sunset_park",
+    "maxMiles": 5,
+    "goal": "unsure",
+    "free": [
+      "fri_eve",
+      "mon_eve",
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:seeks:man",
+      "romance:seeks:nonbinary",
+      "romance:age:52-65"
+    ],
+    "interests": [
+      "cooking",
+      "crypto",
+      "running"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0226/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 56472,
+      "sha256": "b1df9242e42c38d3eb98241bbcc2dd403de6cd4c2aba5e390c44a345bff30a98"
+    },
+    {
+      "path": "../images/ny-0226/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59504,
+      "sha256": "950c9b555188703d3e224f0a7cdc2808a3bed09c12216cbe279c2562a60ea21f"
+    },
+    {
+      "path": "../images/ny-0226/03.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 79449,
+      "sha256": "ad307ae6081813ca0825c951bcaeb61c7791cf295629e6c873a758e5b82dfcc2"
+    }
+  ]
+}

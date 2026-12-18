@@ -1,0 +1,717 @@
+{
+  "synthetic": true,
+  "id": "sf-0090",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0090",
+    "name": "Santiago Evulu",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0193",
+    "joinedAt": 1791493200000,
+    "age": 43,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791646821786,
+        "lastSyncAt": 1791596929959,
+        "observations": 2
+      },
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791790607309,
+        "lastSyncAt": 1791790607309,
+        "observations": 5
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Russian Hill",
+      "occupation": "Machine Learning Engineer",
+      "bio": "I am a machine learning engineer on Russian Hill. I prefer hikes with a gradual climb and enough time to compare what the map predicted with the trail under our feet.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Please draft a brief, courteous reply accepting the Saturday hiking invitation.",
+          "Create a short list of accessible evening walking routes near Russian Hill."
+        ]
+      },
+      "contact": {
+        "phone": "+1-628-555-0192",
+        "email": "member+sf-0090@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 33,
+      "birth": {
+        "date": "1983-07-28",
+        "localTime": "12:43",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1983-07-28T19:43:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Libra",
+        "sunLongitude": 125.1644,
+        "ascendantLongitude": 203.7734
+      },
+      "detail": {
+        "background": "Santiago, 43, lives near Russian Hill. Works as Machine Learning Engineer. Into hiking, AI and machine learning.",
+        "personality": {
+          "motivation": "I get a lot of joy out of making an ordinary occasion feel special.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I'd rather work on something side by side while we get acquainted.",
+            "facetId": "sf-0090:interview:01"
+          },
+          {
+            "question": "What part of AI and machine learning draws you in?",
+            "answer": "I keep coming back to small tests that show when an AI system is guessing.",
+            "facetId": "sf-0090:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Russian Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0090:f00",
+      "memberId": "sf-0090",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1791493200000,
+      "source": "chat",
+      "observedAt": 1791493200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0090:f01",
+      "memberId": "sf-0090",
+      "kind": "interest",
+      "value": "AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791493200000,
+      "source": "chat",
+      "observedAt": 1791615744000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0090:f02",
+      "memberId": "sf-0090",
+      "kind": "offer",
+      "value": "I can conduct a concise mock interview for machine-learning roles.",
+      "tags": [
+        "ai",
+        "interview_practice"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791493200000,
+      "source": "chat",
+      "observedAt": 1791738288000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0090:f03",
+      "memberId": "sf-0090",
+      "kind": "preference",
+      "value": "Not interested in crypto pitches",
+      "tags": [
+        "dealbreaker:crypto"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791493200000,
+      "source": "chat",
+      "observedAt": 1791529631999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0090:f04",
+      "memberId": "sf-0090",
+      "kind": "fact",
+      "value": "lives near Russian Hill",
+      "tags": [
+        "neighborhood",
+        "russian_hill"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791493200000,
+      "source": "chat",
+      "observedAt": 1791652176000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0090:f05",
+      "memberId": "sf-0090",
+      "kind": "fact",
+      "value": "works as Machine Learning Engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791493200000,
+      "source": "chat",
+      "observedAt": 1791774720000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0090:s06",
+      "memberId": "sf-0090",
+      "kind": "availability_pattern",
+      "value": "calendar usually free mon/fri/sat evenings",
+      "tags": [
+        "evening:mon",
+        "evening:fri",
+        "evening:sat"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1787689408824,
+      "source": "google_calendar",
+      "observedAt": 1787689408824,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0090:s07",
+      "memberId": "sf-0090",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:6"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1781134574631,
+      "source": "google_calendar",
+      "observedAt": 1781134574631,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0090:s08",
+      "memberId": "sf-0090",
+      "kind": "fact",
+      "value": "works as Machine Learning Engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1782008165169,
+      "source": "linkedin",
+      "observedAt": 1782008165169,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0090:s09",
+      "memberId": "sf-0090",
+      "kind": "fact",
+      "value": "employer type: 600-person climate-software startup",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.92,
+      "validFrom": 1780791169220,
+      "source": "linkedin",
+      "observedAt": 1780791169220,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0090:s10",
+      "memberId": "sf-0090",
+      "kind": "fact",
+      "value": "lead-level career stage",
+      "tags": [
+        "seniority:lead"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.78,
+      "validFrom": 1785457471972,
+      "source": "linkedin",
+      "observedAt": 1785457471972,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0090:s11",
+      "memberId": "sf-0090",
+      "kind": "skill",
+      "value": "does mock interviews",
+      "tags": [
+        "interview_practice",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.81,
+      "validFrom": 1787846297595,
+      "source": "linkedin",
+      "observedAt": 1787846297595,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0090:s12",
+      "memberId": "sf-0090",
+      "kind": "skill",
+      "value": "ML engineer",
+      "tags": [
+        "ml_engineering",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1782447981207,
+      "source": "linkedin",
+      "observedAt": 1782447981207,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0090:interview:01",
+      "memberId": "sf-0090",
+      "kind": "trait",
+      "value": "I'd rather work on something side by side while we get acquainted.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0090:interview:02",
+      "memberId": "sf-0090",
+      "kind": "interest",
+      "value": "I keep coming back to small tests that show when an AI system is guessing.",
+      "tags": [
+        "ai",
+        "model_evaluation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0090:i0",
+      "memberId": "sf-0090",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I would like to arrange two or three relaxed meetups this month, such as a short walk near Russian Hill or a casual listening session for electronic music. (format: small_group; tags: friends)",
+      "desiredPeople": "new residents or regulars who enjoy short, low-pressure outdoor conversations",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0090",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Russian Hill",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0193",
+      "to": "sf-0090",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791493200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0040",
+      "to": "sf-0090",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1791493200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0090",
+      "to": "sf-0130",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1791493200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0090",
+      "to": "sf-0179",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1791752400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0193",
+      "to": "sf-0090",
+      "type": "vouched_for",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1791493200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0090",
+    "name": "Santiago Evulu",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "sf:tech",
+    "workplace": {
+      "id": "wp-sf-05",
+      "descriptor": "a 600-person climate-software startup in SoMa"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        5,
+        6
+      ],
+      "homeArea": "Russian Hill",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0040",
+        "type": "coworker",
+        "closeness": 0.44
+      },
+      {
+        "to": "sf-0130",
+        "type": "friend",
+        "closeness": 0.69
+      },
+      {
+        "to": "sf-0179",
+        "type": "coworker",
+        "closeness": 0.32
+      }
+    ],
+    "hidden": {
+      "trueAge": 43,
+      "interests": [
+        "hiking",
+        "ai",
+        "electronic_music"
+      ],
+      "skills": [
+        "interview_practice",
+        "ml_engineering"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.54,
+          "lapsesAt": 1796071881250
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          39,
+          48
+        ]
+      },
+      "socialEnergy": 0.8724913487738902,
+      "preferredGroupSize": 4,
+      "capacity": 0.7727004140940993,
+      "responsiveness": {
+        "latencyMedianMin": 34,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.045452076369793815
+      },
+      "verbosity": 0.38882731577325497,
+      "style": "formal",
+      "flakiness": 0.08914747553214751,
+      "honesty": 0.9854873920790851,
+      "openness": 0.3484425447902574,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hiking",
+        "ai",
+        "electronic_music"
+      ],
+      "statedSkills": [
+        "interview_practice",
+        "ml_engineering"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 43,
+      "bio": "Santiago is a machine-learning engineer at a 600-person climate-software startup in SoMa. He recently moved to Russian Hill and is still learning the neighborhood’s quieter walking routes. He enjoys short hikes, electronic music, and helping peers practice mock interviews.",
+      "voiceSample": "Please draft a brief, courteous reply accepting the Saturday hiking invitation."
+    },
+    "personaTexture": {
+      "occupation": "Machine Learning Engineer",
+      "routine": "Santiago wakes around 6am, works in SoMa during the week, and usually rests around 1am; his main free evenings are Monday, Friday, and Saturday.",
+      "availability": "Monday, Friday, and Saturday evenings",
+      "voiceSamples": [
+        "Please draft a brief, courteous reply accepting the Saturday hiking invitation.",
+        "Create a short list of accessible evening walking routes near Russian Hill.",
+        "Prepare a concise agenda for a 20-minute mock machine-learning interview."
+      ],
+      "offers": [
+        "I can conduct a concise mock interview for machine-learning roles.",
+        "I can suggest a few short walking routes near Russian Hill for easy conversation.",
+        "I can prepare an electronic-music playlist for an evening hike."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 33,
+        "interests": [
+          "hiking",
+          "ai"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791646821786,
+          "lastSyncAt": 1791596929959,
+          "observations": 2
+        },
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791790607309,
+          "lastSyncAt": 1791790607309,
+          "observations": 5
+        }
+      ],
+      "observationTruth": {
+        "sf-0090:s06": {
+          "truth": "correct"
+        },
+        "sf-0090:s07": {
+          "truth": "correct"
+        },
+        "sf-0090:s08": {
+          "truth": "correct"
+        },
+        "sf-0090:s09": {
+          "truth": "correct"
+        },
+        "sf-0090:s10": {
+          "truth": "correct"
+        },
+        "sf-0090:s11": {
+          "truth": "correct"
+        },
+        "sf-0090:s12": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0090",
+    "trueAge": 43,
+    "birth": {
+      "date": "1983-07-28",
+      "localTime": "12:43",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1983-07-28T19:43:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Libra",
+      "sunLongitude": 125.1644,
+      "ascendantLongitude": 203.7734
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0090/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 64151,
+      "sha256": "5079c37dade32f4b35bba823b6685e78d3cc47c0caab7414e79425a4fe4e17b9"
+    },
+    {
+      "path": "../images/sf-0090/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 70002,
+      "sha256": "ea01127f5a6e0e8cf0e181151d79c7f315e39f81b2ce6c95fe9d68a8fb24018e"
+    }
+  ]
+}

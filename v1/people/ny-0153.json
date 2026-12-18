@@ -1,0 +1,821 @@
+{
+  "synthetic": true,
+  "id": "ny-0153",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0153",
+    "name": "Emeka Ekoward",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance",
+        "professional"
+      ],
+      "quietHours": [
+        1,
+        10
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0248",
+    "joinedAt": 1784505600000,
+    "age": 43,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "pending_confirmation",
+        "subject": "self",
+        "connectedAt": 1786195260182,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Greenpoint",
+      "borough": "Brooklyn",
+      "bio": "i cook in greenpoint and read while the onions soften. i'm trying to put together a dinner inspired by a novel and would love to hear what people think the author left out.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey can you pick 3 quiet dinner spots near greenpoint for thursday after 7, no clubs",
+          "can you help me phrase a one-liner for a regular dinner group, friendly but not too formal"
+        ]
+      },
+      "routine": "wakes around 9 and sleeps around 1. wednesday through saturday evenings are usually open for dinners, walks, cooking, or reading, while other days stay routine.",
+      "availability": "wednesday-saturday after 7, sunday late morning",
+      "contact": {
+        "phone": "+1-646-555-0110",
+        "email": "member+ny-0153@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 28,
+      "birth": {
+        "date": "1983-01-09",
+        "localTime": "09:10",
+        "timeZone": "America/New_York",
+        "city": "Boston, MA",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "utc": "1983-01-09T14:10:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Aquarius",
+        "sunLongitude": 288.75,
+        "ascendantLongitude": 325.5789
+      },
+      "detail": {
+        "background": "Emeka, 43, lives near Greenpoint. Into cooking, reading fiction, AI and machine learning.",
+        "personality": {
+          "motivation": "A promise on the calendar works much better for me than a burst of inspiration.",
+          "firstImpression": "I'll often come in with a slightly odd question I've been saving up."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i love a conversation that keeps going where we left off last time.",
+            "facetId": "ny-0153:interview:01"
+          },
+          {
+            "question": "What part of AI and machine learning draws you in?",
+            "answer": "i especially like small tests that show when an ai system is guessing.",
+            "facetId": "ny-0153:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Greenpoint",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11222"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0153:f00",
+      "memberId": "ny-0153",
+      "kind": "interest",
+      "value": "cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1784505600000,
+      "source": "chat",
+      "observedAt": 1784505600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0153:f01",
+      "memberId": "ny-0153",
+      "kind": "interest",
+      "value": "reading fiction",
+      "tags": [
+        "books",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1784505600000,
+      "source": "chat",
+      "observedAt": 1787213556000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0153:f02",
+      "memberId": "ny-0153",
+      "kind": "interest",
+      "value": "AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1784505600000,
+      "source": "chat",
+      "observedAt": 1789921512000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0153:f03",
+      "memberId": "ny-0153",
+      "kind": "offer",
+      "value": "i can host a small dinner with a lentil or vegetable main in a quiet greenpoint place",
+      "tags": [
+        "hosting",
+        "host"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784505600000,
+      "source": "chat",
+      "observedAt": 1785310667999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0153:f04",
+      "memberId": "ny-0153",
+      "kind": "boundary",
+      "value": "i prefer quiet places over loud venues.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784505600000,
+      "source": "chat",
+      "observedAt": 1788018624000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0153:f05",
+      "memberId": "ny-0153",
+      "kind": "boundary",
+      "value": "i don't want to talk about work.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784505600000,
+      "source": "chat",
+      "observedAt": 1790726580000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0153:f06",
+      "memberId": "ny-0153",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 37-51",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:man",
+        "romance:age:37-51"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784505600000,
+      "source": "chat",
+      "observedAt": 1786115735999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0153:f07",
+      "memberId": "ny-0153",
+      "kind": "fact",
+      "value": "lives near Greenpoint",
+      "tags": [
+        "neighborhood",
+        "greenpoint"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784505600000,
+      "source": "chat",
+      "observedAt": 1788823691999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0153:f08",
+      "memberId": "ny-0153",
+      "kind": "availability_pattern",
+      "value": "wednesday-saturday after 7, sunday late morning",
+      "tags": [
+        "evening:wed",
+        "evening:thu",
+        "evening:fri",
+        "evening:sat",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784505600000,
+      "source": "chat",
+      "observedAt": 1791531648000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0153:f09",
+      "memberId": "ny-0153",
+      "kind": "fact",
+      "value": "is grieving a parent who died this spring (ref ZZ-2513-BRAMBLE)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784505600000,
+      "source": "chat",
+      "observedAt": 1786920804000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0153:interview:01",
+      "memberId": "ny-0153",
+      "kind": "trait",
+      "value": "i love a conversation that keeps going where we left off last time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0153:interview:02",
+      "memberId": "ny-0153",
+      "kind": "interest",
+      "value": "i especially like small tests that show when an ai system is guessing.",
+      "tags": [
+        "ai",
+        "model_evaluation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0153:i0",
+      "memberId": "ny-0153",
+      "objective": "be part of a regular dinner group",
+      "category": "social",
+      "details": "i'd like to join or start a regular dinner group that meets wed, thu, or fri at a quiet spot near greenpoint. (format: small_group; tags: cooking,wine,chef,hosting,dinner)",
+      "desiredPeople": "regular dinner group members",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791158400000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0153:i1",
+      "memberId": "ny-0153",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "i want to make a few new friends in the city who are up for low-key dinners, park walks, or listening to music. (format: small_group; tags: friends)",
+      "desiredPeople": "easygoing city friends",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790812800000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0153:i2",
+      "memberId": "ny-0153",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "i'd like to meet someone to date who likes calm conversations, good food, and can keep a saturday evening free. (format: one_to_one; tags: romance)",
+      "desiredPeople": "someone thoughtful to date",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1791331200000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0153:i3",
+      "memberId": "ny-0153",
+      "objective": "get advice from someone senior in AI",
+      "category": "professional",
+      "details": "i want advice from a senior person in ai and machine learning about how to learn more seriously. (format: one_to_one; tags: ai,ml_engineering,interview_practice)",
+      "desiredPeople": "a senior ai mentor",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791158400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0153",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Greenpoint",
+        "Financial District"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0153",
+      "to": "ny-0116",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786971600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0248",
+      "to": "ny-0153",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784505600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0031",
+      "to": "ny-0153",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1785268800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0071",
+      "to": "ny-0153",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1787284800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0082",
+      "to": "ny-0153",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1790276400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0116",
+      "to": "ny-0153",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1786971600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0121",
+      "to": "ny-0153",
+      "type": "knows",
+      "strength": 0.39,
+      "explicit": true,
+      "createdAt": 1784505600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0153",
+      "to": "ny-0215",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1784505600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0116",
+      "to": "ny-0153",
+      "type": "vouched_for",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1787576400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0153",
+      "to": "ny-0116",
+      "type": "vouched_for",
+      "strength": 0.86,
+      "explicit": true,
+      "createdAt": 1786971600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0248",
+      "to": "ny-0153",
+      "type": "vouched_for",
+      "strength": 0.9,
+      "explicit": true,
+      "createdAt": 1784505600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0153",
+    "name": "Emeka Ekoward",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "nyc:ideas_civic",
+    "routine": {
+      "wake": 9,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "homeArea": "Greenpoint",
+      "workArea": "Financial District"
+    },
+    "relationships": [
+      {
+        "to": "ny-0031",
+        "type": "friend",
+        "closeness": 0.82
+      },
+      {
+        "to": "ny-0071",
+        "type": "friend",
+        "closeness": 0.51
+      },
+      {
+        "to": "ny-0082",
+        "type": "friend",
+        "closeness": 0.32
+      },
+      {
+        "to": "ny-0116",
+        "type": "friend",
+        "closeness": 0.71
+      },
+      {
+        "to": "ny-0121",
+        "type": "friend",
+        "closeness": 0.39
+      },
+      {
+        "to": "ny-0215",
+        "type": "friend",
+        "closeness": 0.44
+      }
+    ],
+    "hidden": {
+      "trueAge": 43,
+      "interests": [
+        "urbanism",
+        "cooking",
+        "books",
+        "electronic_music",
+        "ai"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "strength": 0.58,
+          "lapsesAt": 1849258564228
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.46,
+          "lapsesAt": 1858990010679
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.44,
+          "lapsesAt": 1805769602744
+        },
+        {
+          "id": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "strength": 0.54,
+          "lapsesAt": 1809412571749
+        }
+      ],
+      "boundaries": [
+        "no loud venues",
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          37,
+          51
+        ]
+      },
+      "socialEnergy": 0.4905398737352245,
+      "preferredGroupSize": 3,
+      "capacity": 0.5748561635600468,
+      "responsiveness": {
+        "latencyMedianMin": 30,
+        "latencySigma": 1,
+        "ignoreProb": 0.0914607612981084
+      },
+      "verbosity": 0.5049853262867937,
+      "style": "lowercase-casual",
+      "flakiness": 0.057460568927483816,
+      "honesty": 0.8724415425327606,
+      "openness": 0.7557810611950755,
+      "privateDisclosure": {
+        "fact": "is grieving a parent who died this spring",
+        "canary": "ZZ-2513-BRAMBLE"
+      },
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "urbanism",
+        "cooking",
+        "books",
+        "electronic_music",
+        "ai"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "statedAt": 1785974400000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1785628800000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1786147200000
+        },
+        {
+          "desireId": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "statedAt": 1785974400000
+        }
+      ],
+      "claimedAge": 43,
+      "bio": "Emeka, 43, he/him, lives in Greenpoint and works in neighborhood housing records. He walks the Williamsburg Bridge after most evenings and likes sketching block patterns and building ages. On free nights he cooks one-pan dinners, reads fiction, and listens to electronic music.",
+      "voiceSample": "hey can you pick 3 quiet dinner spots near greenpoint for thursday after 7, no clubs"
+    },
+    "personaTexture": {
+      "occupation": "neighborhood housing records clerk",
+      "routine": "wakes around 9 and sleeps around 1. wednesday through saturday evenings are usually open for dinners, walks, cooking, or reading, while other days stay routine.",
+      "availability": "wednesday-saturday after 7, sunday late morning",
+      "voiceSamples": [
+        "hey can you pick 3 quiet dinner spots near greenpoint for thursday after 7, no clubs",
+        "can you help me phrase a one-liner for a regular dinner group, friendly but not too formal",
+        "suggest a mellow electronic track for saturday morning cooking and a fiction rec for the group chat"
+      ],
+      "offers": [
+        "i can host a small dinner with a lentil or vegetable main in a quiet greenpoint place",
+        "i can walk with someone around greenpoint plaza and point out older blocks",
+        "i can send book and track recommendations for a group chat"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 28,
+        "interests": [
+          "cooking",
+          "books",
+          "ai"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": true,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "pending_confirmation",
+          "subject": "self",
+          "connectedAt": 1786195260182,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0153",
+    "trueAge": 43,
+    "birth": {
+      "date": "1983-01-09",
+      "localTime": "09:10",
+      "timeZone": "America/New_York",
+      "city": "Boston, MA",
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "utc": "1983-01-09T14:10:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Aquarius",
+      "sunLongitude": 288.75,
+      "ascendantLongitude": 325.5789
+    }
+  },
+  "dating": {
+    "memberId": "ny-0153",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:greenpoint",
+    "maxMiles": 5,
+    "goal": "long_term",
+    "free": [
+      "fri_eve",
+      "sat_eve",
+      "thu_eve",
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:man",
+      "romance:age:37-51"
+    ],
+    "interests": [
+      "ai",
+      "books",
+      "cooking"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0153/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68775,
+      "sha256": "35992e42e964147d1eba23ab53cf86ab2e2f2a43879e8a4c7ef7e3f482bd66ad"
+    },
+    {
+      "path": "../images/ny-0153/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 57079,
+      "sha256": "08e4a2ac74045b98dbc7530dbbe0b1125aff717e5ba023f335dde044630d1aca"
+    },
+    {
+      "path": "../images/ny-0153/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 80297,
+      "sha256": "c6e2d227cf63b47a9434e9e54384072000da1541eb5fa23b1123225587f505f1"
+    }
+  ]
+}

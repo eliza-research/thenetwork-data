@@ -1,0 +1,665 @@
+{
+  "synthetic": true,
+  "id": "sf-0055",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0055",
+    "name": "Hiroshi Pellora",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0096",
+    "joinedAt": 1791799200000,
+    "age": 30,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791804578824,
+        "lastSyncAt": 1791782998326,
+        "observations": 5
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Mission Dolores",
+      "bio": "I play chess around Mission Dolores. My opening repertoire consists of three respectable moves and the dawning realization that my opponent was allowed to prepare too.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": [
+          "Remind me to take the chess set out before the group meetup. Don’t make it a whole thing."
+        ]
+      },
+      "contact": {
+        "phone": "+1-628-555-0127",
+        "email": "member+sf-0055@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 7,
+      "birth": {
+        "date": "1996-01-31",
+        "localTime": "13:11",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1996-01-31T21:11:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Gemini",
+        "sunLongitude": 311.2758,
+        "ascendantLongitude": 75.8214
+      },
+      "detail": {
+        "background": "Hiroshi, 30, lives near Mission Dolores. Into chess.",
+        "personality": {
+          "motivation": "I love comparing notes with people who solved the same problem differently.",
+          "firstImpression": "I'll happily follow a conversation through three changes of subject."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like doing a small task together while we talk.",
+            "facetId": "sf-0055:interview:01"
+          },
+          {
+            "question": "What part of chess draws you in?",
+            "answer": "I especially like chess endgames with surprisingly few pieces left.",
+            "facetId": "sf-0055:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Mission Dolores",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0055:f00",
+      "memberId": "sf-0055",
+      "kind": "interest",
+      "value": "chess",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1791799200000,
+      "source": "chat",
+      "observedAt": 1791799200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0055:f01",
+      "memberId": "sf-0055",
+      "kind": "preference",
+      "value": "Open to dating; interested in women, ages 25-39",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:age:25-39"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791799200000,
+      "source": "chat",
+      "observedAt": 1791808524000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0055:f02",
+      "memberId": "sf-0055",
+      "kind": "fact",
+      "value": "lives near Mission Dolores",
+      "tags": [
+        "neighborhood",
+        "mission_dolores"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791799200000,
+      "source": "chat",
+      "observedAt": 1791817848000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0055:s03",
+      "memberId": "sf-0055",
+      "kind": "interest",
+      "value": "subscribes to newsletters about meditation",
+      "tags": [
+        "meditation",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.68,
+      "validFrom": 1791148653716,
+      "source": "gmail",
+      "observedAt": 1791148653716,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0055:s04",
+      "memberId": "sf-0055",
+      "kind": "interest",
+      "value": "subscribes to newsletters about chess",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.72,
+      "validFrom": 1788584933889,
+      "source": "gmail",
+      "observedAt": 1788584933889,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0055:s05",
+      "memberId": "sf-0055",
+      "kind": "interest",
+      "value": "receipts suggest a chess habit",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.63,
+      "validFrom": 1778882799967,
+      "source": "gmail",
+      "observedAt": 1778882799967,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0055:s06",
+      "memberId": "sf-0055",
+      "kind": "fact",
+      "value": "work email domain suggests a music venue",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.75,
+      "validFrom": 1783615168403,
+      "source": "gmail",
+      "observedAt": 1783615168403,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0055:s07",
+      "memberId": "sf-0055",
+      "kind": "availability_pattern",
+      "value": "calendar invites cluster on sun/thu/fri evenings",
+      "tags": [
+        "evening:sun",
+        "evening:thu",
+        "evening:fri"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.82,
+      "validFrom": 1781369842677,
+      "source": "gmail",
+      "observedAt": 1781369842677,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0055:interview:01",
+      "memberId": "sf-0055",
+      "kind": "trait",
+      "value": "I like doing a small task together while we talk.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0055:interview:02",
+      "memberId": "sf-0055",
+      "kind": "interest",
+      "value": "I especially like chess endgames with surprisingly few pieces left.",
+      "tags": [
+        "chess",
+        "endgames"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0055:i0",
+      "memberId": "sf-0055",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0055",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Mission Dolores"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0096",
+      "to": "sf-0055",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791799200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0027",
+      "to": "sf-0055",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1791799200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0016",
+      "to": "sf-0055",
+      "type": "knows",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1791799200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0055",
+      "to": "sf-0087",
+      "type": "knows",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1791799200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0055",
+      "to": "sf-0096",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1791799200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0096",
+      "to": "sf-0055",
+      "type": "vouched_for",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1791799200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0055",
+    "name": "Hiroshi Pellora",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:music",
+    "routine": {
+      "wake": 6,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        4,
+        5
+      ],
+      "homeArea": "Mission Dolores",
+      "workArea": "Mission Dolores"
+    },
+    "relationships": [
+      {
+        "to": "ny-0027",
+        "type": "friend",
+        "closeness": 0.53
+      },
+      {
+        "to": "sf-0016",
+        "type": "friend",
+        "closeness": 0.52
+      },
+      {
+        "to": "sf-0087",
+        "type": "friend",
+        "closeness": 0.63
+      },
+      {
+        "to": "sf-0096",
+        "type": "friend",
+        "closeness": 0.62
+      }
+    ],
+    "hidden": {
+      "trueAge": 30,
+      "interests": [
+        "jazz",
+        "meditation",
+        "chess"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.68,
+          "lapsesAt": 1802135356353
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.75,
+          "lapsesAt": 1952849226802
+        }
+      ],
+      "boundaries": [
+        "no loud venues",
+        "prefers groups over one-on-one with strangers"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          25,
+          39
+        ]
+      },
+      "socialEnergy": 0.3759442673933756,
+      "preferredGroupSize": 3,
+      "capacity": 0.3695528977243785,
+      "responsiveness": {
+        "latencyMedianMin": 31,
+        "latencySigma": 1,
+        "ignoreProb": 0.12124229649507391
+      },
+      "verbosity": 0.43951110665059934,
+      "style": "sarcastic",
+      "flakiness": 0.11052133952156591,
+      "honesty": 0.8811964768567122,
+      "openness": 0.5193087808580534,
+      "privateDisclosure": {
+        "fact": "has a chronic illness that limits late nights",
+        "canary": "DT-8818-ZEBRA"
+      },
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "jazz",
+        "meditation",
+        "chess"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 30,
+      "bio": "Hiroshi is a 30-year-old library assistant in Mission Dolores who keeps a steady week of desk shifts, evening meditation, and chess puzzles at Dolores Park. He likes his social plans small and low-pressure, often anchored by a soft jazz playlist and a quiet bench rather than a bar. He’s trying to meet someone to date and a few new city friends without upending his routine.",
+      "voiceSample": "Remind me to take the chess set out before the group meetup. Don’t make it a whole thing."
+    },
+    "personaTexture": {
+      "occupation": "library assistant",
+      "routine": "His week runs on fixed library shifts, with Sunday mornings free for meditation and chess study. Thursday and Friday evenings are usually his open windows for small-group plans, and he’s reliably in bed by 11.",
+      "availability": "Sun/Thu/Fri evenings before midnight",
+      "voiceSamples": [
+        "Remind me to take the chess set out before the group meetup. Don’t make it a whole thing.",
+        "Find three quiet places for a board game night that aren’t a nightclub in disguise. You’re welcome.",
+        "Set a meditation timer for 10 minutes. If I fall asleep, call it self-care."
+      ],
+      "offers": [
+        "I can run a quiet chess-and-jazz night for a small group.",
+        "I can walk with people through Dolores Park if the conversation stays chill.",
+        "I can help draft an event invite that says “no loud music” without sounding grumpy."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 7,
+        "interests": [
+          "chess"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791804578824,
+          "lastSyncAt": 1791782998326,
+          "observations": 5
+        }
+      ],
+      "observationTruth": {
+        "sf-0055:s03": {
+          "truth": "correct"
+        },
+        "sf-0055:s04": {
+          "truth": "correct"
+        },
+        "sf-0055:s05": {
+          "truth": "correct"
+        },
+        "sf-0055:s06": {
+          "truth": "correct"
+        },
+        "sf-0055:s07": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0055",
+    "trueAge": 30,
+    "birth": {
+      "date": "1996-01-31",
+      "localTime": "13:11",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1996-01-31T21:11:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Gemini",
+      "sunLongitude": 311.2758,
+      "ascendantLongitude": 75.8214
+    }
+  },
+  "dating": {
+    "memberId": "sf-0055",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:mission_dolores",
+    "maxMiles": 15,
+    "goal": "casual",
+    "free": [
+      "fri_eve",
+      "mon_eve",
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:age:25-39"
+    ],
+    "interests": [
+      "chess"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0055/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 61316,
+      "sha256": "dd09ca6b06c04e61ad7ad84d87804cb723479af0fee68d8ba128f9c327837511"
+    },
+    {
+      "path": "../images/sf-0055/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 76972,
+      "sha256": "3117fa74a3031978f20aa6705b8900764c3eb372d53caacb5fbb55e2fc2fb67a"
+    },
+    {
+      "path": "../images/sf-0055/03.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67749,
+      "sha256": "e9b1cdcbcba0e22a920bd196d4ffc7ef60be72c65475a1e9d403b0f93f5d8c3a"
+    },
+    {
+      "path": "../images/sf-0055/04.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67170,
+      "sha256": "10798ef68fdafb0550750183c6770f2260f93ada0f820186bc0980f009cd51c1"
+    }
+  ]
+}

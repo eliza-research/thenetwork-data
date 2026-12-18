@@ -1,0 +1,632 @@
+{
+  "synthetic": true,
+  "id": "ny-0018",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0018",
+    "name": "Lior Fensen",
+    "homeCity": "nyc",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0054",
+    "joinedAt": 1784106000000,
+    "age": 30,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "East Harlem",
+      "borough": "Manhattan",
+      "occupation": "Elementary School Family Liaison",
+      "bio": "after a day helping families at school i check on the herbs by my window in east harlem. now i want to learn enough about sailing to read the wind on the river.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey can you find adult beginner sailing lessons near the hudson that fit after 6 on weekdays or tuesday nights?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-212-555-0170",
+        "email": "member+ny-0018@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 4,
+      "birth": {
+        "date": "1996-07-16",
+        "localTime": "23:17",
+        "timeZone": "America/New_York",
+        "city": "Philadelphia, PA",
+        "latitude": 39.95,
+        "longitude": -75.17,
+        "utc": "1996-07-17T03:17:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Pisces",
+        "sunLongitude": 114.8269,
+        "ascendantLongitude": 358.8192
+      },
+      "detail": {
+        "background": "Lior, 30, lives near East Harlem. Works as Elementary School Family Liaison. Into gardening, sailing, hiking.",
+        "personality": {
+          "motivation": "I like having small traditions to pass along.",
+          "firstImpression": "I tend to notice the mood of the room before I notice the names."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i'd rather work on something side by side while we get acquainted.",
+            "facetId": "ny-0018:interview:01"
+          },
+          {
+            "question": "What part of hiking draws you in?",
+            "answer": "i keep coming back to short day hikes where there's time to stop and identify trees.",
+            "facetId": "ny-0018:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "East Harlem",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10029"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0018:f00",
+      "memberId": "ny-0018",
+      "kind": "interest",
+      "value": "gardening",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1784106000000,
+      "source": "chat",
+      "observedAt": 1784106000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0018:f01",
+      "memberId": "ny-0018",
+      "kind": "interest",
+      "value": "sailing",
+      "tags": [
+        "sailing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1784106000000,
+      "source": "chat",
+      "observedAt": 1786961808000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0018:f02",
+      "memberId": "ny-0018",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.85,
+      "validFrom": 1784106000000,
+      "source": "chat",
+      "observedAt": 1789817616000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0018:f03",
+      "memberId": "ny-0018",
+      "kind": "skill",
+      "value": "teaches sailing",
+      "tags": [
+        "sailing_instructor",
+        "sailing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784106000000,
+      "source": "chat",
+      "observedAt": 1784955023999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0018:f04",
+      "memberId": "ny-0018",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 22-35",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:22-35"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784106000000,
+      "source": "chat",
+      "observedAt": 1787810832000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0018:f05",
+      "memberId": "ny-0018",
+      "kind": "fact",
+      "value": "lives near East Harlem",
+      "tags": [
+        "neighborhood",
+        "east_harlem"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784106000000,
+      "source": "chat",
+      "observedAt": 1790666640000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0018:f06",
+      "memberId": "ny-0018",
+      "kind": "fact",
+      "value": "works as Elementary School Family Liaison",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784106000000,
+      "source": "chat",
+      "observedAt": 1785804047999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0018:interview:01",
+      "memberId": "ny-0018",
+      "kind": "trait",
+      "value": "i'd rather work on something side by side while we get acquainted.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0018:interview:02",
+      "memberId": "ny-0018",
+      "kind": "interest",
+      "value": "i keep coming back to short day hikes where there's time to stop and identify trees.",
+      "tags": [
+        "hiking",
+        "day_hikes"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0018:i0",
+      "memberId": "ny-0018",
+      "objective": "learn to sail",
+      "category": "growth",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1787389200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0018",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "East Harlem",
+        "Flushing"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0018",
+      "to": "ny-0058",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791633600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0018",
+      "to": "ny-0246",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788944400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0018",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784106000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0015",
+      "to": "ny-0018",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1785682800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0018",
+      "to": "ny-0142",
+      "type": "knows",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1784106000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0018",
+      "to": "ny-0160",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1786874400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0018",
+      "to": "ny-0180",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1784768400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0018",
+      "to": "ny-0210",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1790776800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0018",
+      "to": "sf-0024",
+      "type": "knows",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1789340400000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0018",
+    "name": "Lior Fensen",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "woman",
+    "community": "nyc:family",
+    "workplace": {
+      "id": "wp-nyc-19",
+      "descriptor": "a 600-person public elementary school in Flushing"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        2
+      ],
+      "homeArea": "East Harlem",
+      "workArea": "Flushing"
+    },
+    "relationships": [
+      {
+        "to": "ny-0015",
+        "type": "coworker",
+        "closeness": 0.64
+      },
+      {
+        "to": "ny-0142",
+        "type": "coworker",
+        "closeness": 0.52
+      },
+      {
+        "to": "ny-0160",
+        "type": "coworker",
+        "closeness": 0.61
+      },
+      {
+        "to": "ny-0180",
+        "type": "coworker",
+        "closeness": 0.68
+      },
+      {
+        "to": "ny-0210",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "sf-0024",
+        "type": "friend",
+        "closeness": 0.6
+      }
+    ],
+    "hidden": {
+      "trueAge": 30,
+      "interests": [
+        "gardening",
+        "sailing",
+        "hiking",
+        "parenting"
+      ],
+      "skills": [
+        "sailing_instructor"
+      ],
+      "desires": [
+        {
+          "id": "learn_sailing",
+          "text": "learn to sail",
+          "category": "growth",
+          "strength": 0.62,
+          "lapsesAt": 1831646719469
+        },
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.7,
+          "lapsesAt": 1845289825449
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          22,
+          35
+        ]
+      },
+      "socialEnergy": 0.5763172738856855,
+      "preferredGroupSize": 3,
+      "capacity": 0.1434097652103744,
+      "responsiveness": {
+        "latencyMedianMin": 247,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.24316283496601587
+      },
+      "verbosity": 0.49126589994572023,
+      "style": "lowercase-casual",
+      "flakiness": 0.13634818882034974,
+      "honesty": 0.8873737875022926,
+      "openness": 0.4784710224881259,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "gardening",
+        "sailing",
+        "hiking",
+        "parenting"
+      ],
+      "statedSkills": [
+        "sailing_instructor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "learn_sailing",
+          "text": "learn to sail",
+          "category": "growth",
+          "statedAt": 1784797200000
+        },
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1785661200000
+        }
+      ],
+      "claimedAge": 30,
+      "bio": "Lior is a 30-year-old East Harlem parent who works as a family liaison at a 600-student public elementary school in Flushing. She keeps a small balcony garden, likes hiking and sailing, and is fitting beginner lessons into her tight weekly schedule.",
+      "voiceSample": "hey can you find adult beginner sailing lessons near the hudson that fit after 6 on weekdays or tuesday nights?"
+    },
+    "personaTexture": {
+      "occupation": "Elementary School Family Liaison",
+      "routine": "She wakes around 6am, works a long school day in Flushing, and gets home in time for kid bedtime. Tuesday is her main open evening, and she is usually asleep by 10pm.",
+      "availability": "tuesday evenings after 7, short windows only",
+      "voiceSamples": [
+        "hey can you find adult beginner sailing lessons near the hudson that fit after 6 on weekdays or tuesday nights?",
+        "quick one: what are some short parent-friendly hikes close to east harlem that are doable with young kids?",
+        "can you suggest a low-key parent meetup idea for this month, maybe at a local park after 6?"
+      ],
+      "offers": [
+        "i can lead a short beginner sailing skill practice",
+        "i can share small-space gardening tips that work in east harlem",
+        "i can suggest easy parent-friendly hike routes near the hudson"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 4,
+        "interests": [
+          "gardening",
+          "sailing",
+          "hiking"
+        ],
+        "skills": [
+          "sailing_instructor"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0018",
+    "trueAge": 30,
+    "birth": {
+      "date": "1996-07-16",
+      "localTime": "23:17",
+      "timeZone": "America/New_York",
+      "city": "Philadelphia, PA",
+      "latitude": 39.95,
+      "longitude": -75.17,
+      "utc": "1996-07-17T03:17:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Pisces",
+      "sunLongitude": 114.8269,
+      "ascendantLongitude": 358.8192
+    }
+  },
+  "dating": {
+    "memberId": "ny-0018",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:east_harlem",
+    "maxMiles": 12,
+    "goal": "long_term",
+    "free": [
+      "sun_day",
+      "tue_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:22-35"
+    ],
+    "interests": [
+      "gardening",
+      "hiking",
+      "sailing"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0018/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 58303,
+      "sha256": "f404985a7a16f0cd4a10235a3e80998c332294c0295fc02ea19285389c8e62a2"
+    }
+  ]
+}

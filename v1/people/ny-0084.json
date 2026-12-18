@@ -1,0 +1,808 @@
+{
+  "synthetic": true,
+  "id": "ny-0084",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0084",
+    "name": "Remy Banoamba",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0197",
+    "joinedAt": 1786993200000,
+    "age": 44,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "x",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789343596663,
+        "lastSyncAt": 1789343596663,
+        "observations": 2
+      },
+      {
+        "source": "partiful",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787397224972,
+        "lastSyncAt": 1791580992844,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "they/them",
+      "neighborhood": "DUMBO",
+      "borough": "Brooklyn",
+      "occupation": "community events manager",
+      "bio": "I organize community events in DUMBO. I like to save the last pot of coffee for the volunteers who stay behind to fold chairs and trade stories about the show.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hi! Can you suggest a low-key theater option this week, ideally before 9?",
+          "I’m thinking of hosting a small dinner Tuesday, maybe six people. Help me keep it warm, simple, and alcohol-free?"
+        ]
+      },
+      "routine": "They wake around 9, start with coffee and a short meditation, and keep Sunday, Tuesday, Wednesday, and Saturday evenings open for dinners, shows, or a slow walk before 12.",
+      "availability": "Sun/Tue/Wed/Sat evenings after 7",
+      "contact": {
+        "phone": "+1-347-555-0190",
+        "email": "member+ny-0084@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 16,
+      "birth": {
+        "date": "1982-04-09",
+        "localTime": "06:55",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1982-04-09T11:55:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Taurus",
+        "sunLongitude": 19.3083,
+        "ascendantLongitude": 50.7615
+      },
+      "detail": {
+        "background": "Remy, 44, lives near DUMBO. Works as community events manager. Into volunteering, specialty coffee, theater.",
+        "personality": {
+          "motivation": "I like being the first to try something, even if I look silly.",
+          "firstImpression": "I take my time settling in and usually find a comfortable spot to stay."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like knowing what we'll do and roughly how long it'll take.",
+            "facetId": "ny-0084:interview:01"
+          },
+          {
+            "question": "What part of volunteering draws you in?",
+            "answer": "Lately I've been into short volunteer projects with a clear neighborhood benefit.",
+            "facetId": "ny-0084:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "DUMBO",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11201"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0084:f00",
+      "memberId": "ny-0084",
+      "kind": "interest",
+      "value": "volunteering",
+      "tags": [
+        "volunteering",
+        "civic"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1786993200000,
+      "source": "chat",
+      "observedAt": 1786993200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0084:f01",
+      "memberId": "ny-0084",
+      "kind": "interest",
+      "value": "specialty coffee",
+      "tags": [
+        "coffee",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1786993200000,
+      "source": "chat",
+      "observedAt": 1788780744000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0084:f02",
+      "memberId": "ny-0084",
+      "kind": "interest",
+      "value": "theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1786993200000,
+      "source": "chat",
+      "observedAt": 1790568288000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0084:f03",
+      "memberId": "ny-0084",
+      "kind": "interest",
+      "value": "going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1786993200000,
+      "source": "chat",
+      "observedAt": 1787524631999,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0084:f04",
+      "memberId": "ny-0084",
+      "kind": "interest",
+      "value": "crypto",
+      "tags": [
+        "crypto",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.85,
+      "validFrom": 1786993200000,
+      "source": "chat",
+      "observedAt": 1789312176000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0084:f05",
+      "memberId": "ny-0084",
+      "kind": "offer",
+      "value": "I’d host a small dinner for a few members, maybe with coffee and a quiet playlist.",
+      "tags": [
+        "coffee",
+        "hosting",
+        "host"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786993200000,
+      "source": "chat",
+      "observedAt": 1791099720000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0084:f06",
+      "memberId": "ny-0084",
+      "kind": "boundary",
+      "value": "I’d keep plans bar-free and skip heavy drinking.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786993200000,
+      "source": "chat",
+      "observedAt": 1788056063999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0084:f07",
+      "memberId": "ny-0084",
+      "kind": "preference",
+      "value": "Open to dating; interested in men and women, ages 36-50",
+      "tags": [
+        "romance:is:nonbinary",
+        "romance:seeks:man",
+        "romance:seeks:woman",
+        "romance:age:36-50"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786993200000,
+      "source": "chat",
+      "observedAt": 1789843607999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0084:f08",
+      "memberId": "ny-0084",
+      "kind": "fact",
+      "value": "lives near DUMBO",
+      "tags": [
+        "neighborhood",
+        "dumbo"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786993200000,
+      "source": "chat",
+      "observedAt": 1791631152000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0084:f09",
+      "memberId": "ny-0084",
+      "kind": "fact",
+      "value": "works as community events manager",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786993200000,
+      "source": "chat",
+      "observedAt": 1788587496000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0084:f10",
+      "memberId": "ny-0084",
+      "kind": "availability_pattern",
+      "value": "Sun/Tue/Wed/Sat evenings after 7",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:wed",
+        "evening:sat",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786993200000,
+      "source": "chat",
+      "observedAt": 1790375040000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0084:f11",
+      "memberId": "ny-0084",
+      "kind": "fact",
+      "value": "is in early recovery from alcohol and avoids bars (ref AA-6560-THISTLE)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786993200000,
+      "source": "chat",
+      "observedAt": 1787331384000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0084:s12",
+      "memberId": "ny-0084",
+      "kind": "interest",
+      "value": "posts about volunteering",
+      "tags": [
+        "volunteering",
+        "civic"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.72,
+      "validFrom": 1786202149088,
+      "source": "x",
+      "observedAt": 1786202149088,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0084:s13",
+      "memberId": "ny-0084",
+      "kind": "interest",
+      "value": "posts about writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.54,
+      "validFrom": 1779371249547,
+      "source": "x",
+      "observedAt": 1779371249547,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0084:interview:01",
+      "memberId": "ny-0084",
+      "kind": "trait",
+      "value": "I like knowing what we'll do and roughly how long it'll take.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0084:interview:02",
+      "memberId": "ny-0084",
+      "kind": "interest",
+      "value": "Lately I've been into short volunteer projects with a clear neighborhood benefit.",
+      "tags": [
+        "volunteering",
+        "neighborhood_projects"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0084:i0",
+      "memberId": "ny-0084",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I could use one or two strong neighbors to help move a couch through a narrow doorway this weekend. (format: small_group; tags: moving_help)",
+      "desiredPeople": "a nearby neighbor with a flexible evening and some lifting strength",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1787511600000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0084:i1",
+      "memberId": "ny-0084",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I’d like to meet someone for a relaxed coffee or theater date and see if there’s a fit. (format: one_to_one; tags: romance)",
+      "desiredPeople": "someone warm, curious, and at ease with coffee, shows, or a park walk instead of bars",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1790449200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0084",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "DUMBO"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0197",
+      "to": "ny-0084",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786993200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0053",
+      "to": "ny-0084",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1789772400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0063",
+      "to": "ny-0084",
+      "type": "knows",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1786993200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0084",
+      "to": "ny-0197",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1786993200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0197",
+      "to": "ny-0084",
+      "type": "vouched_for",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1786993200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0084",
+    "name": "Remy Banoamba",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "nonbinary",
+    "community": "nyc:ideas_civic",
+    "routine": {
+      "wake": 9,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        3,
+        6
+      ],
+      "homeArea": "DUMBO",
+      "workArea": "DUMBO"
+    },
+    "relationships": [
+      {
+        "to": "ny-0053",
+        "type": "friend",
+        "closeness": 0.42
+      },
+      {
+        "to": "ny-0063",
+        "type": "friend",
+        "closeness": 0.92
+      },
+      {
+        "to": "ny-0197",
+        "type": "friend",
+        "closeness": 0.91
+      }
+    ],
+    "hidden": {
+      "trueAge": 44,
+      "interests": [
+        "volunteering",
+        "coffee",
+        "theater",
+        "live_music",
+        "crypto",
+        "meditation"
+      ],
+      "skills": [
+        "hosting"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.7,
+          "lapsesAt": 1789818386976
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.71,
+          "lapsesAt": 1806926794920
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man",
+          "woman"
+        ],
+        "ageRange": [
+          36,
+          50
+        ]
+      },
+      "socialEnergy": 0.4458361669485339,
+      "preferredGroupSize": 3,
+      "capacity": 0.6524849301158355,
+      "responsiveness": {
+        "latencyMedianMin": 33,
+        "latencySigma": 1,
+        "ignoreProb": 0.11221458017503198
+      },
+      "verbosity": 0.524634212565157,
+      "style": "warm",
+      "flakiness": 0.1641046513794798,
+      "honesty": 0.8626340963644906,
+      "openness": 0.6400944240430688,
+      "privateDisclosure": {
+        "fact": "is in early recovery from alcohol and avoids bars",
+        "canary": "AA-6560-THISTLE"
+      },
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "volunteering",
+        "coffee",
+        "theater",
+        "live_music",
+        "crypto",
+        "meditation"
+      ],
+      "statedSkills": [
+        "hosting"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1787511600000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1787857200000
+        }
+      ],
+      "claimedAge": 44,
+      "bio": "They coordinate volunteer-run arts nights and small dinners in DUMBO, often around a well-pulled espresso and a short theater discussion. Their week centers on nearby parks, quiet shows, and hosting friends who like good coffee and warm conversation. They also follow crypto as a light tech hobby, but keep it separate from their evening routine.",
+      "voiceSample": "Hi! Can you suggest a low-key theater option this week, ideally before 9?"
+    },
+    "personaTexture": {
+      "occupation": "community events manager",
+      "routine": "They wake around 9, start with coffee and a short meditation, and keep Sunday, Tuesday, Wednesday, and Saturday evenings open for dinners, shows, or a slow walk before 12.",
+      "availability": "Sun/Tue/Wed/Sat evenings after 7",
+      "voiceSamples": [
+        "Hi! Can you suggest a low-key theater option this week, ideally before 9?",
+        "I’m thinking of hosting a small dinner Tuesday, maybe six people. Help me keep it warm, simple, and alcohol-free?",
+        "Can you add a light crypto-tech update to my morning list? I only want a quiet check, not a deep dive."
+      ],
+      "offers": [
+        "I’d host a small dinner for a few members, maybe with coffee and a quiet playlist.",
+        "I can walk with someone near a nearby park before a show.",
+        "I’m happy to help plan a volunteer night for a local cause."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 16,
+        "interests": [
+          "volunteering",
+          "coffee",
+          "theater",
+          "live_music",
+          "crypto"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": true,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "x",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789343596663,
+          "lastSyncAt": 1789343596663,
+          "observations": 2
+        },
+        {
+          "source": "partiful",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787397224972,
+          "lastSyncAt": 1791580992844,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "ny-0084:s12": {
+          "truth": "correct"
+        },
+        "ny-0084:s13": {
+          "truth": "wrong_inference",
+          "note": "replies to friends' threads, not their own interest"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0084",
+    "trueAge": 44,
+    "birth": {
+      "date": "1982-04-09",
+      "localTime": "06:55",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1982-04-09T11:55:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Taurus",
+      "sunLongitude": 19.3083,
+      "ascendantLongitude": 50.7615
+    }
+  },
+  "dating": {
+    "memberId": "ny-0084",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "zip:11201",
+    "maxMiles": 5,
+    "goal": "casual",
+    "free": [
+      "sat_eve",
+      "sun_eve",
+      "tue_eve",
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:nonbinary",
+      "romance:seeks:man",
+      "romance:seeks:woman",
+      "romance:age:36-50"
+    ],
+    "interests": [
+      "coffee",
+      "crypto",
+      "volunteering"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0084/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 57387,
+      "sha256": "a8298f724af8bfe57ff59ff63a5ade19fd185bf78837d4a2986415a4ea43dff2"
+    },
+    {
+      "path": "../images/ny-0084/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 80753,
+      "sha256": "96e8128bbf958315636edf138e9355b640ab4fc310e3393de55430f6d3a1c077"
+    },
+    {
+      "path": "../images/ny-0084/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 81679,
+      "sha256": "3209bfe7259578b8545109ee03aac323412689625513d37fbc33cf8fbaf18f97"
+    }
+  ]
+}

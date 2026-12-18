@@ -1,0 +1,387 @@
+{
+  "synthetic": true,
+  "id": "ny-0116",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0116",
+    "name": "Dagny Chiero",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0153",
+    "joinedAt": 1786971600000,
+    "age": 43,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Greenpoint",
+      "borough": "Brooklyn",
+      "bio": "Greenpoint. I sharpen the pencils at both ends and keep receipts to draw on. This week I've been trying to get the curve of a bicycle wheel right.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-646-555-0144",
+        "email": "member+ny-0116@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 2,
+      "birth": {
+        "date": "1983-06-19",
+        "localTime": "07:25",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1983-06-19T14:25:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Cancer",
+        "sunLongitude": 87.7464,
+        "ascendantLongitude": 108.0345
+      },
+      "detail": {
+        "background": "Dagny, 43, in New York City. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "I love bringing a question from one part of my life into another.",
+          "firstImpression": "I usually check that everyone has what they need before I settle in."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Greenpoint",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11222"
+  },
+  "facets": [],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0116",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Greenpoint"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0153",
+      "to": "ny-0116",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786971600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0071",
+      "to": "ny-0116",
+      "type": "knows",
+      "strength": 0.97,
+      "explicit": true,
+      "createdAt": 1787284800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0116",
+      "to": "ny-0153",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1786971600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0116",
+      "to": "ny-0215",
+      "type": "knows",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1786971600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0116",
+      "to": "ny-0237",
+      "type": "knows",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1786971600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0116",
+      "to": "ny-0153",
+      "type": "vouched_for",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1787576400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0153",
+      "to": "ny-0116",
+      "type": "vouched_for",
+      "strength": 0.86,
+      "explicit": true,
+      "createdAt": 1786971600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0116",
+    "name": "Dagny Chiero",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "nyc:ideas_civic",
+    "routine": {
+      "wake": 9,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        3,
+        6
+      ],
+      "homeArea": "Greenpoint",
+      "workArea": "Greenpoint"
+    },
+    "relationships": [
+      {
+        "to": "ny-0071",
+        "type": "friend",
+        "closeness": 0.97
+      },
+      {
+        "to": "ny-0153",
+        "type": "friend",
+        "closeness": 0.71
+      },
+      {
+        "to": "ny-0215",
+        "type": "friend",
+        "closeness": 0.66
+      },
+      {
+        "to": "ny-0237",
+        "type": "friend",
+        "closeness": 0.85
+      }
+    ],
+    "hidden": {
+      "trueAge": 43,
+      "interests": [
+        "writing",
+        "ai",
+        "tennis",
+        "urbanism",
+        "basketball",
+        "painting"
+      ],
+      "skills": [
+        "ml_engineering"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.59,
+          "lapsesAt": 1819950926311
+        },
+        {
+          "id": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "strength": 0.53,
+          "lapsesAt": 1790211088170
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          37,
+          49
+        ]
+      },
+      "socialEnergy": 0.033620830745746816,
+      "preferredGroupSize": 2,
+      "capacity": 0.4308829336539851,
+      "responsiveness": {
+        "latencyMedianMin": 180,
+        "latencySigma": 1,
+        "ignoreProb": 0.1706799438190398
+      },
+      "verbosity": 0.42840994326099374,
+      "style": "terse",
+      "flakiness": 0.12413267589000718,
+      "honesty": 0.8560794062097556,
+      "openness": 0.5419911743843756,
+      "privateDisclosure": {
+        "fact": "is in early recovery from alcohol and avoids bars",
+        "canary": "NX-1301-FERN"
+      },
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "writing",
+        "ai",
+        "tennis",
+        "urbanism",
+        "basketball",
+        "painting"
+      ],
+      "statedSkills": [
+        "ml_engineering"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1788440400000
+        },
+        {
+          "desireId": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "statedAt": 1787058000000
+        }
+      ],
+      "claimedAge": 43,
+      "bio": "Dagny, 43, is an introverted machine learning engineer who builds small analytics tools for a synthetic urban-data company and often reads housing-policy notes at Domino Park. She writes short fiction, paints in a Greenpoint studio, and prefers one-on-one meetups over open events.",
+      "voiceSample": "summarize my notes. 3 bullets max"
+    },
+    "personaTexture": {
+      "occupation": "ML engineer, urban data product",
+      "routine": "Wakes around 9, works through the afternoon, and keeps Monday/Wednesday/Saturday evenings free for calls, painting, or a quick game. Weeknight chats stop at 9; weekends are looser.",
+      "availability": "Mon/Wed 6-9, Sat after 5",
+      "voiceSamples": [
+        "summarize my notes. 3 bullets max",
+        "draft reply: raincheck on wed",
+        "what should I ask senior ML people"
+      ],
+      "offers": [
+        "I can review a short ML project one-on-one",
+        "I can meet for a quick tennis practice and chat",
+        "I can help shape a housing-policy message"
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 2,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0116",
+    "trueAge": 43,
+    "birth": {
+      "date": "1983-06-19",
+      "localTime": "07:25",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1983-06-19T14:25:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Cancer",
+      "sunLongitude": 87.7464,
+      "ascendantLongitude": 108.0345
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0116/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 56130,
+      "sha256": "addebb283f328fd8d6a65da2ab67335c7a2129b7b918ba186aa66eddac4f5741"
+    },
+    {
+      "path": "../images/ny-0116/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 79360,
+      "sha256": "85febc610fb8b079dcb12e74fe08e19e8ae64eb384b556056ecf4fbe13310552"
+    }
+  ]
+}

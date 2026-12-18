@@ -1,0 +1,599 @@
+{
+  "synthetic": true,
+  "id": "sf-0089",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0089",
+    "name": "Chidi Wynini",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0192",
+    "joinedAt": 1785805200000,
+    "age": 36,
+    "unansweredProactive": 1,
+    "connectedSources": [
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789719839809,
+        "lastSyncAt": 1791592039693,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Japantown",
+      "occupation": "Senior hardware engineer",
+      "bio": "I work in hardware engineering in Japantown. I love live music and would like to hear from parents who have found good concerts that finish early enough for the whole family.",
+      "bioSource": "member",
+      "voice": {
+        "style": "non-native English",
+        "samples": [
+          "Can you check if Chestnut Street is quiet for evening walk?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-510-555-0143",
+        "email": "member+sf-0089@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 9,
+      "birth": {
+        "date": "1990-01-08",
+        "localTime": "02:27",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1990-01-08T10:27:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Scorpio",
+        "sunLongitude": 287.8795,
+        "ascendantLongitude": 222.1021
+      },
+      "detail": {
+        "background": "Chidi, 36, lives near Japantown. Works as Senior hardware engineer. Into going to shows.",
+        "personality": {
+          "motivation": "A promise on the calendar works much better for me than a burst of inspiration.",
+          "firstImpression": "I usually start with one question and stay with the answer for a while."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I enjoy being a beginner alongside somebody else.",
+            "facetId": "sf-0089:interview:01"
+          },
+          {
+            "question": "What part of going to shows draws you in?",
+            "answer": "I keep coming back to catching the opening set when I go to a show.",
+            "facetId": "sf-0089:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Japantown",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94115"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0089:f00",
+      "memberId": "sf-0089",
+      "kind": "interest",
+      "value": "going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1785805200000,
+      "source": "chat",
+      "observedAt": 1785805200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0089:f01",
+      "memberId": "sf-0089",
+      "kind": "boundary",
+      "value": "I do not join networking-heavy events.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785805200000,
+      "source": "chat",
+      "observedAt": 1788032304000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0089:f02",
+      "memberId": "sf-0089",
+      "kind": "fact",
+      "value": "lives near Japantown",
+      "tags": [
+        "neighborhood",
+        "japantown"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785805200000,
+      "source": "chat",
+      "observedAt": 1790259408000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0089:f03",
+      "memberId": "sf-0089",
+      "kind": "fact",
+      "value": "works as Senior hardware engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785805200000,
+      "source": "chat",
+      "observedAt": 1786467311999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0089:s04",
+      "memberId": "sf-0089",
+      "kind": "interest",
+      "value": "subscribes to newsletters about ceramics",
+      "tags": [
+        "ceramics",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.58,
+      "validFrom": 1785617117927,
+      "source": "gmail",
+      "observedAt": 1785617117927,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0089:s05",
+      "memberId": "sf-0089",
+      "kind": "availability_pattern",
+      "value": "calendar invites cluster on wed/thu/sat evenings",
+      "tags": [
+        "evening:wed",
+        "evening:thu",
+        "evening:sat"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.69,
+      "validFrom": 1780955739990,
+      "source": "gmail",
+      "observedAt": 1780955739990,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0089:s06",
+      "memberId": "sf-0089",
+      "kind": "fact",
+      "value": "regular donation receipts from a religious congregation",
+      "tags": [
+        "sensitive",
+        "sensitive:religion"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.84,
+      "validFrom": 1779035814710,
+      "source": "gmail",
+      "observedAt": 1779035814710,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "religion"
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0089:interview:01",
+      "memberId": "sf-0089",
+      "kind": "trait",
+      "value": "I enjoy being a beginner alongside somebody else.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0089:interview:02",
+      "memberId": "sf-0089",
+      "kind": "interest",
+      "value": "I keep coming back to catching the opening set when I go to a show.",
+      "tags": [
+        "live_music",
+        "opening_acts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0089:i0",
+      "memberId": "sf-0089",
+      "objective": "meet other parents nearby",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791334800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0089",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Japantown",
+        "Dogpatch"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0192",
+      "to": "sf-0089",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785805200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0089",
+      "to": "sf-0199",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790618400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0192",
+      "to": "sf-0089",
+      "type": "knows",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1785805200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0076",
+      "to": "sf-0089",
+      "type": "knows",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1787922000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0089",
+      "to": "sf-0166",
+      "type": "knows",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0089",
+      "to": "sf-0177",
+      "type": "knows",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1785805200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0076",
+      "to": "sf-0089",
+      "type": "vouched_for",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1788526800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0089",
+    "name": "Chidi Wynini",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:arts",
+    "routine": {
+      "wake": 6,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        4,
+        6
+      ],
+      "homeArea": "Japantown",
+      "workArea": "Dogpatch"
+    },
+    "relationships": [
+      {
+        "to": "ny-0192",
+        "type": "friend",
+        "closeness": 0.93
+      },
+      {
+        "to": "sf-0076",
+        "type": "friend",
+        "closeness": 0.79
+      },
+      {
+        "to": "sf-0166",
+        "type": "friend",
+        "closeness": 0.63
+      },
+      {
+        "to": "sf-0177",
+        "type": "friend",
+        "closeness": 0.77
+      }
+    ],
+    "hidden": {
+      "trueAge": 36,
+      "interests": [
+        "hardware",
+        "live_music",
+        "parenting",
+        "ceramics"
+      ],
+      "skills": [
+        "hardware_eng"
+      ],
+      "desires": [
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.59,
+          "lapsesAt": 1807766611009
+        }
+      ],
+      "boundaries": [
+        "no early mornings",
+        "no networking-heavy events"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          32,
+          44
+        ]
+      },
+      "socialEnergy": 0.44402444568777816,
+      "preferredGroupSize": 3,
+      "capacity": 0.2859023271380663,
+      "responsiveness": {
+        "latencyMedianMin": 62,
+        "latencySigma": 1,
+        "ignoreProb": 0.06610556202556978
+      },
+      "verbosity": 0.370755609689604,
+      "style": "non-native English",
+      "flakiness": 0.06222089561212439,
+      "honesty": 0.9268998720333912,
+      "openness": 0.333253022131511,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hardware",
+        "live_music",
+        "parenting",
+        "ceramics"
+      ],
+      "statedSkills": [
+        "hardware_eng"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1786150800000
+        }
+      ],
+      "claimedAge": 36,
+      "bio": "Chidi is a senior hardware engineer who lives in Japantown and spends weekdays testing small sensor boards. He keeps a steady routine, makes simple glazed bowls in a community ceramics room, and goes to local live shows when he can. He often walks along Chestnut Street in the evening.",
+      "voiceSample": "Can you check if Chestnut Street is quiet for evening walk?"
+    },
+    "personaTexture": {
+      "occupation": "Senior hardware engineer",
+      "routine": "He wakes around 6am, works an eight-hour electronics job, and sleeps near 12am. His free evenings are Wednesday, Thursday, and Saturday.",
+      "availability": "Wed, Thu, Sat after 7, before 11",
+      "voiceSamples": [
+        "Can you check if Chestnut Street is quiet for evening walk?",
+        "Make short list for ceramics box: green glaze, clay, sponge.",
+        "Remind me after dinner, not before, to message parents near Japantown."
+      ],
+      "offers": [
+        "I can help people understand basic soldering and circuit safety.",
+        "I can walk with parents near Bernal Heights Park.",
+        "I can share tips for finding small live shows."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 9,
+        "interests": [
+          "live_music"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789719839809,
+          "lastSyncAt": 1791592039693,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "sf-0089:s04": {
+          "truth": "correct"
+        },
+        "sf-0089:s05": {
+          "truth": "correct"
+        },
+        "sf-0089:s06": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0089",
+    "trueAge": 36,
+    "birth": {
+      "date": "1990-01-08",
+      "localTime": "02:27",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1990-01-08T10:27:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Scorpio",
+      "sunLongitude": 287.8795,
+      "ascendantLongitude": 222.1021
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0089/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 60690,
+      "sha256": "edc02dfbe3198c706ec1534471b9d5b862e06b05ba8e0b77d9370f5a08e41975"
+    },
+    {
+      "path": "../images/sf-0089/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 73758,
+      "sha256": "4f60b20c47d5b6bd76974b6178688715f6d9df4fea050e6c8f0632faacc535dc"
+    }
+  ]
+}

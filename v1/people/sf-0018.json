@@ -1,0 +1,626 @@
+{
+  "synthetic": true,
+  "id": "sf-0018",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0018",
+    "name": "Gustavo Ulanza",
+    "homeCity": "sf",
+    "state": "receiving",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0212",
+    "joinedAt": 1780099200000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "revoked",
+        "subject": "self",
+        "connectedAt": 1785652661868,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Chinatown",
+      "bio": "I volunteer around Chinatown and run when the streets are quieter. I'd love to find a regular route with someone who enjoys stopping to look at a newly opened alley.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Could you help me find a good loop for an easy run after dinner?",
+          "I got a lovely portrait in the late light today. Help me think of a short caption?"
+        ]
+      },
+      "routine": "He’s usually up around 7 and tends to wind down around 1. His evenings are generally free on Monday, Tuesday, and Saturday; weekends may include dog volunteering or a photo walk.",
+      "availability": "Monday, Tuesday, and Saturday evenings",
+      "contact": {
+        "phone": "+1-510-555-0122",
+        "email": "member+sf-0018@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 13,
+      "birth": {
+        "date": "1997-07-18",
+        "localTime": "04:31",
+        "timeZone": "America/Los_Angeles",
+        "city": "Seattle, WA",
+        "latitude": 47.61,
+        "longitude": -122.33,
+        "utc": "1997-07-18T11:31:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Cancer",
+        "sunLongitude": 115.8779,
+        "ascendantLongitude": 103.0305
+      },
+      "detail": {
+        "background": "Gustavo, 29, lives near Chinatown. Into volunteering, urbanism and housing, running.",
+        "personality": {
+          "motivation": "I like to remember the small things that make people feel at home.",
+          "firstImpression": "I usually check that everyone has what they need before I settle in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I need a few minutes to get comfortable around new people.",
+            "facetId": "sf-0018:interview:01"
+          },
+          {
+            "question": "What part of running draws you in?",
+            "answer": "I especially like easy runs where I can still finish a sentence.",
+            "facetId": "sf-0018:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Chinatown",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "10013"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0018:f00",
+      "memberId": "sf-0018",
+      "kind": "interest",
+      "value": "volunteering",
+      "tags": [
+        "volunteering",
+        "civic"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1780099200000,
+      "source": "chat",
+      "observedAt": 1780099200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0018:f01",
+      "memberId": "sf-0018",
+      "kind": "interest",
+      "value": "urbanism and housing",
+      "tags": [
+        "urbanism",
+        "civic"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1780099200000,
+      "source": "chat",
+      "observedAt": 1784437524000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0018:f02",
+      "memberId": "sf-0018",
+      "kind": "interest",
+      "value": "running",
+      "tags": [
+        "running",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.85,
+      "validFrom": 1780099200000,
+      "source": "chat",
+      "observedAt": 1788775848000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0018:f03",
+      "memberId": "sf-0018",
+      "kind": "skill",
+      "value": "shoots portraits",
+      "tags": [
+        "photography_pro",
+        "photography"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780099200000,
+      "source": "chat",
+      "observedAt": 1781388971999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0018:f04",
+      "memberId": "sf-0018",
+      "kind": "offer",
+      "value": "I’d happily join someone for a neighborhood run.",
+      "tags": [
+        "running"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780099200000,
+      "source": "chat",
+      "observedAt": 1785727296000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0018:f05",
+      "memberId": "sf-0018",
+      "kind": "boundary",
+      "value": "I’d rather keep conversation away from work.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780099200000,
+      "source": "chat",
+      "observedAt": 1790065620000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0018:f06",
+      "memberId": "sf-0018",
+      "kind": "boundary",
+      "value": "I’m not looking for romantic setups unless I ask.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780099200000,
+      "source": "chat",
+      "observedAt": 1782678743999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0018:f07",
+      "memberId": "sf-0018",
+      "kind": "fact",
+      "value": "lives near Chinatown",
+      "tags": [
+        "neighborhood",
+        "chinatown"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780099200000,
+      "source": "chat",
+      "observedAt": 1787017067999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0018:f08",
+      "memberId": "sf-0018",
+      "kind": "availability_pattern",
+      "value": "Monday, Tuesday, and Saturday evenings",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:sat",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780099200000,
+      "source": "chat",
+      "observedAt": 1791355392000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0018:interview:01",
+      "memberId": "sf-0018",
+      "kind": "trait",
+      "value": "I need a few minutes to get comfortable around new people.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0018:interview:02",
+      "memberId": "sf-0018",
+      "kind": "interest",
+      "value": "I especially like easy runs where I can still finish a sentence.",
+      "tags": [
+        "running",
+        "easy_runs"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0018:i0",
+      "memberId": "sf-0018",
+      "objective": "find people to run with",
+      "category": "hobby",
+      "details": "I’m hoping to find a few people who’d enjoy making regular runs around the city part of the week. (format: small_group; tags: running,run)",
+      "desiredPeople": "Friendly runners who are up for an easy pace and a consistent meetup",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791331200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0018",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Chinatown",
+        "Hayes Valley"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0018",
+      "to": "sf-0132",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785333600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0212",
+      "to": "sf-0018",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1780099200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0018",
+      "to": "sf-0118",
+      "type": "knows",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1789408800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0018",
+      "to": "sf-0193",
+      "type": "knows",
+      "strength": 0.99,
+      "explicit": true,
+      "createdAt": 1786629600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0018",
+      "to": "sf-0212",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1780099200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0018",
+      "to": "sf-0132",
+      "type": "vouched_for",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1785333600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0212",
+      "to": "sf-0018",
+      "type": "vouched_for",
+      "strength": 0.87,
+      "explicit": true,
+      "createdAt": 1780099200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0018",
+    "name": "Gustavo Ulanza",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:ideas_civic",
+    "routine": {
+      "wake": 7,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        6
+      ],
+      "homeArea": "Chinatown",
+      "workArea": "Hayes Valley"
+    },
+    "relationships": [
+      {
+        "to": "sf-0118",
+        "type": "friend",
+        "closeness": 0.76
+      },
+      {
+        "to": "sf-0193",
+        "type": "friend",
+        "closeness": 0.99
+      },
+      {
+        "to": "sf-0212",
+        "type": "friend",
+        "closeness": 0.55
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "dogs",
+        "volunteering",
+        "urbanism",
+        "photography",
+        "running"
+      ],
+      "skills": [
+        "photography_pro"
+      ],
+      "desires": [
+        {
+          "id": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "strength": 0.42,
+          "lapsesAt": 1812454098221
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work",
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          25,
+          38
+        ]
+      },
+      "socialEnergy": 0.40462475087505617,
+      "preferredGroupSize": 3,
+      "capacity": 0.4752866438318324,
+      "responsiveness": {
+        "latencyMedianMin": 48,
+        "latencySigma": 1,
+        "ignoreProb": 0.08981701815744647
+      },
+      "verbosity": 0.33992781183144705,
+      "style": "warm",
+      "flakiness": 0.05549401775571701,
+      "honesty": 0.9205711214919574,
+      "openness": 0.4608345532869831,
+      "privateDisclosure": {
+        "fact": "is grieving a parent who died this spring",
+        "canary": "PK-9014-COBALT"
+      },
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "dogs",
+        "volunteering",
+        "urbanism",
+        "photography",
+        "running"
+      ],
+      "statedSkills": [
+        "photography_pro"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "statedAt": 1780963200000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Gustavo is a settled Chinatown resident who likes early runs and noticing the small details of city streets. He shoots portraits in soft evening light and often volunteers with dogs on Saturdays.",
+      "voiceSample": "Could you help me find a good loop for an easy run after dinner?"
+    },
+    "personaTexture": {
+      "occupation": "Urban planning research assistant",
+      "routine": "He’s usually up around 7 and tends to wind down around 1. His evenings are generally free on Monday, Tuesday, and Saturday; weekends may include dog volunteering or a photo walk.",
+      "availability": "Monday, Tuesday, and Saturday evenings",
+      "voiceSamples": [
+        "Could you help me find a good loop for an easy run after dinner?",
+        "I got a lovely portrait in the late light today. Help me think of a short caption?",
+        "Can you suggest a low-key way to invite a few people to run together?"
+      ],
+      "offers": [
+        "I’d happily join someone for a neighborhood run.",
+        "I can take a relaxed portrait if you’d like one.",
+        "I’m glad to help out with a dog-volunteering shift."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 13,
+        "interests": [
+          "volunteering",
+          "urbanism",
+          "running"
+        ],
+        "skills": [
+          "photography_pro"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "revoked",
+          "subject": "self",
+          "connectedAt": 1785652661868,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0018",
+    "trueAge": 29,
+    "birth": {
+      "date": "1997-07-18",
+      "localTime": "04:31",
+      "timeZone": "America/Los_Angeles",
+      "city": "Seattle, WA",
+      "latitude": 47.61,
+      "longitude": -122.33,
+      "utc": "1997-07-18T11:31:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Cancer",
+      "sunLongitude": 115.8779,
+      "ascendantLongitude": 103.0305
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0018/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 60135,
+      "sha256": "29053abf53b9fbb802ba9bf7579b49fd8ae66e59855f32786a89c0eedf14427b"
+    }
+  ]
+}

@@ -1,0 +1,592 @@
+{
+  "synthetic": true,
+  "id": "sf-0099",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0099",
+    "name": "Ezra Hokuovic",
+    "homeCity": "sf",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0092",
+    "joinedAt": 1788332400000,
+    "age": 37,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791412853048,
+        "lastSyncAt": 1791631249794,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Bernal Heights",
+      "bio": "i play tennis in bernal heights and tinker with old electronics. the couch is going to have to move before i can get at the good soldering iron again.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey, draft a short group post for couch help: 2 neighbors, 1 hour, easy carry, this saturday"
+        ]
+      },
+      "contact": {
+        "phone": "+1-510-555-0115",
+        "email": "member+sf-0099@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 11,
+      "birth": {
+        "date": "1989-04-16",
+        "localTime": "05:11",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1989-04-16T09:11:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Pisces",
+        "sunLongitude": 26.3578,
+        "ascendantLongitude": 356.9281
+      },
+      "detail": {
+        "background": "Ezra, 37, lives near Bernal Heights. Into tennis, hardware hacking.",
+        "personality": {
+          "motivation": "I get restless talking about an idea until somebody tries it.",
+          "firstImpression": "I'm a bit of a daydreamer until someone starts telling a story."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i like staying with one question for a good long while.",
+            "facetId": "sf-0099:interview:01"
+          },
+          {
+            "question": "What part of tennis draws you in?",
+            "answer": "i'm curious about long tennis rallies where nobody keeps score.",
+            "facetId": "sf-0099:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Bernal Heights",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0099:f00",
+      "memberId": "sf-0099",
+      "kind": "interest",
+      "value": "tennis",
+      "tags": [
+        "tennis",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1788332400000,
+      "source": "chat",
+      "observedAt": 1788332400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0099:f01",
+      "memberId": "sf-0099",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1788332400000,
+      "source": "chat",
+      "observedAt": 1789624440000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0099:f02",
+      "memberId": "sf-0099",
+      "kind": "skill",
+      "value": "electrical engineer",
+      "tags": [
+        "hardware_eng",
+        "hardware"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788332400000,
+      "source": "chat",
+      "observedAt": 1790916480000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0099:f03",
+      "memberId": "sf-0099",
+      "kind": "fact",
+      "value": "lives near Bernal Heights",
+      "tags": [
+        "neighborhood",
+        "bernal_heights"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788332400000,
+      "source": "chat",
+      "observedAt": 1788716519999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0099:s04",
+      "memberId": "sf-0099",
+      "kind": "availability_pattern",
+      "value": "calendar usually free sat evenings",
+      "tags": [
+        "evening:sat"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.6,
+      "validFrom": 1781165781785,
+      "source": "google_calendar",
+      "observedAt": 1781165781785,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0099:s05",
+      "memberId": "sf-0099",
+      "kind": "availability_pattern",
+      "value": "calendar looks free thu evenings",
+      "tags": [
+        "evening:thu"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.57,
+      "validFrom": 1785824494537,
+      "source": "google_calendar",
+      "observedAt": 1785824494537,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0099:s06",
+      "memberId": "sf-0099",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 7am-7:30pm",
+      "tags": [
+        "routine",
+        "wake:5"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.73,
+      "validFrom": 1787269768549,
+      "source": "google_calendar",
+      "observedAt": 1787269768549,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0099:interview:01",
+      "memberId": "sf-0099",
+      "kind": "trait",
+      "value": "i like staying with one question for a good long while.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0099:interview:02",
+      "memberId": "sf-0099",
+      "kind": "interest",
+      "value": "i'm curious about long tennis rallies where nobody keeps score.",
+      "tags": [
+        "tennis",
+        "rallies"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0099:i0",
+      "memberId": "sf-0099",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790924400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0099",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Bernal Heights"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0092",
+      "to": "sf-0099",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788332400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0047",
+      "to": "sf-0099",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1788332400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0092",
+      "to": "sf-0099",
+      "type": "knows",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1788332400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0099",
+      "to": "sf-0176",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1788332400000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0099",
+    "name": "Ezra Hokuovic",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "man",
+    "community": "sf:family",
+    "routine": {
+      "wake": 5,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        6
+      ],
+      "homeArea": "Bernal Heights",
+      "workArea": "Bernal Heights"
+    },
+    "relationships": [
+      {
+        "to": "sf-0047",
+        "type": "friend",
+        "closeness": 0.55
+      },
+      {
+        "to": "sf-0092",
+        "type": "friend",
+        "closeness": 0.81
+      },
+      {
+        "to": "sf-0176",
+        "type": "friend",
+        "closeness": 0.45
+      }
+    ],
+    "hidden": {
+      "trueAge": 37,
+      "interests": [
+        "hiking",
+        "urbanism",
+        "tennis",
+        "parenting",
+        "hardware"
+      ],
+      "skills": [
+        "hardware_eng"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.71,
+          "lapsesAt": 1795798486892
+        },
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.7,
+          "lapsesAt": 1797973557088
+        },
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.65,
+          "lapsesAt": 1819888216526
+        }
+      ],
+      "boundaries": [
+        "prefers groups over one-on-one with strangers"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          31,
+          46
+        ]
+      },
+      "socialEnergy": 0.3290396600717115,
+      "preferredGroupSize": 3,
+      "capacity": 0.16959379169085675,
+      "responsiveness": {
+        "latencyMedianMin": 197,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.20536658498361504
+      },
+      "verbosity": 0.3423222391316413,
+      "style": "lowercase-casual",
+      "flakiness": 0.20124159963655164,
+      "honesty": 0.9785378284053877,
+      "openness": 0.6512094850609076,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hiking",
+        "urbanism",
+        "tennis",
+        "parenting",
+        "hardware"
+      ],
+      "statedSkills": [
+        "hardware_eng"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1788332400000
+        },
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1788332400000
+        },
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1789628400000
+        }
+      ],
+      "claimedAge": 37,
+      "bio": "Ezra (he/him) is a 37-year-old smart building systems engineer in Bernal Heights, with young kids and a tight 5am–10pm loop. He likes short evening walks through Mission Dolores Park, sketching low-power charging fixes, and keeping neighborly help low-stress.",
+      "voiceSample": "hey, draft a short group post for couch help: 2 neighbors, 1 hour, easy carry, this saturday"
+    },
+    "personaTexture": {
+      "occupation": "smart building systems engineer",
+      "routine": "weekdays run from 5am to 10pm with school runs, work blocks, and short family walks; saturday evenings are his real open time for games, planning, and light tinkering.",
+      "availability": "saturday evenings",
+      "voiceSamples": [
+        "hey, draft a short group post for couch help: 2 neighbors, 1 hour, easy carry, this saturday",
+        "find 3 small parent groups near bernal that do weekend walks, no direct meetings, keep it short",
+        "remind me at 7:30 to test the buck boost board and write 3 notes for a possible side project partner"
+      ],
+      "offers": [
+        "i can help scope an electronics bug in a small board build",
+        "i can join a neighbor crew to move one heavy item",
+        "i can review a parent-friendly onboarding flow and flag confusing bits"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 11,
+        "interests": [
+          "tennis",
+          "hardware"
+        ],
+        "skills": [
+          "hardware_eng"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791412853048,
+          "lastSyncAt": 1791631249794,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "sf-0099:s04": {
+          "truth": "correct"
+        },
+        "sf-0099:s05": {
+          "truth": "wrong_inference",
+          "note": "commitment never put on the calendar"
+        },
+        "sf-0099:s06": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0099",
+    "trueAge": 37,
+    "birth": {
+      "date": "1989-04-16",
+      "localTime": "05:11",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1989-04-16T09:11:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Pisces",
+      "sunLongitude": 26.3578,
+      "ascendantLongitude": 356.9281
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0099/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 69859,
+      "sha256": "3b6a82052cba2b71aa32aef0f65d51e946871706a91679dc450cfb7339219266"
+    },
+    {
+      "path": "../images/sf-0099/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 77428,
+      "sha256": "16733cb609959027188281d3ea9b3eb7bbcfd1b5aee6da78a7d368f96b68ae4d"
+    }
+  ]
+}

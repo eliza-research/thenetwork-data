@@ -1,0 +1,640 @@
+{
+  "synthetic": true,
+  "id": "sf-0169",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0169",
+    "name": "Mei Osteiro",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0022",
+    "joinedAt": 1789135200000,
+    "age": 26,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "pending_confirmation",
+        "subject": "self",
+        "connectedAt": 1790390088185,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "North Beach",
+      "occupation": "theater communications coordinator",
+      "bio": "I work in theater communications in North Beach. I like sailing because the same wind can feel so different from opposite sides of a boat. It gives me something to think about.",
+      "bioSource": "member",
+      "voice": {
+        "style": "non-native English",
+        "samples": [
+          "please check this short message, it feel too formal for new friend",
+          "make 3 version, one warm, one playful, one about sailing at Aquatic Park"
+        ]
+      },
+      "routine": "Mei wakes around 8am, stays on the same morning path, and sleeps near 10pm. Her free evenings are Monday, Tuesday, Friday, and Saturday, when she goes to a rehearsal, practices piano, or messages friends.",
+      "availability": "Mon, Tue, Fri, Sat after 7:30",
+      "contact": {
+        "phone": "+1-510-555-0167",
+        "email": "member+sf-0169@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 18,
+      "birth": {
+        "date": "1999-12-19",
+        "localTime": "16:34",
+        "timeZone": "America/Los_Angeles",
+        "city": "Seattle, WA",
+        "latitude": 47.61,
+        "longitude": -122.33,
+        "utc": "1999-12-20T00:34:00Z",
+        "sunSign": "Sagittarius",
+        "risingSign": "Cancer",
+        "sunLongitude": 267.6637,
+        "ascendantLongitude": 92.4379
+      },
+      "detail": {
+        "background": "Mei, 26, lives near North Beach. Works as theater communications coordinator. Into philosophy, sailing.",
+        "personality": {
+          "motivation": "I like a plan that leaves room for a detour.",
+          "firstImpression": "I usually check that everyone has what they need before I settle in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I enjoy being a beginner alongside somebody else.",
+            "facetId": "sf-0169:interview:01"
+          },
+          {
+            "question": "What part of sailing draws you in?",
+            "answer": "Lately I've been into reading the wind by watching the surface of the water.",
+            "facetId": "sf-0169:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "North Beach",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94133"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0169:f00",
+      "memberId": "sf-0169",
+      "kind": "interest",
+      "value": "philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1789135200000,
+      "source": "chat",
+      "observedAt": 1789135200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0169:f01",
+      "memberId": "sf-0169",
+      "kind": "interest",
+      "value": "sailing",
+      "tags": [
+        "sailing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.76,
+      "validFrom": 1789135200000,
+      "source": "chat",
+      "observedAt": 1790130204000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0169:f02",
+      "memberId": "sf-0169",
+      "kind": "skill",
+      "value": "plays piano",
+      "tags": [
+        "piano",
+        "jazz"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789135200000,
+      "source": "chat",
+      "observedAt": 1791125208000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0169:f03",
+      "memberId": "sf-0169",
+      "kind": "offer",
+      "value": "I can give quick, honest pitch-deck feedback.",
+      "tags": [
+        "pitch_feedback"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789135200000,
+      "source": "chat",
+      "observedAt": 1789431011999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0169:f04",
+      "memberId": "sf-0169",
+      "kind": "preference",
+      "value": "Open to dating; interested in women, ages 21-35",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:woman",
+        "romance:age:21-35"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789135200000,
+      "source": "chat",
+      "observedAt": 1790426016000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0169:f05",
+      "memberId": "sf-0169",
+      "kind": "fact",
+      "value": "lives near North Beach",
+      "tags": [
+        "neighborhood",
+        "north_beach"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789135200000,
+      "source": "chat",
+      "observedAt": 1791421020000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0169:f06",
+      "memberId": "sf-0169",
+      "kind": "fact",
+      "value": "works as theater communications coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789135200000,
+      "source": "chat",
+      "observedAt": 1789726823999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0169:f07",
+      "memberId": "sf-0169",
+      "kind": "availability_pattern",
+      "value": "Mon, Tue, Fri, Sat after 7:30",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:fri",
+        "evening:sat",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789135200000,
+      "source": "chat",
+      "observedAt": 1790721827999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0169:interview:01",
+      "memberId": "sf-0169",
+      "kind": "trait",
+      "value": "I enjoy being a beginner alongside somebody else.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0169:interview:02",
+      "memberId": "sf-0169",
+      "kind": "interest",
+      "value": "Lately I've been into reading the wind by watching the surface of the water.",
+      "tags": [
+        "sailing",
+        "wind"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0169:i0",
+      "memberId": "sf-0169",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I want to meet someone to date who is kind, direct, and comfortable with slow first conversations. (format: one_to_one; tags: romance)",
+      "desiredPeople": "a thoughtful person who also wants to date and be patient with first dates",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1790172000000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0169:i1",
+      "memberId": "sf-0169",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to make a few new friends in the city who enjoy theater, philosophy, or the water. (format: small_group; tags: friends)",
+      "desiredPeople": "a few calm neighbors or regulars for low-key city hangouts",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791813600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0169",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "North Beach"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0022",
+      "to": "sf-0169",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789135200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0169",
+      "to": "sf-0129",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790686800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0195",
+      "to": "sf-0169",
+      "type": "knows",
+      "strength": 0.98,
+      "explicit": true,
+      "createdAt": 1789135200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0022",
+      "to": "sf-0169",
+      "type": "knows",
+      "strength": 0.86,
+      "explicit": true,
+      "createdAt": 1789135200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0081",
+      "to": "sf-0169",
+      "type": "knows",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1789135200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0169",
+      "to": "sf-0129",
+      "type": "vouched_for",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1790686800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0169",
+    "name": "Mei Osteiro",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:music",
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "homeArea": "North Beach",
+      "workArea": "North Beach"
+    },
+    "relationships": [
+      {
+        "to": "ny-0195",
+        "type": "friend",
+        "closeness": 0.98
+      },
+      {
+        "to": "sf-0022",
+        "type": "friend",
+        "closeness": 0.86
+      },
+      {
+        "to": "sf-0081",
+        "type": "friend",
+        "closeness": 0.92
+      }
+    ],
+    "hidden": {
+      "trueAge": 26,
+      "interests": [
+        "electronic_music",
+        "theater",
+        "philosophy"
+      ],
+      "skills": [
+        "piano",
+        "pitch_feedback"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.91,
+          "lapsesAt": 1804332932808
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.72,
+          "lapsesAt": 1849333513305
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          21,
+          35
+        ]
+      },
+      "socialEnergy": 0.618493120235891,
+      "preferredGroupSize": 3,
+      "capacity": 0.36762863599974516,
+      "responsiveness": {
+        "latencyMedianMin": 84,
+        "latencySigma": 1,
+        "ignoreProb": 0.13076161093988914
+      },
+      "verbosity": 0.45017675131983875,
+      "style": "non-native English",
+      "flakiness": 0.1390113302426712,
+      "honesty": 0.707087861688342,
+      "openness": 0.44991345905086594,
+      "privateDisclosure": {
+        "fact": "is behind on rent and stressed about money",
+        "canary": "MA-1071-LANTERN"
+      },
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "theater",
+        "philosophy",
+        "sailing"
+      ],
+      "statedSkills": [
+        "piano",
+        "pitch_feedback"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1790172000000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1789221600000
+        }
+      ],
+      "claimedAge": 26,
+      "bio": "Mei works as a theater communications coordinator for a small North Beach performance group and keeps a notebook of piano scales by her desk. She likes quiet walks along Aquatic Park, sailing when the wind is soft, and checking whether her texts sound warm enough. Her week is steady: daytime rehearsal support, evening philosophy reading, and piano practice after dark.",
+      "voiceSample": "please check this short message, it feel too formal for new friend"
+    },
+    "personaTexture": {
+      "occupation": "theater communications coordinator",
+      "routine": "Mei wakes around 8am, stays on the same morning path, and sleeps near 10pm. Her free evenings are Monday, Tuesday, Friday, and Saturday, when she goes to a rehearsal, practices piano, or messages friends.",
+      "availability": "Mon, Tue, Fri, Sat after 7:30",
+      "voiceSamples": [
+        "please check this short message, it feel too formal for new friend",
+        "make 3 version, one warm, one playful, one about sailing at Aquatic Park",
+        "can you clean my grammar but keep my voice, not too fancy"
+      ],
+      "offers": [
+        "I can give quick, honest pitch-deck feedback.",
+        "I can meet for a short chat near Aquatic Park.",
+        "I can help make your message sound friendlier."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 18,
+        "interests": [
+          "philosophy",
+          "sailing"
+        ],
+        "skills": [
+          "piano"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "pending_confirmation",
+          "subject": "self",
+          "connectedAt": 1790390088185,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0169",
+    "trueAge": 26,
+    "birth": {
+      "date": "1999-12-19",
+      "localTime": "16:34",
+      "timeZone": "America/Los_Angeles",
+      "city": "Seattle, WA",
+      "latitude": 47.61,
+      "longitude": -122.33,
+      "utc": "1999-12-20T00:34:00Z",
+      "sunSign": "Sagittarius",
+      "risingSign": "Cancer",
+      "sunLongitude": 267.6637,
+      "ascendantLongitude": 92.4379
+    }
+  },
+  "dating": {
+    "memberId": "sf-0169",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:north_beach",
+    "maxMiles": 3,
+    "goal": "unsure",
+    "free": [
+      "fri_eve",
+      "mon_eve",
+      "sat_eve",
+      "tue_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:woman",
+      "romance:age:21-35"
+    ],
+    "interests": [
+      "philosophy",
+      "sailing"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0169/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 54633,
+      "sha256": "d4522c48d9ebd5dd5dcc4f31f3c38109cc95040285f2e10315d221519c6e793e"
+    }
+  ]
+}

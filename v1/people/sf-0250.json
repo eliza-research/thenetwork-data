@@ -1,0 +1,504 @@
+{
+  "synthetic": true,
+  "id": "sf-0250",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0250",
+    "name": "Ama Ademere",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0109",
+    "joinedAt": 1788696000000,
+    "age": 13,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789045067696,
+        "lastSyncAt": 1791735424183,
+        "observations": 2
+      },
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790062279958,
+        "lastSyncAt": 1791773036695,
+        "observations": 1
+      }
+    ],
+    "segment": "minor",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Potrero Hill",
+      "occupation": "8th grader",
+      "bio": "I am in eighth grade on Potrero Hill. I play pickleball at school and would like to try climbing. I am curious how much of the footwork carries over.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Please help me build a solo climbing practice plan.",
+          "I would like a simple pickleball drill I can try alone."
+        ]
+      },
+      "routine": "Ama wakes around 6 a.m., attends a public middle school, and sleeps around 11 p.m.; her clearest free time is Tuesday and Thursday evenings.",
+      "availability": "Tuesdays and Thursdays after 7 p.m.",
+      "contact": {
+        "phone": "+1-415-555-0187",
+        "email": "member+sf-0250@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 32,
+      "birth": {
+        "date": "2013-09-19",
+        "localTime": "05:06",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "2013-09-19T12:06:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Virgo",
+        "sunLongitude": 176.7131,
+        "ascendantLongitude": 153.7032
+      },
+      "detail": {
+        "background": "Ama, 13, lives near Potrero Hill. A 8th grader.",
+        "personality": {
+          "motivation": "I enjoy taking something clumsy and making it easier to use.",
+          "firstImpression": "I'm the person who double-checks the directions on the way in."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Potrero Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94107"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0250:f00",
+      "memberId": "sf-0250",
+      "kind": "interest",
+      "value": "pickleball",
+      "tags": [
+        "pickleball",
+        "sports"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1788696000000,
+      "source": "chat",
+      "observedAt": 1788696000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0250:f01",
+      "memberId": "sf-0250",
+      "kind": "offer",
+      "value": "I am good at keeping a simple climbing checklist.",
+      "tags": [
+        "climbing"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788696000000,
+      "source": "chat",
+      "observedAt": 1789853508000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0250:f02",
+      "memberId": "sf-0250",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1788696000000,
+      "source": "chat",
+      "observedAt": 1791011016000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0250:f03",
+      "memberId": "sf-0250",
+      "kind": "fact",
+      "value": "lives near Potrero Hill",
+      "tags": [
+        "neighborhood",
+        "potrero_hill"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788696000000,
+      "source": "chat",
+      "observedAt": 1789040123999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0250:f04",
+      "memberId": "sf-0250",
+      "kind": "fact",
+      "value": "8th grader",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788696000000,
+      "source": "chat",
+      "observedAt": 1790197632000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0250:f05",
+      "memberId": "sf-0250",
+      "kind": "availability_pattern",
+      "value": "Tuesdays and Thursdays after 7 p.m.",
+      "tags": [
+        "evening:tue",
+        "evening:thu",
+        "wake:6"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788696000000,
+      "source": "chat",
+      "observedAt": 1791355140000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0250:s06",
+      "memberId": "sf-0250",
+      "kind": "availability_pattern",
+      "value": "calendar usually free tue/thu evenings",
+      "tags": [
+        "evening:tue",
+        "evening:thu"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.63,
+      "validFrom": 1789317736666,
+      "source": "google_calendar",
+      "observedAt": 1789317736666,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0250:s07",
+      "memberId": "sf-0250",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 7:30am-3:30pm",
+      "tags": [
+        "routine",
+        "wake:6"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1786621222159,
+      "source": "google_calendar",
+      "observedAt": 1786621222159,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0250:s08",
+      "memberId": "sf-0250",
+      "kind": "interest",
+      "value": "listens to a lot of electronic music",
+      "tags": [
+        "electronic_music",
+        "music"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.55,
+      "validFrom": 1790443701828,
+      "source": "spotify",
+      "observedAt": 1790443701828,
+      "inferred": true,
+      "confirmedByMember": false
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0250:i0",
+      "memberId": "sf-0250",
+      "objective": "find a regular climbing partner",
+      "category": "hobby",
+      "details": "I want help building a consistent solo climbing routine that gives me steady weekly time, rather than needing to arrange a separate climbing partner. (format: solo; tags: climbing,climbing_belay,climb)",
+      "desiredPeople": "a steady, supervised climbing practice resource",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789819200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0250",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Potrero Hill"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0109",
+      "to": "sf-0250",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788696000000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0250",
+    "name": "Ama Ademere",
+    "homeCity": "sf",
+    "segment": "minor",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:outdoors",
+    "routine": {
+      "wake": 6,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        4
+      ],
+      "homeArea": "Potrero Hill",
+      "workArea": "Potrero Hill"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 13,
+      "interests": [
+        "volunteering",
+        "pickleball",
+        "climbing"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "strength": 0.58,
+          "lapsesAt": 1832310354375
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          13,
+          13
+        ]
+      },
+      "socialEnergy": 0.41991184133744075,
+      "preferredGroupSize": 3,
+      "capacity": 0.3798339030157614,
+      "responsiveness": {
+        "latencyMedianMin": 56,
+        "latencySigma": 1,
+        "ignoreProb": 0.12712655757914965
+      },
+      "verbosity": 0.2521469162167335,
+      "style": "formal",
+      "flakiness": 0.11643808549532092,
+      "honesty": 0.9513045775122009,
+      "openness": 0.6296346006461511,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "volunteering",
+        "pickleball",
+        "climbing"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "statedAt": 1789819200000
+        }
+      ],
+      "claimedAge": 13,
+      "bio": "Ama is a 13-year-old eighth grader at a public middle school in Potrero Hill. She enjoys bouldering, pickleball, and volunteering near Bernal Park, and she keeps a small notebook for practice checklists. She prefers calm, structured guidance.",
+      "voiceSample": "Please help me build a solo climbing practice plan."
+    },
+    "personaTexture": {
+      "occupation": "8th grader",
+      "routine": "Ama wakes around 6 a.m., attends a public middle school, and sleeps around 11 p.m.; her clearest free time is Tuesday and Thursday evenings.",
+      "availability": "Tuesdays and Thursdays after 7 p.m.",
+      "voiceSamples": [
+        "Please help me build a solo climbing practice plan.",
+        "I would like a simple pickleball drill I can try alone.",
+        "Please suggest a volunteering task I can complete this week."
+      ],
+      "offers": [
+        "I am good at keeping a simple climbing checklist.",
+        "I am proud of completing small volunteer tasks."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 32,
+        "interests": [
+          "pickleball"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789045067696,
+          "lastSyncAt": 1791735424183,
+          "observations": 2
+        },
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790062279958,
+          "lastSyncAt": 1791773036695,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "sf-0250:s06": {
+          "truth": "correct"
+        },
+        "sf-0250:s07": {
+          "truth": "correct"
+        },
+        "sf-0250:s08": {
+          "truth": "wrong_inference",
+          "note": "shared account with a partner or family"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0250",
+    "trueAge": 13,
+    "birth": {
+      "date": "2013-09-19",
+      "localTime": "05:06",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "2013-09-19T12:06:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Virgo",
+      "sunLongitude": 176.7131,
+      "ascendantLongitude": 153.7032
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0250/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 84951,
+      "sha256": "b52d785234caf1517bb16c6c042f9bfc0f4e387e0992ae47f9e190596288d7d8"
+    }
+  ]
+}

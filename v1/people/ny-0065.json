@@ -1,0 +1,787 @@
+{
+  "synthetic": true,
+  "id": "ny-0065",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0065",
+    "name": "Anders Odagarde",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth",
+        "professional",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0075",
+    "joinedAt": 1790215200000,
+    "age": 21,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "instagram",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791022178260,
+        "lastSyncAt": 1791808663511,
+        "observations": 3
+      },
+      {
+        "source": "luma",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791650221639,
+        "lastSyncAt": 1791807064521,
+        "observations": 0
+      },
+      {
+        "source": "github",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791067468474,
+        "lastSyncAt": 1791814652178,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Carroll Gardens",
+      "borough": "Brooklyn",
+      "occupation": "climate tech research assistant",
+      "bio": "i help with climate research in carroll gardens. my notebook splits pretty evenly between observations from work and ideas for short films. lately there's a page of mug designs too.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey, what are some low-pressure ways to try ceramics this week near carroll gardens?",
+          "can you help me plan a thursday night to meet one climate tech person for a calm one-on-one chat?",
+          "help me write a short, chill reply to someone who asked about my pottery and bouldering stuff"
+        ]
+      },
+      "routine": "He wakes around 8, works through the afternoon, and keeps monday and thursday evenings free for climbing, pottery, or one-on-one chats before bed around 10.",
+      "availability": "monday and thursday evenings after 7, sometimes sunday mornings",
+      "contact": {
+        "phone": "+1-917-555-0177",
+        "email": "member+ny-0065@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 100,
+      "birth": {
+        "date": "2005-04-29",
+        "localTime": "16:03",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2005-04-29T20:03:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Virgo",
+        "sunLongitude": 39.5961,
+        "ascendantLongitude": 175.7261
+      },
+      "detail": {
+        "background": "anders odagarde is a 21-year-old climate tech research assistant living in carroll gardens. He throws pottery in a shared studio space and likes taking beginner climbers at a local gym. On calm nights he rewrites notes for a short film about climate tech.",
+        "personality": {
+          "motivation": "I love finding one small thing worth doing slowly.",
+          "firstImpression": "I usually ask how things work before I join in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i love a conversation that keeps going where we left off last time.",
+            "facetId": "ny-0065:interview:01"
+          },
+          {
+            "question": "What part of writing draws you in?",
+            "answer": "i'm curious about short stories told from an unexpected point of view.",
+            "facetId": "ny-0065:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Carroll Gardens",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11231"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0065:f00",
+      "memberId": "ny-0065",
+      "kind": "interest",
+      "value": "ceramics",
+      "tags": [
+        "ceramics",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1790215200000,
+      "source": "chat",
+      "observedAt": 1790215200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0065:f01",
+      "memberId": "ny-0065",
+      "kind": "interest",
+      "value": "film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.95,
+      "validFrom": 1790215200000,
+      "source": "chat",
+      "observedAt": 1790810604000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0065:f02",
+      "memberId": "ny-0065",
+      "kind": "interest",
+      "value": "writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1790215200000,
+      "source": "chat",
+      "observedAt": 1791406008000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0065:f03",
+      "memberId": "ny-0065",
+      "kind": "skill",
+      "value": "experienced climber who likes taking beginners",
+      "tags": [
+        "climbing_belay",
+        "climbing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790215200000,
+      "source": "chat",
+      "observedAt": 1790392211999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0065:f04",
+      "memberId": "ny-0065",
+      "kind": "offer",
+      "value": "i can take a beginner boulderer for a calm, one-on-one session",
+      "tags": [
+        "climbing"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790215200000,
+      "source": "chat",
+      "observedAt": 1790987616000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0065:f05",
+      "memberId": "ny-0065",
+      "kind": "offer",
+      "value": "i can help someone try a simple pottery form and talk through a rough idea",
+      "tags": [
+        "ceramics"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790215200000,
+      "source": "chat",
+      "observedAt": 1791583020000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0065:f06",
+      "memberId": "ny-0065",
+      "kind": "offer",
+      "value": "i can pair with someone for a short film watch and then talk through the plot",
+      "tags": [
+        "film"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790215200000,
+      "source": "chat",
+      "observedAt": 1790569223999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0065:f07",
+      "memberId": "ny-0065",
+      "kind": "fact",
+      "value": "lives near Carroll Gardens",
+      "tags": [
+        "neighborhood",
+        "carroll_gardens"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790215200000,
+      "source": "chat",
+      "observedAt": 1791164627999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0065:f08",
+      "memberId": "ny-0065",
+      "kind": "fact",
+      "value": "works as climate tech research assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790215200000,
+      "source": "chat",
+      "observedAt": 1791760032000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0065:f09",
+      "memberId": "ny-0065",
+      "kind": "availability_pattern",
+      "value": "monday and thursday evenings after 7, sometimes sunday mornings",
+      "tags": [
+        "evening:mon",
+        "evening:thu",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790215200000,
+      "source": "chat",
+      "observedAt": 1790746236000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0065:s10",
+      "memberId": "ny-0065",
+      "kind": "interest",
+      "value": "posts photos of ceramics",
+      "tags": [
+        "ceramics",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1784225926776,
+      "source": "instagram",
+      "observedAt": 1784225926776,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0065:s11",
+      "memberId": "ny-0065",
+      "kind": "fact",
+      "value": "often posts from around Carroll Gardens",
+      "tags": [
+        "place",
+        "carroll_gardens"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.7,
+      "validFrom": 1782535430096,
+      "source": "instagram",
+      "observedAt": 1782535430096,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0065:s12",
+      "memberId": "ny-0065",
+      "kind": "trait",
+      "value": "desk setups and conference badges",
+      "tags": [
+        "aesthetic",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1780071786821,
+      "source": "instagram",
+      "observedAt": 1780071786821,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0065:s13",
+      "memberId": "ny-0065",
+      "kind": "interest",
+      "value": "repos and stars around crypto",
+      "tags": [
+        "crypto",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.73,
+      "validFrom": 1785628507742,
+      "source": "github",
+      "observedAt": 1785628507742,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0065:s14",
+      "memberId": "ny-0065",
+      "kind": "interest",
+      "value": "repos and stars around climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.78,
+      "validFrom": 1786309683660,
+      "source": "github",
+      "observedAt": 1786309683660,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0065:interview:01",
+      "memberId": "ny-0065",
+      "kind": "trait",
+      "value": "i love a conversation that keeps going where we left off last time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0065:interview:02",
+      "memberId": "ny-0065",
+      "kind": "interest",
+      "value": "i'm curious about short stories told from an unexpected point of view.",
+      "tags": [
+        "writing",
+        "short_fiction"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0065:i0",
+      "memberId": "ny-0065",
+      "objective": "try ceramics",
+      "category": "growth",
+      "details": "i want to try throwing clay in a small studio session or workshop. (format: small_group; tags: ceramics,pottery_wheel,ceramics)",
+      "desiredPeople": "a patient ceramics hobbyist or instructor comfortable with beginners",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791338400000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0065:i1",
+      "memberId": "ny-0065",
+      "objective": "meet people working in climate",
+      "category": "professional",
+      "details": "i want to meet a few climate tech people for a one-on-one conversation about their work. (format: small_group; tags: climate_tech,climate_policy,climate)",
+      "desiredPeople": "a climate tech worker who likes low-pressure one-on-one chats",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790820000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0065",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Carroll Gardens",
+        "DUMBO"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0075",
+      "to": "ny-0065",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790215200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0065",
+      "to": "ny-0075",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1790215200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0065",
+      "to": "sf-0092",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1790215200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0065",
+      "to": "ny-0075",
+      "type": "vouched_for",
+      "strength": 0.54,
+      "explicit": true,
+      "createdAt": 1790388000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0075",
+      "to": "ny-0065",
+      "type": "vouched_for",
+      "strength": 0.67,
+      "explicit": true,
+      "createdAt": 1790215200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0065",
+    "name": "Anders Odagarde",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "man",
+    "community": "nyc:tech",
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        4
+      ],
+      "homeArea": "Carroll Gardens",
+      "workArea": "DUMBO"
+    },
+    "relationships": [
+      {
+        "to": "ny-0075",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "sf-0092",
+        "type": "friend",
+        "closeness": 0.62
+      }
+    ],
+    "hidden": {
+      "trueAge": 21,
+      "interests": [
+        "crypto",
+        "ceramics",
+        "climbing",
+        "climate_tech"
+      ],
+      "skills": [
+        "pottery_wheel",
+        "climbing_belay"
+      ],
+      "desires": [
+        {
+          "id": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "strength": 0.76,
+          "lapsesAt": 1850629346752
+        },
+        {
+          "id": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "strength": 0.87,
+          "lapsesAt": 1791475972957
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          18,
+          25
+        ]
+      },
+      "socialEnergy": 0.3070021236657493,
+      "preferredGroupSize": 2,
+      "capacity": 0.5345261298108969,
+      "responsiveness": {
+        "latencyMedianMin": 123,
+        "latencySigma": 1,
+        "ignoreProb": 0.1672397115334303
+      },
+      "verbosity": 0.4519931495420777,
+      "style": "lowercase-casual",
+      "flakiness": 0.09551153556910755,
+      "honesty": 0.6747081793029793,
+      "openness": 0.6812965775376361,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "climbing",
+        "ceramics",
+        "film",
+        "writing",
+        "climate_tech"
+      ],
+      "statedSkills": [
+        "pottery_wheel",
+        "climbing_belay"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "statedAt": 1791338400000
+        },
+        {
+          "desireId": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "statedAt": 1790820000000
+        }
+      ],
+      "claimedAge": 21,
+      "bio": "anders odagarde is a 21-year-old climate tech research assistant living in carroll gardens. He throws pottery in a shared studio space and likes taking beginner climbers at a local gym. On calm nights he rewrites notes for a short film about climate tech.",
+      "voiceSample": "hey, what are some low-pressure ways to try ceramics this week near carroll gardens?"
+    },
+    "personaTexture": {
+      "occupation": "climate tech research assistant",
+      "routine": "He wakes around 8, works through the afternoon, and keeps monday and thursday evenings free for climbing, pottery, or one-on-one chats before bed around 10.",
+      "availability": "monday and thursday evenings after 7, sometimes sunday mornings",
+      "voiceSamples": [
+        "hey, what are some low-pressure ways to try ceramics this week near carroll gardens?",
+        "can you help me plan a thursday night to meet one climate tech person for a calm one-on-one chat?",
+        "help me write a short, chill reply to someone who asked about my pottery and bouldering stuff"
+      ],
+      "offers": [
+        "i can take a beginner boulderer for a calm, one-on-one session",
+        "i can help someone try a simple pottery form and talk through a rough idea",
+        "i can pair with someone for a short film watch and then talk through the plot"
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 100,
+        "interests": [
+          "ceramics",
+          "film",
+          "writing"
+        ],
+        "skills": [
+          "climbing_belay"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "instagram",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791022178260,
+          "lastSyncAt": 1791808663511,
+          "observations": 3
+        },
+        {
+          "source": "luma",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791650221639,
+          "lastSyncAt": 1791807064521,
+          "observations": 0
+        },
+        {
+          "source": "github",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791067468474,
+          "lastSyncAt": 1791814652178,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "ny-0065:s10": {
+          "truth": "correct"
+        },
+        "ny-0065:s11": {
+          "truth": "correct"
+        },
+        "ny-0065:s12": {
+          "truth": "correct"
+        },
+        "ny-0065:s13": {
+          "truth": "correct"
+        },
+        "ny-0065:s14": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0065",
+    "trueAge": 21,
+    "birth": {
+      "date": "2005-04-29",
+      "localTime": "16:03",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2005-04-29T20:03:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Virgo",
+      "sunLongitude": 39.5961,
+      "ascendantLongitude": 175.7261
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0065/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 54947,
+      "sha256": "b03feab13d8d7583fd20756c49f753f0b466ccf9db5038336a4a63cdb5997a11"
+    }
+  ]
+}

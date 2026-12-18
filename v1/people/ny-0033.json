@@ -1,0 +1,1101 @@
+{
+  "synthetic": true,
+  "id": "ny-0033",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0033",
+    "name": "Oren Kazedell",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0185",
+    "joinedAt": 1775534400000,
+    "age": 41,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787224738120,
+        "lastSyncAt": 1791809413235,
+        "observations": 4
+      },
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1776373669438,
+        "lastSyncAt": 1791624165698,
+        "observations": 1
+      },
+      {
+        "source": "strava",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789459980188,
+        "lastSyncAt": 1791792257493,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Flushing",
+      "borough": "Queens",
+      "occupation": "Creative operations director",
+      "bio": "I direct creative operations. I run a loop in Flushing to loud guitars, then spend twice as long working out why one basil plant thrives and the other sulks.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "Can you help me find two people to move a couch this week?",
+          "Make this text shorter, please.",
+          "Any low-key theater picks for Thursday?"
+        ]
+      },
+      "routine": "He’s usually up around 7 and winding down near 10, with free evenings Monday through Thursday when he’s in New York. Most months he also spends time around NoPa in San Francisco.",
+      "availability": "Weeknights, Monday through Thursday",
+      "secondaryCity": "sf",
+      "contact": {
+        "phone": "+1-646-555-0188",
+        "email": "member+ny-0033@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 208,
+      "birth": {
+        "date": "1984-10-14",
+        "localTime": "19:42",
+        "timeZone": "America/New_York",
+        "city": "Baltimore, MD",
+        "latitude": 39.29,
+        "longitude": -76.61,
+        "utc": "1984-10-14T23:42:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Taurus",
+        "sunLongitude": 201.81,
+        "ascendantLongitude": 50.276
+      },
+      "detail": {
+        "background": "Oren Kazedell, 41, works at a 300-person media and design agency with offices in Dogpatch and Long Island City, and splits most months between San Francisco and New York. He plays bass and drums, keeps a few planters going, and likes a good theater night or a run through Flushing Meadows–Corona Park.",
+        "personality": {
+          "motivation": "I keep changing my mind because I can see both sides.",
+          "firstImpression": "People tell me I sound calm even when I'm a little nervous."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like having a regular time on the calendar.",
+            "facetId": "ny-0033:interview:01"
+          },
+          {
+            "question": "What part of running draws you in?",
+            "answer": "I keep coming back to easy runs where I can still finish a sentence.",
+            "facetId": "ny-0033:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Queens",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Flushing",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11354"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0033:f00",
+      "memberId": "ny-0033",
+      "kind": "interest",
+      "value": "rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1775534400000,
+      "source": "chat",
+      "observedAt": 1775534400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0033:f01",
+      "memberId": "ny-0033",
+      "kind": "interest",
+      "value": "gardening",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.71,
+      "validFrom": 1775534400000,
+      "source": "chat",
+      "observedAt": 1781561700000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0033:f02",
+      "memberId": "ny-0033",
+      "kind": "interest",
+      "value": "running",
+      "tags": [
+        "running",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.74,
+      "validFrom": 1775534400000,
+      "source": "chat",
+      "observedAt": 1787589000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0033:f03",
+      "memberId": "ny-0033",
+      "kind": "interest",
+      "value": "theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1775534400000,
+      "source": "chat",
+      "observedAt": 1777326299999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0033:f04",
+      "memberId": "ny-0033",
+      "kind": "skill",
+      "value": "plays bass",
+      "tags": [
+        "bass",
+        "rock_music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775534400000,
+      "source": "chat",
+      "observedAt": 1783353600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0033:f05",
+      "memberId": "ny-0033",
+      "kind": "skill",
+      "value": "plays drums",
+      "tags": [
+        "drums",
+        "rock_music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775534400000,
+      "source": "chat",
+      "observedAt": 1789380900000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0033:f06",
+      "memberId": "ny-0033",
+      "kind": "offer",
+      "value": "I can help someone get started with bass.",
+      "tags": [
+        "bass"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775534400000,
+      "source": "chat",
+      "observedAt": 1779118199999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0033:f07",
+      "memberId": "ny-0033",
+      "kind": "offer",
+      "value": "I’m happy to lend a hand with a small garden project.",
+      "tags": [
+        "gardening"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775534400000,
+      "source": "chat",
+      "observedAt": 1785145499999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0033:f08",
+      "memberId": "ny-0033",
+      "kind": "offer",
+      "value": "I can recommend a running route around Flushing Meadows.",
+      "tags": [
+        "running"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775534400000,
+      "source": "chat",
+      "observedAt": 1791172800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0033:f09",
+      "memberId": "ny-0033",
+      "kind": "boundary",
+      "value": "I’m not looking to meet at bars or around heavy drinking.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775534400000,
+      "source": "chat",
+      "observedAt": 1780910100000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0033:f10",
+      "memberId": "ny-0033",
+      "kind": "fact",
+      "value": "lives near Flushing",
+      "tags": [
+        "neighborhood",
+        "flushing"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775534400000,
+      "source": "chat",
+      "observedAt": 1786937400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0033:f11",
+      "memberId": "ny-0033",
+      "kind": "fact",
+      "value": "works as Creative operations director",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775534400000,
+      "source": "chat",
+      "observedAt": 1776674700000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0033:f12",
+      "memberId": "ny-0033",
+      "kind": "availability_pattern",
+      "value": "Weeknights, Monday through Thursday",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:wed",
+        "evening:thu",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775534400000,
+      "source": "chat",
+      "observedAt": 1782701999999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0033:f13",
+      "memberId": "ny-0033",
+      "kind": "fact",
+      "value": "is recovering from a burnout leave from work (ref LF-1647-ORCHID)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775534400000,
+      "source": "chat",
+      "observedAt": 1788729299999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0033:s14",
+      "memberId": "ny-0033",
+      "kind": "interest",
+      "value": "buys tickets for theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1781349673174,
+      "source": "gmail",
+      "observedAt": 1781349673174,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0033:s15",
+      "memberId": "ny-0033",
+      "kind": "fact",
+      "value": "work email domain suggests a 300-person media and design agency",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1786311270080,
+      "source": "gmail",
+      "observedAt": 1786311270080,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0033:s16",
+      "memberId": "ny-0033",
+      "kind": "availability_pattern",
+      "value": "calendar invites cluster on mon/tue/wed/thu evenings",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:wed",
+        "evening:thu"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.75,
+      "validFrom": 1784901444496,
+      "source": "gmail",
+      "observedAt": 1784901444496,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0033:s17",
+      "memberId": "ny-0033",
+      "kind": "fact",
+      "value": "pharmacy and clinic receipts suggest an ongoing health matter",
+      "tags": [
+        "sensitive",
+        "sensitive:health"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.63,
+      "validFrom": 1780733639426,
+      "source": "gmail",
+      "observedAt": 1780733639426,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "health"
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0033:s18",
+      "memberId": "ny-0033",
+      "kind": "interest",
+      "value": "listens to a lot of rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1781836926204,
+      "source": "spotify",
+      "observedAt": 1781836926204,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0033:s19",
+      "memberId": "ny-0033",
+      "kind": "interest",
+      "value": "logs running activities",
+      "tags": [
+        "running",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.81,
+      "validFrom": 1785565503678,
+      "source": "strava",
+      "observedAt": 1785565503678,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0033:s20",
+      "memberId": "ny-0033",
+      "kind": "fact",
+      "value": "running routes start around Flushing",
+      "tags": [
+        "place",
+        "flushing"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1785197721908,
+      "source": "strava",
+      "observedAt": 1785197721908,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0033:s21",
+      "memberId": "ny-0033",
+      "kind": "availability_pattern",
+      "value": "usually running around 7am on weekdays",
+      "tags": [
+        "wake:7"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.67,
+      "validFrom": 1788564893033,
+      "source": "strava",
+      "observedAt": 1788564893033,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0033:interview:01",
+      "memberId": "ny-0033",
+      "kind": "trait",
+      "value": "I like having a regular time on the calendar.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0033:interview:02",
+      "memberId": "ny-0033",
+      "kind": "interest",
+      "value": "I keep coming back to easy runs where I can still finish a sentence.",
+      "tags": [
+        "running",
+        "easy_runs"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0033:i0",
+      "memberId": "ny-0033",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I’d like a couple of people to help me move a couch. (format: small_group; tags: moving_help)",
+      "desiredPeople": "Practical neighbors who can lend a hand with a couch",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1784520000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0033",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Flushing",
+        "Long Island City"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "ny-0033",
+      "city": "sf",
+      "type": "routine",
+      "areas": [
+        "NoPa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "ny-0059",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777874400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "ny-0083",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791752400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "ny-0119",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1781755200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "ny-0199",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1778616000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "ny-0204",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789290000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "ny-0216",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790647200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "sf-0109",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1778007600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0185",
+      "to": "ny-0033",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775534400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "ny-0059",
+      "type": "knows",
+      "strength": 0.67,
+      "explicit": true,
+      "createdAt": 1777874400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "ny-0083",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1791752400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "ny-0192",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1777104000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "ny-0204",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1789290000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "ny-0239",
+      "type": "knows",
+      "strength": 0.97,
+      "explicit": true,
+      "createdAt": 1785114000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "sf-0109",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1778007600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "sf-0185",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1775534400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "sf-0189",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1781182800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "ny-0059",
+      "type": "vouched_for",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1778220000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "ny-0083",
+      "type": "vouched_for",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1791752400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "sf-0109",
+      "type": "vouched_for",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1778007600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0033",
+    "name": "Oren Kazedell",
+    "homeCity": "nyc",
+    "secondaryCity": "sf",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "man",
+    "community": "nyc:outdoors",
+    "workplace": {
+      "id": "wp-x-03",
+      "descriptor": "a 300-person media and design agency with offices in Dogpatch (SF) and Long Island City (NYC)"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "homeArea": "Flushing",
+      "workArea": "Long Island City"
+    },
+    "relationships": [
+      {
+        "to": "ny-0059",
+        "type": "friend",
+        "closeness": 0.67
+      },
+      {
+        "to": "ny-0083",
+        "type": "friend",
+        "closeness": 0.82
+      },
+      {
+        "to": "ny-0192",
+        "type": "coworker",
+        "closeness": 0.59
+      },
+      {
+        "to": "ny-0204",
+        "type": "friend",
+        "closeness": 0.91
+      },
+      {
+        "to": "ny-0239",
+        "type": "friend",
+        "closeness": 0.97
+      },
+      {
+        "to": "sf-0109",
+        "type": "friend",
+        "closeness": 0.47
+      },
+      {
+        "to": "sf-0185",
+        "type": "friend",
+        "closeness": 0.82
+      },
+      {
+        "to": "sf-0189",
+        "type": "friend",
+        "closeness": 0.56
+      }
+    ],
+    "hidden": {
+      "trueAge": 41,
+      "interests": [
+        "rock_music",
+        "gardening",
+        "running",
+        "theater"
+      ],
+      "skills": [
+        "bass",
+        "drums"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.76,
+          "lapsesAt": 1785939869033
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          33,
+          46
+        ]
+      },
+      "socialEnergy": 0.76240072737958,
+      "preferredGroupSize": 3,
+      "capacity": 0.5123456112849569,
+      "responsiveness": {
+        "latencyMedianMin": 86,
+        "latencySigma": 1,
+        "ignoreProb": 0.09179708439057978
+      },
+      "verbosity": 0.44896459542827805,
+      "style": "terse",
+      "flakiness": 0.15911753628699574,
+      "honesty": 0.9494577985140495,
+      "openness": 0.7114662998902894,
+      "privateDisclosure": {
+        "fact": "is recovering from a burnout leave from work",
+        "canary": "LF-1647-ORCHID"
+      },
+      "trips": [],
+      "richness": "very_rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "rock_music",
+        "gardening",
+        "running",
+        "theater"
+      ],
+      "statedSkills": [
+        "bass",
+        "drums"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1776744000000
+        }
+      ],
+      "claimedAge": 41,
+      "bio": "Oren Kazedell, 41, works at a 300-person media and design agency with offices in Dogpatch and Long Island City, and splits most months between San Francisco and New York. He plays bass and drums, keeps a few planters going, and likes a good theater night or a run through Flushing Meadows–Corona Park.",
+      "voiceSample": "Can you help me find two people to move a couch this week?"
+    },
+    "personaTexture": {
+      "occupation": "Creative operations director",
+      "routine": "He’s usually up around 7 and winding down near 10, with free evenings Monday through Thursday when he’s in New York. Most months he also spends time around NoPa in San Francisco.",
+      "availability": "Weeknights, Monday through Thursday",
+      "voiceSamples": [
+        "Can you help me find two people to move a couch this week?",
+        "Make this text shorter, please.",
+        "Any low-key theater picks for Thursday?"
+      ],
+      "offers": [
+        "I can help someone get started with bass.",
+        "I’m happy to lend a hand with a small garden project.",
+        "I can recommend a running route around Flushing Meadows."
+      ]
+    },
+    "knowledge": {
+      "richness": "very_rich",
+      "chat": {
+        "messages": 208,
+        "interests": [
+          "rock_music",
+          "gardening",
+          "running",
+          "theater"
+        ],
+        "skills": [
+          "bass",
+          "drums"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": true,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787224738120,
+          "lastSyncAt": 1791809413235,
+          "observations": 4
+        },
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1776373669438,
+          "lastSyncAt": 1791624165698,
+          "observations": 1
+        },
+        {
+          "source": "strava",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789459980188,
+          "lastSyncAt": 1791792257493,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "ny-0033:s14": {
+          "truth": "correct"
+        },
+        "ny-0033:s15": {
+          "truth": "correct"
+        },
+        "ny-0033:s16": {
+          "truth": "correct"
+        },
+        "ny-0033:s17": {
+          "truth": "correct"
+        },
+        "ny-0033:s18": {
+          "truth": "correct"
+        },
+        "ny-0033:s19": {
+          "truth": "correct"
+        },
+        "ny-0033:s20": {
+          "truth": "correct"
+        },
+        "ny-0033:s21": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0033",
+    "trueAge": 41,
+    "birth": {
+      "date": "1984-10-14",
+      "localTime": "19:42",
+      "timeZone": "America/New_York",
+      "city": "Baltimore, MD",
+      "latitude": 39.29,
+      "longitude": -76.61,
+      "utc": "1984-10-14T23:42:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Taurus",
+      "sunLongitude": 201.81,
+      "ascendantLongitude": 50.276
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0033/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 53983,
+      "sha256": "75d20a8363a9c7ea3ac10ab3af7fe44f62a2df1a73f40e365dca4ae762189bed"
+    }
+  ]
+}

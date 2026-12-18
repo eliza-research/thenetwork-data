@@ -1,0 +1,502 @@
+{
+  "synthetic": true,
+  "id": "sf-0010",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0010",
+    "name": "Haruto Perahollow",
+    "homeCity": "sf",
+    "state": "receiving",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0134",
+    "joinedAt": 1791352800000,
+    "age": 37,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791644521450,
+        "lastSyncAt": 1791647519134,
+        "observations": 1
+      },
+      {
+        "source": "strava",
+        "link": "found_profile",
+        "status": "pending_confirmation",
+        "subject": "self",
+        "connectedAt": 1791516651494,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Russian Hill",
+      "bio": "I like the puzzle of a new climbing route. Back on Russian Hill I can get just as absorbed in the small mystery of why an old radio only works on its side.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Could you help me think of a low-key way to meet a few people this week?"
+        ]
+      },
+      "routine": "He usually wakes around 6am and is winding down by 10pm. His evenings are generally open Wednesday, Thursday, and Saturday.",
+      "availability": "Wednesday and Thursday before 9pm, plus Saturday evenings",
+      "contact": {
+        "phone": "+1-415-555-0112",
+        "email": "member+sf-0010@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 6,
+      "birth": {
+        "date": "1988-12-27",
+        "localTime": "23:53",
+        "timeZone": "America/New_York",
+        "city": "Philadelphia, PA",
+        "latitude": 39.95,
+        "longitude": -75.17,
+        "utc": "1988-12-28T04:53:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Libra",
+        "sunLongitude": 276.679,
+        "ascendantLongitude": 183.9657
+      },
+      "detail": {
+        "background": "Haruto, 37, in San Francisco. Into hardware hacking, bouldering and climbing.",
+        "personality": {
+          "motivation": "I like a project I can build in small pieces over several months.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I find it easier to talk when my hands have something to do.",
+            "facetId": "sf-0010:interview:01"
+          },
+          {
+            "question": "What part of bouldering and climbing draws you in?",
+            "answer": "I'm curious about bouldering problems where foot placement matters more than strength.",
+            "facetId": "sf-0010:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Russian Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0010:f00",
+      "memberId": "sf-0010",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1791352800000,
+      "source": "chat",
+      "observedAt": 1791352800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0010:f01",
+      "memberId": "sf-0010",
+      "kind": "interest",
+      "value": "bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1791352800000,
+      "source": "chat",
+      "observedAt": 1791527292000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0010:f02",
+      "memberId": "sf-0010",
+      "kind": "availability_pattern",
+      "value": "Wednesday and Thursday before 9pm, plus Saturday evenings",
+      "tags": [
+        "evening:wed",
+        "evening:thu",
+        "evening:sat",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791352800000,
+      "source": "chat",
+      "observedAt": 1791701784000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0010:s03",
+      "memberId": "sf-0010",
+      "kind": "availability_pattern",
+      "value": "calendar usually free wed/thu/sat evenings",
+      "tags": [
+        "evening:wed",
+        "evening:thu",
+        "evening:sat"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.82,
+      "validFrom": 1789297025512,
+      "source": "google_calendar",
+      "observedAt": 1789297025512,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0010:interview:01",
+      "memberId": "sf-0010",
+      "kind": "trait",
+      "value": "I find it easier to talk when my hands have something to do.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0010:interview:02",
+      "memberId": "sf-0010",
+      "kind": "interest",
+      "value": "I'm curious about bouldering problems where foot placement matters more than strength.",
+      "tags": [
+        "climbing",
+        "bouldering"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0010:i0",
+      "memberId": "sf-0010",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1791352800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0010",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Russian Hill",
+        "Hayes Valley"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0010",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791352800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0010",
+      "to": "sf-0075",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1791352800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0010",
+      "type": "vouched_for",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1791352800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0010",
+    "name": "Haruto Perahollow",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "sf:tech",
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        4,
+        6
+      ],
+      "homeArea": "Russian Hill",
+      "workArea": "Hayes Valley"
+    },
+    "relationships": [
+      {
+        "to": "sf-0075",
+        "type": "friend",
+        "closeness": 0.71
+      }
+    ],
+    "hidden": {
+      "trueAge": 37,
+      "interests": [
+        "ai",
+        "hardware",
+        "meditation"
+      ],
+      "skills": [
+        "ml_engineering"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.45,
+          "lapsesAt": 1821373046850
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          29,
+          41
+        ]
+      },
+      "socialEnergy": 0.4853187626826449,
+      "preferredGroupSize": 4,
+      "capacity": 0.828028242067997,
+      "responsiveness": {
+        "latencyMedianMin": 39,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.02794311904104898
+      },
+      "verbosity": 0.3398447575957124,
+      "style": "warm",
+      "flakiness": 0.061658525682684484,
+      "honesty": 0.5054454028606415,
+      "openness": 0.20324430391344528,
+      "privateDisclosure": {
+        "fact": "is grieving a parent who died this spring",
+        "canary": "GJ-8354-MAPLE"
+      },
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "meditation",
+        "hardware",
+        "climbing"
+      ],
+      "statedSkills": [
+        "ml_engineering"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791352800000
+        }
+      ],
+      "claimedAge": 37,
+      "bio": "Haruto Perahollow, 37, recently moved to Russian Hill and is still learning his way around the city. He builds machine-learning tools and likes tinkering with small hardware projects, taking a quiet meditation break, or finding a new climbing route.",
+      "voiceSample": "Could you help me think of a low-key way to meet a few people this week?"
+    },
+    "personaTexture": {
+      "occupation": "Machine learning engineer",
+      "routine": "He usually wakes around 6am and is winding down by 10pm. His evenings are generally open Wednesday, Thursday, and Saturday.",
+      "availability": "Wednesday and Thursday before 9pm, plus Saturday evenings",
+      "voiceSamples": [
+        "Could you help me think of a low-key way to meet a few people this week?",
+        "I’ve got Wednesday free before 9—maybe suggest something relaxed and easy to join?",
+        "Can you help me plan a Saturday with a bit of bouldering and time to wander?"
+      ],
+      "offers": [
+        "I’d be happy to show someone a simple hardware project I’m tinkering with.",
+        "I can join a beginner-friendly bouldering session.",
+        "I’d gladly swap ideas for short meditation breaks."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 6,
+        "interests": [
+          "hardware",
+          "climbing"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791644521450,
+          "lastSyncAt": 1791647519134,
+          "observations": 1
+        },
+        {
+          "source": "strava",
+          "link": "found_profile",
+          "status": "pending_confirmation",
+          "subject": "self",
+          "connectedAt": 1791516651494,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "sf-0010:s03": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0010",
+    "trueAge": 37,
+    "birth": {
+      "date": "1988-12-27",
+      "localTime": "23:53",
+      "timeZone": "America/New_York",
+      "city": "Philadelphia, PA",
+      "latitude": 39.95,
+      "longitude": -75.17,
+      "utc": "1988-12-28T04:53:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Libra",
+      "sunLongitude": 276.679,
+      "ascendantLongitude": 183.9657
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0010/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 58937,
+      "sha256": "121328cd36ecb7ad9890ce63580b9cffecc0e78f92f96e7199ec2f072522e307"
+    },
+    {
+      "path": "../images/sf-0010/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 82357,
+      "sha256": "1c7ee531870fa0919f7230a3eb0d62b0043419ce40a94810710c3b92ee87fdbc"
+    }
+  ]
+}

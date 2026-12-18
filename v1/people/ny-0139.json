@@ -1,0 +1,447 @@
+{
+  "synthetic": true,
+  "id": "ny-0139",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0139",
+    "name": "Mateo Harora",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0121",
+    "joinedAt": 1791140400000,
+    "age": 26,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Financial District",
+      "borough": "Manhattan",
+      "bio": "I moved my lunch break to a different bench downtown each day for a week. I'd like to get to know a few of the people who keep choosing the same ones.",
+      "bioSource": "member",
+      "voice": {
+        "style": "non-native English",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-718-555-0199",
+        "email": "member+ny-0139@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 3,
+      "birth": {
+        "date": "2000-03-08",
+        "localTime": "15:53",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2000-03-08T20:53:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Leo",
+        "sunLongitude": 348.5981,
+        "ascendantLongitude": 145.3552
+      },
+      "detail": {
+        "background": "Mateo, 26, in New York City.",
+        "personality": {
+          "motivation": "I make up stories to go with things I see from the window.",
+          "firstImpression": "I can be a little theatrical when I'm trying to make someone laugh."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I love a conversation that keeps going where we left off last time.",
+            "facetId": "ny-0139:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Financial District",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10005"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0139:interview:01",
+      "memberId": "ny-0139",
+      "kind": "trait",
+      "value": "I love a conversation that keeps going where we left off last time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0139:i0",
+      "memberId": "ny-0139",
+      "objective": "meet some new people",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0139",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Financial District",
+        "Tribeca"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0121",
+      "to": "ny-0139",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791140400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0005",
+      "to": "ny-0139",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1791140400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0008",
+      "to": "ny-0139",
+      "type": "knows",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1791140400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0027",
+      "to": "ny-0139",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1791140400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0121",
+      "to": "ny-0139",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1791140400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0122",
+      "to": "ny-0139",
+      "type": "knows",
+      "strength": 0.46,
+      "explicit": true,
+      "createdAt": 1791410400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0139",
+      "to": "ny-0178",
+      "type": "knows",
+      "strength": 0.4,
+      "explicit": true,
+      "createdAt": 1791140400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0139",
+      "to": "ny-0237",
+      "type": "knows",
+      "strength": 0.86,
+      "explicit": true,
+      "createdAt": 1791140400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0121",
+      "to": "ny-0139",
+      "type": "vouched_for",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1791140400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0139",
+    "name": "Mateo Harora",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "nyc:arts",
+    "workplace": {
+      "id": "wp-nyc-07",
+      "descriptor": "a 20-person design studio in Tribeca"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2
+      ],
+      "homeArea": "Financial District",
+      "workArea": "Tribeca"
+    },
+    "relationships": [
+      {
+        "to": "ny-0005",
+        "type": "coworker",
+        "closeness": 0.57
+      },
+      {
+        "to": "ny-0008",
+        "type": "friend",
+        "closeness": 0.95
+      },
+      {
+        "to": "ny-0027",
+        "type": "coworker",
+        "closeness": 0.73
+      },
+      {
+        "to": "ny-0121",
+        "type": "friend",
+        "closeness": 0.49
+      },
+      {
+        "to": "ny-0122",
+        "type": "coworker",
+        "closeness": 0.46
+      },
+      {
+        "to": "ny-0178",
+        "type": "coworker",
+        "closeness": 0.4
+      },
+      {
+        "to": "ny-0237",
+        "type": "friend",
+        "closeness": 0.86
+      }
+    ],
+    "hidden": {
+      "trueAge": 26,
+      "interests": [
+        "philosophy",
+        "film",
+        "hiking",
+        "pickleball",
+        "meditation"
+      ],
+      "skills": [
+        "climbing_belay"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.8,
+          "lapsesAt": 1802612777079
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.52,
+          "lapsesAt": 1815866181722
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          18,
+          32
+        ]
+      },
+      "socialEnergy": 0.6250066337410144,
+      "preferredGroupSize": 4,
+      "capacity": 0.8270728300607402,
+      "responsiveness": {
+        "latencyMedianMin": 22,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.07939141979513217
+      },
+      "verbosity": 0.4821410497184106,
+      "style": "non-native English",
+      "flakiness": 0.04495813150391886,
+      "honesty": 0.9689386764075607,
+      "openness": 0.224126518670283,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "philosophy",
+        "film",
+        "hiking",
+        "pickleball",
+        "meditation"
+      ],
+      "statedSkills": [
+        "climbing_belay"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 26,
+      "bio": "Mateo is a 26-year-old product designer who recently moved to the Financial District and works at a small design studio in Tribeca. He likes quiet mornings in Central Park, often with a worn philosophy notebook, and enjoys teaching beginners how to climb. He is still learning the city and prefers slow, honest conversations about film, hiking, and daily life.",
+      "voiceSample": "help me make small plan for tuesday. I want meet people but not loud place. maybe short hike or film talk?"
+    },
+    "personaTexture": {
+      "occupation": "Product Designer",
+      "routine": "He wakes around 6am, works through the day, and usually has free time on Sunday and Tuesday evenings. He tries to sleep around 1am after a short meditation and a little film or reading.",
+      "availability": "Sunday and Tuesday evenings, sometimes early weekends",
+      "voiceSamples": [
+        "help me make small plan for tuesday. I want meet people but not loud place. maybe short hike or film talk?",
+        "I need words for new climber. Keep it friendly, not too many words. I want them feel safe.",
+        "is there quiet morning walk in Central Park sunday? I want fresh air before work. keep it simple."
+      ],
+      "offers": [
+        "I can take beginners for a first climb and explain the basics calmly.",
+        "I can join a short hike or pickleball game for a friendly meetup.",
+        "I can help pick a small list of films or philosophy talks."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 3,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0139",
+    "trueAge": 26,
+    "birth": {
+      "date": "2000-03-08",
+      "localTime": "15:53",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2000-03-08T20:53:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Leo",
+      "sunLongitude": 348.5981,
+      "ascendantLongitude": 145.3552
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0139/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 44446,
+      "sha256": "3e35a92ed64deb16d83bdac2c4b06d2e211335dc0966cc43fe55661befa320f1"
+    }
+  ]
+}

@@ -1,0 +1,961 @@
+{
+  "synthetic": true,
+  "id": "ny-0120",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0120",
+    "name": "Rohan Farathorne",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "romance",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        9
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0059",
+    "joinedAt": 1783249200000,
+    "age": 25,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790337070234,
+        "lastSyncAt": 1790337070234,
+        "observations": 3
+      },
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1788096244208,
+        "lastSyncAt": 1788096244208,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Upper East Side",
+      "borough": "Manhattan",
+      "occupation": "consumer hardware engineer",
+      "bio": "I'm a hardware engineer on the Upper East Side. I like watching people try to open a gadget with one hand while the other is busy holding a dog's leash.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey couch is being dramatic, can you help me plan a Saturday move into my apartment?",
+          "also i want a low-key board game spot near upper east side that’s dog friendly",
+          "remind me to pick up solder wick after work, i feel like hacking that new speaker"
+        ]
+      },
+      "routine": "He wakes around 8am, works mostly fixed hours, and keeps Sunday, Wednesday, and Saturday evenings open. He usually reads, walks his dog, tinkers with hardware, or plays board games.",
+      "availability": "Sunday, Wednesday, and Saturday evenings after 6",
+      "contact": {
+        "phone": "+1-646-555-0179",
+        "email": "member+ny-0120@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 72,
+      "birth": {
+        "date": "2001-02-07",
+        "localTime": "06:27",
+        "timeZone": "America/Los_Angeles",
+        "city": "Portland, OR",
+        "latitude": 45.52,
+        "longitude": -122.68,
+        "utc": "2001-02-07T14:27:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Capricorn",
+        "sunLongitude": 318.8879,
+        "ascendantLongitude": 297.1218
+      },
+      "detail": {
+        "background": "Rohan is a 25-year-old consumer hardware engineer in Upper East Side who spends his free hours taking apart smart gadgets and reading fiction. His apartment has a small soldering station next to a dog bed, and his weekends often revolve around board games and hardware experiments.",
+        "personality": {
+          "motivation": "I love comparing notes with people who solved the same problem differently.",
+          "firstImpression": "I can sound quite serious at first, especially when I'm sorting out the details."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like doing a small task together while we talk.",
+            "facetId": "ny-0120:interview:01"
+          },
+          {
+            "question": "What part of hardware hacking draws you in?",
+            "answer": "I especially like getting old audio equipment working again.",
+            "facetId": "ny-0120:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Upper East Side",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10021"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0120:f00",
+      "memberId": "ny-0120",
+      "kind": "interest",
+      "value": "dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1783249200000,
+      "source": "chat",
+      "observedAt": 1783249200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0120:f01",
+      "memberId": "ny-0120",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1783249200000,
+      "source": "chat",
+      "observedAt": 1786422024000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0120:f02",
+      "memberId": "ny-0120",
+      "kind": "skill",
+      "value": "electrical engineer",
+      "tags": [
+        "hardware_eng",
+        "hardware"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783249200000,
+      "source": "chat",
+      "observedAt": 1789594848000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0120:f03",
+      "memberId": "ny-0120",
+      "kind": "offer",
+      "value": "I can help debug a microcontroller project or fix a flaky hardware prototype.",
+      "tags": [
+        "hardware"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783249200000,
+      "source": "chat",
+      "observedAt": 1784192471999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0120:f04",
+      "memberId": "ny-0120",
+      "kind": "offer",
+      "value": "I'll bring a compact board game to a small evening meetup.",
+      "tags": [
+        "board_games"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783249200000,
+      "source": "chat",
+      "observedAt": 1787365296000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0120:f05",
+      "memberId": "ny-0120",
+      "kind": "offer",
+      "value": "I can help carry light boxes or give a hand with a small apartment move.",
+      "tags": [
+        "moving_help"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783249200000,
+      "source": "chat",
+      "observedAt": 1790538120000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0120:f06",
+      "memberId": "ny-0120",
+      "kind": "boundary",
+      "value": "Please don't set me up romantically unless I ask.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783249200000,
+      "source": "chat",
+      "observedAt": 1785135743999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0120:f07",
+      "memberId": "ny-0120",
+      "kind": "boundary",
+      "value": "I'm not into networking-heavy events.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783249200000,
+      "source": "chat",
+      "observedAt": 1788308567999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0120:f08",
+      "memberId": "ny-0120",
+      "kind": "preference",
+      "value": "Open to dating; interested in women and men and nonbinary people, ages 18-34",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:seeks:man",
+        "romance:seeks:nonbinary",
+        "romance:age:18-34"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783249200000,
+      "source": "chat",
+      "observedAt": 1791481392000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0120:f09",
+      "memberId": "ny-0120",
+      "kind": "fact",
+      "value": "lives near Upper East Side",
+      "tags": [
+        "neighborhood",
+        "upper_east_side"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783249200000,
+      "source": "chat",
+      "observedAt": 1786079016000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0120:f10",
+      "memberId": "ny-0120",
+      "kind": "fact",
+      "value": "works as consumer hardware engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783249200000,
+      "source": "chat",
+      "observedAt": 1789251840000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0120:f11",
+      "memberId": "ny-0120",
+      "kind": "availability_pattern",
+      "value": "Sunday, Wednesday, and Saturday evenings after 6",
+      "tags": [
+        "evening:sun",
+        "evening:wed",
+        "evening:sat",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783249200000,
+      "source": "chat",
+      "observedAt": 1783849464000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0120:f12",
+      "memberId": "ny-0120",
+      "kind": "fact",
+      "value": "is going through a divorce and doesn't want anyone to know yet (ref QG-1698-BRAMBLE)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783249200000,
+      "source": "chat",
+      "observedAt": 1787022287999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0120:s13",
+      "memberId": "ny-0120",
+      "kind": "fact",
+      "value": "works as marketing intern",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.71,
+      "validFrom": 1716641741661,
+      "source": "linkedin",
+      "observedAt": 1716641741661,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0120:s14",
+      "memberId": "ny-0120",
+      "kind": "fact",
+      "value": "employer type: university lab",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.77,
+      "validFrom": 1707789840483,
+      "source": "linkedin",
+      "observedAt": 1707789840483,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0120:s15",
+      "memberId": "ny-0120",
+      "kind": "fact",
+      "value": "junior-level career stage",
+      "tags": [
+        "seniority:junior"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.74,
+      "validFrom": 1780906177541,
+      "source": "linkedin",
+      "observedAt": 1780906177541,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0120:s16",
+      "memberId": "ny-0120",
+      "kind": "interest",
+      "value": "posts photos of film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1772572292209,
+      "source": "instagram",
+      "observedAt": 1772572292209,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0120:s17",
+      "memberId": "ny-0120",
+      "kind": "fact",
+      "value": "often posts from around Upper East Side",
+      "tags": [
+        "place",
+        "upper_east_side"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1772850346818,
+      "source": "instagram",
+      "observedAt": 1772850346818,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0120:interview:01",
+      "memberId": "ny-0120",
+      "kind": "trait",
+      "value": "I like doing a small task together while we talk.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0120:interview:02",
+      "memberId": "ny-0120",
+      "kind": "interest",
+      "value": "I especially like getting old audio equipment working again.",
+      "tags": [
+        "hardware",
+        "repair"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0120:i0",
+      "memberId": "ny-0120",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need help moving a couch into my Upper East Side apartment on Saturday afternoon. (format: small_group; tags: moving_help)",
+      "desiredPeople": "a reliable neighbor with a free Saturday afternoon",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1786446000000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0120:i1",
+      "memberId": "ny-0120",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I'd like to meet someone for a casual date, such as a dog-friendly walk in Central Park. (format: one_to_one; tags: romance)",
+      "desiredPeople": "a friendly person who likes dogs, fiction, or maker projects",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1789902000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0120",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Upper East Side",
+        "Long Island City"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0059",
+      "to": "ny-0120",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783249200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0120",
+      "to": "ny-0003",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787835600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0120",
+      "to": "ny-0088",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791561600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0120",
+      "to": "ny-0193",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789963200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0120",
+      "to": "ny-0207",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787461200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0003",
+      "to": "ny-0120",
+      "type": "knows",
+      "strength": 0.43,
+      "explicit": true,
+      "createdAt": 1787835600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0059",
+      "to": "ny-0120",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1783249200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0088",
+      "to": "ny-0120",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1791561600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0120",
+      "to": "ny-0207",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1787461200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0059",
+      "to": "ny-0120",
+      "type": "vouched_for",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1783249200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0120",
+      "to": "ny-0003",
+      "type": "vouched_for",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1787835600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0120",
+      "to": "ny-0088",
+      "type": "vouched_for",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1791561600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0120",
+      "to": "ny-0193",
+      "type": "vouched_for",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1789963200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0120",
+    "name": "Rohan Farathorne",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "nyc:tech",
+    "routine": {
+      "wake": 8,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        3,
+        6
+      ],
+      "homeArea": "Upper East Side",
+      "workArea": "Long Island City"
+    },
+    "relationships": [
+      {
+        "to": "ny-0003",
+        "type": "friend",
+        "closeness": 0.43
+      },
+      {
+        "to": "ny-0059",
+        "type": "friend",
+        "closeness": 0.68
+      },
+      {
+        "to": "ny-0088",
+        "type": "friend",
+        "closeness": 0.74
+      },
+      {
+        "to": "ny-0207",
+        "type": "friend",
+        "closeness": 0.49
+      }
+    ],
+    "hidden": {
+      "trueAge": 25,
+      "interests": [
+        "books",
+        "dogs",
+        "board_games",
+        "hardware"
+      ],
+      "skills": [
+        "hardware_eng"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.62,
+          "lapsesAt": 1787166836683
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.54,
+          "lapsesAt": 1815876337793
+        }
+      ],
+      "boundaries": [
+        "no romantic setups unless asked",
+        "no networking-heavy events"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          18,
+          34
+        ]
+      },
+      "socialEnergy": 0.5097947789490694,
+      "preferredGroupSize": 3,
+      "capacity": 0.6225880336696871,
+      "responsiveness": {
+        "latencyMedianMin": 53,
+        "latencySigma": 1,
+        "ignoreProb": 0.09034748542260283
+      },
+      "verbosity": 0.39607605726632905,
+      "style": "chatty",
+      "flakiness": 0.02253278832748025,
+      "honesty": 0.8960818609106355,
+      "openness": 0.6331661152739197,
+      "privateDisclosure": {
+        "fact": "is going through a divorce and doesn't want anyone to know yet",
+        "canary": "QG-1698-BRAMBLE"
+      },
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "books",
+        "dogs",
+        "board_games",
+        "hardware"
+      ],
+      "statedSkills": [
+        "hardware_eng"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1783854000000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1784718000000
+        }
+      ],
+      "claimedAge": 25,
+      "bio": "Rohan is a 25-year-old consumer hardware engineer in Upper East Side who spends his free hours taking apart smart gadgets and reading fiction. His apartment has a small soldering station next to a dog bed, and his weekends often revolve around board games and hardware experiments.",
+      "voiceSample": "hey couch is being dramatic, can you help me plan a Saturday move into my apartment?"
+    },
+    "personaTexture": {
+      "occupation": "consumer hardware engineer",
+      "routine": "He wakes around 8am, works mostly fixed hours, and keeps Sunday, Wednesday, and Saturday evenings open. He usually reads, walks his dog, tinkers with hardware, or plays board games.",
+      "availability": "Sunday, Wednesday, and Saturday evenings after 6",
+      "voiceSamples": [
+        "hey couch is being dramatic, can you help me plan a Saturday move into my apartment?",
+        "also i want a low-key board game spot near upper east side that’s dog friendly",
+        "remind me to pick up solder wick after work, i feel like hacking that new speaker"
+      ],
+      "offers": [
+        "I can help debug a microcontroller project or fix a flaky hardware prototype.",
+        "I'll bring a compact board game to a small evening meetup.",
+        "I can help carry light boxes or give a hand with a small apartment move."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 72,
+        "interests": [
+          "dogs",
+          "hardware"
+        ],
+        "skills": [
+          "hardware_eng"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": true,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790337070234,
+          "lastSyncAt": 1790337070234,
+          "observations": 3
+        },
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1788096244208,
+          "lastSyncAt": 1788096244208,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "ny-0120:s13": {
+          "truth": "stale",
+          "note": "profile not updated since an old job"
+        },
+        "ny-0120:s14": {
+          "truth": "stale",
+          "note": "previous employer"
+        },
+        "ny-0120:s15": {
+          "truth": "correct"
+        },
+        "ny-0120:s16": {
+          "truth": "wrong_inference",
+          "note": "a friend's hobby they appear in"
+        },
+        "ny-0120:s17": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0120",
+    "trueAge": 25,
+    "birth": {
+      "date": "2001-02-07",
+      "localTime": "06:27",
+      "timeZone": "America/Los_Angeles",
+      "city": "Portland, OR",
+      "latitude": 45.52,
+      "longitude": -122.68,
+      "utc": "2001-02-07T14:27:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Capricorn",
+      "sunLongitude": 318.8879,
+      "ascendantLongitude": 297.1218
+    }
+  },
+  "dating": {
+    "memberId": "ny-0120",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:upper_east_side",
+    "maxMiles": 3,
+    "goal": "unsure",
+    "free": [
+      "sat_eve",
+      "sun_eve",
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:seeks:man",
+      "romance:seeks:nonbinary",
+      "romance:age:18-34"
+    ],
+    "interests": [
+      "dogs",
+      "hardware"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0120/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 66836,
+      "sha256": "1ada300296f2e34293d7b6a2caa799b0fe5b35b305a46c36361aaf4ab7200b41"
+    },
+    {
+      "path": "../images/ny-0120/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 74358,
+      "sha256": "4b7cebb1fe9c7d9611b9b000f968ce7dd50d890a74b7e5f578495f99afed0f86"
+    }
+  ]
+}

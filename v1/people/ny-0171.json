@@ -1,0 +1,404 @@
+{
+  "synthetic": true,
+  "id": "ny-0171",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0171",
+    "name": "Kiri Ishthorne",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0064",
+    "joinedAt": 1791694800000,
+    "age": 16,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791797238046,
+        "lastSyncAt": 1791726044708,
+        "observations": 1
+      }
+    ],
+    "segment": "minor",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Bushwick",
+      "borough": "Brooklyn",
+      "occupation": "11th grader",
+      "bio": "junior in bushwick. i tried pickleball at school and found out my best shot is the one i barely reach. i'd like to try a climbing wall next.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "can u make a thursday bouldering plan for me"
+        ]
+      },
+      "routine": "She wakes around 6am for a public high school day and tries to be asleep by 11pm. Her open evenings are Sunday, Tuesday, and Thursday, when she texts for class help or plans a bouldering session.",
+      "availability": "sun, tue, thu after 7, sometimes late morning",
+      "contact": {
+        "phone": "+1-212-555-0127",
+        "email": "member+ny-0171@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 5,
+      "birth": {
+        "date": "2010-04-17",
+        "localTime": "07:20",
+        "timeZone": "America/New_York",
+        "city": "Atlanta, GA",
+        "latitude": 33.75,
+        "longitude": -84.39,
+        "utc": "2010-04-17T11:20:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Taurus",
+        "sunLongitude": 27.3422,
+        "ascendantLongitude": 31.3693
+      },
+      "detail": {
+        "background": "Kiri, 16, in New York City. A 11th grader.",
+        "personality": {
+          "motivation": "I get restless talking about an idea until somebody tries it.",
+          "firstImpression": "People tell me I sound calm even when I'm a little nervous."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Bushwick",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11237"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0171:f00",
+      "memberId": "ny-0171",
+      "kind": "interest",
+      "value": "pickleball",
+      "tags": [
+        "pickleball",
+        "sports"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1791694800000,
+      "source": "chat",
+      "observedAt": 1791694800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0171:f01",
+      "memberId": "ny-0171",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1791694800000,
+      "source": "chat",
+      "observedAt": 1791742752000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0171:f02",
+      "memberId": "ny-0171",
+      "kind": "fact",
+      "value": "11th grader",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791694800000,
+      "source": "chat",
+      "observedAt": 1791790704000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0171:f03",
+      "memberId": "ny-0171",
+      "kind": "availability_pattern",
+      "value": "sun, tue, thu after 7, sometimes late morning",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:thu",
+        "wake:6"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791694800000,
+      "source": "chat",
+      "observedAt": 1791709055999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0171:s04",
+      "memberId": "ny-0171",
+      "kind": "availability_pattern",
+      "value": "calendar usually free sun evenings",
+      "tags": [
+        "evening:sun"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.85,
+      "validFrom": 1789253914605,
+      "source": "google_calendar",
+      "observedAt": 1789253914605,
+      "inferred": true,
+      "confirmedByMember": false
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0171:i0",
+      "memberId": "ny-0171",
+      "objective": "find a regular climbing partner",
+      "category": "hobby",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0171",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Bushwick"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0064",
+      "to": "ny-0171",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791694800000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0171",
+    "name": "Kiri Ishthorne",
+    "homeCity": "nyc",
+    "segment": "minor",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:sports_games",
+    "routine": {
+      "wake": 6,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        4
+      ],
+      "homeArea": "Bushwick",
+      "workArea": "Bushwick"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 16,
+      "interests": [
+        "pickleball",
+        "ai",
+        "climbing"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "strength": 0.58,
+          "lapsesAt": 1791942472335
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          16,
+          16
+        ]
+      },
+      "socialEnergy": 0.5391580901454422,
+      "preferredGroupSize": 3,
+      "capacity": 0.3845316331176835,
+      "responsiveness": {
+        "latencyMedianMin": 30,
+        "latencySigma": 1,
+        "ignoreProb": 0.13081508296783637
+      },
+      "verbosity": 0.29075259538607584,
+      "style": "lowercase-casual",
+      "flakiness": 0.08208863777181112,
+      "honesty": 0.9485491076949983,
+      "openness": 0.539386119363618,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "pickleball",
+        "ai",
+        "climbing"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 16,
+      "bio": "Kiri is an 11th grader at a public high school who lives in Bushwick and likes pickleball, bouldering, and short AI notes. She usually has open Sundays, Tuesdays, and Thursdays, and she wants help building a steady climbing practice. She keeps her texts short, lowercase, and to the point.",
+      "voiceSample": "can u make a thursday bouldering plan for me"
+    },
+    "personaTexture": {
+      "occupation": "11th grader",
+      "routine": "She wakes around 6am for a public high school day and tries to be asleep by 11pm. Her open evenings are Sunday, Tuesday, and Thursday, when she texts for class help or plans a bouldering session.",
+      "availability": "sun, tue, thu after 7, sometimes late morning",
+      "voiceSamples": [
+        "can u make a thursday bouldering plan for me",
+        "need a short ai summary for class, idk",
+        "what drill should i do before climbing?"
+      ],
+      "offers": [
+        "staying consistent with a weekly bouldering routine",
+        "keeping things simple in short text notes"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 5,
+        "interests": [
+          "pickleball"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791797238046,
+          "lastSyncAt": 1791726044708,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "ny-0171:s04": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0171",
+    "trueAge": 16,
+    "birth": {
+      "date": "2010-04-17",
+      "localTime": "07:20",
+      "timeZone": "America/New_York",
+      "city": "Atlanta, GA",
+      "latitude": 33.75,
+      "longitude": -84.39,
+      "utc": "2010-04-17T11:20:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Taurus",
+      "sunLongitude": 27.3422,
+      "ascendantLongitude": 31.3693
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0171/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 72457,
+      "sha256": "a588ae050097243ecedce585a274fe0f31be953eadcb13fb4660077c2ca5107c"
+    }
+  ]
+}

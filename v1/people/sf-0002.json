@@ -1,0 +1,684 @@
+{
+  "synthetic": true,
+  "id": "sf-0002",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0002",
+    "name": "Tamar Chiward",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0163",
+    "joinedAt": 1782900000000,
+    "age": 57,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Tenderloin",
+      "occupation": "production baker",
+      "bio": "i bake for a living in the tenderloin. i've been trying to make a clay butter dish that fits the shape of the loaf i bring home at the end of a shift.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey can you find an intro ceramics class for mon or wed"
+        ]
+      },
+      "contact": {
+        "phone": "+1-510-555-0127",
+        "email": "member+sf-0002@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 11,
+      "birth": {
+        "date": "1969-01-29",
+        "localTime": "06:57",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1969-01-29T14:57:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Aquarius",
+        "sunLongitude": 309.5426,
+        "ascendantLongitude": 302.1551
+      },
+      "detail": {
+        "background": "Tamar, 57, lives near Tenderloin. Works as production baker. Into cooking, ceramics, climate tech.",
+        "personality": {
+          "motivation": "I keep trying to find a simpler way for people to share what they know.",
+          "firstImpression": "I'll often come in with a slightly odd question I've been saving up."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i prefer a little time to listen before i tell my own story.",
+            "facetId": "sf-0002:interview:01"
+          },
+          {
+            "question": "What part of climate tech draws you in?",
+            "answer": "i'm curious about small changes that cut energy use in older buildings.",
+            "facetId": "sf-0002:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Tenderloin",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94102"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0002:f00",
+      "memberId": "sf-0002",
+      "kind": "interest",
+      "value": "cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1782900000000,
+      "source": "chat",
+      "observedAt": 1782900000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0002:f01",
+      "memberId": "sf-0002",
+      "kind": "interest",
+      "value": "ceramics",
+      "tags": [
+        "ceramics",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.95,
+      "validFrom": 1782900000000,
+      "source": "chat",
+      "observedAt": 1786202028000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0002:f02",
+      "memberId": "sf-0002",
+      "kind": "interest",
+      "value": "climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.76,
+      "validFrom": 1782900000000,
+      "source": "chat",
+      "observedAt": 1789504056000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0002:f03",
+      "memberId": "sf-0002",
+      "kind": "skill",
+      "value": "throws pottery",
+      "tags": [
+        "pottery_wheel",
+        "ceramics"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782900000000,
+      "source": "chat",
+      "observedAt": 1783881683999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0002:f04",
+      "memberId": "sf-0002",
+      "kind": "skill",
+      "value": "loves hosting dinners",
+      "tags": [
+        "hosting",
+        "cooking",
+        "host"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782900000000,
+      "source": "chat",
+      "observedAt": 1787183712000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0002:f05",
+      "memberId": "sf-0002",
+      "kind": "fact",
+      "value": "lives near Tenderloin",
+      "tags": [
+        "neighborhood",
+        "tenderloin"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782900000000,
+      "source": "chat",
+      "observedAt": 1790485740000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0002:f06",
+      "memberId": "sf-0002",
+      "kind": "fact",
+      "value": "works as production baker",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782900000000,
+      "source": "chat",
+      "observedAt": 1784863367999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0002:interview:01",
+      "memberId": "sf-0002",
+      "kind": "trait",
+      "value": "i prefer a little time to listen before i tell my own story.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0002:interview:02",
+      "memberId": "sf-0002",
+      "kind": "interest",
+      "value": "i'm curious about small changes that cut energy use in older buildings.",
+      "tags": [
+        "climate_tech",
+        "building_energy"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0002:i0",
+      "memberId": "sf-0002",
+      "objective": "try ceramics",
+      "category": "growth",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1791367200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0002",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Tenderloin",
+        "Mission Bay"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0002",
+      "to": "sf-0006",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790758800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0002",
+      "to": "sf-0149",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790532000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0163",
+      "to": "sf-0002",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782900000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0001",
+      "to": "sf-0002",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1782900000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0002",
+      "to": "sf-0006",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1790758800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0002",
+      "to": "sf-0040",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1782900000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0002",
+      "to": "sf-0069",
+      "type": "knows",
+      "strength": 0.48,
+      "explicit": true,
+      "createdAt": 1782900000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0002",
+      "to": "sf-0114",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1785358800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0002",
+      "to": "sf-0149",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1790532000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0002",
+      "to": "sf-0163",
+      "type": "knows",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1782900000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0002",
+      "to": "sf-0170",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1791097200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0002",
+      "to": "sf-0189",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1782900000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0002",
+      "to": "sf-0149",
+      "type": "vouched_for",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1790532000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0040",
+      "to": "sf-0002",
+      "type": "vouched_for",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1783418400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0163",
+      "to": "sf-0002",
+      "type": "vouched_for",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782900000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0002",
+    "name": "Tamar Chiward",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:food",
+    "workplace": {
+      "id": "wp-sf-11",
+      "descriptor": "a 35-person neighborhood bakery in Mission Bay"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        3
+      ],
+      "homeArea": "Tenderloin",
+      "workArea": "Mission Bay"
+    },
+    "relationships": [
+      {
+        "to": "sf-0001",
+        "type": "coworker",
+        "closeness": 0.32
+      },
+      {
+        "to": "sf-0006",
+        "type": "friend",
+        "closeness": 0.47
+      },
+      {
+        "to": "sf-0040",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "sf-0069",
+        "type": "friend",
+        "closeness": 0.48
+      },
+      {
+        "to": "sf-0114",
+        "type": "coworker",
+        "closeness": 0.32
+      },
+      {
+        "to": "sf-0149",
+        "type": "friend",
+        "closeness": 0.59
+      },
+      {
+        "to": "sf-0163",
+        "type": "friend",
+        "closeness": 0.75
+      },
+      {
+        "to": "sf-0170",
+        "type": "friend",
+        "closeness": 0.42
+      },
+      {
+        "to": "sf-0189",
+        "type": "friend",
+        "closeness": 0.55
+      }
+    ],
+    "hidden": {
+      "trueAge": 57,
+      "interests": [
+        "cooking",
+        "wine",
+        "ceramics",
+        "climate_tech",
+        "film"
+      ],
+      "skills": [
+        "pottery_wheel",
+        "hosting"
+      ],
+      "desires": [
+        {
+          "id": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "strength": 0.43,
+          "lapsesAt": 1846866112724
+        }
+      ],
+      "boundaries": [
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          50,
+          66
+        ]
+      },
+      "socialEnergy": 0.35794761373778694,
+      "preferredGroupSize": 3,
+      "capacity": 0.508166143753012,
+      "responsiveness": {
+        "latencyMedianMin": 55,
+        "latencySigma": 1,
+        "ignoreProb": 0.10304023651894573
+      },
+      "verbosity": 0.39165888405826316,
+      "style": "lowercase-casual",
+      "flakiness": 0.093103378696361,
+      "honesty": 0.8810184500529431,
+      "openness": 0.5656313678583322,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "cooking",
+        "wine",
+        "ceramics",
+        "climate_tech",
+        "film"
+      ],
+      "statedSkills": [
+        "pottery_wheel",
+        "hosting"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "statedAt": 1783591200000
+        }
+      ],
+      "claimedAge": 57,
+      "bio": "Tamar is a 57-year-old Tenderloin resident who works as a production baker at a 35-person Mission Bay bakery. She keeps a steady week centered on baking, natural wine dinners, and film, and she is curious to try ceramics after watching so many studio videos.",
+      "voiceSample": "hey can you find an intro ceramics class for mon or wed"
+    },
+    "personaTexture": {
+      "occupation": "production baker",
+      "routine": "She wakes around 8am, works a steady bakery schedule, and keeps Monday and Wednesday evenings free for classes, cooking, or a low-key film night. She is usually asleep around 1am.",
+      "availability": "mon and wed evenings after 7",
+      "voiceSamples": [
+        "hey can you find an intro ceramics class for mon or wed",
+        "remind me to pick up natural wine and bread for thurs",
+        "what low key climate tech talks are on this month"
+      ],
+      "offers": [
+        "i can host a small dinner and lead a conversation about film",
+        "i can share simple weeknight recipes that go with natural wine",
+        "i can give beginner pottery tips and help someone find a clay class"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 11,
+        "interests": [
+          "cooking",
+          "ceramics",
+          "climate_tech"
+        ],
+        "skills": [
+          "pottery_wheel",
+          "hosting"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0002",
+    "trueAge": 57,
+    "birth": {
+      "date": "1969-01-29",
+      "localTime": "06:57",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1969-01-29T14:57:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Aquarius",
+      "sunLongitude": 309.5426,
+      "ascendantLongitude": 302.1551
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0002/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 74015,
+      "sha256": "632effc45d7729d004471df198e57bd58f9aafb3b7db9704ad0366a914ceb19f"
+    },
+    {
+      "path": "../images/sf-0002/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 86995,
+      "sha256": "7b49ff75a8424f14213d5da91b68fb10a63a7523fe8ece448123266fa0758a6f"
+    }
+  ]
+}

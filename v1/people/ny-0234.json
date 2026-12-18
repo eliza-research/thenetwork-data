@@ -1,0 +1,336 @@
+{
+  "synthetic": true,
+  "id": "ny-0234",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0234",
+    "name": "Gustavo Belemi",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0209",
+    "joinedAt": 1786435200000,
+    "age": 17,
+    "unansweredProactive": 0,
+    "segment": "minor",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Carroll Gardens",
+      "borough": "Brooklyn",
+      "bio": "I paint boats from pictures at home in Carroll Gardens. I'd like to learn to sail so I can stop putting the sails on whatever side of the boat looks prettier.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": [
+          "sailing. not for me."
+        ]
+      },
+      "contact": {
+        "phone": "+1-917-555-0160",
+        "email": "member+ny-0234@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 8,
+      "birth": {
+        "date": "2008-11-06",
+        "localTime": "00:04",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2008-11-06T05:04:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Leo",
+        "sunLongitude": 224.1569,
+        "ascendantLongitude": 146.6656
+      },
+      "detail": {
+        "background": "Gustavo, 17, lives near Carroll Gardens.",
+        "personality": {
+          "motivation": "When something catches my attention I'll stick with it for months.",
+          "firstImpression": "I break the ice by telling a story, preferably at my own expense."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Carroll Gardens",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11231"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0234:f00",
+      "memberId": "ny-0234",
+      "kind": "interest",
+      "value": "painting",
+      "tags": [
+        "painting",
+        "arts"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1786435200000,
+      "source": "chat",
+      "observedAt": 1786435200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0234:f01",
+      "memberId": "ny-0234",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1786435200000,
+      "source": "chat",
+      "observedAt": 1788429204000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0234:f02",
+      "memberId": "ny-0234",
+      "kind": "fact",
+      "value": "lives near Carroll Gardens",
+      "tags": [
+        "neighborhood",
+        "carroll_gardens"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786435200000,
+      "source": "chat",
+      "observedAt": 1790423208000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0234:i0",
+      "memberId": "ny-0234",
+      "objective": "learn to sail",
+      "category": "growth",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1786867200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0234",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Carroll Gardens"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0209",
+      "to": "ny-0234",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786435200000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0234",
+    "name": "Gustavo Belemi",
+    "homeCity": "nyc",
+    "segment": "minor",
+    "archetype": "never_replies",
+    "gender": "man",
+    "community": "nyc:tech",
+    "routine": {
+      "wake": 6,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        3,
+        6
+      ],
+      "homeArea": "Carroll Gardens",
+      "workArea": "Carroll Gardens"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 17,
+      "interests": [
+        "ai",
+        "sailing",
+        "painting"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "learn_sailing",
+          "text": "learn to sail",
+          "category": "growth",
+          "strength": 0.93,
+          "lapsesAt": 1829993860283
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          17,
+          17
+        ]
+      },
+      "socialEnergy": 0.3084174505588697,
+      "preferredGroupSize": 3,
+      "capacity": 0.13217592291825753,
+      "responsiveness": {
+        "latencyMedianMin": 1311,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.9780403336544262
+      },
+      "verbosity": 0.011580861221640884,
+      "style": "sarcastic",
+      "flakiness": 0.36715755646708204,
+      "honesty": 0.9998433475731872,
+      "openness": 0.5479851088537933,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "ai",
+        "sailing",
+        "painting"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "learn_sailing",
+          "text": "learn to sail",
+          "category": "growth",
+          "statedAt": 1786867200000
+        }
+      ],
+      "claimedAge": 17,
+      "bio": "Gustavo is a 17-year-old 12th grader at a public high school in Carroll Gardens, Brooklyn, who follows AI and machine learning, sailing, and painting. He keeps watercolor cards of tiny sailboats and asks for solo practice plans. He wants to learn sailing on his own with clear beginner resources.",
+      "voiceSample": "sailing. not for me."
+    },
+    "personaTexture": {
+      "occupation": "12th grader at a public high school",
+      "routine": "He wakes around 6 a.m., goes to sleep around 11 p.m., and has open time on Tuesday, Wednesday, and Saturday evenings.",
+      "availability": "Tue/Wed/Sat evenings",
+      "voiceSamples": [
+        "sailing. not for me.",
+        "teach me.",
+        "brilliant."
+      ],
+      "offers": [
+        "building small ML demos for class",
+        "making small watercolor sailboats"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 8,
+        "interests": [
+          "painting"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0234",
+    "trueAge": 17,
+    "birth": {
+      "date": "2008-11-06",
+      "localTime": "00:04",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2008-11-06T05:04:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Leo",
+      "sunLongitude": 224.1569,
+      "ascendantLongitude": 146.6656
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0234/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67430,
+      "sha256": "0e18ed2ffa3fbbc2c922e76f2a9bf7480ad7d548ef015e34453c491c2d0f1acf"
+    }
+  ]
+}

@@ -1,0 +1,638 @@
+{
+  "synthetic": true,
+  "id": "ny-0012",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0012",
+    "name": "Mauricio Odaenko",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0195",
+    "joinedAt": 1791766800000,
+    "age": 34,
+    "unansweredProactive": 1,
+    "connectedSources": [
+      {
+        "source": "instagram",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791792939136,
+        "lastSyncAt": 1791690846837,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "SoHo",
+      "borough": "Manhattan",
+      "occupation": "urban data analyst",
+      "bio": "I map city data for a living. My completely unscientific map of SoHo has the best dog-watching benches marked in blue. The couch move gets its own sheet.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "find couch help Sat afternoon"
+        ]
+      },
+      "routine": "He wakes around 7, works in Greenpoint, and keeps evenings simple. Mornings in SoHo are quiet; free evenings on Mon/Wed/Thu/Fri are for basketball, ceramics, or walking.",
+      "availability": "Mon/Wed/Thu/Fri after 7",
+      "contact": {
+        "phone": "+1-917-555-0154",
+        "email": "member+ny-0012@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 8,
+      "birth": {
+        "date": "1992-03-06",
+        "localTime": "23:01",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1992-03-07T04:01:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Scorpio",
+        "sunLongitude": 346.8347,
+        "ascendantLongitude": 228.3006
+      },
+      "detail": {
+        "background": "Mauricio, 34, lives near SoHo. Works as urban data analyst. Into dogs.",
+        "personality": {
+          "motivation": "I make up stories to go with things I see from the window.",
+          "firstImpression": "I listen for a while before I decide what to share."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I need a few minutes to get comfortable around new people.",
+            "facetId": "ny-0012:interview:01"
+          },
+          {
+            "question": "What part of dogs draws you in?",
+            "answer": "Lately I've been into how dogs use their ears and tails to communicate.",
+            "facetId": "ny-0012:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "SoHo",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10012"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0012:f00",
+      "memberId": "ny-0012",
+      "kind": "interest",
+      "value": "dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1791766800000,
+      "source": "chat",
+      "observedAt": 1791766800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0012:f01",
+      "memberId": "ny-0012",
+      "kind": "fact",
+      "value": "lives near SoHo",
+      "tags": [
+        "neighborhood",
+        "soho"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791766800000,
+      "source": "chat",
+      "observedAt": 1791788112000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0012:f02",
+      "memberId": "ny-0012",
+      "kind": "fact",
+      "value": "works as urban data analyst",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791766800000,
+      "source": "chat",
+      "observedAt": 1791809424000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0012:f03",
+      "memberId": "ny-0012",
+      "kind": "availability_pattern",
+      "value": "Mon/Wed/Thu/Fri after 7",
+      "tags": [
+        "evening:mon",
+        "evening:wed",
+        "evening:thu",
+        "evening:fri",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791766800000,
+      "source": "chat",
+      "observedAt": 1791773135999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0012:s04",
+      "memberId": "ny-0012",
+      "kind": "interest",
+      "value": "posts photos of dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.81,
+      "validFrom": 1779226348903,
+      "source": "instagram",
+      "observedAt": 1779226348903,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0012:s05",
+      "memberId": "ny-0012",
+      "kind": "fact",
+      "value": "often posts from around SoHo",
+      "tags": [
+        "place",
+        "soho"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.72,
+      "validFrom": 1791012966171,
+      "source": "instagram",
+      "observedAt": 1791012966171,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0012:interview:01",
+      "memberId": "ny-0012",
+      "kind": "trait",
+      "value": "I need a few minutes to get comfortable around new people.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0012:interview:02",
+      "memberId": "ny-0012",
+      "kind": "interest",
+      "value": "Lately I've been into how dogs use their ears and tails to communicate.",
+      "tags": [
+        "dogs",
+        "dog_behavior"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0012:i0",
+      "memberId": "ny-0012",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0012",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "SoHo",
+        "Greenpoint"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0195",
+      "to": "ny-0012",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791766800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0012",
+      "to": "ny-0080",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1791766800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0012",
+      "to": "ny-0106",
+      "type": "knows",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1791766800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0012",
+      "to": "ny-0108",
+      "type": "knows",
+      "strength": 0.39,
+      "explicit": true,
+      "createdAt": 1791766800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0012",
+      "to": "ny-0121",
+      "type": "knows",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1791766800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0012",
+      "to": "ny-0185",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1791766800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0012",
+      "to": "ny-0195",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791766800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0012",
+      "to": "ny-0204",
+      "type": "knows",
+      "strength": 0.67,
+      "explicit": true,
+      "createdAt": 1791766800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0195",
+      "to": "ny-0012",
+      "type": "vouched_for",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1791766800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0012",
+    "name": "Mauricio Odaenko",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "nyc:ideas_civic",
+    "workplace": {
+      "id": "wp-nyc-14",
+      "descriptor": "a 120-person city planning office in Greenpoint"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "homeArea": "SoHo",
+      "workArea": "Greenpoint"
+    },
+    "relationships": [
+      {
+        "to": "ny-0080",
+        "type": "coworker",
+        "closeness": 0.44
+      },
+      {
+        "to": "ny-0106",
+        "type": "coworker",
+        "closeness": 0.65
+      },
+      {
+        "to": "ny-0108",
+        "type": "friend",
+        "closeness": 0.39
+      },
+      {
+        "to": "ny-0121",
+        "type": "friend",
+        "closeness": 0.95
+      },
+      {
+        "to": "ny-0185",
+        "type": "coworker",
+        "closeness": 0.68
+      },
+      {
+        "to": "ny-0195",
+        "type": "friend",
+        "closeness": 0.7
+      },
+      {
+        "to": "ny-0204",
+        "type": "coworker",
+        "closeness": 0.67
+      }
+    ],
+    "hidden": {
+      "trueAge": 34,
+      "interests": [
+        "dogs",
+        "basketball",
+        "ceramics",
+        "philosophy",
+        "climate_tech"
+      ],
+      "skills": [
+        "pottery_wheel"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.8,
+          "lapsesAt": 1794509066437
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1807925042073
+        },
+        {
+          "id": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "strength": 0.62,
+          "lapsesAt": 1793217651627
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          29,
+          39
+        ]
+      },
+      "socialEnergy": 0.5532254596357802,
+      "preferredGroupSize": 4,
+      "capacity": 0.5526196184930517,
+      "responsiveness": {
+        "latencyMedianMin": 46,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.08843354130517421
+      },
+      "verbosity": 0.4421145428465986,
+      "style": "terse",
+      "flakiness": 0.056433369165056896,
+      "honesty": 0.9530361713143065,
+      "openness": 0.4002336644158093,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "dogs",
+        "basketball",
+        "ceramics",
+        "philosophy",
+        "climate_tech"
+      ],
+      "statedSkills": [
+        "pottery_wheel"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 34,
+      "bio": "Mauricio Odaenko, 34, is a city-planning data analyst who recently moved to SoHo and still maps his way around Manhattan. He works in Greenpoint, walks his dog through Hudson River Park, and is learning to throw pottery after work.",
+      "voiceSample": "find couch help Sat afternoon"
+    },
+    "personaTexture": {
+      "occupation": "urban data analyst",
+      "routine": "He wakes around 7, works in Greenpoint, and keeps evenings simple. Mornings in SoHo are quiet; free evenings on Mon/Wed/Thu/Fri are for basketball, ceramics, or walking.",
+      "availability": "Mon/Wed/Thu/Fri after 7",
+      "voiceSamples": [
+        "find couch help Sat afternoon",
+        "plan pickup game Fri 7",
+        "find climate people near Greenpoint"
+      ],
+      "offers": [
+        "I can walk a dog in SoHo",
+        "I can help spot-check a climate idea",
+        "I can join pickup basketball"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 8,
+        "interests": [
+          "dogs"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "instagram",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791792939136,
+          "lastSyncAt": 1791690846837,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "ny-0012:s04": {
+          "truth": "correct"
+        },
+        "ny-0012:s05": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0012",
+    "trueAge": 34,
+    "birth": {
+      "date": "1992-03-06",
+      "localTime": "23:01",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1992-03-07T04:01:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Scorpio",
+      "sunLongitude": 346.8347,
+      "ascendantLongitude": 228.3006
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0012/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 72031,
+      "sha256": "edc7196917626df501b5af58617e8e28eb8517ade15640f988a9f242ec1600d9"
+    }
+  ]
+}

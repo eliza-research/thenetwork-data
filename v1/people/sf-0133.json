@@ -1,0 +1,920 @@
+{
+  "synthetic": true,
+  "id": "sf-0133",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0133",
+    "name": "Luca Vasaarez",
+    "homeCity": "sf",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0109",
+    "joinedAt": 1778896800000,
+    "age": 53,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "x",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1784274580934,
+        "lastSyncAt": 1784274580934,
+        "observations": 1
+      },
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1781786787393,
+        "lastSyncAt": 1791809912560,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Lower Haight",
+      "occupation": "Firmware Engineer",
+      "bio": "Firmware engineer in the Lower Haight. My family garden needs a better watering timer. I've got a working sketch and would like a second opinion before boxing up the electronics.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "Find Monday 7pm hardware partner. Small robot arm.",
+          "Nearby parents, Lower Haight. 30 minutes, pocket park."
+        ]
+      },
+      "contact": {
+        "phone": "+1-415-555-0175",
+        "email": "member+sf-0133@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 32,
+      "birth": {
+        "date": "1972-12-07",
+        "localTime": "13:27",
+        "timeZone": "America/New_York",
+        "city": "Baltimore, MD",
+        "latitude": 39.29,
+        "longitude": -76.61,
+        "utc": "1972-12-07T18:27:00Z",
+        "sunSign": "Sagittarius",
+        "risingSign": "Aries",
+        "sunLongitude": 255.7634,
+        "ascendantLongitude": 11.3587
+      },
+      "detail": {
+        "background": "Luca, 53, lives near Lower Haight. Works as Firmware Engineer. Into rock music, gardening, hardware hacking.",
+        "personality": {
+          "motivation": "I like a plan that leaves room for a detour.",
+          "firstImpression": "I'll usually get things started with a suggestion."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like to agree on a time and a place before I commit.",
+            "facetId": "sf-0133:interview:01"
+          },
+          {
+            "question": "What part of parenting draws you in?",
+            "answer": "I keep coming back to free local activities that work for families with kids of different ages.",
+            "facetId": "sf-0133:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Lower Haight",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94117"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0133:f00",
+      "memberId": "sf-0133",
+      "kind": "interest",
+      "value": "rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1778896800000,
+      "source": "chat",
+      "observedAt": 1778896800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0133:f01",
+      "memberId": "sf-0133",
+      "kind": "interest",
+      "value": "gardening",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1778896800000,
+      "source": "chat",
+      "observedAt": 1783680012000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0133:f02",
+      "memberId": "sf-0133",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.84,
+      "validFrom": 1778896800000,
+      "source": "chat",
+      "observedAt": 1788463224000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0133:f03",
+      "memberId": "sf-0133",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778896800000,
+      "source": "chat",
+      "observedAt": 1780318835999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0133:f04",
+      "memberId": "sf-0133",
+      "kind": "skill",
+      "value": "plays bass",
+      "tags": [
+        "bass",
+        "rock_music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778896800000,
+      "source": "chat",
+      "observedAt": 1785102048000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0133:f05",
+      "memberId": "sf-0133",
+      "kind": "offer",
+      "value": "I can help test a 3D-printed bracket.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778896800000,
+      "source": "chat",
+      "observedAt": 1789885260000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0133:f06",
+      "memberId": "sf-0133",
+      "kind": "boundary",
+      "value": "I'm not joining networking-heavy events.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778896800000,
+      "source": "chat",
+      "observedAt": 1781740871999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0133:f07",
+      "memberId": "sf-0133",
+      "kind": "preference",
+      "value": "Open to dating; interested in women, ages 46-60",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:age:46-60"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778896800000,
+      "source": "chat",
+      "observedAt": 1786524083999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0133:f08",
+      "memberId": "sf-0133",
+      "kind": "fact",
+      "value": "lives near Lower Haight",
+      "tags": [
+        "neighborhood",
+        "lower_haight"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778896800000,
+      "source": "chat",
+      "observedAt": 1791307296000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0133:f09",
+      "memberId": "sf-0133",
+      "kind": "fact",
+      "value": "works as Firmware Engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778896800000,
+      "source": "chat",
+      "observedAt": 1783162908000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0133:s10",
+      "memberId": "sf-0133",
+      "kind": "interest",
+      "value": "posts about hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1774054472055,
+      "source": "x",
+      "observedAt": 1774054472055,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0133:s11",
+      "memberId": "sf-0133",
+      "kind": "interest",
+      "value": "buys tickets for rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1780648552510,
+      "source": "gmail",
+      "observedAt": 1780648552510,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0133:s12",
+      "memberId": "sf-0133",
+      "kind": "fact",
+      "value": "work email domain suggests a 45-person robotics hardware startup",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.81,
+      "validFrom": 1779537000645,
+      "source": "gmail",
+      "observedAt": 1779537000645,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0133:s13",
+      "memberId": "sf-0133",
+      "kind": "availability_pattern",
+      "value": "calendar invites cluster on mon evenings",
+      "tags": [
+        "evening:mon"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1783706193457,
+      "source": "gmail",
+      "observedAt": 1783706193457,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0133:interview:01",
+      "memberId": "sf-0133",
+      "kind": "trait",
+      "value": "I like to agree on a time and a place before I commit.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0133:interview:02",
+      "memberId": "sf-0133",
+      "kind": "interest",
+      "value": "I keep coming back to free local activities that work for families with kids of different ages.",
+      "tags": [
+        "parenting",
+        "family_activities"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0133:i0",
+      "memberId": "sf-0133",
+      "objective": "find a hardware collaborator for a side project",
+      "category": "professional",
+      "details": "I want a hardware collaborator for a compact desktop gripper I am prototyping in a closet. (format: one_to_one; tags: hardware,hardware_eng)",
+      "desiredPeople": "a steady mechanical or firmware tinkerer",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1784253600000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0133:i1",
+      "memberId": "sf-0133",
+      "objective": "meet other parents nearby",
+      "category": "social",
+      "details": "I want other parents within walking distance of Lower Haight for a 30-minute meetup at a pocket park. (format: small_group; tags: parenting,parents)",
+      "desiredPeople": "busy Lower Haight parents",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790301600000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0133:i2",
+      "memberId": "sf-0133",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I want to meet someone I can date on a quiet Monday evening walk. (format: one_to_one; tags: romance)",
+      "desiredPeople": "one patient, low-key person nearby",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1789264800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0133",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Lower Haight",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0109",
+      "to": "sf-0133",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1778896800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0133",
+      "to": "sf-0031",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785070800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0133",
+      "to": "sf-0142",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1781154000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0133",
+      "to": "sf-0241",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788390000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0016",
+      "to": "sf-0133",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1788634800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0019",
+      "to": "sf-0133",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1785744000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0047",
+      "to": "sf-0133",
+      "type": "knows",
+      "strength": 0.43,
+      "explicit": true,
+      "createdAt": 1783134000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0088",
+      "to": "sf-0133",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1788033600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0131",
+      "to": "sf-0133",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1782694800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0133",
+      "to": "sf-0142",
+      "type": "knows",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1781154000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0133",
+      "to": "sf-0220",
+      "type": "knows",
+      "strength": 0.87,
+      "explicit": true,
+      "createdAt": 1787061600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0133",
+      "to": "sf-0246",
+      "type": "knows",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1779454800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0109",
+      "to": "sf-0133",
+      "type": "vouched_for",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1778896800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0133",
+      "to": "sf-0031",
+      "type": "vouched_for",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1785070800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0133",
+    "name": "Luca Vasaarez",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "man",
+    "community": "sf:family",
+    "workplace": {
+      "id": "wp-sf-04",
+      "descriptor": "a 45-person robotics hardware startup in SoMa"
+    },
+    "routine": {
+      "wake": 5,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        1
+      ],
+      "homeArea": "Lower Haight",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0016",
+        "type": "friend",
+        "closeness": 0.49
+      },
+      {
+        "to": "sf-0019",
+        "type": "coworker",
+        "closeness": 0.47
+      },
+      {
+        "to": "sf-0047",
+        "type": "friend",
+        "closeness": 0.43
+      },
+      {
+        "to": "sf-0088",
+        "type": "coworker",
+        "closeness": 0.64
+      },
+      {
+        "to": "sf-0131",
+        "type": "friend",
+        "closeness": 0.44
+      },
+      {
+        "to": "sf-0142",
+        "type": "friend",
+        "closeness": 0.58
+      },
+      {
+        "to": "sf-0220",
+        "type": "friend",
+        "closeness": 0.87
+      },
+      {
+        "to": "sf-0246",
+        "type": "coworker",
+        "closeness": 0.63
+      }
+    ],
+    "hidden": {
+      "trueAge": 53,
+      "interests": [
+        "rock_music",
+        "gardening",
+        "hardware",
+        "parenting"
+      ],
+      "skills": [
+        "bass",
+        "drums"
+      ],
+      "desires": [
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.63,
+          "lapsesAt": 1786266747084
+        },
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.7,
+          "lapsesAt": 1835486866628
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.8,
+          "lapsesAt": 1798399944236
+        }
+      ],
+      "boundaries": [
+        "no early mornings",
+        "no networking-heavy events"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          46,
+          60
+        ]
+      },
+      "socialEnergy": 0.5524659652042042,
+      "preferredGroupSize": 3,
+      "capacity": 0.08516570999222489,
+      "responsiveness": {
+        "latencyMedianMin": 209,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.23106737022914864
+      },
+      "verbosity": 0.28021353916426606,
+      "style": "terse",
+      "flakiness": 0.2299426132559672,
+      "honesty": 0.8542559585534036,
+      "openness": 0.44371578561007274,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "rock_music",
+        "gardening",
+        "hardware",
+        "parenting"
+      ],
+      "statedSkills": [
+        "bass",
+        "drums"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1779069600000
+        },
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1779933600000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1778896800000
+        }
+      ],
+      "claimedAge": 53,
+      "bio": "Luca is a 53-year-old firmware engineer at a 45-person robotics hardware startup in SoMa, living in Lower Haight. He keeps a tight schedule around his young kids, with Monday evenings as the only clear stretch for a balcony herb bed, bass practice, or a side build. He is looking for a hardware collaborator, nearby parents, and a low-key date.",
+      "voiceSample": "Find Monday 7pm hardware partner. Small robot arm."
+    },
+    "personaTexture": {
+      "occupation": "Firmware Engineer",
+      "routine": "He wakes around 5 for the kids, heads to SoMa, and usually does not free up until Monday night. Bedtime is 10, so he keeps one short window for hardware work, drums, or a nearby meeting.",
+      "availability": "Monday nights after 7",
+      "voiceSamples": [
+        "Find Monday 7pm hardware partner. Small robot arm.",
+        "Nearby parents, Lower Haight. 30 minutes, pocket park.",
+        "One quiet date option. Monday walk, Fillmore."
+      ],
+      "offers": [
+        "I can help test a 3D-printed bracket.",
+        "I can play a short set on bass or drums.",
+        "I can swap tips for a small balcony garden."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 32,
+        "interests": [
+          "rock_music",
+          "gardening",
+          "hardware",
+          "parenting"
+        ],
+        "skills": [
+          "bass"
+        ],
+        "intents": [
+          0,
+          1,
+          2
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "x",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1784274580934,
+          "lastSyncAt": 1784274580934,
+          "observations": 1
+        },
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1781786787393,
+          "lastSyncAt": 1791809912560,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "sf-0133:s10": {
+          "truth": "correct"
+        },
+        "sf-0133:s11": {
+          "truth": "correct"
+        },
+        "sf-0133:s12": {
+          "truth": "correct"
+        },
+        "sf-0133:s13": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0133",
+    "trueAge": 53,
+    "birth": {
+      "date": "1972-12-07",
+      "localTime": "13:27",
+      "timeZone": "America/New_York",
+      "city": "Baltimore, MD",
+      "latitude": 39.29,
+      "longitude": -76.61,
+      "utc": "1972-12-07T18:27:00Z",
+      "sunSign": "Sagittarius",
+      "risingSign": "Aries",
+      "sunLongitude": 255.7634,
+      "ascendantLongitude": 11.3587
+    }
+  },
+  "dating": {
+    "memberId": "sf-0133",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "zip:94117",
+    "maxMiles": 8,
+    "goal": "long_term",
+    "free": [
+      "sat_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:age:46-60"
+    ],
+    "interests": [
+      "gardening",
+      "hardware",
+      "parenting",
+      "rock_music"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0133/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 69917,
+      "sha256": "80a64a9134ed2582c7da18df43bbd42277938fec6e9cc78d2c02e6768533bb55"
+    }
+  ]
+}

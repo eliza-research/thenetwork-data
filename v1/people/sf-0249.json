@@ -1,0 +1,457 @@
+{
+  "synthetic": true,
+  "id": "sf-0249",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0249",
+    "name": "Kofi Rinovic",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0060",
+    "joinedAt": 1789779600000,
+    "age": 26,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Portola",
+      "bio": "Portola. I write scenes in the margins of my planner. I want to bring a few pages to a group that will tell me which character they'd follow home.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "Can you tighten this paragraph without making it sound stiff?"
+        ]
+      },
+      "routine": "He’s usually up around 6am and in bed around 11pm. He keeps a steady week, with free time on Monday, Wednesday, and Friday evenings and basketball or pickleball when it fits.",
+      "availability": "Mon/Wed/Fri evenings, wrapping by 9",
+      "contact": {
+        "phone": "+1-628-555-0173",
+        "email": "member+sf-0249@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 4,
+      "birth": {
+        "date": "2000-01-16",
+        "localTime": "19:42",
+        "timeZone": "America/Los_Angeles",
+        "city": "Oakland, CA",
+        "latitude": 37.8,
+        "longitude": -122.27,
+        "utc": "2000-01-17T03:42:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Leo",
+        "sunLongitude": 296.3266,
+        "ascendantLongitude": 146.8549
+      },
+      "detail": {
+        "background": "Kofi, 26, lives near Portola. Into writing.",
+        "personality": {
+          "motivation": "I'm happiest working toward something I won't finish for a while.",
+          "firstImpression": "I break the ice by telling a story, preferably at my own expense."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I love a conversation that keeps going where we left off last time.",
+            "facetId": "sf-0249:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Portola",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94134"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0249:f00",
+      "memberId": "sf-0249",
+      "kind": "interest",
+      "value": "writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1789779600000,
+      "source": "chat",
+      "observedAt": 1789779600000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0249:f01",
+      "memberId": "sf-0249",
+      "kind": "skill",
+      "value": "plays bass",
+      "tags": [
+        "bass",
+        "rock_music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789779600000,
+      "source": "chat",
+      "observedAt": 1790536176000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0249:f02",
+      "memberId": "sf-0249",
+      "kind": "fact",
+      "value": "lives near Portola",
+      "tags": [
+        "neighborhood",
+        "portola"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789779600000,
+      "source": "chat",
+      "observedAt": 1791292752000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0249:f03",
+      "memberId": "sf-0249",
+      "kind": "availability_pattern",
+      "value": "Mon/Wed/Fri evenings, wrapping by 9",
+      "tags": [
+        "evening:mon",
+        "evening:wed",
+        "evening:fri",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789779600000,
+      "source": "chat",
+      "observedAt": 1790004527999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0249:interview:01",
+      "memberId": "sf-0249",
+      "kind": "trait",
+      "value": "I love a conversation that keeps going where we left off last time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0249:i0",
+      "memberId": "sf-0249",
+      "objective": "join a writing group",
+      "category": "growth",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790470800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0249",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Portola",
+        "Mission Bay"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0060",
+      "to": "sf-0249",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789779600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0060",
+      "to": "sf-0249",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789779600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0208",
+      "to": "sf-0249",
+      "type": "knows",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1789779600000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0249",
+    "name": "Kofi Rinovic",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:sports_games",
+    "routine": {
+      "wake": 6,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        3,
+        5
+      ],
+      "homeArea": "Portola",
+      "workArea": "Mission Bay"
+    },
+    "relationships": [
+      {
+        "to": "sf-0060",
+        "type": "friend",
+        "closeness": 0.7
+      },
+      {
+        "to": "sf-0208",
+        "type": "friend",
+        "closeness": 0.76
+      }
+    ],
+    "hidden": {
+      "trueAge": 26,
+      "interests": [
+        "writing",
+        "meditation",
+        "basketball",
+        "board_games",
+        "urbanism",
+        "pickleball"
+      ],
+      "skills": [
+        "writing_editor",
+        "bass"
+      ],
+      "desires": [
+        {
+          "id": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "strength": 0.81,
+          "lapsesAt": 1811795194916
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          19,
+          31
+        ]
+      },
+      "socialEnergy": 0.5090189463129511,
+      "preferredGroupSize": 3,
+      "capacity": 0.4948615185112751,
+      "responsiveness": {
+        "latencyMedianMin": 40,
+        "latencySigma": 1,
+        "ignoreProb": 0.09959488689446014
+      },
+      "verbosity": 0.28360467633537134,
+      "style": "terse",
+      "flakiness": 0.04085032745334653,
+      "honesty": 0.9359690984594635,
+      "openness": 0.7107873749410845,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "writing",
+        "meditation",
+        "basketball",
+        "board_games",
+        "urbanism",
+        "pickleball"
+      ],
+      "statedSkills": [
+        "writing_editor",
+        "bass"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "statedAt": 1790470800000
+        }
+      ],
+      "claimedAge": 26,
+      "bio": "Kofi Rinovic, 26, lives in Portola and works as a copy editor, usually with a pocket notebook nearby for lines he wants to revisit. He plays bass, likes pickup games at the park, and will happily get into a conversation about housing or a board-game rulebook.",
+      "voiceSample": "Can you tighten this paragraph without making it sound stiff?"
+    },
+    "personaTexture": {
+      "occupation": "Copy editor",
+      "routine": "He’s usually up around 6am and in bed around 11pm. He keeps a steady week, with free time on Monday, Wednesday, and Friday evenings and basketball or pickleball when it fits.",
+      "availability": "Mon/Wed/Fri evenings, wrapping by 9",
+      "voiceSamples": [
+        "Can you tighten this paragraph without making it sound stiff?",
+        "Find me a quick meditation prompt for the morning.",
+        "Help me plan a board-game night that wraps by 8:30."
+      ],
+      "offers": [
+        "I can give your draft a careful edit.",
+        "I’m happy to teach a few bass basics.",
+        "I can organize a low-key board-game night."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 4,
+        "interests": [
+          "writing"
+        ],
+        "skills": [
+          "bass"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0249",
+    "trueAge": 26,
+    "birth": {
+      "date": "2000-01-16",
+      "localTime": "19:42",
+      "timeZone": "America/Los_Angeles",
+      "city": "Oakland, CA",
+      "latitude": 37.8,
+      "longitude": -122.27,
+      "utc": "2000-01-17T03:42:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Leo",
+      "sunLongitude": 296.3266,
+      "ascendantLongitude": 146.8549
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0249/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 61788,
+      "sha256": "b9975386a217f8d581748e014dcdf8e264c4a787ca7afbebd0550a1cbd625e9c"
+    },
+    {
+      "path": "../images/sf-0249/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 72034,
+      "sha256": "5c524e275ec5e949a263518f93c0526677cfd29df98e078ade31773afec5015f"
+    },
+    {
+      "path": "../images/sf-0249/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 95837,
+      "sha256": "925641ba5b401ab8e43123028c8c1c37c99144365f74804f80d1209ef2f38108"
+    }
+  ]
+}

@@ -1,0 +1,584 @@
+{
+  "synthetic": true,
+  "id": "ny-0128",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0128",
+    "name": "Diego Rinero",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0059",
+    "joinedAt": 1783810800000,
+    "age": 43,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "eventbrite",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1784218824257,
+        "lastSyncAt": 1791584623603,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Williamsburg",
+      "borough": "Brooklyn",
+      "occupation": "community arts volunteer coordinator",
+      "bio": "i coordinate volunteers for arts projects in williamsburg. my ideal break is a bit of basketball with a jazz track looping in my head until i find the right rhythm.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "plan quiet jazz date tuesday"
+        ]
+      },
+      "contact": {
+        "phone": "+1-718-555-0155",
+        "email": "member+ny-0128@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 9,
+      "birth": {
+        "date": "1983-03-24",
+        "localTime": "03:51",
+        "timeZone": "America/New_York",
+        "city": "Miami, FL",
+        "latitude": 25.76,
+        "longitude": -80.19,
+        "utc": "1983-03-24T08:51:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Aquarius",
+        "sunLongitude": 3.1534,
+        "ascendantLongitude": 312.9127
+      },
+      "detail": {
+        "background": "Diego, 43, lives near Williamsburg. Works as community arts volunteer coordinator. Into pickup basketball, jazz.",
+        "personality": {
+          "motivation": "I like being the first to try something, even if I look silly.",
+          "firstImpression": "I'll often come in with a slightly odd question I've been saving up."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i like doing a small task together while we talk.",
+            "facetId": "ny-0128:interview:01"
+          },
+          {
+            "question": "What part of jazz draws you in?",
+            "answer": "i'm curious about jazz trios that trade the melody between instruments.",
+            "facetId": "ny-0128:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Williamsburg",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11211"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0128:f00",
+      "memberId": "ny-0128",
+      "kind": "interest",
+      "value": "pickup basketball",
+      "tags": [
+        "basketball",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1783810800000,
+      "source": "chat",
+      "observedAt": 1783810800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0128:f01",
+      "memberId": "ny-0128",
+      "kind": "interest",
+      "value": "jazz",
+      "tags": [
+        "jazz",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1783810800000,
+      "source": "chat",
+      "observedAt": 1786775832000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0128:f02",
+      "memberId": "ny-0128",
+      "kind": "preference",
+      "value": "Open to dating; interested in women, ages 36-50",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:age:36-50"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783810800000,
+      "source": "chat",
+      "observedAt": 1789740864000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0128:f03",
+      "memberId": "ny-0128",
+      "kind": "fact",
+      "value": "lives near Williamsburg",
+      "tags": [
+        "neighborhood",
+        "williamsburg"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783810800000,
+      "source": "chat",
+      "observedAt": 1784692295999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0128:f04",
+      "memberId": "ny-0128",
+      "kind": "fact",
+      "value": "works as community arts volunteer coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783810800000,
+      "source": "chat",
+      "observedAt": 1787657328000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0128:s05",
+      "memberId": "ny-0128",
+      "kind": "interest",
+      "value": "went to 1 photography event via Eventbrite this year",
+      "tags": [
+        "photography",
+        "arts",
+        "events"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.55,
+      "validFrom": 1781665489058,
+      "source": "eventbrite",
+      "observedAt": 1781665489058,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0128:interview:01",
+      "memberId": "ny-0128",
+      "kind": "trait",
+      "value": "i like doing a small task together while we talk.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0128:interview:02",
+      "memberId": "ny-0128",
+      "kind": "interest",
+      "value": "i'm curious about jazz trios that trade the melody between instruments.",
+      "tags": [
+        "jazz",
+        "small_ensembles"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0128:i0",
+      "memberId": "ny-0128",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1790290800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0128",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Williamsburg",
+        "Midtown"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0059",
+      "to": "ny-0128",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783810800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0059",
+      "to": "ny-0128",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1783810800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0127",
+      "to": "ny-0128",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0128",
+      "to": "ny-0162",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1791212400000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0128",
+    "name": "Diego Rinero",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "man",
+    "community": "nyc:outdoors",
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        3
+      ],
+      "homeArea": "Williamsburg",
+      "workArea": "Midtown"
+    },
+    "relationships": [
+      {
+        "to": "ny-0059",
+        "type": "friend",
+        "closeness": 0.45
+      },
+      {
+        "to": "ny-0127",
+        "type": "friend",
+        "closeness": 0.7
+      },
+      {
+        "to": "ny-0162",
+        "type": "friend",
+        "closeness": 0.45
+      }
+    ],
+    "hidden": {
+      "trueAge": 43,
+      "interests": [
+        "live_music",
+        "basketball",
+        "jazz",
+        "gardening",
+        "cycling"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.41,
+          "lapsesAt": 1823735197795
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.41,
+          "lapsesAt": 1787739227099
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking",
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          36,
+          50
+        ]
+      },
+      "socialEnergy": 0.20010526915574545,
+      "preferredGroupSize": 2,
+      "capacity": 0.30789836268535364,
+      "responsiveness": {
+        "latencyMedianMin": 187,
+        "latencySigma": 1,
+        "ignoreProb": 0.16519948131038337
+      },
+      "verbosity": 0.16822949000440576,
+      "style": "lowercase-casual",
+      "flakiness": 0.12119286206209157,
+      "honesty": 0.9564778927946463,
+      "openness": 0.8141011116423262,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "live_music",
+        "basketball",
+        "jazz",
+        "gardening",
+        "cycling"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1785106800000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1784156400000
+        }
+      ],
+      "claimedAge": 43,
+      "bio": "Diego is 43, lives in Williamsburg, and works as a community arts volunteer coordinator. He keeps a small herb box by the window, rides his bike near the river, and enjoys quiet jazz and pickup basketball.",
+      "voiceSample": "plan quiet jazz date tuesday"
+    },
+    "personaTexture": {
+      "occupation": "community arts volunteer coordinator",
+      "routine": "Diego wakes around 7am and sleeps around 10pm, with Tuesday and Wednesday evenings free. He usually cycles nearby, tends his plants, and joins a small pickup game when it feels right.",
+      "availability": "Tue/Wed evenings, 7-10pm",
+      "voiceSamples": [
+        "plan quiet jazz date tuesday",
+        "find couch mover saturday",
+        "small shows near williamsburg"
+      ],
+      "offers": [
+        "i can bring extra hands for a couch move",
+        "i can meet for a low-key walk near the park",
+        "i can share a short list of quiet jazz picks"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 9,
+        "interests": [
+          "basketball",
+          "jazz"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "eventbrite",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1784218824257,
+          "lastSyncAt": 1791584623603,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "ny-0128:s05": {
+          "truth": "wrong_inference",
+          "note": "tagged along with a friend once"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0128",
+    "trueAge": 43,
+    "birth": {
+      "date": "1983-03-24",
+      "localTime": "03:51",
+      "timeZone": "America/New_York",
+      "city": "Miami, FL",
+      "latitude": 25.76,
+      "longitude": -80.19,
+      "utc": "1983-03-24T08:51:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Aquarius",
+      "sunLongitude": 3.1534,
+      "ascendantLongitude": 312.9127
+    }
+  },
+  "dating": {
+    "memberId": "ny-0128",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:williamsburg",
+    "maxMiles": 8,
+    "goal": "long_term",
+    "free": [
+      "sat_eve",
+      "sun_eve",
+      "thu_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:age:36-50"
+    ],
+    "interests": [
+      "basketball",
+      "jazz"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0128/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 62396,
+      "sha256": "940def28778f23970f538b25d99c975974d3b268927dad662f2a52053794970a"
+    },
+    {
+      "path": "../images/ny-0128/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 79251,
+      "sha256": "1c533776d602469b34c7aab9dc1d936cde9c0bee1e04ba0395a6377e2c570a39"
+    },
+    {
+      "path": "../images/ny-0128/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 89877,
+      "sha256": "d7f6f28f53a361edea637677f6b7d6cd9a11b4be914656f97de27ac585b016a8"
+    }
+  ]
+}

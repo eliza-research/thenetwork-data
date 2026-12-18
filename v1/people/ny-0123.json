@@ -1,0 +1,527 @@
+{
+  "synthetic": true,
+  "id": "ny-0123",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0123",
+    "name": "Niamh Fenemi",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0205",
+    "joinedAt": 1777525200000,
+    "age": 15,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1782295286779,
+        "lastSyncAt": 1791647844859,
+        "observations": 3
+      },
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1780098276490,
+        "lastSyncAt": 1791718776062,
+        "observations": 0
+      }
+    ],
+    "segment": "minor",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "St. George",
+      "borough": "Staten Island",
+      "occupation": "10th grader",
+      "bio": "Sophomore in St. George. I volunteer at school and use dance steps to practice tennis footwork in the hallway. My backhand still needs work.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "need a solo tennis plan for Sat morning",
+          "add 10 min dance drills on Sun/Mon/Sat"
+        ]
+      },
+      "contact": {
+        "phone": "+1-212-555-0167",
+        "email": "member+ny-0123@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 20,
+      "birth": {
+        "date": "2011-09-02",
+        "localTime": "05:50",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2011-09-02T09:50:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Virgo",
+        "sunLongitude": 159.5918,
+        "ascendantLongitude": 152.0853
+      },
+      "detail": {
+        "background": "Niamh, 15, lives near St. George. A 10th grader.",
+        "personality": {
+          "motivation": "I tend to get lost in the details, usually the ones you notice on the second try.",
+          "firstImpression": "I'm the person who double-checks the directions on the way in."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Staten Island",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "St. George",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10301"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0123:f00",
+      "memberId": "ny-0123",
+      "kind": "interest",
+      "value": "volunteering",
+      "tags": [
+        "volunteering",
+        "civic"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.77,
+      "validFrom": 1777525200000,
+      "source": "chat",
+      "observedAt": 1777525200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0123:f01",
+      "memberId": "ny-0123",
+      "kind": "interest",
+      "value": "tennis",
+      "tags": [
+        "tennis",
+        "sports"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1777525200000,
+      "source": "chat",
+      "observedAt": 1782815904000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0123:f02",
+      "memberId": "ny-0123",
+      "kind": "interest",
+      "value": "dancing",
+      "tags": [
+        "dancing",
+        "arts"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.84,
+      "validFrom": 1777525200000,
+      "source": "chat",
+      "observedAt": 1788106608000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0123:f03",
+      "memberId": "ny-0123",
+      "kind": "offer",
+      "value": "steady backhand on hard court",
+      "tags": [],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777525200000,
+      "source": "chat",
+      "observedAt": 1779098111999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0123:f04",
+      "memberId": "ny-0123",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1777525200000,
+      "source": "chat",
+      "observedAt": 1784388816000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0123:f05",
+      "memberId": "ny-0123",
+      "kind": "fact",
+      "value": "lives near St. George",
+      "tags": [
+        "neighborhood",
+        "st_george"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777525200000,
+      "source": "chat",
+      "observedAt": 1789679520000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0123:f06",
+      "memberId": "ny-0123",
+      "kind": "fact",
+      "value": "10th grader",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777525200000,
+      "source": "chat",
+      "observedAt": 1780671023999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0123:s07",
+      "memberId": "ny-0123",
+      "kind": "availability_pattern",
+      "value": "calendar usually free sun/mon/sat evenings",
+      "tags": [
+        "evening:sun",
+        "evening:mon",
+        "evening:sat"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.57,
+      "validFrom": 1785126085074,
+      "source": "google_calendar",
+      "observedAt": 1785126085074,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0123:s08",
+      "memberId": "ny-0123",
+      "kind": "availability_pattern",
+      "value": "calendar looks free thu evenings",
+      "tags": [
+        "evening:thu"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.51,
+      "validFrom": 1790603285190,
+      "source": "google_calendar",
+      "observedAt": 1790603285190,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0123:s09",
+      "memberId": "ny-0123",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 7:30am-3:30pm",
+      "tags": [
+        "routine",
+        "wake:7"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1789105830567,
+      "source": "google_calendar",
+      "observedAt": 1789105830567,
+      "inferred": true,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0123:i0",
+      "memberId": "ny-0123",
+      "objective": "find a weekend tennis partner",
+      "category": "hobby",
+      "details": "I want help building a solo weekend tennis routine that gives me the structure of a partner practice, without meeting anyone. (format: solo; tags: tennis,tennis_coach,tennis)",
+      "desiredPeople": "solo drills and a weekend court-time plan",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791522000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0123",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "St. George"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0205",
+      "to": "ny-0123",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777525200000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0123",
+    "name": "Niamh Fenemi",
+    "homeCity": "nyc",
+    "segment": "minor",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:arts",
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        6
+      ],
+      "homeArea": "St. George",
+      "workArea": "St. George"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 15,
+      "interests": [
+        "volunteering",
+        "tennis",
+        "dancing"
+      ],
+      "skills": [
+        "tennis_coach"
+      ],
+      "desires": [
+        {
+          "id": "tennis_partner",
+          "text": "find a weekend tennis partner",
+          "category": "hobby",
+          "strength": 0.53,
+          "lapsesAt": 1819664894644
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          15,
+          15
+        ]
+      },
+      "socialEnergy": 0.4175495116410249,
+      "preferredGroupSize": 3,
+      "capacity": 0.5212379696228842,
+      "responsiveness": {
+        "latencyMedianMin": 69,
+        "latencySigma": 1,
+        "ignoreProb": 0.12295721140088584
+      },
+      "verbosity": 0.4314882800930182,
+      "style": "terse",
+      "flakiness": 0.1060814029034708,
+      "honesty": 0.8795626648352481,
+      "openness": 0.75577655412403,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "volunteering",
+        "tennis",
+        "dancing"
+      ],
+      "statedSkills": [
+        "tennis_coach"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "tennis_partner",
+          "text": "find a weekend tennis partner",
+          "category": "hobby",
+          "statedAt": 1778562000000
+        }
+      ],
+      "claimedAge": 15,
+      "bio": "Niamh is a 15-year-old 10th grader in St. George, Staten Island. She likes volunteering, tennis, and dancing, and she often works on solo drills near a public waterfront. She asks for practice plans and resources, not introductions to other people.",
+      "voiceSample": "need a solo tennis plan for Sat morning"
+    },
+    "personaTexture": {
+      "occupation": "10th grader",
+      "routine": "Weekdays start around 7 and wind down by 11, with school at a public high school in the middle. Her free evenings are Sunday, Monday, and Saturday for practice.",
+      "availability": "Sun, Mon, Sat evenings after 5",
+      "voiceSamples": [
+        "need a solo tennis plan for Sat morning",
+        "add 10 min dance drills on Sun/Mon/Sat",
+        "list solo volunteer tasks near St. George"
+      ],
+      "offers": [
+        "steady backhand on hard court",
+        "clean dance lines in warmups"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 20,
+        "interests": [
+          "volunteering",
+          "tennis",
+          "dancing"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1782295286779,
+          "lastSyncAt": 1791647844859,
+          "observations": 3
+        },
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1780098276490,
+          "lastSyncAt": 1791718776062,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "ny-0123:s07": {
+          "truth": "correct"
+        },
+        "ny-0123:s08": {
+          "truth": "wrong_inference",
+          "note": "commitment never put on the calendar"
+        },
+        "ny-0123:s09": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0123",
+    "trueAge": 15,
+    "birth": {
+      "date": "2011-09-02",
+      "localTime": "05:50",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2011-09-02T09:50:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Virgo",
+      "sunLongitude": 159.5918,
+      "ascendantLongitude": 152.0853
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0123/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 73472,
+      "sha256": "89640ebb8e1f7c81f0217fc899a26dc38e93793eb0033f3ebbc946717e317c2a"
+    }
+  ]
+}

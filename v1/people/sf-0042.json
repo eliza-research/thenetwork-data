@@ -1,0 +1,299 @@
+{
+  "synthetic": true,
+  "id": "sf-0042",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0042",
+    "name": "Kiri Ekoadi",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0017",
+    "joinedAt": 1791280800000,
+    "age": 16,
+    "unansweredProactive": 0,
+    "segment": "minor",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Russian Hill",
+      "bio": "I'm sixteen on Russian Hill and I want a weekend project that gets me out of the house. My phone currently thinks walking three laps of my bedroom counts as exercise.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-510-555-0153",
+        "email": "member+sf-0042@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 3,
+      "birth": {
+        "date": "2010-08-28",
+        "localTime": "00:49",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "2010-08-28T07:49:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Gemini",
+        "sunLongitude": 154.9102,
+        "ascendantLongitude": 81.375
+      },
+      "detail": {
+        "background": "Kiri, 16, in San Francisco.",
+        "personality": {
+          "motivation": "Small improvements I can actually see keep me going.",
+          "firstImpression": "I'll happily follow a conversation through three changes of subject."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Russian Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0042:f00",
+      "memberId": "sf-0042",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1791280800000,
+      "source": "chat",
+      "observedAt": 1791280800000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0042:i0",
+      "memberId": "sf-0042",
+      "objective": "find something fun to do on weekends",
+      "category": "hobby",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0042",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Russian Hill"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0017",
+      "to": "sf-0042",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791280800000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0042",
+    "name": "Kiri Ekoadi",
+    "homeCity": "sf",
+    "segment": "minor",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "sf:outdoors",
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "homeArea": "Russian Hill",
+      "workArea": "Russian Hill"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 16,
+      "interests": [
+        "meditation",
+        "hiking",
+        "rock_music",
+        "ceramics"
+      ],
+      "skills": [
+        "guitar"
+      ],
+      "desires": [
+        {
+          "id": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "strength": 0.96,
+          "lapsesAt": 1795118371371
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          16,
+          16
+        ]
+      },
+      "socialEnergy": 0.6638121452826443,
+      "preferredGroupSize": 4,
+      "capacity": 0.9193459474880719,
+      "responsiveness": {
+        "latencyMedianMin": 41,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.0406662566083277
+      },
+      "verbosity": 0.5061682070969032,
+      "style": "sarcastic",
+      "flakiness": 0.0850105950120249,
+      "honesty": 0.8945809550699778,
+      "openness": 0.4021364387485963,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "meditation",
+        "hiking",
+        "rock_music",
+        "ceramics"
+      ],
+      "statedSkills": [
+        "guitar"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 16,
+      "bio": "Kiri is a sarcastic 11th grader in Russian Hill who keeps guitar practice sheets by her window and treats foggy walks around Alamo Square like mandatory homework. She’s into rock music, meditation, ceramics, and making her Mon-Thu nights feel less random.",
+      "voiceSample": "ok, because apparently i’m not qualified to figure this out: give me a rock band starter plan that doesn’t make me feel like a support act in my own bedroom"
+    },
+    "personaTexture": {
+      "occupation": "11th grader at a public high school",
+      "routine": "She wakes around 7 am, gets through a public high school day, and spends Mon-Thu evenings juggling guitar, short meditations, or a nearby hike before bed at 11 pm.",
+      "availability": "Mon-Thu evenings after school, roughly 7-10:30",
+      "voiceSamples": [
+        "ok, because apparently i’m not qualified to figure this out: give me a rock band starter plan that doesn’t make me feel like a support act in my own bedroom",
+        "make my Mon-Thu practice block less like a museum schedule. i need guitar, meditation, and an off switch before 11",
+        "i need a song breakdown template that isn’t a college textbook. if i have to read a whole page, i’m done"
+      ],
+      "offers": [
+        "Guitar rhythm playing",
+        "putting together practice plans"
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 3,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0042",
+    "trueAge": 16,
+    "birth": {
+      "date": "2010-08-28",
+      "localTime": "00:49",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "2010-08-28T07:49:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Gemini",
+      "sunLongitude": 154.9102,
+      "ascendantLongitude": 81.375
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0042/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 75084,
+      "sha256": "31a7f39cb3f55ac0bdab594273cd15f18e623004b53d9bf6a446870a103d2b78"
+    }
+  ]
+}

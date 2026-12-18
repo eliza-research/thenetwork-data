@@ -1,0 +1,380 @@
+{
+  "synthetic": true,
+  "id": "ny-0165",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0165",
+    "name": "Ivan Zelsen",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0080",
+    "joinedAt": 1790553600000,
+    "age": 47,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Bushwick",
+      "borough": "Brooklyn",
+      "bio": "Bushwick. I collect the little diagrams that come with flat-pack furniture. I like trying to work out which object I'm looking at from the very first drawing.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-347-555-0128",
+        "email": "member+ny-0165@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 3,
+      "birth": {
+        "date": "1978-12-04",
+        "localTime": "22:38",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1978-12-05T03:38:00Z",
+        "sunSign": "Sagittarius",
+        "risingSign": "Virgo",
+        "sunLongitude": 252.6429,
+        "ascendantLongitude": 151.606
+      },
+      "detail": {
+        "background": "Ivan, 47, in New York City. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "I like a plan that leaves room for a detour.",
+          "firstImpression": "I usually ask how things work before I join in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "It helps to try something new with another person who's still learning.",
+            "facetId": "ny-0165:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Bushwick",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11237"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0165:interview:01",
+      "memberId": "ny-0165",
+      "kind": "trait",
+      "value": "It helps to try something new with another person who's still learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0165",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Bushwick",
+        "DUMBO"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0080",
+      "to": "ny-0165",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790553600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0080",
+      "to": "ny-0165",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1790553600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0143",
+      "to": "ny-0165",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1790553600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0161",
+      "to": "ny-0165",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1790553600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0165",
+      "to": "ny-0242",
+      "type": "knows",
+      "strength": 0.96,
+      "explicit": true,
+      "createdAt": 1790553600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0080",
+      "to": "ny-0165",
+      "type": "vouched_for",
+      "strength": 0.86,
+      "explicit": true,
+      "createdAt": 1790553600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0165",
+    "name": "Ivan Zelsen",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "man",
+    "community": "nyc:music",
+    "routine": {
+      "wake": 8,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "homeArea": "Bushwick",
+      "workArea": "DUMBO"
+    },
+    "relationships": [
+      {
+        "to": "ny-0080",
+        "type": "friend",
+        "closeness": 0.47
+      },
+      {
+        "to": "ny-0143",
+        "type": "friend",
+        "closeness": 0.45
+      },
+      {
+        "to": "ny-0161",
+        "type": "friend",
+        "closeness": 0.55
+      },
+      {
+        "to": "ny-0242",
+        "type": "friend",
+        "closeness": 0.96
+      }
+    ],
+    "hidden": {
+      "trueAge": 47,
+      "interests": [
+        "jazz",
+        "electronic_music",
+        "live_music",
+        "film",
+        "pickleball",
+        "climate_tech"
+      ],
+      "skills": [
+        "climate_policy",
+        "piano"
+      ],
+      "desires": [
+        {
+          "id": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "strength": 0.42,
+          "lapsesAt": 1835822630418
+        }
+      ],
+      "boundaries": [
+        "no romantic setups unless asked",
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          42,
+          55
+        ]
+      },
+      "socialEnergy": 0.14174851183145273,
+      "preferredGroupSize": 2,
+      "capacity": 0.32234794668862926,
+      "responsiveness": {
+        "latencyMedianMin": 155,
+        "latencySigma": 1,
+        "ignoreProb": 0.12086682971082915
+      },
+      "verbosity": 0.21722508795378132,
+      "style": "terse",
+      "flakiness": 0.04004675505098311,
+      "honesty": 0.9404972590738907,
+      "openness": 0.5273957601593665,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "jazz",
+        "electronic_music",
+        "live_music",
+        "film",
+        "pickleball",
+        "climate_tech"
+      ],
+      "statedSkills": [
+        "climate_policy",
+        "piano"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "statedAt": 1791072000000
+        }
+      ],
+      "claimedAge": 47,
+      "bio": "Ivan is a climate policy analyst who drafts readable summaries for urban resilience plans. He plays piano, follows local jazz and electronic shows, and picks up a paddle when the weather allows. In Bushwick, he favors small groups, a Tuesday walk near a public park, and quiet film nights.",
+      "voiceSample": "Find 2 climate folks, Fri 6."
+    },
+    "personaTexture": {
+      "occupation": "Climate Policy Analyst",
+      "routine": "He wakes around 8, works most of the day, and keeps Tue, Wed, Fri, and Sat evenings open. He stops after 9pm on weeknights and sleeps by 12.",
+      "availability": "Tue/Wed/Fri 5-9, Sat 4-9",
+      "voiceSamples": [
+        "Find 2 climate folks, Fri 6.",
+        "Jazz show Wed, small room, Greenpoint.",
+        "Pickleball Sat 4, short."
+      ],
+      "offers": [
+        "I can translate climate policy into plain text.",
+        "I can share a short local jazz and electronic show list.",
+        "I can organize a small pickleball game near a public park."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 3,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0165",
+    "trueAge": 47,
+    "birth": {
+      "date": "1978-12-04",
+      "localTime": "22:38",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1978-12-05T03:38:00Z",
+      "sunSign": "Sagittarius",
+      "risingSign": "Virgo",
+      "sunLongitude": 252.6429,
+      "ascendantLongitude": 151.606
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0165/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 66252,
+      "sha256": "cd230384c2ebd81eae2c33be4a02286ebed2a66056d3deae35f0fa74bf989800"
+    }
+  ]
+}

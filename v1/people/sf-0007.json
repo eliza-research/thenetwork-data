@@ -1,0 +1,391 @@
+{
+  "synthetic": true,
+  "id": "sf-0007",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0007",
+    "name": "Yaretzi Venoto",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0100",
+    "joinedAt": 1790791200000,
+    "age": 43,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Cole Valley",
+      "bio": "I started putting up shelves in Cole Valley to make space for the boxes on the floor. Now there are boxes and shelves on the floor. I could use a hand.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-628-555-0172",
+        "email": "member+sf-0007@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 3,
+      "birth": {
+        "date": "1982-11-18",
+        "localTime": "06:43",
+        "timeZone": "America/New_York",
+        "city": "Boston, MA",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "utc": "1982-11-18T11:43:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Scorpio",
+        "sunLongitude": 235.8099,
+        "ascendantLongitude": 235.7147
+      },
+      "detail": {
+        "background": "Yaretzi, 43, in San Francisco.",
+        "personality": {
+          "motivation": "I like getting past the easy answer, even on a tiny question.",
+          "firstImpression": "I usually start with one question and stay with the answer for a while."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Cole Valley",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94117"
+  },
+  "facets": [],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0007:i0",
+      "memberId": "sf-0007",
+      "objective": "get a hand with something",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0007",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Cole Valley",
+        "Hayes Valley"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0007",
+      "to": "sf-0166",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0007",
+      "to": "sf-0214",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791633600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0100",
+      "to": "sf-0007",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790791200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0007",
+      "to": "sf-0100",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1790791200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0007",
+      "to": "sf-0166",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0007",
+      "to": "sf-0214",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1791633600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0007",
+      "to": "sf-0166",
+      "type": "vouched_for",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0007",
+    "name": "Yaretzi Venoto",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "sf:outdoors",
+    "routine": {
+      "wake": 9,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "homeArea": "Cole Valley",
+      "workArea": "Hayes Valley"
+    },
+    "relationships": [
+      {
+        "to": "sf-0100",
+        "type": "friend",
+        "closeness": 0.44
+      },
+      {
+        "to": "sf-0166",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "sf-0214",
+        "type": "friend",
+        "closeness": 0.59
+      }
+    ],
+    "hidden": {
+      "trueAge": 43,
+      "interests": [
+        "sailing",
+        "theater",
+        "chess",
+        "running"
+      ],
+      "skills": [
+        "sailing_instructor",
+        "chess_strong"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.62,
+          "lapsesAt": 1794631271543
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1827286785390
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights",
+        "prefers groups over one-on-one with strangers"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          36,
+          47
+        ]
+      },
+      "socialEnergy": 0.5789684114249074,
+      "preferredGroupSize": 4,
+      "capacity": 0.8153382076349375,
+      "responsiveness": {
+        "latencyMedianMin": 41,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.056131685883099955
+      },
+      "verbosity": 0.3614059146018561,
+      "style": "chatty",
+      "flakiness": 0.09327680416986862,
+      "honesty": 0.9419926901347935,
+      "openness": 0.1598122336527935,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "sailing",
+        "theater",
+        "chess",
+        "running"
+      ],
+      "statedSkills": [
+        "sailing_instructor",
+        "chess_strong"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791741600000
+        }
+      ],
+      "claimedAge": 43,
+      "bio": "Yaretzi is a 43-year-old sailing instructor and rated chess player who recently moved to Cole Valley. She teaches beginner crews on small Bay boats and likes theater nights, weekend runs at Golden Gate Park, and quiet chess puzzles. She's friendly and looking for a few regular group activities to help settle in.",
+      "voiceSample": "hey! can you help me plan a couch move this weekend, like what do i ask for?"
+    },
+    "personaTexture": {
+      "occupation": "sailing instructor",
+      "routine": "She wakes around 9 and sleeps around 10, keeping Monday, Tuesday, Wednesday, and Friday evenings open for group meetups, runs, or theater. Weekends are for sailing, chess, and exploring the city.",
+      "availability": "Mon-Tue-Wed-Fri before 9pm, Sunday mornings",
+      "voiceSamples": [
+        "hey! can you help me plan a couch move this weekend, like what do i ask for?",
+        "also i'm new here and need friends, can you find a group-y thing near Golden Gate Park?",
+        "remind me to keep weeknights clear after 9, i'm done for the day by 10"
+      ],
+      "offers": [
+        "I can help plan a couch move if you need a few reliable hands.",
+        "I can bring a chess puzzle to a small group meetup.",
+        "I can point newcomers toward easy sailing and running spots."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 3,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0007",
+    "trueAge": 43,
+    "birth": {
+      "date": "1982-11-18",
+      "localTime": "06:43",
+      "timeZone": "America/New_York",
+      "city": "Boston, MA",
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "utc": "1982-11-18T11:43:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Scorpio",
+      "sunLongitude": 235.8099,
+      "ascendantLongitude": 235.7147
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0007/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 56696,
+      "sha256": "1dfc1f95e056cb322a4b830f2f8b3ffa2dff36aa93b8636e9d1d2235d33a7b6d"
+    },
+    {
+      "path": "../images/sf-0007/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 87698,
+      "sha256": "576047eccb4cbd19de0ed1a258efa7abe34b015bd6d3c7d56bce0a2f817ae61f"
+    }
+  ]
+}

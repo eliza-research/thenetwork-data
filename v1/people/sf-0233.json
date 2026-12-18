@@ -1,0 +1,318 @@
+{
+  "synthetic": true,
+  "id": "sf-0233",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0233",
+    "name": "Ines Evadi",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0123",
+    "joinedAt": 1785967200000,
+    "age": 14,
+    "unansweredProactive": 0,
+    "segment": "minor",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Mission Bay",
+      "bio": "I'm fourteen in Mission Bay. I make tiny films with a phone propped on a stack of books. Next up is a chess match where the pieces move on their own.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "give me one overboard chess drill for tonight"
+        ]
+      },
+      "contact": {
+        "phone": "+1-628-555-0171",
+        "email": "member+sf-0233@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 8,
+      "birth": {
+        "date": "2012-06-14",
+        "localTime": "19:27",
+        "timeZone": "America/New_York",
+        "city": "Boston, MA",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "utc": "2012-06-14T23:27:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Sagittarius",
+        "sunLongitude": 84.2798,
+        "ascendantLongitude": 253.6158
+      },
+      "detail": {
+        "background": "Ines, 14, in San Francisco.",
+        "personality": {
+          "motivation": "Every new subject sends me down two or three side paths.",
+          "firstImpression": "I start a lot of conversations by admitting I've never tried something."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Mission Bay",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94158"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0233:f00",
+      "memberId": "sf-0233",
+      "kind": "interest",
+      "value": "film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1785967200000,
+      "source": "chat",
+      "observedAt": 1785967200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0233:f01",
+      "memberId": "sf-0233",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1785967200000,
+      "source": "chat",
+      "observedAt": 1788134364000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0233:i0",
+      "memberId": "sf-0233",
+      "objective": "play chess over the board",
+      "category": "hobby",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790287200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0233",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Mission Bay"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0123",
+      "to": "sf-0233",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785967200000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0233",
+    "name": "Ines Evadi",
+    "homeCity": "sf",
+    "segment": "minor",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:ideas_civic",
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2
+      ],
+      "homeArea": "Mission Bay",
+      "workArea": "Mission Bay"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 14,
+      "interests": [
+        "chess",
+        "hiking",
+        "books",
+        "film",
+        "yoga"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "strength": 0.69,
+          "lapsesAt": 1808860808134
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          14,
+          14
+        ]
+      },
+      "socialEnergy": 0.68629055470515,
+      "preferredGroupSize": 3,
+      "capacity": 0.5038403669676922,
+      "responsiveness": {
+        "latencyMedianMin": 60,
+        "latencySigma": 1,
+        "ignoreProb": 0.11488611453381896
+      },
+      "verbosity": 0.5701703165029369,
+      "style": "terse",
+      "flakiness": 0.038260843964487014,
+      "honesty": 0.85,
+      "openness": 0.5188771884643151,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "chess",
+        "hiking",
+        "books",
+        "film",
+        "yoga"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "statedAt": 1787695200000
+        }
+      ],
+      "claimedAge": 14,
+      "bio": "Ines is a 14-year-old 9th grader in Mission Bay who likes chess, hiking, fiction, film, and yoga. She keeps a small notebook for chess problems and plans short walks near public parks. She wants private help from her AI assistant with practice plans and resources, not introductions to other people.",
+      "voiceSample": "give me one overboard chess drill for tonight"
+    },
+    "personaTexture": {
+      "occupation": "9th grader",
+      "routine": "I wake around 7 and sleep around 10. I go to a public high school and keep Sunday and Tuesday evenings for solo chess, hiking, and reading.",
+      "availability": "Sunday and Tuesday evenings after homework, usually before 10",
+      "voiceSamples": [
+        "give me one overboard chess drill for tonight",
+        "summarize this film scene in three short beats",
+        "plan a quiet sunday hike and fiction break"
+      ],
+      "offers": [
+        "I am good at writing quick 3-line film summaries",
+        "I am proud of keeping a small chess journal"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 8,
+        "interests": [
+          "film"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0233",
+    "trueAge": 14,
+    "birth": {
+      "date": "2012-06-14",
+      "localTime": "19:27",
+      "timeZone": "America/New_York",
+      "city": "Boston, MA",
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "utc": "2012-06-14T23:27:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Sagittarius",
+      "sunLongitude": 84.2798,
+      "ascendantLongitude": 253.6158
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0233/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 78707,
+      "sha256": "87f2eb1398d5e5318b1216fc08165505e4b185d2bab62248710b78088b5787fe"
+    }
+  ]
+}

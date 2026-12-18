@@ -1,0 +1,657 @@
+{
+  "synthetic": true,
+  "id": "sf-0222",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0222",
+    "name": "Caetano Banowick",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0134",
+    "joinedAt": 1783454400000,
+    "age": 44,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "x",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1786488971485,
+        "lastSyncAt": 1786488971485,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Russian Hill",
+      "occupation": "senior electrical engineer",
+      "bio": "i'm an electrical engineer on russian hill. i take one philosophical question with me on a run and usually come home with three more. i could use a good sounding board.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey can you round up 2 or 3 people near russian hill for a low-key bouldering trip this week",
+          "remind me to ask for couch help before saturday, keep it to 1 or 2 people"
+        ]
+      },
+      "routine": "Caetano wakes around 8, keeps a steady workweek, and leaves Mon and Tue evenings open for climbing, running, philosophy, or volunteering. He usually sleeps around 11 and keeps weekends for longer outings or small errands.",
+      "availability": "Mon/Tue 7-9pm, Sunday mornings",
+      "contact": {
+        "phone": "+1-510-555-0190",
+        "email": "member+sf-0222@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 38,
+      "birth": {
+        "date": "1982-05-28",
+        "localTime": "02:50",
+        "timeZone": "America/New_York",
+        "city": "Atlanta, GA",
+        "latitude": 33.75,
+        "longitude": -84.39,
+        "utc": "1982-05-28T06:50:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Pisces",
+        "sunLongitude": 66.6281,
+        "ascendantLongitude": 350.2133
+      },
+      "detail": {
+        "background": "Caetano, 44, lives near Russian Hill. Works as senior electrical engineer. Into philosophy, running.",
+        "personality": {
+          "motivation": "Every new subject sends me down two or three side paths.",
+          "firstImpression": "I'm a bit of a daydreamer until someone starts telling a story."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i prefer a little time to listen before i tell my own story.",
+            "facetId": "sf-0222:interview:01"
+          },
+          {
+            "question": "What part of philosophy draws you in?",
+            "answer": "i keep coming back to ethical puzzles that come up in ordinary life.",
+            "facetId": "sf-0222:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Russian Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0222:f00",
+      "memberId": "sf-0222",
+      "kind": "interest",
+      "value": "philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1783454400000,
+      "source": "chat",
+      "observedAt": 1783454400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0222:f01",
+      "memberId": "sf-0222",
+      "kind": "interest",
+      "value": "running",
+      "tags": [
+        "running",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.77,
+      "validFrom": 1783454400000,
+      "source": "chat",
+      "observedAt": 1786551300000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0222:f02",
+      "memberId": "sf-0222",
+      "kind": "skill",
+      "value": "electrical engineer",
+      "tags": [
+        "hardware_eng",
+        "hardware"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783454400000,
+      "source": "chat",
+      "observedAt": 1789648200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0222:f03",
+      "memberId": "sf-0222",
+      "kind": "offer",
+      "value": "i can help a beginner with first-bouldering tips",
+      "tags": [
+        "climbing"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783454400000,
+      "source": "chat",
+      "observedAt": 1784375099999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0222:f04",
+      "memberId": "sf-0222",
+      "kind": "boundary",
+      "value": "i skip networking-heavy events",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783454400000,
+      "source": "chat",
+      "observedAt": 1787472000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0222:f05",
+      "memberId": "sf-0222",
+      "kind": "boundary",
+      "value": "i don't do anything after 9pm on weeknights",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783454400000,
+      "source": "chat",
+      "observedAt": 1790568900000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0222:f06",
+      "memberId": "sf-0222",
+      "kind": "fact",
+      "value": "lives near Russian Hill",
+      "tags": [
+        "neighborhood",
+        "russian_hill"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783454400000,
+      "source": "chat",
+      "observedAt": 1785295799999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0222:f07",
+      "memberId": "sf-0222",
+      "kind": "fact",
+      "value": "works as senior electrical engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783454400000,
+      "source": "chat",
+      "observedAt": 1788392699999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0222:f08",
+      "memberId": "sf-0222",
+      "kind": "availability_pattern",
+      "value": "Mon/Tue 7-9pm, Sunday mornings",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783454400000,
+      "source": "chat",
+      "observedAt": 1791489600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0222:s09",
+      "memberId": "sf-0222",
+      "kind": "interest",
+      "value": "posts about crypto",
+      "tags": [
+        "crypto",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.58,
+      "validFrom": 1777098844916,
+      "source": "x",
+      "observedAt": 1777098844916,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0222:interview:01",
+      "memberId": "sf-0222",
+      "kind": "trait",
+      "value": "i prefer a little time to listen before i tell my own story.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0222:interview:02",
+      "memberId": "sf-0222",
+      "kind": "interest",
+      "value": "i keep coming back to ethical puzzles that come up in ordinary life.",
+      "tags": [
+        "philosophy",
+        "everyday_ethics"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0222:i0",
+      "memberId": "sf-0222",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "i'd like to meet a few low-key people nearby for climbing, running, or casual conversation. (format: small_group; tags: friends)",
+      "desiredPeople": "friendly climbers or neighbors who enjoy slow conversations",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789502400000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0222:i1",
+      "memberId": "sf-0222",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "i need a couple of hands to move a couch inside my building this weekend. (format: small_group; tags: moving_help)",
+      "desiredPeople": "a couple of reliable people for a short moving task",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1786305600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0222",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Russian Hill"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0222",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783454400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0222",
+      "to": "sf-0218",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789045200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0019",
+      "to": "sf-0222",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1785744000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0173",
+      "to": "sf-0222",
+      "type": "knows",
+      "strength": 0.88,
+      "explicit": true,
+      "createdAt": 1787176800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0218",
+      "to": "sf-0222",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1789045200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0222",
+      "type": "vouched_for",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1783454400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0222",
+    "name": "Caetano Banowick",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:tech",
+    "routine": {
+      "wake": 8,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2
+      ],
+      "homeArea": "Russian Hill",
+      "workArea": "Russian Hill"
+    },
+    "relationships": [
+      {
+        "to": "sf-0019",
+        "type": "friend",
+        "closeness": 0.42
+      },
+      {
+        "to": "sf-0173",
+        "type": "friend",
+        "closeness": 0.88
+      },
+      {
+        "to": "sf-0218",
+        "type": "friend",
+        "closeness": 0.73
+      }
+    ],
+    "hidden": {
+      "trueAge": 44,
+      "interests": [
+        "crypto",
+        "climbing",
+        "philosophy"
+      ],
+      "skills": [
+        "climbing_belay"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.81,
+          "lapsesAt": 1856665246466
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.65,
+          "lapsesAt": 1786345514994
+        }
+      ],
+      "boundaries": [
+        "no networking-heavy events",
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          39,
+          52
+        ]
+      },
+      "socialEnergy": 0.5393268566574808,
+      "preferredGroupSize": 3,
+      "capacity": 0.5731979505438465,
+      "responsiveness": {
+        "latencyMedianMin": 59,
+        "latencySigma": 1,
+        "ignoreProb": 0.09902410305147208
+      },
+      "verbosity": 0.34270210125372336,
+      "style": "lowercase-casual",
+      "flakiness": 0.10419524796132568,
+      "honesty": 0.5335432364954613,
+      "openness": 0.6190800901606421,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "climbing",
+        "philosophy",
+        "running",
+        "volunteering"
+      ],
+      "statedSkills": [
+        "climbing_belay",
+        "hardware_eng"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1784318400000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1783713600000
+        }
+      ],
+      "claimedAge": 44,
+      "bio": "Caetano is a 44-year-old electrical engineer living on Russian Hill, where he keeps a steady routine of weeknight reading, weekend runs in the Presidio, and bouldering sessions that often include teaching beginners. He also volunteers for a local climbing access effort and likes low-key conversations about philosophy.",
+      "voiceSample": "hey can you round up 2 or 3 people near russian hill for a low-key bouldering trip this week"
+    },
+    "personaTexture": {
+      "occupation": "senior electrical engineer",
+      "routine": "Caetano wakes around 8, keeps a steady workweek, and leaves Mon and Tue evenings open for climbing, running, philosophy, or volunteering. He usually sleeps around 11 and keeps weekends for longer outings or small errands.",
+      "availability": "Mon/Tue 7-9pm, Sunday mornings",
+      "voiceSamples": [
+        "hey can you round up 2 or 3 people near russian hill for a low-key bouldering trip this week",
+        "remind me to ask for couch help before saturday, keep it to 1 or 2 people",
+        "plan a 45 min run after work but make sure we wrap by 8:30"
+      ],
+      "offers": [
+        "i can help a beginner with first-bouldering tips",
+        "i can help plan a short weeknight meetup",
+        "i can lend a hand with a small move"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 38,
+        "interests": [
+          "philosophy",
+          "running"
+        ],
+        "skills": [
+          "hardware_eng"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "x",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1786488971485,
+          "lastSyncAt": 1786488971485,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "sf-0222:s09": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0222",
+    "trueAge": 44,
+    "birth": {
+      "date": "1982-05-28",
+      "localTime": "02:50",
+      "timeZone": "America/New_York",
+      "city": "Atlanta, GA",
+      "latitude": 33.75,
+      "longitude": -84.39,
+      "utc": "1982-05-28T06:50:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Pisces",
+      "sunLongitude": 66.6281,
+      "ascendantLongitude": 350.2133
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0222/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67109,
+      "sha256": "1c83f10da36f9e3658847b434c7f37ee316eaa697848a6c285c96c951e758ba7"
+    }
+  ]
+}

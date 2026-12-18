@@ -1,0 +1,868 @@
+{
+  "synthetic": true,
+  "id": "ny-0019",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0019",
+    "name": "Rafael Adeford",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0129",
+    "joinedAt": 1785866400000,
+    "age": 36,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "personal_website",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1789112091425,
+        "lastSyncAt": 1789112091425,
+        "observations": 2
+      },
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1786615073385,
+        "lastSyncAt": 1786615073385,
+        "observations": 3
+      },
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789884595662,
+        "lastSyncAt": 1791584507139,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "East Village",
+      "borough": "Manhattan",
+      "occupation": "Startup product designer",
+      "bio": "Startup design taught me to test things early. A rainy afternoon with kids is an even better test. I'm collecting East Village outings that survive a last-minute change of plans.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "find pickup ball this week, not early",
+          "plan East Village meetup before 9",
+          "prep SF trip in 6 days, quiet nights"
+        ]
+      },
+      "routine": "Wakes ~8 and keeps Mon/Wed/Thu/Fri evenings free. Leaves for an 8-day SF trip in about 6 days.",
+      "availability": "Mon/Wed/Thu/Fri late afternoon to before 9",
+      "contact": {
+        "phone": "+1-718-555-0124",
+        "email": "member+ny-0019@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 53,
+      "birth": {
+        "date": "1990-02-13",
+        "localTime": "09:24",
+        "timeZone": "America/New_York",
+        "city": "Atlanta, GA",
+        "latitude": 33.75,
+        "longitude": -84.39,
+        "utc": "1990-02-13T14:24:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Aries",
+        "sunLongitude": 324.6221,
+        "ascendantLongitude": 7.609
+      },
+      "detail": {
+        "background": "Rafael is a 36-year-old product designer who splits time between SF and NYC. He plays pickup basketball near Tompkins Square Park and likes low-key conversations about startups and parenting.",
+        "personality": {
+          "motivation": "I love comparing notes with people who solved the same problem differently.",
+          "firstImpression": "I say what I think pretty quickly, then catch up on the introductions."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I'd rather work on something side by side while we get acquainted.",
+            "facetId": "ny-0019:interview:01"
+          },
+          {
+            "question": "What part of startups draws you in?",
+            "answer": "I'm curious about how small teams decide what to build after their first customer interviews.",
+            "facetId": "ny-0019:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "East Village",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10003"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0019:f00",
+      "memberId": "ny-0019",
+      "kind": "interest",
+      "value": "startups",
+      "tags": [
+        "startups",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1785866400000,
+      "source": "chat",
+      "observedAt": 1785866400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0019:f01",
+      "memberId": "ny-0019",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1785866400000,
+      "source": "chat",
+      "observedAt": 1788070860000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0019:f02",
+      "memberId": "ny-0019",
+      "kind": "skill",
+      "value": "product designer",
+      "tags": [
+        "design",
+        "startups"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785866400000,
+      "source": "chat",
+      "observedAt": 1790275320000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0019:f03",
+      "memberId": "ny-0019",
+      "kind": "offer",
+      "value": "I can host pickup at Tompkins Square.",
+      "tags": [
+        "hosting",
+        "host"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785866400000,
+      "source": "chat",
+      "observedAt": 1786521779999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0019:f04",
+      "memberId": "ny-0019",
+      "kind": "offer",
+      "value": "I can swap startup product notes.",
+      "tags": [
+        "startups"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785866400000,
+      "source": "chat",
+      "observedAt": 1788726240000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0019:f05",
+      "memberId": "ny-0019",
+      "kind": "offer",
+      "value": "I can join a quick late-afternoon walk.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785866400000,
+      "source": "chat",
+      "observedAt": 1790930700000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0019:f06",
+      "memberId": "ny-0019",
+      "kind": "boundary",
+      "value": "I don't do anything after 9 pm on weeknights.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785866400000,
+      "source": "chat",
+      "observedAt": 1787177159999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0019:f07",
+      "memberId": "ny-0019",
+      "kind": "boundary",
+      "value": "I don't do early mornings.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785866400000,
+      "source": "chat",
+      "observedAt": 1789381619999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0019:f08",
+      "memberId": "ny-0019",
+      "kind": "fact",
+      "value": "lives near East Village",
+      "tags": [
+        "neighborhood",
+        "east_village"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785866400000,
+      "source": "chat",
+      "observedAt": 1791586080000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0019:f09",
+      "memberId": "ny-0019",
+      "kind": "fact",
+      "value": "works as Startup product designer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785866400000,
+      "source": "chat",
+      "observedAt": 1787832540000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0019:f10",
+      "memberId": "ny-0019",
+      "kind": "availability_pattern",
+      "value": "Mon/Wed/Thu/Fri late afternoon to before 9",
+      "tags": [
+        "evening:mon",
+        "evening:wed",
+        "evening:thu",
+        "evening:fri",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785866400000,
+      "source": "chat",
+      "observedAt": 1790037000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0019:s11",
+      "memberId": "ny-0019",
+      "kind": "skill",
+      "value": "product designer",
+      "tags": [
+        "design",
+        "startups"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1775907354229,
+      "source": "personal_website",
+      "observedAt": 1775907354229,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0019:s12",
+      "memberId": "ny-0019",
+      "kind": "fact",
+      "value": "site still lists a past role as associate consultant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.75,
+      "validFrom": 1701621334589,
+      "source": "personal_website",
+      "observedAt": 1701621334589,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0019:s13",
+      "memberId": "ny-0019",
+      "kind": "interest",
+      "value": "posts photos of yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.5,
+      "validFrom": 1784433374042,
+      "source": "instagram",
+      "observedAt": 1784433374042,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0019:s14",
+      "memberId": "ny-0019",
+      "kind": "fact",
+      "value": "often posts from around East Village",
+      "tags": [
+        "place",
+        "east_village"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1776104457404,
+      "source": "instagram",
+      "observedAt": 1776104457404,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0019:s15",
+      "memberId": "ny-0019",
+      "kind": "trait",
+      "value": "desk setups and conference badges",
+      "tags": [
+        "aesthetic",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1775074671068,
+      "source": "instagram",
+      "observedAt": 1775074671068,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0019:s16",
+      "memberId": "ny-0019",
+      "kind": "availability_pattern",
+      "value": "calendar usually free mon/wed/thu evenings",
+      "tags": [
+        "evening:mon",
+        "evening:wed",
+        "evening:thu"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.72,
+      "validFrom": 1787550069929,
+      "source": "google_calendar",
+      "observedAt": 1787550069929,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0019:interview:01",
+      "memberId": "ny-0019",
+      "kind": "trait",
+      "value": "I'd rather work on something side by side while we get acquainted.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0019:interview:02",
+      "memberId": "ny-0019",
+      "kind": "interest",
+      "value": "I'm curious about how small teams decide what to build after their first customer interviews.",
+      "tags": [
+        "startups",
+        "product_research"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0019:i0",
+      "memberId": "ny-0019",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to make a few new friends in the city around pickup basketball or East Village evenings. (format: small_group; tags: friends)",
+      "desiredPeople": "East Village or SF-NYC types who like pickup ball and startup talk",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790013600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0019",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "East Village",
+        "Midtown"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "ny-0019",
+      "city": "sf",
+      "type": "temporary",
+      "areas": [],
+      "from": 1792306800000,
+      "to": 1792998000000
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0019",
+      "to": "ny-0035",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787695200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0019",
+      "to": "ny-0101",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791615600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0129",
+      "to": "ny-0019",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785866400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0019",
+      "to": "ny-0035",
+      "type": "knows",
+      "strength": 0.43,
+      "explicit": true,
+      "createdAt": 1787695200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0019",
+      "to": "ny-0094",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1785866400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0019",
+      "to": "ny-0100",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1785866400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0019",
+      "to": "ny-0129",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1785866400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0129",
+      "to": "ny-0019",
+      "type": "vouched_for",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1785866400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0019",
+    "name": "Rafael Adeford",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "man",
+    "community": "nyc:family",
+    "routine": {
+      "wake": 8,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "homeArea": "East Village",
+      "workArea": "Midtown"
+    },
+    "relationships": [
+      {
+        "to": "ny-0035",
+        "type": "friend",
+        "closeness": 0.43
+      },
+      {
+        "to": "ny-0094",
+        "type": "friend",
+        "closeness": 0.68
+      },
+      {
+        "to": "ny-0100",
+        "type": "friend",
+        "closeness": 0.53
+      },
+      {
+        "to": "ny-0129",
+        "type": "friend",
+        "closeness": 0.82
+      }
+    ],
+    "hidden": {
+      "trueAge": 36,
+      "interests": [
+        "startups",
+        "parenting",
+        "basketball"
+      ],
+      "skills": [
+        "design"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.68,
+          "lapsesAt": 1849029384597
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights",
+        "no early mornings"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          28,
+          41
+        ]
+      },
+      "socialEnergy": 0.6481898017340819,
+      "preferredGroupSize": 3,
+      "capacity": 0.5191242951898782,
+      "responsiveness": {
+        "latencyMedianMin": 60,
+        "latencySigma": 1,
+        "ignoreProb": 0.11544081835281428
+      },
+      "verbosity": 0.43718346897509786,
+      "style": "terse",
+      "flakiness": 0.08237180512398189,
+      "honesty": 0.9731242211768404,
+      "openness": 0.5211012055788675,
+      "trips": [
+        {
+          "city": "sf",
+          "fromDay": 6,
+          "toDay": 13
+        }
+      ],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "startups",
+        "parenting",
+        "basketball"
+      ],
+      "statedSkills": [
+        "design"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1787421600000
+        }
+      ],
+      "claimedAge": 36,
+      "bio": "Rafael is a 36-year-old product designer who splits time between SF and NYC. He plays pickup basketball near Tompkins Square Park and likes low-key conversations about startups and parenting.",
+      "voiceSample": "find pickup ball this week, not early"
+    },
+    "personaTexture": {
+      "occupation": "Startup product designer",
+      "routine": "Wakes ~8 and keeps Mon/Wed/Thu/Fri evenings free. Leaves for an 8-day SF trip in about 6 days.",
+      "availability": "Mon/Wed/Thu/Fri late afternoon to before 9",
+      "voiceSamples": [
+        "find pickup ball this week, not early",
+        "plan East Village meetup before 9",
+        "prep SF trip in 6 days, quiet nights"
+      ],
+      "offers": [
+        "I can host pickup at Tompkins Square.",
+        "I can swap startup product notes.",
+        "I can join a quick late-afternoon walk."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 53,
+        "interests": [
+          "startups",
+          "parenting"
+        ],
+        "skills": [
+          "design"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "personal_website",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1789112091425,
+          "lastSyncAt": 1789112091425,
+          "observations": 2
+        },
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1786615073385,
+          "lastSyncAt": 1786615073385,
+          "observations": 3
+        },
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789884595662,
+          "lastSyncAt": 1791584507139,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "ny-0019:s11": {
+          "truth": "correct"
+        },
+        "ny-0019:s12": {
+          "truth": "stale",
+          "note": "site not updated"
+        },
+        "ny-0019:s13": {
+          "truth": "wrong_inference",
+          "note": "a friend's hobby they appear in"
+        },
+        "ny-0019:s14": {
+          "truth": "correct"
+        },
+        "ny-0019:s15": {
+          "truth": "correct"
+        },
+        "ny-0019:s16": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0019",
+    "trueAge": 36,
+    "birth": {
+      "date": "1990-02-13",
+      "localTime": "09:24",
+      "timeZone": "America/New_York",
+      "city": "Atlanta, GA",
+      "latitude": 33.75,
+      "longitude": -84.39,
+      "utc": "1990-02-13T14:24:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Aries",
+      "sunLongitude": 324.6221,
+      "ascendantLongitude": 7.609
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0019/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 48400,
+      "sha256": "72ed973813d38fa522fb8c3ca261b45a96420234c4c4d3ac5b79ec7f446c9cbc"
+    },
+    {
+      "path": "../images/ny-0019/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 62452,
+      "sha256": "56642c21d5984a64d97c16fbfa0a888e84e882b09782129f4a3a43ff6a7992af"
+    }
+  ]
+}

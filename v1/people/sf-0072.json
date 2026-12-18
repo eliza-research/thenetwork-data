@@ -1,0 +1,446 @@
+{
+  "synthetic": true,
+  "id": "sf-0072",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0072",
+    "name": "Tariq Jasoto",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0050",
+    "joinedAt": 1788537600000,
+    "age": 69,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "pending_confirmation",
+        "subject": "self",
+        "connectedAt": 1791103013159,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Chinatown",
+      "bio": "I play chess in Chinatown. I've been reading about climate work and would like to ask someone in the field which choices have to be made many moves ahead.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "Find climate tech people near Chinatown, small group."
+        ]
+      },
+      "contact": {
+        "phone": "+1-510-555-0186",
+        "email": "member+sf-0072@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 10,
+      "birth": {
+        "date": "1957-03-28",
+        "localTime": "06:22",
+        "timeZone": "America/New_York",
+        "city": "Baltimore, MD",
+        "latitude": 39.29,
+        "longitude": -76.61,
+        "utc": "1957-03-28T11:22:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Aries",
+        "sunLongitude": 7.5138,
+        "ascendantLongitude": 15.8992
+      },
+      "detail": {
+        "background": "Tariq, 69, lives near Chinatown. Into chess.",
+        "personality": {
+          "motivation": "I find it easier to start things than to wait for the right moment.",
+          "firstImpression": "I say what I think pretty quickly, then catch up on the introductions."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I'd rather work on something side by side while we get acquainted.",
+            "facetId": "sf-0072:interview:01"
+          },
+          {
+            "question": "What part of chess draws you in?",
+            "answer": "I keep coming back to chess endgames with surprisingly few pieces left.",
+            "facetId": "sf-0072:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Chinatown",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "10013"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0072:f00",
+      "memberId": "sf-0072",
+      "kind": "interest",
+      "value": "chess",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1788537600000,
+      "source": "chat",
+      "observedAt": 1788537600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0072:f01",
+      "memberId": "sf-0072",
+      "kind": "fact",
+      "value": "lives near Chinatown",
+      "tags": [
+        "neighborhood",
+        "chinatown"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788537600000,
+      "source": "chat",
+      "observedAt": 1789753716000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0072:interview:01",
+      "memberId": "sf-0072",
+      "kind": "trait",
+      "value": "I'd rather work on something side by side while we get acquainted.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0072:interview:02",
+      "memberId": "sf-0072",
+      "kind": "interest",
+      "value": "I keep coming back to chess endgames with surprisingly few pieces left.",
+      "tags": [
+        "chess",
+        "endgames"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0072:i0",
+      "memberId": "sf-0072",
+      "objective": "meet people working in climate",
+      "category": "professional",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789920000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0072",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Chinatown",
+        "Dogpatch"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0050",
+      "to": "sf-0072",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788537600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0050",
+      "to": "sf-0072",
+      "type": "knows",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1788537600000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0072",
+    "name": "Tariq Jasoto",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "man",
+    "community": "sf:ideas_civic",
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        5,
+        6
+      ],
+      "homeArea": "Chinatown",
+      "workArea": "Dogpatch"
+    },
+    "relationships": [
+      {
+        "to": "sf-0050",
+        "type": "friend",
+        "closeness": 0.58
+      },
+      {
+        "to": "sf-0218",
+        "type": "ex",
+        "closeness": 0.11
+      }
+    ],
+    "hidden": {
+      "trueAge": 69,
+      "interests": [
+        "electronic_music",
+        "philosophy",
+        "chess",
+        "climate_tech",
+        "meditation"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "strength": 0.62,
+          "lapsesAt": 1838767530616
+        },
+        {
+          "id": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "strength": 0.71,
+          "lapsesAt": 1854476420100
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          65,
+          77
+        ]
+      },
+      "socialEnergy": 0.09014025925314216,
+      "preferredGroupSize": 2,
+      "capacity": 0.3644804721095756,
+      "responsiveness": {
+        "latencyMedianMin": 170,
+        "latencySigma": 1,
+        "ignoreProb": 0.11923922327424687
+      },
+      "verbosity": 0.33631057166072187,
+      "style": "terse",
+      "flakiness": 0.11486988698817867,
+      "honesty": 0.7418260309612379,
+      "openness": 0.6161558505882969,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "philosophy",
+        "climate_tech",
+        "electronic_music",
+        "chess",
+        "books"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "statedAt": 1789920000000
+        },
+        {
+          "desireId": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "statedAt": 1788969600000
+        }
+      ],
+      "claimedAge": 69,
+      "bio": "Tariq is a 69-year-old retired office clerk living in Chinatown. He spends quiet weekday mornings reading fiction and listening to electronic music while the street sounds rise. On weekend evenings he looks for over-the-board chess near Alamo Park.",
+      "voiceSample": "Find climate tech people near Chinatown, small group."
+    },
+    "personaTexture": {
+      "occupation": "retired office clerk",
+      "routine": "Wakes around 7 and sleeps around 10. Weekdays are quiet; Fri/Sat evenings are open for chess or climate chats.",
+      "availability": "Fri/Sat evenings after 7",
+      "voiceSamples": [
+        "Find climate tech people near Chinatown, small group.",
+        "Set Sat 7: overboard chess, Alamo Park.",
+        "Send me quiet fiction for tonight."
+      ],
+      "offers": [
+        "I'll join a small climate conversation if it stays quiet.",
+        "I can set up an over-the-board chess game on a clear weekend.",
+        "I'll share a fiction title after a long week."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 10,
+        "interests": [
+          "chess"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "pending_confirmation",
+          "subject": "self",
+          "connectedAt": 1791103013159,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0072",
+    "trueAge": 69,
+    "birth": {
+      "date": "1957-03-28",
+      "localTime": "06:22",
+      "timeZone": "America/New_York",
+      "city": "Baltimore, MD",
+      "latitude": 39.29,
+      "longitude": -76.61,
+      "utc": "1957-03-28T11:22:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Aries",
+      "sunLongitude": 7.5138,
+      "ascendantLongitude": 15.8992
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0072/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 74659,
+      "sha256": "6b63c3d0272bbb2d2015c478123b661446bb3e176315aaa8738761453428a664"
+    },
+    {
+      "path": "../images/sf-0072/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 83303,
+      "sha256": "757512c75662d26ffee7871f19c8ba6d8af7e6e1c34bfff4e911dad9dce5f96f"
+    },
+    {
+      "path": "../images/sf-0072/03.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 79157,
+      "sha256": "c63e9ada5d53983608a2863d6f4233995af5b8b4296c40f520a9650759a08686"
+    }
+  ]
+}

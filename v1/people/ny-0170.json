@@ -1,0 +1,289 @@
+{
+  "synthetic": true,
+  "id": "ny-0170",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0170",
+    "name": "Indigo Yukiini",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0052",
+    "joinedAt": 1791558000000,
+    "age": 13,
+    "unansweredProactive": 0,
+    "segment": "minor",
+    "profile": {
+      "pronouns": "they/them",
+      "neighborhood": "Upper East Side",
+      "borough": "Manhattan",
+      "bio": "I keep a scorecard for the squirrels I see on the walk to school. The one with the crooked tail has made it across the fence eleven times without stopping.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-917-555-0157",
+        "email": "member+ny-0170@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 4,
+      "birth": {
+        "date": "2012-10-30",
+        "localTime": "03:32",
+        "timeZone": "America/New_York",
+        "city": "Miami, FL",
+        "latitude": 25.76,
+        "longitude": -80.19,
+        "utc": "2012-10-30T07:32:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Virgo",
+        "sunLongitude": 217.2803,
+        "ascendantLongitude": 163.6612
+      },
+      "detail": {
+        "background": "Indigo, 13, in New York City. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "I keep coming back to the same puzzle until I understand why it works.",
+          "firstImpression": "I usually ask how things work before I join in."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Upper East Side",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10021"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0170:f00",
+      "memberId": "ny-0170",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1791558000000,
+      "source": "chat",
+      "observedAt": 1791558000000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0170",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Upper East Side"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0052",
+      "to": "ny-0170",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791558000000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0170",
+    "name": "Indigo Yukiini",
+    "homeCity": "nyc",
+    "segment": "minor",
+    "archetype": "regular",
+    "gender": "nonbinary",
+    "community": "nyc:arts",
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        3,
+        5
+      ],
+      "homeArea": "Upper East Side",
+      "workArea": "Upper East Side"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 13,
+      "interests": [
+        "sailing",
+        "photography",
+        "dancing",
+        "live_music",
+        "film"
+      ],
+      "skills": [
+        "photography_pro"
+      ],
+      "desires": [
+        {
+          "id": "learn_sailing",
+          "text": "learn to sail",
+          "category": "growth",
+          "strength": 0.51,
+          "lapsesAt": 1807370059621
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "nonbinary"
+        ],
+        "ageRange": [
+          13,
+          13
+        ]
+      },
+      "socialEnergy": 0.4287870687791421,
+      "preferredGroupSize": 3,
+      "capacity": 0.4181838329976594,
+      "responsiveness": {
+        "latencyMedianMin": 59,
+        "latencySigma": 1,
+        "ignoreProb": 0.1364968465750694
+      },
+      "verbosity": 0.3130658803570545,
+      "style": "terse",
+      "flakiness": 0.0573098777098881,
+      "honesty": 0.881357618945185,
+      "openness": 0.7136563587776501,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "sailing",
+        "photography",
+        "dancing",
+        "live_music",
+        "film"
+      ],
+      "statedSkills": [
+        "photography_pro"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "learn_sailing",
+          "text": "learn to sail",
+          "category": "growth",
+          "statedAt": 1791817200000
+        }
+      ],
+      "claimedAge": 13,
+      "bio": "Indigo Yukiini is a 13-year-old 8th grader (they/them) in Upper East Side, Manhattan. They walk to a public middle school and carry a compact camera for hallway and park portraits. On weekend mornings they film the light on Central Park paths.",
+      "voiceSample": "plan solo sailing basics in 4 weeks"
+    },
+    "personaTexture": {
+      "occupation": "8th grader",
+      "routine": "Wakes around 7 and heads to a public middle school, with free evenings on Mon/Wed/Fri. Sleeps around 11 and uses open nights for practice.",
+      "availability": "Mon/Wed/Fri after 6:30, Sunday mornings",
+      "voiceSamples": [
+        "plan solo sailing basics in 4 weeks",
+        "portrait practice: only natural light",
+        "Friday dance warm-up, 20 min"
+      ],
+      "offers": [
+        "shoots portraits with natural light",
+        "makes short dance practice clips"
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 4,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0170",
+    "trueAge": 13,
+    "birth": {
+      "date": "2012-10-30",
+      "localTime": "03:32",
+      "timeZone": "America/New_York",
+      "city": "Miami, FL",
+      "latitude": 25.76,
+      "longitude": -80.19,
+      "utc": "2012-10-30T07:32:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Virgo",
+      "sunLongitude": 217.2803,
+      "ascendantLongitude": 163.6612
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0170/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 78601,
+      "sha256": "6c6ede70123bd5d14f1998fbd023fa02d31dff00cb1b49c978d1ca2760df6b64"
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "synthetic": true,
+  "id": "sf-0043",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0043",
+    "name": "Emeka Harthorne",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0248",
+    "joinedAt": 1788260400000,
+    "age": 36,
+    "unansweredProactive": 2,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Chinatown",
+      "bio": "Chinatown. I brought home an old table with a loose leg. I know where the screw goes. The challenge is holding three pieces in place with two hands.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-415-555-0131",
+        "email": "member+sf-0043@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 3,
+      "birth": {
+        "date": "1989-10-30",
+        "localTime": "06:38",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1989-10-30T14:38:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Scorpio",
+        "sunLongitude": 217.1521,
+        "ascendantLongitude": 217.2373
+      },
+      "detail": {
+        "background": "Emeka, 36, in San Francisco.",
+        "personality": {
+          "motivation": "When something catches my attention I'll stick with it for months.",
+          "firstImpression": "I usually start with one question and stay with the answer for a while."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I get to know people best when we have a repeating plan.",
+            "facetId": "sf-0043:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Chinatown",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "10013"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0043:interview:01",
+      "memberId": "sf-0043",
+      "kind": "trait",
+      "value": "I get to know people best when we have a repeating plan.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0043:i0",
+      "memberId": "sf-0043",
+      "objective": "get a hand with something",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789470000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0043",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Chinatown",
+        "Russian Hill"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0248",
+      "to": "sf-0043",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788260400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0041",
+      "to": "sf-0043",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1790996400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0043",
+      "to": "sf-0105",
+      "type": "knows",
+      "strength": 0.38,
+      "explicit": true,
+      "createdAt": 1788260400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0043",
+      "to": "sf-0113",
+      "type": "knows",
+      "strength": 0.54,
+      "explicit": true,
+      "createdAt": 1791684000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0043",
+      "to": "sf-0174",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1788260400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0043",
+      "to": "sf-0226",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1790812800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0248",
+      "to": "sf-0043",
+      "type": "vouched_for",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1788260400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0043",
+    "name": "Emeka Harthorne",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "never_replies",
+    "gender": "man",
+    "community": "sf:ideas_civic",
+    "workplace": {
+      "id": "wp-sf-07",
+      "descriptor": "a 35-person design studio in Russian Hill"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        3,
+        4
+      ],
+      "homeArea": "Chinatown",
+      "workArea": "Russian Hill"
+    },
+    "relationships": [
+      {
+        "to": "sf-0041",
+        "type": "coworker",
+        "closeness": 0.59
+      },
+      {
+        "to": "sf-0105",
+        "type": "coworker",
+        "closeness": 0.38
+      },
+      {
+        "to": "sf-0113",
+        "type": "coworker",
+        "closeness": 0.54
+      },
+      {
+        "to": "sf-0174",
+        "type": "coworker",
+        "closeness": 0.53
+      },
+      {
+        "to": "sf-0226",
+        "type": "friend",
+        "closeness": 0.59
+      }
+    ],
+    "hidden": {
+      "trueAge": 36,
+      "interests": [
+        "electronic_music",
+        "board_games",
+        "urbanism"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.78,
+          "lapsesAt": 1791552965978
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.48,
+          "lapsesAt": 1799920392921
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.47,
+          "lapsesAt": 1810886186831
+        }
+      ],
+      "boundaries": [
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          28,
+          42
+        ]
+      },
+      "socialEnergy": 0.5240668959314471,
+      "preferredGroupSize": 3,
+      "capacity": 0.11967471201754781,
+      "responsiveness": {
+        "latencyMedianMin": 1042,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.9714896062251648
+      },
+      "verbosity": 0.1605791804477691,
+      "style": "terse",
+      "flakiness": 0.4612219549858909,
+      "honesty": 0.9071413064026274,
+      "openness": 0.29121699038773613,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "electronic_music",
+        "board_games",
+        "urbanism"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1789470000000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1789038000000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1789383600000
+        }
+      ],
+      "claimedAge": 36,
+      "bio": "Emeka is a senior product designer at a 35-person design studio in Russian Hill. He lives in Chinatown, likes electronic music, board games, and urbanism, and usually keeps Sun/Wed/Thu evenings open. He is fast at work but slow to reply when busy.",
+      "voiceSample": "remind me to find couch help before wed"
+    },
+    "personaTexture": {
+      "occupation": "senior product designer",
+      "routine": "He wakes around 7am, sleeps around 1am, and works in Russian Hill. His clear blocks are Sunday, Wednesday, and Thursday evenings, but he often misses messages during the work week.",
+      "availability": "Sunday, Wednesday, and Thursday evenings",
+      "voiceSamples": [
+        "remind me to find couch help before wed",
+        "quiet board game people near chinatown this week",
+        "3 low-key dates, no loud venues"
+      ],
+      "offers": [
+        "I can help carry a couch to a car.",
+        "I can host a small board game night.",
+        "I can walk a quiet SF route with you."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 3,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0043",
+    "trueAge": 36,
+    "birth": {
+      "date": "1989-10-30",
+      "localTime": "06:38",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1989-10-30T14:38:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Scorpio",
+      "sunLongitude": 217.1521,
+      "ascendantLongitude": 217.2373
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0043/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 49225,
+      "sha256": "d57ecbdb9b145c5b476fca2466a24e0c0f606c9bc9d248e2d31aa8de25817ffe"
+    }
+  ]
+}

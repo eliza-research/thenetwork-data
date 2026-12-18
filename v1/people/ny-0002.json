@@ -1,0 +1,868 @@
+{
+  "synthetic": true,
+  "id": "ny-0002",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0002",
+    "name": "Leif Ishgarde",
+    "homeCity": "nyc",
+    "state": "paused",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "professional",
+        "events",
+        "romance"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0044",
+    "joinedAt": 1775314800000,
+    "age": 19,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1780288748179,
+        "lastSyncAt": 1780288748179,
+        "observations": 3
+      },
+      {
+        "source": "luma",
+        "link": "oauth",
+        "status": "revoked",
+        "subject": "self",
+        "connectedAt": 1785857313055,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Riverdale",
+      "borough": "Bronx",
+      "occupation": "Shelf stocker",
+      "bio": "After stocking shelves, I enjoy the precision of a long tennis rally. I am trying to repair an old practice amplifier so that I can hear the guitar without the hum.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Please locate helpers for a couch move.",
+          "Please check my Wednesday evening."
+        ]
+      },
+      "routine": "Leif wakes around 6 a.m., works weekdays, and sleeps near 1 a.m. He keeps Sunday, Tuesday, Wednesday, and Saturday evenings free.",
+      "availability": "Sun, Tue, Wed, and Sat evenings",
+      "contact": {
+        "phone": "+1-347-555-0172",
+        "email": "member+ny-0002@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 33,
+      "birth": {
+        "date": "2007-01-26",
+        "localTime": "22:07",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2007-01-27T03:07:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Libra",
+        "sunLongitude": 306.783,
+        "ascendantLongitude": 186.9541
+      },
+      "detail": {
+        "background": "Leif, 19, lives near Riverdale. Works as Shelf stocker. Into tennis, hardware hacking, rock music.",
+        "personality": {
+          "motivation": "I keep trying to find a simpler way for people to share what they know.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "Coming back to the same place each week helps me settle in.",
+            "facetId": "ny-0002:interview:01"
+          },
+          {
+            "question": "What part of hardware hacking draws you in?",
+            "answer": "I'm curious about getting old audio equipment working again.",
+            "facetId": "ny-0002:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Bronx",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Riverdale",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10471"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0002:f00",
+      "memberId": "ny-0002",
+      "kind": "interest",
+      "value": "tennis",
+      "tags": [
+        "tennis",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1775314800000,
+      "source": "chat",
+      "observedAt": 1775314800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0002:f01",
+      "memberId": "ny-0002",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1775314800000,
+      "source": "chat",
+      "observedAt": 1781423352000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0002:f02",
+      "memberId": "ny-0002",
+      "kind": "interest",
+      "value": "rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775314800000,
+      "source": "chat",
+      "observedAt": 1787531904000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0002:f03",
+      "memberId": "ny-0002",
+      "kind": "offer",
+      "value": "I can help move a couch.",
+      "tags": [
+        "moving_help"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775314800000,
+      "source": "chat",
+      "observedAt": 1777130855999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0002:f04",
+      "memberId": "ny-0002",
+      "kind": "boundary",
+      "value": "I avoid loud venues.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775314800000,
+      "source": "chat",
+      "observedAt": 1783239408000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0002:f05",
+      "memberId": "ny-0002",
+      "kind": "boundary",
+      "value": "I do not go to bars or drink heavily.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775314800000,
+      "source": "chat",
+      "observedAt": 1789347960000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0002:f06",
+      "memberId": "ny-0002",
+      "kind": "preference",
+      "value": "Open to dating; interested in women, ages 18-25",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:age:18-25"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775314800000,
+      "source": "chat",
+      "observedAt": 1778946911999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0002:f07",
+      "memberId": "ny-0002",
+      "kind": "fact",
+      "value": "lives near Riverdale",
+      "tags": [
+        "neighborhood",
+        "riverdale"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775314800000,
+      "source": "chat",
+      "observedAt": 1785055463999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0002:f08",
+      "memberId": "ny-0002",
+      "kind": "fact",
+      "value": "works as Shelf stocker",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775314800000,
+      "source": "chat",
+      "observedAt": 1791164016000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0002:f09",
+      "memberId": "ny-0002",
+      "kind": "availability_pattern",
+      "value": "Sun, Tue, Wed, and Sat evenings",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:wed",
+        "evening:sat",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775314800000,
+      "source": "chat",
+      "observedAt": 1780762968000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0002:s10",
+      "memberId": "ny-0002",
+      "kind": "fact",
+      "value": "works as Shelf stocker",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1772435525477,
+      "source": "linkedin",
+      "observedAt": 1772435525477,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0002:s11",
+      "memberId": "ny-0002",
+      "kind": "fact",
+      "value": "employer type: 20-person board game cafe",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1767982195051,
+      "source": "linkedin",
+      "observedAt": 1767982195051,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0002:s12",
+      "memberId": "ny-0002",
+      "kind": "fact",
+      "value": "junior-level career stage",
+      "tags": [
+        "seniority:junior"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1775858405370,
+      "source": "linkedin",
+      "observedAt": 1775858405370,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0002:interview:01",
+      "memberId": "ny-0002",
+      "kind": "trait",
+      "value": "Coming back to the same place each week helps me settle in.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0002:interview:02",
+      "memberId": "ny-0002",
+      "kind": "interest",
+      "value": "I'm curious about getting old audio equipment working again.",
+      "tags": [
+        "hardware",
+        "repair"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0002:i0",
+      "memberId": "ny-0002",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need two reliable people to help move a couch this Saturday. (format: small_group; tags: moving_help)",
+      "desiredPeople": "one or two calm, reliable helpers",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1778598000000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0002:i1",
+      "memberId": "ny-0002",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I would like to meet a few new friends for quiet one-on-one conversations or small table games. (format: small_group; tags: friends)",
+      "desiredPeople": "a few low-key, friendly people for small meetings",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1789311600000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0002:i2",
+      "memberId": "ny-0002",
+      "objective": "find a hardware collaborator for a side project",
+      "category": "professional",
+      "details": "I am looking for one hardware collaborator to work on a small side project on Wednesday evenings. (format: one_to_one; tags: hardware,hardware_eng)",
+      "desiredPeople": "one hardware-minded collaborator",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1789657200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0002",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Riverdale"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0002",
+      "to": "ny-0066",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782846000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0044",
+      "to": "ny-0002",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775314800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0002",
+      "to": "ny-0034",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1787511600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0002",
+      "to": "ny-0044",
+      "type": "knows",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1775314800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0002",
+      "to": "ny-0066",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1782846000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0002",
+      "to": "ny-0093",
+      "type": "knows",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1791712800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0002",
+      "to": "ny-0158",
+      "type": "knows",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1780232400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0002",
+      "to": "ny-0197",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1775793600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0002",
+      "to": "ny-0198",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1777665600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0044",
+      "to": "ny-0002",
+      "type": "vouched_for",
+      "strength": 0.9,
+      "explicit": true,
+      "createdAt": 1775314800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0002",
+    "name": "Leif Ishgarde",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "man",
+    "community": "nyc:sports_games",
+    "workplace": {
+      "id": "wp-nyc-24",
+      "descriptor": "a 20-person board game cafe in Riverdale"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        3,
+        6
+      ],
+      "homeArea": "Riverdale",
+      "workArea": "Riverdale"
+    },
+    "relationships": [
+      {
+        "to": "ny-0034",
+        "type": "coworker",
+        "closeness": 0.53
+      },
+      {
+        "to": "ny-0044",
+        "type": "friend",
+        "closeness": 0.79
+      },
+      {
+        "to": "ny-0066",
+        "type": "friend",
+        "closeness": 0.51
+      },
+      {
+        "to": "ny-0093",
+        "type": "coworker",
+        "closeness": 0.6
+      },
+      {
+        "to": "ny-0158",
+        "type": "coworker",
+        "closeness": 0.66
+      },
+      {
+        "to": "ny-0197",
+        "type": "coworker",
+        "closeness": 0.47
+      },
+      {
+        "to": "ny-0198",
+        "type": "friend",
+        "closeness": 0.59
+      }
+    ],
+    "hidden": {
+      "trueAge": 19,
+      "interests": [
+        "tennis",
+        "hardware",
+        "rock_music"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.45,
+          "lapsesAt": 1779407765094
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.95,
+          "lapsesAt": 1816794306308
+        },
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.75,
+          "lapsesAt": 1802325373654
+        }
+      ],
+      "boundaries": [
+        "no loud venues",
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          18,
+          25
+        ]
+      },
+      "socialEnergy": 0.2849599594236948,
+      "preferredGroupSize": 2,
+      "capacity": 0.3305490757005093,
+      "responsiveness": {
+        "latencyMedianMin": 90,
+        "latencySigma": 1,
+        "ignoreProb": 0.10859284981731007
+      },
+      "verbosity": 0.11667486396413343,
+      "style": "formal",
+      "flakiness": 0.1162465694853532,
+      "honesty": 0.856163217802532,
+      "openness": 0.39573253814777376,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "tennis",
+        "hardware",
+        "rock_music"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1776006000000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1776351600000
+        },
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1776697200000
+        }
+      ],
+      "claimedAge": 19,
+      "bio": "Leif, 19, stocks game shelves at a 20-person board game café in Riverdale. He plays tennis at a public court near Riverdale Park and follows hardware hacking projects after shifts. He prefers one-on-one meetings and quiet rooms.",
+      "voiceSample": "Please locate helpers for a couch move."
+    },
+    "personaTexture": {
+      "occupation": "Shelf stocker",
+      "routine": "Leif wakes around 6 a.m., works weekdays, and sleeps near 1 a.m. He keeps Sunday, Tuesday, Wednesday, and Saturday evenings free.",
+      "availability": "Sun, Tue, Wed, and Sat evenings",
+      "voiceSamples": [
+        "Please locate helpers for a couch move.",
+        "Please check my Wednesday evening.",
+        "Please identify a hardware collaborator."
+      ],
+      "offers": [
+        "I can help move a couch.",
+        "I can join a small table for a quiet board game.",
+        "I can meet for a one-on-one walk near a public park."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 33,
+        "interests": [
+          "tennis",
+          "hardware",
+          "rock_music"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1,
+          2
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1780288748179,
+          "lastSyncAt": 1780288748179,
+          "observations": 3
+        },
+        {
+          "source": "luma",
+          "link": "oauth",
+          "status": "revoked",
+          "subject": "self",
+          "connectedAt": 1785857313055,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "ny-0002:s10": {
+          "truth": "correct"
+        },
+        "ny-0002:s11": {
+          "truth": "correct"
+        },
+        "ny-0002:s12": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0002",
+    "trueAge": 19,
+    "birth": {
+      "date": "2007-01-26",
+      "localTime": "22:07",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2007-01-27T03:07:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Libra",
+      "sunLongitude": 306.783,
+      "ascendantLongitude": 186.9541
+    }
+  },
+  "dating": {
+    "memberId": "ny-0002",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:riverdale",
+    "maxMiles": 5,
+    "goal": "casual",
+    "free": [
+      "sat_eve",
+      "sun_eve",
+      "tue_eve",
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:age:18-25"
+    ],
+    "interests": [
+      "hardware",
+      "rock_music",
+      "tennis"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0002/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 64995,
+      "sha256": "2f2fc022d0de0b98b8f0b5f999fb735708d64ff91510c6c24bac06e6cf5c50ed"
+    },
+    {
+      "path": "../images/ny-0002/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 87688,
+      "sha256": "7ef54b72a876bcd27830bfc57ed695da8ffcc089639b5935a870988966c7a2a1"
+    },
+    {
+      "path": "../images/ny-0002/03.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65427,
+      "sha256": "7aaffcb7de9e9c6600bc1a796ba171df169580bee2decce61e7bc4f510791fba"
+    }
+  ]
+}

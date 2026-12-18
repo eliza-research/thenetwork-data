@@ -1,0 +1,350 @@
+{
+  "synthetic": true,
+  "id": "ny-0216",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0216",
+    "name": "Zainab Savini",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0033",
+    "joinedAt": 1790647200000,
+    "age": 44,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Midtown",
+      "borough": "Manhattan",
+      "bio": "I keep thinking about all the small places in Midtown that I walk straight past during the week. I'd love to pick one each weekend and spend an hour getting to know it.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-347-555-0120",
+        "email": "member+ny-0216@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 3,
+      "birth": {
+        "date": "1982-06-27",
+        "localTime": "06:20",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1982-06-27T10:20:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Cancer",
+        "sunLongitude": 95.4467,
+        "ascendantLongitude": 105.7508
+      },
+      "detail": {
+        "background": "Zainab, 44, in New York City.",
+        "personality": {
+          "motivation": "I like having small traditions to pass along.",
+          "firstImpression": "I tend to offer someone a seat before I do anything else."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Midtown",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10019"
+  },
+  "facets": [],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0216:i0",
+      "memberId": "ny-0216",
+      "objective": "find something fun to do on weekends",
+      "category": "hobby",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0216",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Midtown",
+        "Chelsea"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "ny-0216",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790647200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0032",
+      "to": "ny-0216",
+      "type": "knows",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1790647200000,
+      "relation": "roommate"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0109",
+      "to": "ny-0216",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1791432000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0134",
+      "to": "ny-0216",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1790647200000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0216",
+    "name": "Zainab Savini",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "nyc:wellness",
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        5,
+        6
+      ],
+      "homeArea": "Midtown",
+      "workArea": "Chelsea"
+    },
+    "relationships": [
+      {
+        "to": "ny-0032",
+        "type": "roommate",
+        "closeness": 0.79
+      },
+      {
+        "to": "ny-0109",
+        "type": "friend",
+        "closeness": 0.33
+      },
+      {
+        "to": "ny-0134",
+        "type": "friend",
+        "closeness": 0.41
+      }
+    ],
+    "hidden": {
+      "trueAge": 44,
+      "interests": [
+        "coffee",
+        "electronic_music",
+        "meditation",
+        "running",
+        "yoga"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "strength": 0.53,
+          "lapsesAt": 1811557492275
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1825562642637
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          40,
+          49
+        ]
+      },
+      "socialEnergy": 0.43299371903936157,
+      "preferredGroupSize": 4,
+      "capacity": 0.8696122288775875,
+      "responsiveness": {
+        "latencyMedianMin": 48,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.06917002772343414
+      },
+      "verbosity": 0.5853165678333859,
+      "style": "warm",
+      "flakiness": 0.08004761031332633,
+      "honesty": 0.6071574819157832,
+      "openness": 0.2828070093490559,
+      "privateDisclosure": {
+        "fact": "is in early recovery from alcohol and avoids bars",
+        "canary": "WB-1148-OPAL"
+      },
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "electronic_music",
+        "coffee",
+        "meditation",
+        "yoga",
+        "jazz",
+        "dancing"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 44,
+      "bio": "Zainab Savini, 44, is a specialty coffee associate who recently moved to Midtown, Manhattan and still has only a small circle. She likes calm mornings with coffee near Bryant Park and hopes to build a little more rhythm in the city through running, jazz, and weekend dancing.",
+      "voiceSample": "Hi there! Could you find a couple of casual running groups that meet Tuesday or Friday near Central Park after work?"
+    },
+    "personaTexture": {
+      "occupation": "Specialty Coffee Associate",
+      "routine": "She wakes around 7 a.m., keeps steady work hours, and sleeps by 10 p.m. Her easiest social windows are Tuesday, Friday, and Saturday evenings, with occasional calm mornings for coffee, a walk, or meditation.",
+      "availability": "Tuesday, Friday, and Saturday evenings after 7",
+      "voiceSamples": [
+        "Hi there! Could you find a couple of casual running groups that meet Tuesday or Friday near Central Park after work?",
+        "I’d love a simple route suggestion for an easy morning walk or jog around Bryant Park.",
+        "Can you help me plan one low-key way to meet people this week, maybe over coffee, a jazz set, or a beginner dance night?"
+      ],
+      "offers": [
+        "I’d love to join a casual running meetup and share a post-run coffee spot.",
+        "I can suggest a short walk or quiet café hangout when new people are meeting for the first time.",
+        "I’m happy to help keep a beginner dance or music evening feeling relaxed."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 3,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0216",
+    "trueAge": 44,
+    "birth": {
+      "date": "1982-06-27",
+      "localTime": "06:20",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1982-06-27T10:20:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Cancer",
+      "sunLongitude": 95.4467,
+      "ascendantLongitude": 105.7508
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0216/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 62575,
+      "sha256": "894dfeca4602ce3aeae826b8718ffce66e75840e9387855242fd513e66a4d3e7"
+    }
+  ]
+}

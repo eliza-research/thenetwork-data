@@ -1,0 +1,546 @@
+{
+  "synthetic": true,
+  "id": "sf-0032",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0032",
+    "name": "Sione Rosero",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0192",
+    "joinedAt": 1790589600000,
+    "age": 14,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791412070138,
+        "lastSyncAt": 1791675366933,
+        "observations": 3
+      },
+      {
+        "source": "github",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791698872824,
+        "lastSyncAt": 1791638118863,
+        "observations": 1
+      }
+    ],
+    "segment": "minor",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "NoPa",
+      "occupation": "9th grader",
+      "bio": "Freshman in NoPa. My goal is a rock band powered by the sun. So far I've got a small solar panel and enough electricity for a very brief solo.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": [
+          "Cool, I have exactly zero instruments and a lot of patience. Give me a rock band starter plan that doesn’t require me to move into a garage.",
+          "If I mess up this soldering job, I’m blaming you in a very passive-aggressive voice. What’s the safest beginner hack for a broken mic cable?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-415-555-0170",
+        "email": "member+sf-0032@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 30,
+      "birth": {
+        "date": "2012-01-22",
+        "localTime": "13:06",
+        "timeZone": "America/Los_Angeles",
+        "city": "Portland, OR",
+        "latitude": 45.52,
+        "longitude": -122.68,
+        "utc": "2012-01-22T21:06:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Gemini",
+        "sunLongitude": 302.2429,
+        "ascendantLongitude": 71.4823
+      },
+      "detail": {
+        "background": "Sione, 14, lives near NoPa. A 9th grader.",
+        "personality": {
+          "motivation": "I like putting a familiar thing to an unexpected use.",
+          "firstImpression": "I'll happily follow a conversation through three changes of subject."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "NoPa",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94115"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0032:f00",
+      "memberId": "sf-0032",
+      "kind": "interest",
+      "value": "rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790589600000,
+      "source": "chat",
+      "observedAt": 1790589600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0032:f01",
+      "memberId": "sf-0032",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1790589600000,
+      "source": "chat",
+      "observedAt": 1791046476000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0032:f02",
+      "memberId": "sf-0032",
+      "kind": "interest",
+      "value": "climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1790589600000,
+      "source": "chat",
+      "observedAt": 1791503352000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0032:f03",
+      "memberId": "sf-0032",
+      "kind": "offer",
+      "value": "I can solder a basic connector without losing a single screw",
+      "tags": [
+        "hardware"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790589600000,
+      "source": "chat",
+      "observedAt": 1790725427999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0032:f04",
+      "memberId": "sf-0032",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1790589600000,
+      "source": "chat",
+      "observedAt": 1791182304000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0032:f05",
+      "memberId": "sf-0032",
+      "kind": "fact",
+      "value": "lives near NoPa",
+      "tags": [
+        "neighborhood",
+        "nopa"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790589600000,
+      "source": "chat",
+      "observedAt": 1791639180000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0032:f06",
+      "memberId": "sf-0032",
+      "kind": "fact",
+      "value": "9th grader",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790589600000,
+      "source": "chat",
+      "observedAt": 1790861255999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0032:s07",
+      "memberId": "sf-0032",
+      "kind": "availability_pattern",
+      "value": "calendar usually free sun/mon/sat evenings",
+      "tags": [
+        "evening:sun",
+        "evening:mon",
+        "evening:sat"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.71,
+      "validFrom": 1785270546487,
+      "source": "google_calendar",
+      "observedAt": 1785270546487,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0032:s08",
+      "memberId": "sf-0032",
+      "kind": "availability_pattern",
+      "value": "calendar looks free wed evenings",
+      "tags": [
+        "evening:wed"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.56,
+      "validFrom": 1785426974846,
+      "source": "google_calendar",
+      "observedAt": 1785426974846,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0032:s09",
+      "memberId": "sf-0032",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 7:30am-3:30pm",
+      "tags": [
+        "routine",
+        "wake:7"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1785847516990,
+      "source": "google_calendar",
+      "observedAt": 1785847516990,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0032:s10",
+      "memberId": "sf-0032",
+      "kind": "interest",
+      "value": "repos and stars around hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.71,
+      "validFrom": 1778944192943,
+      "source": "github",
+      "observedAt": 1778944192943,
+      "inferred": true,
+      "confirmedByMember": false
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0032:i0",
+      "memberId": "sf-0032",
+      "objective": "start a rock band",
+      "category": "hobby",
+      "details": "I want a specific starter plan for a rock band I can make with people I already know, including song choices, practice schedule, and basic gear. (format: solo; tags: rock_music,guitar,drums,bass,vocals,band)",
+      "desiredPeople": "a clear DIY planning resource for starting a local rock band, not a stranger-introduction",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791194400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0032",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "NoPa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0192",
+      "to": "sf-0032",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790589600000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0032",
+    "name": "Sione Rosero",
+    "homeCity": "sf",
+    "segment": "minor",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:tech",
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        2,
+        6
+      ],
+      "homeArea": "NoPa",
+      "workArea": "NoPa"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 14,
+      "interests": [
+        "rock_music",
+        "hardware",
+        "climate_tech"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "strength": 0.83,
+          "lapsesAt": 1802996420530
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          14,
+          14
+        ]
+      },
+      "socialEnergy": 0.504569153633031,
+      "preferredGroupSize": 3,
+      "capacity": 0.471913817703001,
+      "responsiveness": {
+        "latencyMedianMin": 48,
+        "latencySigma": 1,
+        "ignoreProb": 0.11410277196535146
+      },
+      "verbosity": 0.5141282677051993,
+      "style": "sarcastic",
+      "flakiness": 0.07325295464853893,
+      "honesty": 0.9745983069879003,
+      "openness": 0.6437128925592671,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "rock_music",
+        "hardware",
+        "climate_tech"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "statedAt": 1791194400000
+        }
+      ],
+      "claimedAge": 14,
+      "bio": "Sione is a 14-year-old 9th grader in NoPa who spends spare evenings tweaking a tiny distortion pedal and sketching setlists. He likes rock music, hardware hacking, and climate-tech projects, and his free time usually loops between his bedroom desk and St. James Park. He’s looking for a practical way to start a rock band without turning into a full-time roadie.",
+      "voiceSample": "Cool, I have exactly zero instruments and a lot of patience. Give me a rock band starter plan that doesn’t require me to move into a garage."
+    },
+    "personaTexture": {
+      "occupation": "9th grader",
+      "routine": "He wakes around 7am and sleeps around 11pm, with free evenings on Sun, Mon, Tue, and Sat for music, soldering, and climate-tech tinkering; the other days are mostly school and homework.",
+      "availability": "Sun/Mon/Tue/Sat evenings",
+      "voiceSamples": [
+        "Cool, I have exactly zero instruments and a lot of patience. Give me a rock band starter plan that doesn’t require me to move into a garage.",
+        "If I mess up this soldering job, I’m blaming you in a very passive-aggressive voice. What’s the safest beginner hack for a broken mic cable?",
+        "I want to sound like I’m about to drop an album, not like a cat in a blender. Send me a 20-minute practice routine."
+      ],
+      "offers": [
+        "I can solder a basic connector without losing a single screw",
+        "I can keep a loud practice session from turning into total chaos"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 30,
+        "interests": [
+          "rock_music",
+          "hardware",
+          "climate_tech"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791412070138,
+          "lastSyncAt": 1791675366933,
+          "observations": 3
+        },
+        {
+          "source": "github",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791698872824,
+          "lastSyncAt": 1791638118863,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "sf-0032:s07": {
+          "truth": "correct"
+        },
+        "sf-0032:s08": {
+          "truth": "wrong_inference",
+          "note": "commitment never put on the calendar"
+        },
+        "sf-0032:s09": {
+          "truth": "correct"
+        },
+        "sf-0032:s10": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0032",
+    "trueAge": 14,
+    "birth": {
+      "date": "2012-01-22",
+      "localTime": "13:06",
+      "timeZone": "America/Los_Angeles",
+      "city": "Portland, OR",
+      "latitude": 45.52,
+      "longitude": -122.68,
+      "utc": "2012-01-22T21:06:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Gemini",
+      "sunLongitude": 302.2429,
+      "ascendantLongitude": 71.4823
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0032/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 79540,
+      "sha256": "a30dd88adc948c74d2b0ece74480f47f9888495a852630121aa9c926768549b7"
+    }
+  ]
+}

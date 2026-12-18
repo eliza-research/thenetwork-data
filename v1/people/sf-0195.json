@@ -1,0 +1,822 @@
+{
+  "synthetic": true,
+  "id": "sf-0195",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0195",
+    "name": "Kiran Yukiaki",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0134",
+    "joinedAt": 1775966400000,
+    "age": 28,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1780538037960,
+        "lastSyncAt": 1791785287746,
+        "observations": 2
+      },
+      {
+        "source": "partiful",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789489669519,
+        "lastSyncAt": 1791745444449,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Portola",
+      "occupation": "climbing gym shift lead",
+      "bio": "i lead shifts at a climbing gym in portola. after work i take old switches apart to figure out what makes one of them feel so much better to press than another.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey can u remind me to msg the thursday dinner folks at 5:30? i need to check if the park bench spot is still open",
+          "whats a small board that would work for a quiet desk sensor nook? keep it simple, no big deal"
+        ]
+      },
+      "routine": "i usually wake up around 9, keep the same climbing gym shift, and head to bed near 12. my open evenings are mostly monday, thursday, friday, and saturday",
+      "availability": "mon, thu, fri after 7; sat evenings",
+      "contact": {
+        "phone": "+1-510-555-0169",
+        "email": "member+sf-0195@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 13,
+      "birth": {
+        "date": "1998-07-14",
+        "localTime": "21:58",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1998-07-15T04:58:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Aquarius",
+        "sunLongitude": 112.5249,
+        "ascendantLongitude": 320.978
+      },
+      "detail": {
+        "background": "Kiran, 28, lives near Portola. Works as climbing gym shift lead. Into hardware hacking.",
+        "personality": {
+          "motivation": "I like to remember the small things that make people feel at home.",
+          "firstImpression": "My first contribution is usually an idea for doing things a little differently."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i find it easier to talk when my hands have something to do.",
+            "facetId": "sf-0195:interview:01"
+          },
+          {
+            "question": "What part of hardware hacking draws you in?",
+            "answer": "i especially like getting old audio equipment working again.",
+            "facetId": "sf-0195:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Portola",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94134"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0195:f00",
+      "memberId": "sf-0195",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.77,
+      "validFrom": 1775966400000,
+      "source": "chat",
+      "observedAt": 1775966400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0195:f01",
+      "memberId": "sf-0195",
+      "kind": "offer",
+      "value": "i can bring snacks to a group dinner if someone wants to organize the rest",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775966400000,
+      "source": "chat",
+      "observedAt": 1781833860000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0195:f02",
+      "memberId": "sf-0195",
+      "kind": "preference",
+      "value": "Open to dating; interested in women, ages 21-36",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:age:21-36"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775966400000,
+      "source": "chat",
+      "observedAt": 1787701320000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0195:f03",
+      "memberId": "sf-0195",
+      "kind": "fact",
+      "value": "lives near Portola",
+      "tags": [
+        "neighborhood",
+        "portola"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775966400000,
+      "source": "chat",
+      "observedAt": 1777710779999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0195:f04",
+      "memberId": "sf-0195",
+      "kind": "fact",
+      "value": "works as climbing gym shift lead",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775966400000,
+      "source": "chat",
+      "observedAt": 1783578240000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0195:f05",
+      "memberId": "sf-0195",
+      "kind": "availability_pattern",
+      "value": "mon, thu, fri after 7; sat evenings",
+      "tags": [
+        "evening:mon",
+        "evening:thu",
+        "evening:fri",
+        "evening:sat",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775966400000,
+      "source": "chat",
+      "observedAt": 1789445700000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0195:s06",
+      "memberId": "sf-0195",
+      "kind": "availability_pattern",
+      "value": "calendar usually free mon/fri/sat evenings",
+      "tags": [
+        "evening:mon",
+        "evening:fri",
+        "evening:sat"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.72,
+      "validFrom": 1786198762082,
+      "source": "google_calendar",
+      "observedAt": 1786198762082,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0195:s07",
+      "memberId": "sf-0195",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:9"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.58,
+      "validFrom": 1791451564742,
+      "source": "google_calendar",
+      "observedAt": 1791451564742,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0195:s08",
+      "memberId": "sf-0195",
+      "kind": "interest",
+      "value": "went to 6 cooking events via Partiful this year",
+      "tags": [
+        "cooking",
+        "food",
+        "events"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.87,
+      "validFrom": 1783572083595,
+      "source": "partiful",
+      "observedAt": 1783572083595,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0195:interview:01",
+      "memberId": "sf-0195",
+      "kind": "trait",
+      "value": "i find it easier to talk when my hands have something to do.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0195:interview:02",
+      "memberId": "sf-0195",
+      "kind": "interest",
+      "value": "i especially like getting old audio equipment working again.",
+      "tags": [
+        "hardware",
+        "repair"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0195:i0",
+      "memberId": "sf-0195",
+      "objective": "find a hardware collaborator for a side project",
+      "category": "professional",
+      "details": "i want to find a hardware collaborator to help me sketch, test, and quietly build a small sensor shelf for my desk (format: one_to_one; tags: hardware,hardware_eng)",
+      "desiredPeople": "patient hardware tinkerer",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1790568000000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0195:i1",
+      "memberId": "sf-0195",
+      "objective": "be part of a regular dinner group",
+      "category": "social",
+      "details": "i want to join a regular dinner group that can meet a couple of nights a week without it being a production (format: small_group; tags: cooking,wine,chef,hosting,dinner)",
+      "desiredPeople": "steady dinner-group regular",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1787371200000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0195:i2",
+      "memberId": "sf-0195",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "i want to meet someone to date for easy, low-key evenings that can turn into a steady friendship first (format: one_to_one; tags: romance)",
+      "desiredPeople": "easygoing person for casual dating",
+      "horizonDays": 90,
+      "status": "closed",
+      "createdAt": 1781668800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0195",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Portola",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0195",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775966400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0195",
+      "to": "sf-0074",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791054000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0195",
+      "to": "sf-0216",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787932800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0195",
+      "to": "sf-0237",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789131600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0074",
+      "to": "sf-0195",
+      "type": "knows",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1791054000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0095",
+      "to": "sf-0195",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1785229200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0195",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1775966400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0195",
+      "to": "sf-0216",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1787932800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0195",
+      "to": "sf-0225",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1784991600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0195",
+      "to": "sf-0237",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1789131600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0195",
+      "type": "vouched_for",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1775966400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0195",
+      "to": "sf-0237",
+      "type": "vouched_for",
+      "strength": 0.87,
+      "explicit": true,
+      "createdAt": 1789131600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0195",
+    "name": "Kiran Yukiaki",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:sports_games",
+    "workplace": {
+      "id": "wp-sf-23",
+      "descriptor": "a 20-person climbing gym in SoMa"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "homeArea": "Portola",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0074",
+        "type": "friend",
+        "closeness": 0.75
+      },
+      {
+        "to": "sf-0095",
+        "type": "coworker",
+        "closeness": 0.45
+      },
+      {
+        "to": "sf-0100",
+        "type": "ex",
+        "closeness": 0.34
+      },
+      {
+        "to": "sf-0134",
+        "type": "friend",
+        "closeness": 0.74
+      },
+      {
+        "to": "sf-0216",
+        "type": "friend",
+        "closeness": 0.91
+      },
+      {
+        "to": "sf-0225",
+        "type": "coworker",
+        "closeness": 0.49
+      },
+      {
+        "to": "sf-0237",
+        "type": "friend",
+        "closeness": 0.62
+      }
+    ],
+    "hidden": {
+      "trueAge": 28,
+      "interests": [
+        "yoga",
+        "hardware",
+        "basketball",
+        "cooking"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.97,
+          "lapsesAt": 1805523786414
+        },
+        {
+          "id": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "strength": 0.59,
+          "lapsesAt": 1789045790233
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.68,
+          "lapsesAt": 1785660211487
+        }
+      ],
+      "boundaries": [
+        "prefers groups over one-on-one with strangers"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          21,
+          36
+        ]
+      },
+      "socialEnergy": 0.27846894646814996,
+      "preferredGroupSize": 3,
+      "capacity": 0.524287544371457,
+      "responsiveness": {
+        "latencyMedianMin": 30,
+        "latencySigma": 1,
+        "ignoreProb": 0.09054343830812293
+      },
+      "verbosity": 0.5260569235498267,
+      "style": "lowercase-casual",
+      "flakiness": 0.0875374463987254,
+      "honesty": 0.49840606516227126,
+      "openness": 0.7843617282385602,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "basketball",
+        "yoga",
+        "hardware",
+        "books",
+        "theater"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1777608000000
+        },
+        {
+          "desireId": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "statedAt": 1777003200000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1776484800000
+        }
+      ],
+      "claimedAge": 28,
+      "bio": "Kiran, 28, he/him, lives in Portola and works at a small climbing gym in SoMa, where he resets ropes and keeps the front desk steady. His free time drifts toward pickup hoops, yoga, hardware tinkering, fiction, and local theater. He's settled into a steady week and is looking for a low-key, regular crew to hang with outside of work.",
+      "voiceSample": "hey can u remind me to msg the thursday dinner folks at 5:30? i need to check if the park bench spot is still open"
+    },
+    "personaTexture": {
+      "occupation": "climbing gym shift lead",
+      "routine": "i usually wake up around 9, keep the same climbing gym shift, and head to bed near 12. my open evenings are mostly monday, thursday, friday, and saturday",
+      "availability": "mon, thu, fri after 7; sat evenings",
+      "voiceSamples": [
+        "hey can u remind me to msg the thursday dinner folks at 5:30? i need to check if the park bench spot is still open",
+        "whats a small board that would work for a quiet desk sensor nook? keep it simple, no big deal",
+        "add a friday 7pm note for pickup hoops at dolores park, and also make a list of board ideas i can ask a co about"
+      ],
+      "offers": [
+        "i can bring snacks to a group dinner if someone wants to organize the rest",
+        "i can keep a simple checklist for a small meetup",
+        "i can help move light stuff around before a casual hangout"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 13,
+        "interests": [
+          "hardware"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1,
+          2
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1780538037960,
+          "lastSyncAt": 1791785287746,
+          "observations": 2
+        },
+        {
+          "source": "partiful",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789489669519,
+          "lastSyncAt": 1791745444449,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "sf-0195:s06": {
+          "truth": "correct"
+        },
+        "sf-0195:s07": {
+          "truth": "correct"
+        },
+        "sf-0195:s08": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0195",
+    "trueAge": 28,
+    "birth": {
+      "date": "1998-07-14",
+      "localTime": "21:58",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1998-07-15T04:58:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Aquarius",
+      "sunLongitude": 112.5249,
+      "ascendantLongitude": 320.978
+    }
+  },
+  "dating": {
+    "memberId": "sf-0195",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "zip:94134",
+    "maxMiles": 3,
+    "goal": "long_term",
+    "free": [
+      "fri_eve",
+      "mon_eve",
+      "sat_eve",
+      "thu_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:age:21-36"
+    ],
+    "interests": [
+      "hardware"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0195/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 64414,
+      "sha256": "00a1fedf7fd1c49ce18e66c630330927e7fdabcc06bb323208b5aadf33aba7ec"
+    },
+    {
+      "path": "../images/sf-0195/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 69910,
+      "sha256": "45b85f34b1ee3a682cef5a83bc379cb9261d045cca6508253aa738aca9e862f6"
+    },
+    {
+      "path": "../images/sf-0195/03.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 73397,
+      "sha256": "a5bf907267da6dad6690f9cf38215451a197b5ef936fa786f29e6e47f4a36e79"
+    },
+    {
+      "path": "../images/sf-0195/04.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 78106,
+      "sha256": "786c00e384bd4f57b721de6af496b8e9101a2075cfb8d882b08f630a93a92cb5"
+    }
+  ]
+}

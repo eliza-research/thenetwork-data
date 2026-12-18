@@ -1,0 +1,367 @@
+{
+  "synthetic": true,
+  "id": "sf-0221",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0221",
+    "name": "Noor Ekooto",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0111",
+    "joinedAt": 1782990000000,
+    "age": 21,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Hayes Valley",
+      "bio": "I live in Hayes Valley. I would enjoy getting to know a few people through a shared project, particularly one that leaves a small corner of the neighborhood better than we found it.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-628-555-0197",
+        "email": "member+sf-0221@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 4,
+      "birth": {
+        "date": "2005-08-10",
+        "localTime": "11:21",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "2005-08-10T18:21:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Libra",
+        "sunLongitude": 138.211,
+        "ascendantLongitude": 198.0408
+      },
+      "detail": {
+        "background": "Noor, 21, in San Francisco.",
+        "personality": {
+          "motivation": "I take silly creative challenges surprisingly seriously.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like doing a small task together while we talk.",
+            "facetId": "sf-0221:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Hayes Valley",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94102"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0221:interview:01",
+      "memberId": "sf-0221",
+      "kind": "trait",
+      "value": "I like doing a small task together while we talk.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0221:i0",
+      "memberId": "sf-0221",
+      "objective": "meet some new people",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791716400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0221",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Hayes Valley",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0111",
+      "to": "sf-0221",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782990000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0023",
+      "to": "sf-0221",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1786914000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0221",
+      "to": "sf-0225",
+      "type": "knows",
+      "strength": 0.54,
+      "explicit": true,
+      "createdAt": 1784991600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0111",
+      "to": "sf-0221",
+      "type": "vouched_for",
+      "strength": 0.94,
+      "explicit": true,
+      "createdAt": 1782990000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0221",
+    "name": "Noor Ekooto",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "sf:sports_games",
+    "workplace": {
+      "id": "wp-sf-23",
+      "descriptor": "a 20-person climbing gym in SoMa"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        5,
+        6
+      ],
+      "homeArea": "Hayes Valley",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0023",
+        "type": "friend",
+        "closeness": 0.47
+      },
+      {
+        "to": "sf-0225",
+        "type": "coworker",
+        "closeness": 0.54
+      }
+    ],
+    "hidden": {
+      "trueAge": 21,
+      "interests": [
+        "urbanism",
+        "parenting",
+        "basketball"
+      ],
+      "skills": [
+        "chef"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.61,
+          "lapsesAt": 1819384991734
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.83,
+          "lapsesAt": 1868395120032
+        }
+      ],
+      "boundaries": [
+        "no early mornings"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          29
+        ]
+      },
+      "socialEnergy": 0.31356263522611644,
+      "preferredGroupSize": 2,
+      "capacity": 0.33196709510477324,
+      "responsiveness": {
+        "latencyMedianMin": 79,
+        "latencySigma": 1,
+        "ignoreProb": 0.12063996904440945
+      },
+      "verbosity": 0.23675997482796635,
+      "style": "formal",
+      "flakiness": 0.08448773965512531,
+      "honesty": 0.9661056046257727,
+      "openness": 0.6320251169968114,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "urbanism",
+        "parenting",
+        "basketball"
+      ],
+      "statedSkills": [
+        "chef"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1783940400000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1783940400000
+        }
+      ],
+      "claimedAge": 21,
+      "bio": "Noor is a 21-year-old Hayes Valley resident who works as guest experience lead at a 20-person climbing gym in SoMa. She keeps a small notebook of housing questions and prefers one-on-one or tiny-group activities. On weekends, she cooks simple meals for a small group and may join pickup basketball near Dolores Park.",
+      "voiceSample": "Please suggest three quiet ways to meet people near Dolores Park this Friday."
+    },
+    "personaTexture": {
+      "occupation": "Guest Experience Lead",
+      "routine": "She wakes around 6am, works weekdays at a 20-person climbing gym in SoMa, and keeps Friday and Saturday evenings free. She usually sleeps around 11pm.",
+      "availability": "Friday and Saturday evenings after 7; no early mornings",
+      "voiceSamples": [
+        "Please suggest three quiet ways to meet people near Dolores Park this Friday.",
+        "Could you draft a brief, courteous reply to a small dinner invitation?",
+        "Please list two public basketball courts near SoMa for a casual Saturday evening."
+      ],
+      "offers": [
+        "I can cook a simple meal for a small group.",
+        "I can plan a quiet walk through a public park.",
+        "I can share practical notes on parenting or urbanism."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 4,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0221",
+    "trueAge": 21,
+    "birth": {
+      "date": "2005-08-10",
+      "localTime": "11:21",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "2005-08-10T18:21:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Libra",
+      "sunLongitude": 138.211,
+      "ascendantLongitude": 198.0408
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0221/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 62125,
+      "sha256": "f72ee896b724fec7226abe69f3481ef0f70e311a0dd3f48033c3e1c4e369ebaf"
+    }
+  ]
+}

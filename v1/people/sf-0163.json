@@ -1,0 +1,914 @@
+{
+  "synthetic": true,
+  "id": "sf-0163",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0163",
+    "name": "Teodoro Lunaki",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0134",
+    "joinedAt": 1775232000000,
+    "age": 27,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "github",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1780919043067,
+        "lastSyncAt": 1791602809878,
+        "observations": 2
+      },
+      {
+        "source": "luma",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1776480708461,
+        "lastSyncAt": 1791755297616,
+        "observations": 1
+      },
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1776561963723,
+        "lastSyncAt": 1791711455303,
+        "observations": 2
+      },
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1780984534867,
+        "lastSyncAt": 1791613694915,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Bernal Heights",
+      "occupation": "Electrical engineer",
+      "bio": "I'm an electrical engineer in Bernal Heights. I spend a lot of time thinking about cause and effect, except on a tennis court where every bad shot is clearly the wind's fault.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": [
+          "Can you help me sanity-check this sensor layout before I invent a new and exciting way to miswire it?",
+          "Give me the short version of that philosophy argument, then the version for people who enjoy arguing with footnotes.",
+          "Make me a tennis practice plan for tonight. Preferably one that assumes the ball is not personally offended by me."
+        ]
+      },
+      "routine": "He’s up around 6 a.m. and usually turns in around 11 p.m., keeping a steady weekday rhythm. He’s generally free Monday, Tuesday, Wednesday, and Friday evenings for tinkering, tennis, or a good conversation.",
+      "availability": "Monday, Tuesday, Wednesday, and Friday evenings",
+      "contact": {
+        "phone": "+1-510-555-0150",
+        "email": "member+sf-0163@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 309,
+      "birth": {
+        "date": "1999-10-03",
+        "localTime": "15:32",
+        "timeZone": "America/New_York",
+        "city": "Boston, MA",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "utc": "1999-10-03T19:32:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Aquarius",
+        "sunLongitude": 190.1459,
+        "ascendantLongitude": 302.8539
+      },
+      "detail": {
+        "background": "Teodoro Lunaki, 27, lives in Bernal Heights and works as an electrical engineer prototyping sensor boards and untangling finicky circuit bugs. He spends spare time hardware hacking, reading philosophy with a pencil in hand, and playing tennis; his current side project has more labeled wires than finished features.",
+        "personality": {
+          "motivation": "I want everyone to have a say, even if it takes a little longer.",
+          "firstImpression": "My first contribution is usually an idea for doing things a little differently."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I warm up slowly and usually say more the second time.",
+            "facetId": "sf-0163:interview:01"
+          },
+          {
+            "question": "What part of hardware hacking draws you in?",
+            "answer": "Lately I've been into getting old audio equipment working again.",
+            "facetId": "sf-0163:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Bernal Heights",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0163:f00",
+      "memberId": "sf-0163",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1775232000000,
+      "source": "chat",
+      "observedAt": 1775232000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0163:f01",
+      "memberId": "sf-0163",
+      "kind": "interest",
+      "value": "philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.85,
+      "validFrom": 1775232000000,
+      "source": "chat",
+      "observedAt": 1781371188000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0163:f02",
+      "memberId": "sf-0163",
+      "kind": "interest",
+      "value": "tennis",
+      "tags": [
+        "tennis",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1775232000000,
+      "source": "chat",
+      "observedAt": 1787510376000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0163:f03",
+      "memberId": "sf-0163",
+      "kind": "skill",
+      "value": "electrical engineer",
+      "tags": [
+        "hardware_eng",
+        "hardware"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775232000000,
+      "source": "chat",
+      "observedAt": 1777057163999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0163:f04",
+      "memberId": "sf-0163",
+      "kind": "offer",
+      "value": "I’m happy to help debug a small electronics project.",
+      "tags": [
+        "hardware"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775232000000,
+      "source": "chat",
+      "observedAt": 1783196352000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0163:f05",
+      "memberId": "sf-0163",
+      "kind": "offer",
+      "value": "I can trade notes on hardware prototyping and test setups.",
+      "tags": [
+        "hardware"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775232000000,
+      "source": "chat",
+      "observedAt": 1789335540000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0163:f06",
+      "memberId": "sf-0163",
+      "kind": "offer",
+      "value": "I’d gladly hit a few tennis balls or talk philosophy over a walk.",
+      "tags": [
+        "tennis",
+        "philosophy"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775232000000,
+      "source": "chat",
+      "observedAt": 1778882327999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0163:f07",
+      "memberId": "sf-0163",
+      "kind": "fact",
+      "value": "lives near Bernal Heights",
+      "tags": [
+        "neighborhood",
+        "bernal_heights"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775232000000,
+      "source": "chat",
+      "observedAt": 1785021515999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0163:f08",
+      "memberId": "sf-0163",
+      "kind": "fact",
+      "value": "works as Electrical engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775232000000,
+      "source": "chat",
+      "observedAt": 1791160704000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0163:f09",
+      "memberId": "sf-0163",
+      "kind": "availability_pattern",
+      "value": "Monday, Tuesday, Wednesday, and Friday evenings",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:wed",
+        "evening:fri",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775232000000,
+      "source": "chat",
+      "observedAt": 1780707492000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0163:s10",
+      "memberId": "sf-0163",
+      "kind": "skill",
+      "value": "electrical engineer",
+      "tags": [
+        "hardware_eng",
+        "hardware"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1790535656902,
+      "source": "github",
+      "observedAt": 1790535656902,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0163:s11",
+      "memberId": "sf-0163",
+      "kind": "interest",
+      "value": "repos and stars around hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1782213841258,
+      "source": "github",
+      "observedAt": 1782213841258,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0163:s12",
+      "memberId": "sf-0163",
+      "kind": "interest",
+      "value": "went to 8 philosophy events via Luma this year",
+      "tags": [
+        "philosophy",
+        "ideas",
+        "events"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1791710566380,
+      "source": "luma",
+      "observedAt": 1791710566380,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0163:s13",
+      "memberId": "sf-0163",
+      "kind": "interest",
+      "value": "subscribes to newsletters about philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1789302307873,
+      "source": "gmail",
+      "observedAt": 1789302307873,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0163:s14",
+      "memberId": "sf-0163",
+      "kind": "fact",
+      "value": "work email domain suggests a tech startup",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1786531269827,
+      "source": "gmail",
+      "observedAt": 1786531269827,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0163:s15",
+      "memberId": "sf-0163",
+      "kind": "availability_pattern",
+      "value": "calendar usually free tue/wed/fri evenings",
+      "tags": [
+        "evening:tue",
+        "evening:wed",
+        "evening:fri"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1785425123674,
+      "source": "google_calendar",
+      "observedAt": 1785425123674,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0163:s16",
+      "memberId": "sf-0163",
+      "kind": "availability_pattern",
+      "value": "calendar looks free sat evenings",
+      "tags": [
+        "evening:sat"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.48,
+      "validFrom": 1784091654702,
+      "source": "google_calendar",
+      "observedAt": 1784091654702,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0163:s17",
+      "memberId": "sf-0163",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:6"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1787683635964,
+      "source": "google_calendar",
+      "observedAt": 1787683635964,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0163:interview:01",
+      "memberId": "sf-0163",
+      "kind": "trait",
+      "value": "I warm up slowly and usually say more the second time.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0163:interview:02",
+      "memberId": "sf-0163",
+      "kind": "interest",
+      "value": "Lately I've been into getting old audio equipment working again.",
+      "tags": [
+        "hardware",
+        "repair"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0163:i0",
+      "memberId": "sf-0163",
+      "objective": "find a hardware collaborator for a side project",
+      "category": "professional",
+      "details": "I’m looking for a hardware collaborator to help build and iterate on a side project. (format: one_to_one; tags: hardware,hardware_eng)",
+      "desiredPeople": "A curious, hands-on maker who enjoys prototyping and sharing the work.",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1778342400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0163",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Bernal Heights"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0163",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775232000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0163",
+      "to": "sf-0002",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782900000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0163",
+      "to": "sf-0008",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1778302800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0163",
+      "to": "sf-0040",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1781827200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0163",
+      "to": "sf-0227",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0002",
+      "to": "sf-0163",
+      "type": "knows",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1782900000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0040",
+      "to": "sf-0163",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1781827200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0163",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1775232000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0163",
+      "to": "sf-0227",
+      "type": "knows",
+      "strength": 0.98,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0163",
+      "to": "sf-0002",
+      "type": "vouched_for",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782900000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0163",
+      "to": "sf-0227",
+      "type": "vouched_for",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0163",
+    "name": "Teodoro Lunaki",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:tech",
+    "routine": {
+      "wake": 6,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "homeArea": "Bernal Heights",
+      "workArea": "Bernal Heights"
+    },
+    "relationships": [
+      {
+        "to": "sf-0002",
+        "type": "friend",
+        "closeness": 0.75
+      },
+      {
+        "to": "sf-0040",
+        "type": "friend",
+        "closeness": 0.71
+      },
+      {
+        "to": "sf-0134",
+        "type": "friend",
+        "closeness": 0.51
+      },
+      {
+        "to": "sf-0227",
+        "type": "friend",
+        "closeness": 0.98
+      }
+    ],
+    "hidden": {
+      "trueAge": 27,
+      "interests": [
+        "hardware",
+        "philosophy",
+        "tennis"
+      ],
+      "skills": [
+        "hardware_eng"
+      ],
+      "desires": [
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.9,
+          "lapsesAt": 1779128239661
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          22,
+          31
+        ]
+      },
+      "socialEnergy": 0.5858731983044183,
+      "preferredGroupSize": 3,
+      "capacity": 0.6505502894341598,
+      "responsiveness": {
+        "latencyMedianMin": 50,
+        "latencySigma": 1,
+        "ignoreProb": 0.07359504963691
+      },
+      "verbosity": 0.48669660558206657,
+      "style": "sarcastic",
+      "flakiness": 0.11903547928419536,
+      "honesty": 0.8511101491632871,
+      "openness": 0.8239149698567128,
+      "trips": [],
+      "richness": "very_rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hardware",
+        "philosophy",
+        "tennis"
+      ],
+      "statedSkills": [
+        "hardware_eng"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1775750400000
+        }
+      ],
+      "claimedAge": 27,
+      "bio": "Teodoro Lunaki, 27, lives in Bernal Heights and works as an electrical engineer prototyping sensor boards and untangling finicky circuit bugs. He spends spare time hardware hacking, reading philosophy with a pencil in hand, and playing tennis; his current side project has more labeled wires than finished features.",
+      "voiceSample": "Can you help me sanity-check this sensor layout before I invent a new and exciting way to miswire it?"
+    },
+    "personaTexture": {
+      "occupation": "Electrical engineer",
+      "routine": "He’s up around 6 a.m. and usually turns in around 11 p.m., keeping a steady weekday rhythm. He’s generally free Monday, Tuesday, Wednesday, and Friday evenings for tinkering, tennis, or a good conversation.",
+      "availability": "Monday, Tuesday, Wednesday, and Friday evenings",
+      "voiceSamples": [
+        "Can you help me sanity-check this sensor layout before I invent a new and exciting way to miswire it?",
+        "Give me the short version of that philosophy argument, then the version for people who enjoy arguing with footnotes.",
+        "Make me a tennis practice plan for tonight. Preferably one that assumes the ball is not personally offended by me."
+      ],
+      "offers": [
+        "I’m happy to help debug a small electronics project.",
+        "I can trade notes on hardware prototyping and test setups.",
+        "I’d gladly hit a few tennis balls or talk philosophy over a walk."
+      ]
+    },
+    "knowledge": {
+      "richness": "very_rich",
+      "chat": {
+        "messages": 309,
+        "interests": [
+          "hardware",
+          "philosophy",
+          "tennis"
+        ],
+        "skills": [
+          "hardware_eng"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "github",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1780919043067,
+          "lastSyncAt": 1791602809878,
+          "observations": 2
+        },
+        {
+          "source": "luma",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1776480708461,
+          "lastSyncAt": 1791755297616,
+          "observations": 1
+        },
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1776561963723,
+          "lastSyncAt": 1791711455303,
+          "observations": 2
+        },
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1780984534867,
+          "lastSyncAt": 1791613694915,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "sf-0163:s10": {
+          "truth": "correct"
+        },
+        "sf-0163:s11": {
+          "truth": "correct"
+        },
+        "sf-0163:s12": {
+          "truth": "correct"
+        },
+        "sf-0163:s13": {
+          "truth": "correct"
+        },
+        "sf-0163:s14": {
+          "truth": "correct"
+        },
+        "sf-0163:s15": {
+          "truth": "correct"
+        },
+        "sf-0163:s16": {
+          "truth": "wrong_inference",
+          "note": "commitment never put on the calendar"
+        },
+        "sf-0163:s17": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0163",
+    "trueAge": 27,
+    "birth": {
+      "date": "1999-10-03",
+      "localTime": "15:32",
+      "timeZone": "America/New_York",
+      "city": "Boston, MA",
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "utc": "1999-10-03T19:32:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Aquarius",
+      "sunLongitude": 190.1459,
+      "ascendantLongitude": 302.8539
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0163/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 57736,
+      "sha256": "ceea628516d338a7e505c30d26710bc997c206c1f18263be08becbc55504d623"
+    }
+  ]
+}

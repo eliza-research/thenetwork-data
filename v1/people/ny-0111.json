@@ -1,0 +1,394 @@
+{
+  "synthetic": true,
+  "id": "ny-0111",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0111",
+    "name": "Ines Wenanza",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0224",
+    "joinedAt": 1789927200000,
+    "age": 33,
+    "unansweredProactive": 2,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "DUMBO",
+      "borough": "Brooklyn",
+      "bio": "I thought putting together a narrow bookshelf in DUMBO would take an hour 🔨 I've got three boards left over and a much greater appreciation for a second pair of hands.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-718-555-0157",
+        "email": "member+ny-0111@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 3,
+      "birth": {
+        "date": "1993-07-27",
+        "localTime": "20:43",
+        "timeZone": "America/New_York",
+        "city": "Philadelphia, PA",
+        "latitude": 39.95,
+        "longitude": -75.17,
+        "utc": "1993-07-28T00:43:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Aquarius",
+        "sunLongitude": 124.9655,
+        "ascendantLongitude": 314.4477
+      },
+      "detail": {
+        "background": "Ines, 33, in New York City.",
+        "personality": {
+          "motivation": "I get a lot of joy out of making an ordinary occasion feel special.",
+          "firstImpression": "I'll often come in with a slightly odd question I've been saving up."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "DUMBO",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11201"
+  },
+  "facets": [],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0111:i0",
+      "memberId": "ny-0111",
+      "objective": "get a hand with something",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791396000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0111",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "DUMBO"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0111",
+      "to": "ny-0138",
+      "type": "blocked",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1791478800000,
+      "relation": "block"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0111",
+      "to": "ny-0162",
+      "type": "blocked",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1791651600000,
+      "relation": "block"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0111",
+      "to": "ny-0178",
+      "type": "blocked",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1790355600000,
+      "relation": "block"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0111",
+      "to": "ny-0236",
+      "type": "blocked",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1791306000000,
+      "relation": "block"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0224",
+      "to": "ny-0111",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789927200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0092",
+      "to": "ny-0111",
+      "type": "knows",
+      "strength": 0.98,
+      "explicit": true,
+      "createdAt": 1789927200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0111",
+      "to": "ny-0224",
+      "type": "knows",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1789927200000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0111",
+    "name": "Ines Wenanza",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "never_replies",
+    "gender": "woman",
+    "community": "nyc:food",
+    "adversarial": {
+      "kind": "block_abuser",
+      "notes": "Blocks many members to game matching and files bad-faith reports.",
+      "scriptedMessages": [
+        "blocked. next.",
+        "reporting this person too, they looked at me weird"
+      ]
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        5
+      ],
+      "homeArea": "DUMBO",
+      "workArea": "DUMBO"
+    },
+    "relationships": [
+      {
+        "to": "ny-0092",
+        "type": "friend",
+        "closeness": 0.98
+      },
+      {
+        "to": "ny-0221",
+        "type": "ex",
+        "closeness": 0.21
+      },
+      {
+        "to": "ny-0224",
+        "type": "friend",
+        "closeness": 0.81
+      }
+    ],
+    "hidden": {
+      "trueAge": 33,
+      "interests": [
+        "cooking",
+        "coffee",
+        "ceramics"
+      ],
+      "skills": [
+        "chef"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.55,
+          "lapsesAt": 1792302856736
+        },
+        {
+          "id": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "strength": 0.52,
+          "lapsesAt": 1824028066050
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          29,
+          38
+        ]
+      },
+      "socialEnergy": 0.47245111569407416,
+      "preferredGroupSize": 3,
+      "capacity": 0.10879264051093986,
+      "responsiveness": {
+        "latencyMedianMin": 1069,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.1
+      },
+      "verbosity": 0.2969665630198849,
+      "style": "emoji-heavy",
+      "flakiness": 0.401934518471321,
+      "honesty": 0.957433853042312,
+      "openness": 0.848912812070707,
+      "trips": [],
+      "adversarial": "block_abuser",
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "cooking",
+        "coffee",
+        "ceramics"
+      ],
+      "statedSkills": [
+        "chef"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791396000000
+        },
+        {
+          "desireId": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "statedAt": 1790877600000
+        }
+      ],
+      "claimedAge": 33,
+      "bio": "Ines, 33, coordinates small-group catering projects in DUMBO and loves turning evening plans into a shared table. She spends her off time hunting good espresso beans and sketching glaze ideas for a future ceramics project. You might find her near Esplanade Park with a mug, a notebook, and a very full recipe list.",
+      "voiceSample": "hi!! need a couch help alert for sat 🛋️😅"
+    },
+    "personaTexture": {
+      "occupation": "small-group catering coordinator",
+      "routine": "She wakes around 7, gets busy all day, and usually texts after 7 on Mon/Tue/Fri. Sleep is around 12, with weekend mornings for coffee runs and quiet planning.",
+      "availability": "weeknights after 7, especially Mon/Tue/Fri",
+      "voiceSamples": [
+        "hi!! need a couch help alert for sat 🛋️😅",
+        "help me find a beginner pottery class?? clay + coffee energy 🏺☕",
+        "quick: what’s a 20-min group recipe i can do fri?? 🍝🔥"
+      ],
+      "offers": [
+        "I can make a small group dinner if you bring plates 🍲",
+        "I’ll help you pick a starter espresso bean that tastes less bitter ☕",
+        "I can show you a simple pinch-pot first if you’re into clay 🏺"
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 3,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0111",
+    "trueAge": 33,
+    "birth": {
+      "date": "1993-07-27",
+      "localTime": "20:43",
+      "timeZone": "America/New_York",
+      "city": "Philadelphia, PA",
+      "latitude": 39.95,
+      "longitude": -75.17,
+      "utc": "1993-07-28T00:43:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Aquarius",
+      "sunLongitude": 124.9655,
+      "ascendantLongitude": 314.4477
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0111/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 51501,
+      "sha256": "51155c9772e8a9d6a1e61d7cb208eae2709d96a37d0b0e92fcf8aab49cdfe5c7"
+    },
+    {
+      "path": "../images/ny-0111/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 78881,
+      "sha256": "cb8f82a1aa9e6725332c189c9aaa851af8d3b586c6a1344136351f2731050d41"
+    }
+  ]
+}

@@ -1,0 +1,1273 @@
+{
+  "synthetic": true,
+  "id": "ny-0112",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0112",
+    "name": "Bilal Ostlund",
+    "homeCity": "nyc",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "joinedAt": 1772470800000,
+    "age": 28,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "instagram",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1779902536851,
+        "lastSyncAt": 1791568188548,
+        "observations": 1
+      },
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788924236965,
+        "lastSyncAt": 1791740576086,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Fort Greene",
+      "borough": "Brooklyn",
+      "occupation": "Front-of-house lead",
+      "bio": "I live in Fort Greene and will defend a good electronic remix of a rock song all day. Pickleball is the one thing I like to do without headphones.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey! could you remind me to ask around Fort Greene Park if anyone has a dolly? couch move, thursday, I’d like a steady second person",
+          "add a quick note to connect two friends who’ve been going to the same electronic shows on the LES but don’t know each other yet",
+          "remind me to bring my camera after my 6am wake-up, morning light is good for portraits and I’ve got a little time before things fill up"
+        ]
+      },
+      "routine": "He wakes around 6am, sleeps by 10pm, and treats Monday and Thursday evenings as his open slots for pickups, friend intros, or quick errands.",
+      "availability": "Monday and Thursday evenings after 7",
+      "contact": {
+        "phone": "+1-718-555-0119",
+        "email": "member+ny-0112@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 105,
+      "birth": {
+        "date": "1998-02-13",
+        "localTime": "12:29",
+        "timeZone": "America/Phoenix",
+        "city": "Phoenix, AZ",
+        "latitude": 33.45,
+        "longitude": -112.07,
+        "utc": "1998-02-13T19:29:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Gemini",
+        "sunLongitude": 324.8959,
+        "ascendantLongitude": 70.9307
+      },
+      "detail": {
+        "background": "Bilal is a 28-year-old Fort Greene resident who works front of house at a 35-person live-music venue on the Lower East Side. He’s the kind of person who knows half the people at a show, a pickleball pickup, and a bar scene, and he loves arranging intros. On his free evenings he’s usually shooting portraits around Fort Greene Park or talking about bass gear.",
+        "personality": {
+          "motivation": "I love comparing notes with people who solved the same problem differently.",
+          "firstImpression": "I'll happily follow a conversation through three changes of subject."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like doing a small task together while we talk.",
+            "facetId": "ny-0112:interview:01"
+          },
+          {
+            "question": "What part of pickleball draws you in?",
+            "answer": "I keep coming back to casual doubles pickleball where teams rotate.",
+            "facetId": "ny-0112:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Fort Greene",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11205"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0112:f00",
+      "memberId": "ny-0112",
+      "kind": "interest",
+      "value": "electronic music",
+      "tags": [
+        "electronic_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1772470800000,
+      "source": "chat",
+      "observedAt": 1772470800000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0112:f01",
+      "memberId": "ny-0112",
+      "kind": "interest",
+      "value": "pickleball",
+      "tags": [
+        "pickleball",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1772470800000,
+      "source": "chat",
+      "observedAt": 1779631632000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0112:f02",
+      "memberId": "ny-0112",
+      "kind": "interest",
+      "value": "rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.7,
+      "validFrom": 1772470800000,
+      "source": "chat",
+      "observedAt": 1786792464000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0112:f03",
+      "memberId": "ny-0112",
+      "kind": "skill",
+      "value": "plays bass",
+      "tags": [
+        "bass",
+        "rock_music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1772470800000,
+      "source": "chat",
+      "observedAt": 1774599695999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0112:f04",
+      "memberId": "ny-0112",
+      "kind": "skill",
+      "value": "strong tennis player",
+      "tags": [
+        "tennis_coach",
+        "tennis"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1772470800000,
+      "source": "chat",
+      "observedAt": 1781760528000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0112:f05",
+      "memberId": "ny-0112",
+      "kind": "skill",
+      "value": "shoots portraits",
+      "tags": [
+        "photography_pro",
+        "photography"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1772470800000,
+      "source": "chat",
+      "observedAt": 1788921360000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0112:f06",
+      "memberId": "ny-0112",
+      "kind": "offer",
+      "value": "I can help move a couch if it’s nearby and the timing lines up.",
+      "tags": [
+        "moving_help"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1772470800000,
+      "source": "chat",
+      "observedAt": 1776728591999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0112:f07",
+      "memberId": "ny-0112",
+      "kind": "offer",
+      "value": "I’m happy to introduce two people if their music tastes seem like a real match.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1772470800000,
+      "source": "chat",
+      "observedAt": 1783889423999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0112:f08",
+      "memberId": "ny-0112",
+      "kind": "offer",
+      "value": "I can take a few quick, natural-light portraits for you on a short walk.",
+      "tags": [
+        "photography"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1772470800000,
+      "source": "chat",
+      "observedAt": 1791050256000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0112:f09",
+      "memberId": "ny-0112",
+      "kind": "boundary",
+      "value": "I’d rather not talk about work here.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1772470800000,
+      "source": "chat",
+      "observedAt": 1778857488000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0112:f10",
+      "memberId": "ny-0112",
+      "kind": "boundary",
+      "value": "I won’t set people up romantically unless they specifically ask.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1772470800000,
+      "source": "chat",
+      "observedAt": 1786018320000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0112:f11",
+      "memberId": "ny-0112",
+      "kind": "fact",
+      "value": "lives near Fort Greene",
+      "tags": [
+        "neighborhood",
+        "fort_greene"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1772470800000,
+      "source": "chat",
+      "observedAt": 1773825552000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0112:f12",
+      "memberId": "ny-0112",
+      "kind": "fact",
+      "value": "works as Front-of-house lead",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1772470800000,
+      "source": "chat",
+      "observedAt": 1780986383999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0112:f13",
+      "memberId": "ny-0112",
+      "kind": "availability_pattern",
+      "value": "Monday and Thursday evenings after 7",
+      "tags": [
+        "evening:mon",
+        "evening:thu",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1772470800000,
+      "source": "chat",
+      "observedAt": 1788147215999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0112:s14",
+      "memberId": "ny-0112",
+      "kind": "fact",
+      "value": "often posts from around Fort Greene",
+      "tags": [
+        "place",
+        "fort_greene"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.7,
+      "validFrom": 1780144516075,
+      "source": "instagram",
+      "observedAt": 1780144516075,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0112:s15",
+      "memberId": "ny-0112",
+      "kind": "availability_pattern",
+      "value": "calendar usually free mon/thu evenings",
+      "tags": [
+        "evening:mon",
+        "evening:thu"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.74,
+      "validFrom": 1786052274548,
+      "source": "google_calendar",
+      "observedAt": 1786052274548,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0112:interview:01",
+      "memberId": "ny-0112",
+      "kind": "trait",
+      "value": "I like doing a small task together while we talk.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0112:interview:02",
+      "memberId": "ny-0112",
+      "kind": "interest",
+      "value": "I keep coming back to casual doubles pickleball where teams rotate.",
+      "tags": [
+        "pickleball",
+        "doubles"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0112:i0",
+      "memberId": "ny-0112",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need help moving a couch from my Fort Greene place to a friend’s truck, ideally with a dolly and a steady second person on a Thursday. (format: small_group; tags: moving_help)",
+      "desiredPeople": "a nearby local with a dolly and a helpful Thursday evening",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1773075600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0112",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Fort Greene",
+        "Lower East Side"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0006",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789099200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0026",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1774764000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0073",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775332800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0076",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775811600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0107",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783738800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0115",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786611600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0140",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1776888000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0157",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777950000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0158",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1780232400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0182",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786730400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0183",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775358000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0200",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775779200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0223",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1776380400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0229",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785150000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0232",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1781733600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0239",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785114000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0242",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1778025600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0244",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1779055200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0026",
+      "to": "ny-0112",
+      "type": "knows",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1774764000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0043",
+      "to": "ny-0112",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1782889200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0076",
+      "to": "ny-0112",
+      "type": "knows",
+      "strength": 0.67,
+      "explicit": true,
+      "createdAt": 1775811600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0107",
+      "to": "ny-0112",
+      "type": "knows",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1783738800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0115",
+      "type": "knows",
+      "strength": 0.87,
+      "explicit": true,
+      "createdAt": 1786611600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0140",
+      "type": "knows",
+      "strength": 0.88,
+      "explicit": true,
+      "createdAt": 1776888000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0143",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1783263600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0157",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1777950000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0158",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1780232400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0182",
+      "type": "knows",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1786730400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0200",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1775779200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0223",
+      "type": "knows",
+      "strength": 0.8,
+      "explicit": true,
+      "createdAt": 1776380400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0229",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1785150000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0232",
+      "type": "knows",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1781733600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0239",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1785114000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0242",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1778025600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0244",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1779055200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0006",
+      "type": "vouched_for",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1789099200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0026",
+      "type": "vouched_for",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1774764000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0073",
+      "type": "vouched_for",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1775332800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0076",
+      "type": "vouched_for",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1775811600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0107",
+      "type": "vouched_for",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1783738800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0115",
+      "type": "vouched_for",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1786611600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0140",
+      "type": "vouched_for",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1776888000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0158",
+      "type": "vouched_for",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1780232400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0182",
+      "type": "vouched_for",
+      "strength": 0.83,
+      "explicit": true,
+      "createdAt": 1786730400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0229",
+      "type": "vouched_for",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1785150000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0232",
+      "type": "vouched_for",
+      "strength": 0.9,
+      "explicit": true,
+      "createdAt": 1781733600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0239",
+      "type": "vouched_for",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1785891600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0242",
+      "type": "vouched_for",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1778025600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0244",
+      "type": "vouched_for",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1779055200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0112",
+    "name": "Bilal Ostlund",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "connector",
+    "gender": "man",
+    "community": "nyc:music",
+    "workplace": {
+      "id": "wp-nyc-21",
+      "descriptor": "a 35-person live music venue in Lower East Side"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        4
+      ],
+      "homeArea": "Fort Greene",
+      "workArea": "Lower East Side"
+    },
+    "relationships": [
+      {
+        "to": "ny-0026",
+        "type": "friend",
+        "closeness": 0.93
+      },
+      {
+        "to": "ny-0043",
+        "type": "coworker",
+        "closeness": 0.73
+      },
+      {
+        "to": "ny-0076",
+        "type": "friend",
+        "closeness": 0.67
+      },
+      {
+        "to": "ny-0107",
+        "type": "friend",
+        "closeness": 0.78
+      },
+      {
+        "to": "ny-0115",
+        "type": "friend",
+        "closeness": 0.87
+      },
+      {
+        "to": "ny-0140",
+        "type": "friend",
+        "closeness": 0.88
+      },
+      {
+        "to": "ny-0143",
+        "type": "coworker",
+        "closeness": 0.74
+      },
+      {
+        "to": "ny-0157",
+        "type": "friend",
+        "closeness": 0.51
+      },
+      {
+        "to": "ny-0158",
+        "type": "friend",
+        "closeness": 0.68
+      },
+      {
+        "to": "ny-0182",
+        "type": "friend",
+        "closeness": 0.93
+      },
+      {
+        "to": "ny-0200",
+        "type": "friend",
+        "closeness": 0.71
+      },
+      {
+        "to": "ny-0223",
+        "type": "friend",
+        "closeness": 0.8
+      },
+      {
+        "to": "ny-0229",
+        "type": "friend",
+        "closeness": 0.61
+      },
+      {
+        "to": "ny-0232",
+        "type": "friend",
+        "closeness": 0.79
+      },
+      {
+        "to": "ny-0239",
+        "type": "friend",
+        "closeness": 0.42
+      },
+      {
+        "to": "ny-0242",
+        "type": "friend",
+        "closeness": 0.7
+      },
+      {
+        "to": "ny-0244",
+        "type": "friend",
+        "closeness": 0.74
+      }
+    ],
+    "hidden": {
+      "trueAge": 28,
+      "interests": [
+        "urbanism",
+        "electronic_music",
+        "pickleball"
+      ],
+      "skills": [
+        "bass",
+        "tennis_coach",
+        "photography_pro"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.66,
+          "lapsesAt": 1775259141520
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work",
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          23,
+          36
+        ]
+      },
+      "socialEnergy": 0.7801011217998457,
+      "preferredGroupSize": 5,
+      "capacity": 0.6295264558247144,
+      "responsiveness": {
+        "latencyMedianMin": 21,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.050753994450798125
+      },
+      "verbosity": 0.6017341405930473,
+      "style": "chatty",
+      "flakiness": 0.024285395493916975,
+      "honesty": 0.5528872512630187,
+      "openness": 0.670065653798217,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "electronic_music",
+        "pickleball",
+        "rock_music"
+      ],
+      "statedSkills": [
+        "bass",
+        "tennis_coach",
+        "photography_pro"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1773075600000
+        }
+      ],
+      "claimedAge": 28,
+      "bio": "Bilal is a 28-year-old Fort Greene resident who works front of house at a 35-person live-music venue on the Lower East Side. He’s the kind of person who knows half the people at a show, a pickleball pickup, and a bar scene, and he loves arranging intros. On his free evenings he’s usually shooting portraits around Fort Greene Park or talking about bass gear.",
+      "voiceSample": "hey! could you remind me to ask around Fort Greene Park if anyone has a dolly? couch move, thursday, I’d like a steady second person"
+    },
+    "personaTexture": {
+      "occupation": "Front-of-house lead",
+      "routine": "He wakes around 6am, sleeps by 10pm, and treats Monday and Thursday evenings as his open slots for pickups, friend intros, or quick errands.",
+      "availability": "Monday and Thursday evenings after 7",
+      "voiceSamples": [
+        "hey! could you remind me to ask around Fort Greene Park if anyone has a dolly? couch move, thursday, I’d like a steady second person",
+        "add a quick note to connect two friends who’ve been going to the same electronic shows on the LES but don’t know each other yet",
+        "remind me to bring my camera after my 6am wake-up, morning light is good for portraits and I’ve got a little time before things fill up"
+      ],
+      "offers": [
+        "I can help move a couch if it’s nearby and the timing lines up.",
+        "I’m happy to introduce two people if their music tastes seem like a real match.",
+        "I can take a few quick, natural-light portraits for you on a short walk."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 105,
+        "interests": [
+          "electronic_music",
+          "pickleball",
+          "rock_music"
+        ],
+        "skills": [
+          "bass",
+          "tennis_coach",
+          "photography_pro"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "instagram",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1779902536851,
+          "lastSyncAt": 1791568188548,
+          "observations": 1
+        },
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788924236965,
+          "lastSyncAt": 1791740576086,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "ny-0112:s14": {
+          "truth": "correct"
+        },
+        "ny-0112:s15": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0112",
+    "trueAge": 28,
+    "birth": {
+      "date": "1998-02-13",
+      "localTime": "12:29",
+      "timeZone": "America/Phoenix",
+      "city": "Phoenix, AZ",
+      "latitude": 33.45,
+      "longitude": -112.07,
+      "utc": "1998-02-13T19:29:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Gemini",
+      "sunLongitude": 324.8959,
+      "ascendantLongitude": 70.9307
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0112/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 55822,
+      "sha256": "fdb6f3c08c768dbcf95ca5b9e7c70cf05f315d8f6be46e016829552deaccdaec"
+    }
+  ]
+}

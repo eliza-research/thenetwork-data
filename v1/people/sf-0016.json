@@ -1,0 +1,604 @@
+{
+  "synthetic": true,
+  "id": "sf-0016",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0016",
+    "name": "Gustavo Kelmere",
+    "homeCity": "sf",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0244",
+    "joinedAt": 1788634800000,
+    "age": 28,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Duboce Triangle",
+      "bio": "I volunteer in Duboce Triangle and I'm curious about AI 🌱 I tried turning a long list of donated supplies into a tidy inventory and learned how many names a shovel can have.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": [
+          "hey can u find 2 chill ways to meet ppl near duboce this week 🌶️📸 no pitch fest vibes pls"
+        ]
+      },
+      "contact": {
+        "phone": "+1-628-555-0176",
+        "email": "member+sf-0016@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 6,
+      "birth": {
+        "date": "1998-05-01",
+        "localTime": "03:58",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1998-05-01T10:58:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Pisces",
+        "sunLongitude": 40.873,
+        "ascendantLongitude": 345.7462
+      },
+      "detail": {
+        "background": "Gustavo, 28, lives near Duboce Triangle. Into AI and machine learning, volunteering.",
+        "personality": {
+          "motivation": "I'd rather get really good at one thing than collect a dozen hobbies.",
+          "firstImpression": "I tend to notice the mood of the room before I notice the names."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "It helps to try something new with another person who's still learning.",
+            "facetId": "sf-0016:interview:01"
+          },
+          {
+            "question": "What part of AI and machine learning draws you in?",
+            "answer": "I especially like small tests that show when an AI system is guessing.",
+            "facetId": "sf-0016:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Duboce Triangle",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94114"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0016:f00",
+      "memberId": "sf-0016",
+      "kind": "interest",
+      "value": "AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1788634800000,
+      "source": "chat",
+      "observedAt": 1788634800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0016:f01",
+      "memberId": "sf-0016",
+      "kind": "interest",
+      "value": "volunteering",
+      "tags": [
+        "volunteering",
+        "civic"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1788634800000,
+      "source": "chat",
+      "observedAt": 1789814952000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0016:f02",
+      "memberId": "sf-0016",
+      "kind": "boundary",
+      "value": "I'm not interested in networking-heavy events where the main goal is collecting contacts.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788634800000,
+      "source": "chat",
+      "observedAt": 1790995104000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0016:f03",
+      "memberId": "sf-0016",
+      "kind": "fact",
+      "value": "lives near Duboce Triangle",
+      "tags": [
+        "neighborhood",
+        "duboce_triangle"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788634800000,
+      "source": "chat",
+      "observedAt": 1788985655999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0016:interview:01",
+      "memberId": "sf-0016",
+      "kind": "trait",
+      "value": "It helps to try something new with another person who's still learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0016:interview:02",
+      "memberId": "sf-0016",
+      "kind": "interest",
+      "value": "I especially like small tests that show when an AI system is guessing.",
+      "tags": [
+        "ai",
+        "model_evaluation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0016:i0",
+      "memberId": "sf-0016",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789326000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0016",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Duboce Triangle",
+        "Financial District"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0244",
+      "to": "sf-0016",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788634800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0027",
+      "to": "sf-0016",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1788955200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0009",
+      "to": "sf-0016",
+      "type": "knows",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1790514000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0014",
+      "to": "sf-0016",
+      "type": "knows",
+      "strength": 0.29,
+      "explicit": true,
+      "createdAt": 1788634800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0016",
+      "to": "sf-0047",
+      "type": "knows",
+      "strength": 0.25,
+      "explicit": true,
+      "createdAt": 1788634800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0016",
+      "to": "sf-0050",
+      "type": "knows",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1788634800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0016",
+      "to": "sf-0055",
+      "type": "knows",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1791799200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0016",
+      "to": "sf-0133",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1788634800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0016",
+      "to": "sf-0137",
+      "type": "knows",
+      "strength": 0.31,
+      "explicit": true,
+      "createdAt": 1788634800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0016",
+      "to": "sf-0147",
+      "type": "knows",
+      "strength": 0.54,
+      "explicit": true,
+      "createdAt": 1791691200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0016",
+      "to": "sf-0188",
+      "type": "knows",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1788634800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0016",
+      "to": "sf-0235",
+      "type": "knows",
+      "strength": 0.46,
+      "explicit": true,
+      "createdAt": 1788634800000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0016",
+    "name": "Gustavo Kelmere",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "connector",
+    "gender": "man",
+    "community": "sf:family",
+    "workplace": {
+      "id": "wp-sf-09",
+      "descriptor": "a 120-person architecture firm in Financial District"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "homeArea": "Duboce Triangle",
+      "workArea": "Financial District"
+    },
+    "relationships": [
+      {
+        "to": "ny-0027",
+        "type": "friend",
+        "closeness": 0.74
+      },
+      {
+        "to": "sf-0009",
+        "type": "friend",
+        "closeness": 0.65
+      },
+      {
+        "to": "sf-0014",
+        "type": "friend",
+        "closeness": 0.29
+      },
+      {
+        "to": "sf-0047",
+        "type": "friend",
+        "closeness": 0.25
+      },
+      {
+        "to": "sf-0050",
+        "type": "friend",
+        "closeness": 0.79
+      },
+      {
+        "to": "sf-0055",
+        "type": "friend",
+        "closeness": 0.52
+      },
+      {
+        "to": "sf-0133",
+        "type": "friend",
+        "closeness": 0.49
+      },
+      {
+        "to": "sf-0137",
+        "type": "friend",
+        "closeness": 0.31
+      },
+      {
+        "to": "sf-0147",
+        "type": "friend",
+        "closeness": 0.54
+      },
+      {
+        "to": "sf-0188",
+        "type": "friend",
+        "closeness": 0.85
+      },
+      {
+        "to": "sf-0235",
+        "type": "friend",
+        "closeness": 0.46
+      }
+    ],
+    "hidden": {
+      "trueAge": 28,
+      "interests": [
+        "ai",
+        "photography",
+        "volunteering",
+        "parenting"
+      ],
+      "skills": [
+        "interview_practice",
+        "ml_engineering",
+        "photography_pro"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.67,
+          "lapsesAt": 1792352487396
+        }
+      ],
+      "boundaries": [
+        "no networking-heavy events"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          23,
+          37
+        ]
+      },
+      "socialEnergy": 0.9378285543985542,
+      "preferredGroupSize": 5,
+      "capacity": 0.6908845200837396,
+      "responsiveness": {
+        "latencyMedianMin": 21,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.013402481103693416
+      },
+      "verbosity": 0.4135913988225337,
+      "style": "emoji-heavy",
+      "flakiness": 0.023124930858476125,
+      "honesty": 0.942948661209084,
+      "openness": 0.6923690002113141,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "ai",
+        "photography",
+        "volunteering",
+        "parenting"
+      ],
+      "statedSkills": [
+        "interview_practice",
+        "ml_engineering",
+        "photography_pro"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1789326000000
+        }
+      ],
+      "claimedAge": 28,
+      "bio": "Gustavo is a 28-year-old ML engineer at a 120-person architecture firm in the Financial District. He lives in Duboce Triangle, shoots portrait sessions near Washington Square Park, and volunteers at a neighborhood toy library. He's known for turning one coffee chat into a small, low-key group hang.",
+      "voiceSample": "hey can u find 2 chill ways to meet ppl near duboce this week 🌶️📸 no pitch fest vibes pls"
+    },
+    "personaTexture": {
+      "occupation": "ML engineer",
+      "routine": "He wakes around 8 a.m., keeps his evenings Monday, Tuesday, Wednesday, and Friday open for potlucks, photo walks, or mock interviews, and tries to be asleep by 10 p.m.",
+      "availability": "Mon, Tue, Wed, and Fri evenings after 7",
+      "voiceSamples": [
+        "hey can u find 2 chill ways to meet ppl near duboce this week 🌶️📸 no pitch fest vibes pls",
+        "quick: give me a 20 min mock interview plan that feels friendly not corporate 🤖☕😅",
+        "help me pick a smaller photo walk spot this wed 📷🌿 not too crowded plz 🙏"
+      ],
+      "offers": [
+        "I can run a relaxed 20-minute mock interview for ML or systems roles.",
+        "I can help sketch a simple model pipeline or debug a small dataset project.",
+        "I can host a tiny photo walk or portrait swap in a local park."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 6,
+        "interests": [
+          "ai",
+          "volunteering"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0016",
+    "trueAge": 28,
+    "birth": {
+      "date": "1998-05-01",
+      "localTime": "03:58",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1998-05-01T10:58:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Pisces",
+      "sunLongitude": 40.873,
+      "ascendantLongitude": 345.7462
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0016/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 54852,
+      "sha256": "d394fb333aaed474a0822cb57cb116060216ef7bad45e8e6d7f0f1a7dfabcb87"
+    },
+    {
+      "path": "../images/sf-0016/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 80527,
+      "sha256": "3c599d3aecba0669ff3791d3ec757bdc6fc0f49cffead3bcbdd3579212bdf4af"
+    }
+  ]
+}

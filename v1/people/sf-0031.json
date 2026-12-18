@@ -1,0 +1,1182 @@
+{
+  "synthetic": true,
+  "id": "sf-0031",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0031",
+    "name": "Marisol Novford",
+    "homeCity": "sf",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "professional",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0133",
+    "joinedAt": 1785070800000,
+    "age": 19,
+    "unansweredProactive": 1,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789420066514,
+        "lastSyncAt": 1791708125670,
+        "observations": 2
+      },
+      {
+        "source": "linkedin",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1789684905565,
+        "lastSyncAt": 1789684905565,
+        "observations": 5
+      },
+      {
+        "source": "github",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1785471928437,
+        "lastSyncAt": 1791691098620,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Dogpatch",
+      "occupation": "Library Community Assistant",
+      "bio": "I love the library in Dogpatch 📚 I collect ideas for short neighborhood walks with a little drama, ideally a surprise view at the end.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": [
+          "hey!! 🙋‍♀️ can u help me plan couch-moving day?? i’m free mon–thu evenings i think 🛋️😩 we need 2 ppl who can lift + tape + maybe a tiny playlist 🥁✨ oh and no early starts pls 🌙",
+          "also can u find me someone senior in AI/ML who’s good with 15-min advice chats? 🤖📚 i want to talk ML paths + how to get more technical, not work stuff 🙈🔧 maybe u can draft a soft ask?? 🤲",
+          "omg i wanna connect my urbanism friend with someone into housing policy near Bernal Heights 🏙️🤝 can u draft a warm 2-sentence intro? keep it specific i promise 🏡💬 maybe mention our group hike at golden gate park?? 🥾"
+        ]
+      },
+      "routine": "Mon–Thu evenings are usually open after 7 for pickleball, a run, or a quick intro session; weekends are for hiking, drum practice, and mock interviews, with a 6am to 10pm rhythm.",
+      "availability": "Mon–Thu after 7; weekends after mid-morning",
+      "contact": {
+        "phone": "+1-415-555-0178",
+        "email": "member+sf-0031@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 74,
+      "birth": {
+        "date": "2007-07-16",
+        "localTime": "06:22",
+        "timeZone": "America/Phoenix",
+        "city": "Phoenix, AZ",
+        "latitude": 33.45,
+        "longitude": -112.07,
+        "utc": "2007-07-16T13:22:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Leo",
+        "sunLongitude": 113.6462,
+        "ascendantLongitude": 123.5477
+      },
+      "detail": {
+        "background": "Marisol works evenings at a 20-person public library branch in Haight-Ashbury, where she helps set up the community room for teen trivia and shelving resets. She spends free nights at a pickup pickleball spot near Hayes Valley, runs under the city streets, and connects friends from urbanism, theater, and AI circles. She’s the person who’ll drag a couch up a hill if the playlist is good enough.",
+        "personality": {
+          "motivation": "I like having small traditions to pass along.",
+          "firstImpression": "I can be a little theatrical when I'm trying to make someone laugh."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I enjoy being a beginner alongside somebody else.",
+            "facetId": "sf-0031:interview:01"
+          },
+          {
+            "question": "What part of pickleball draws you in?",
+            "answer": "I'm curious about casual doubles pickleball where teams rotate.",
+            "facetId": "sf-0031:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Dogpatch",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94107"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0031:f00",
+      "memberId": "sf-0031",
+      "kind": "interest",
+      "value": "pickleball",
+      "tags": [
+        "pickleball",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1785070800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:f01",
+      "memberId": "sf-0031",
+      "kind": "interest",
+      "value": "urbanism and housing",
+      "tags": [
+        "urbanism",
+        "civic"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1787569632000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:f02",
+      "memberId": "sf-0031",
+      "kind": "interest",
+      "value": "theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1790068464000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:f03",
+      "memberId": "sf-0031",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1785813695999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:f04",
+      "memberId": "sf-0031",
+      "kind": "interest",
+      "value": "AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.7,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1788312528000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:f05",
+      "memberId": "sf-0031",
+      "kind": "skill",
+      "value": "plays drums",
+      "tags": [
+        "drums",
+        "rock_music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1790811360000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:f06",
+      "memberId": "sf-0031",
+      "kind": "skill",
+      "value": "electrical engineer",
+      "tags": [
+        "hardware_eng",
+        "hardware"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1786556591999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:f07",
+      "memberId": "sf-0031",
+      "kind": "skill",
+      "value": "does mock interviews",
+      "tags": [
+        "interview_practice",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1789055423999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:f08",
+      "memberId": "sf-0031",
+      "kind": "offer",
+      "value": "I can run a quick mock interview and give you honest, friendly feedback.",
+      "tags": [
+        "running",
+        "interview_practice"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1791554256000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:f09",
+      "memberId": "sf-0031",
+      "kind": "offer",
+      "value": "I can help you sketch a simple ML learning path or one-week study plan.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1787299488000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:f10",
+      "memberId": "sf-0031",
+      "kind": "offer",
+      "value": "I can bring drum energy to a practice space, community event, or creative meetup.",
+      "tags": [
+        "drums"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1789798320000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:f11",
+      "memberId": "sf-0031",
+      "kind": "boundary",
+      "value": "I keep mornings to myself, so no early-morning plans or texts, please.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1785543552000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:f12",
+      "memberId": "sf-0031",
+      "kind": "boundary",
+      "value": "I’d rather not talk about work, so let’s keep it social and project-focused.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1788042383999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:f13",
+      "memberId": "sf-0031",
+      "kind": "fact",
+      "value": "lives near Dogpatch",
+      "tags": [
+        "neighborhood",
+        "dogpatch"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1790541215999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:f14",
+      "memberId": "sf-0031",
+      "kind": "fact",
+      "value": "works as Library Community Assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1786286447999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:f15",
+      "memberId": "sf-0031",
+      "kind": "availability_pattern",
+      "value": "Mon–Thu after 7; weekends after mid-morning",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:wed",
+        "evening:thu",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1788785279999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:s16",
+      "memberId": "sf-0031",
+      "kind": "availability_pattern",
+      "value": "calendar usually free mon/tue/wed/thu evenings",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:wed",
+        "evening:thu"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.66,
+      "validFrom": 1782285977300,
+      "source": "google_calendar",
+      "observedAt": 1782285977300,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:s17",
+      "memberId": "sf-0031",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:6"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1788625394779,
+      "source": "google_calendar",
+      "observedAt": 1788625394779,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:s18",
+      "memberId": "sf-0031",
+      "kind": "fact",
+      "value": "works as Library Community Assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1782670524822,
+      "source": "linkedin",
+      "observedAt": 1782670524822,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:s19",
+      "memberId": "sf-0031",
+      "kind": "fact",
+      "value": "employer type: 20-person public library branch",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.89,
+      "validFrom": 1779570904266,
+      "source": "linkedin",
+      "observedAt": 1779570904266,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:s20",
+      "memberId": "sf-0031",
+      "kind": "fact",
+      "value": "junior-level career stage",
+      "tags": [
+        "seniority:junior"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1777436609739,
+      "source": "linkedin",
+      "observedAt": 1777436609739,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:s21",
+      "memberId": "sf-0031",
+      "kind": "skill",
+      "value": "electrical engineer",
+      "tags": [
+        "hardware_eng",
+        "hardware"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1786569165060,
+      "source": "linkedin",
+      "observedAt": 1786569165060,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:s22",
+      "memberId": "sf-0031",
+      "kind": "skill",
+      "value": "does mock interviews",
+      "tags": [
+        "interview_practice",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.91,
+      "validFrom": 1773877762038,
+      "source": "linkedin",
+      "observedAt": 1773877762038,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:s23",
+      "memberId": "sf-0031",
+      "kind": "skill",
+      "value": "electrical engineer",
+      "tags": [
+        "hardware_eng",
+        "hardware"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.55,
+      "validFrom": 1783429132574,
+      "source": "github",
+      "observedAt": 1783429132574,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:s24",
+      "memberId": "sf-0031",
+      "kind": "interest",
+      "value": "repos and stars around AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1789589078468,
+      "source": "github",
+      "observedAt": 1789589078468,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:interview:01",
+      "memberId": "sf-0031",
+      "kind": "trait",
+      "value": "I enjoy being a beginner alongside somebody else.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:interview:02",
+      "memberId": "sf-0031",
+      "kind": "interest",
+      "value": "I'm curious about casual doubles pickleball where teams rotate.",
+      "tags": [
+        "pickleball",
+        "doubles"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0031:i0",
+      "memberId": "sf-0031",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need two careful people to help move a couch from Dogpatch to a friend’s place near Golden Gate Park this week, ideally on a weeknight after 7. (format: small_group; tags: moving_help)",
+      "desiredPeople": "Neighbors or sporty friends in Dogpatch or nearby who can help with a couch lift",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1785762000000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0031:i1",
+      "memberId": "sf-0031",
+      "objective": "get advice from someone senior in AI",
+      "category": "professional",
+      "details": "I want a 20-minute conversation with someone senior in AI or machine learning who can advise me on technical growth and where to focus next. (format: one_to_one; tags: ai,ml_engineering,interview_practice)",
+      "desiredPeople": "A senior AI/ML engineer, researcher, or founder who mentors early-career folks",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1788008400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0031",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Dogpatch",
+        "Haight-Ashbury"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0135",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786100400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0239",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789045200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0133",
+      "to": "sf-0031",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785070800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0041",
+      "type": "knows",
+      "strength": 0.9,
+      "explicit": true,
+      "createdAt": 1790996400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0126",
+      "type": "knows",
+      "strength": 0.98,
+      "explicit": true,
+      "createdAt": 1788116400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0135",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1786100400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0150",
+      "type": "knows",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1785070800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0153",
+      "type": "knows",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1785070800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0164",
+      "type": "knows",
+      "strength": 0.37,
+      "explicit": true,
+      "createdAt": 1787050800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0174",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1787752800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0182",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1785070800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0205",
+      "type": "knows",
+      "strength": 0.43,
+      "explicit": true,
+      "createdAt": 1791367200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0223",
+      "type": "knows",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0239",
+      "type": "knows",
+      "strength": 0.88,
+      "explicit": true,
+      "createdAt": 1789045200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0135",
+      "type": "vouched_for",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1786100400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0239",
+      "type": "vouched_for",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1789045200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0133",
+      "to": "sf-0031",
+      "type": "vouched_for",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1785070800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0150",
+      "to": "sf-0031",
+      "type": "vouched_for",
+      "strength": 0.8,
+      "explicit": true,
+      "createdAt": 1785675600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0031",
+    "name": "Marisol Novford",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "connector",
+    "gender": "woman",
+    "community": "sf:outdoors",
+    "workplace": {
+      "id": "wp-sf-13",
+      "descriptor": "a 20-person public library branch in Haight-Ashbury"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "homeArea": "Dogpatch",
+      "workArea": "Haight-Ashbury"
+    },
+    "relationships": [
+      {
+        "to": "sf-0041",
+        "type": "friend",
+        "closeness": 0.9
+      },
+      {
+        "to": "sf-0126",
+        "type": "friend",
+        "closeness": 0.98
+      },
+      {
+        "to": "sf-0135",
+        "type": "friend",
+        "closeness": 0.47
+      },
+      {
+        "to": "sf-0150",
+        "type": "friend",
+        "closeness": 0.77
+      },
+      {
+        "to": "sf-0153",
+        "type": "friend",
+        "closeness": 0.93
+      },
+      {
+        "to": "sf-0164",
+        "type": "coworker",
+        "closeness": 0.37
+      },
+      {
+        "to": "sf-0174",
+        "type": "friend",
+        "closeness": 0.64
+      },
+      {
+        "to": "sf-0182",
+        "type": "coworker",
+        "closeness": 0.51
+      },
+      {
+        "to": "sf-0205",
+        "type": "coworker",
+        "closeness": 0.43
+      },
+      {
+        "to": "sf-0223",
+        "type": "friend",
+        "closeness": 0.6
+      },
+      {
+        "to": "sf-0239",
+        "type": "friend",
+        "closeness": 0.88
+      }
+    ],
+    "hidden": {
+      "trueAge": 19,
+      "interests": [
+        "pickleball",
+        "urbanism",
+        "theater",
+        "running",
+        "hiking",
+        "ai"
+      ],
+      "skills": [
+        "drums",
+        "hardware_eng",
+        "interview_practice"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.85,
+          "lapsesAt": 1786549676461
+        },
+        {
+          "id": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "strength": 0.83,
+          "lapsesAt": 1789646798397
+        }
+      ],
+      "boundaries": [
+        "no early mornings",
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          27
+        ]
+      },
+      "socialEnergy": 0.648676977407261,
+      "preferredGroupSize": 5,
+      "capacity": 0.47572711109502097,
+      "responsiveness": {
+        "latencyMedianMin": 27,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.013228266693526676
+      },
+      "verbosity": 0.7184480756644204,
+      "style": "emoji-heavy",
+      "flakiness": 0.02530031902793912,
+      "honesty": 0.8835784172522835,
+      "openness": 0.38922330609489725,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "pickleball",
+        "urbanism",
+        "theater",
+        "running",
+        "hiking",
+        "ai"
+      ],
+      "statedSkills": [
+        "drums",
+        "hardware_eng",
+        "interview_practice"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1785762000000
+        },
+        {
+          "desireId": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "statedAt": 1785416400000
+        }
+      ],
+      "claimedAge": 19,
+      "bio": "Marisol works evenings at a 20-person public library branch in Haight-Ashbury, where she helps set up the community room for teen trivia and shelving resets. She spends free nights at a pickup pickleball spot near Hayes Valley, runs under the city streets, and connects friends from urbanism, theater, and AI circles. She’s the person who’ll drag a couch up a hill if the playlist is good enough.",
+      "voiceSample": "hey!! 🙋‍♀️ can u help me plan couch-moving day?? i’m free mon–thu evenings i think 🛋️😩 we need 2 ppl who can lift + tape + maybe a tiny playlist 🥁✨ oh and no early starts pls 🌙"
+    },
+    "personaTexture": {
+      "occupation": "Library Community Assistant",
+      "routine": "Mon–Thu evenings are usually open after 7 for pickleball, a run, or a quick intro session; weekends are for hiking, drum practice, and mock interviews, with a 6am to 10pm rhythm.",
+      "availability": "Mon–Thu after 7; weekends after mid-morning",
+      "voiceSamples": [
+        "hey!! 🙋‍♀️ can u help me plan couch-moving day?? i’m free mon–thu evenings i think 🛋️😩 we need 2 ppl who can lift + tape + maybe a tiny playlist 🥁✨ oh and no early starts pls 🌙",
+        "also can u find me someone senior in AI/ML who’s good with 15-min advice chats? 🤖📚 i want to talk ML paths + how to get more technical, not work stuff 🙈🔧 maybe u can draft a soft ask?? 🤲",
+        "omg i wanna connect my urbanism friend with someone into housing policy near Bernal Heights 🏙️🤝 can u draft a warm 2-sentence intro? keep it specific i promise 🏡💬 maybe mention our group hike at golden gate park?? 🥾"
+      ],
+      "offers": [
+        "I can run a quick mock interview and give you honest, friendly feedback.",
+        "I can help you sketch a simple ML learning path or one-week study plan.",
+        "I can bring drum energy to a practice space, community event, or creative meetup."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 74,
+        "interests": [
+          "pickleball",
+          "urbanism",
+          "theater",
+          "hiking",
+          "ai"
+        ],
+        "skills": [
+          "drums",
+          "hardware_eng",
+          "interview_practice"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789420066514,
+          "lastSyncAt": 1791708125670,
+          "observations": 2
+        },
+        {
+          "source": "linkedin",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1789684905565,
+          "lastSyncAt": 1789684905565,
+          "observations": 5
+        },
+        {
+          "source": "github",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1785471928437,
+          "lastSyncAt": 1791691098620,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "sf-0031:s16": {
+          "truth": "correct"
+        },
+        "sf-0031:s17": {
+          "truth": "correct"
+        },
+        "sf-0031:s18": {
+          "truth": "correct"
+        },
+        "sf-0031:s19": {
+          "truth": "correct"
+        },
+        "sf-0031:s20": {
+          "truth": "correct"
+        },
+        "sf-0031:s21": {
+          "truth": "correct"
+        },
+        "sf-0031:s22": {
+          "truth": "correct"
+        },
+        "sf-0031:s23": {
+          "truth": "correct"
+        },
+        "sf-0031:s24": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0031",
+    "trueAge": 19,
+    "birth": {
+      "date": "2007-07-16",
+      "localTime": "06:22",
+      "timeZone": "America/Phoenix",
+      "city": "Phoenix, AZ",
+      "latitude": 33.45,
+      "longitude": -112.07,
+      "utc": "2007-07-16T13:22:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Leo",
+      "sunLongitude": 113.6462,
+      "ascendantLongitude": 123.5477
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0031/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 60295,
+      "sha256": "a76b6d6cd6f525aee5e2c3e67356bfd143356f40b1588f4edfc6dcdc5e4580cb"
+    }
+  ]
+}

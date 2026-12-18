@@ -1,0 +1,974 @@
+{
+  "synthetic": true,
+  "id": "ny-0089",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0089",
+    "name": "Priya Dalgarde",
+    "homeCity": "nyc",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0200",
+    "joinedAt": 1791068400000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791687701432,
+        "lastSyncAt": 1791761513768,
+        "observations": 5
+      },
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791414483616,
+        "lastSyncAt": 1791645364590,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Astoria",
+      "borough": "Queens",
+      "occupation": "board game cafe host",
+      "bio": "I host games in Astoria. Between shifts I've started writing little scenes about two chess players whose entire friendship happens in the five minutes after somebody resigns.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey!! can you find a chill walking route near Astoria Park that I could do before 8? I’m also down to do a 10-minute meditation stop if it isn’t annoying",
+          "please make a quick plan for Thursday: board game cafe shift, then a tennis rally, then something where I can write down weird ideas? I keep saying yes to too many things lol"
+        ]
+      },
+      "routine": "She usually gets up around 6 a.m., squeezes in meditation or a short walk, then works her cafe shift and leaves room for tennis, chess, or a hiking loop when the day opens up. Wednesdays and Thursdays are her freest evenings, while sleep time hovers around 11 p.m.",
+      "availability": "Wed/Thu evenings after 7, plus flexible weekend mornings",
+      "contact": {
+        "phone": "+1-646-555-0105",
+        "email": "member+ny-0089@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 12,
+      "birth": {
+        "date": "1997-06-28",
+        "localTime": "07:31",
+        "timeZone": "America/New_York",
+        "city": "Newark, NJ",
+        "latitude": 40.74,
+        "longitude": -74.17,
+        "utc": "1997-06-28T11:31:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Leo",
+        "sunLongitude": 96.8059,
+        "ascendantLongitude": 121.1313
+      },
+      "detail": {
+        "background": "Priya, 29, lives near Astoria. Works as board game cafe host. Into meditation, writing, rock music.",
+        "personality": {
+          "motivation": "I like to remember the small things that make people feel at home.",
+          "firstImpression": "I can be a little theatrical when I'm trying to make someone laugh."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I tend to get into the details of one topic at a time.",
+            "facetId": "ny-0089:interview:01"
+          },
+          {
+            "question": "What part of meditation draws you in?",
+            "answer": "I'm curious about short walking meditations that fit around ordinary errands.",
+            "facetId": "ny-0089:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Queens",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Astoria",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11102"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0089:f00",
+      "memberId": "ny-0089",
+      "kind": "interest",
+      "value": "meditation",
+      "tags": [
+        "meditation",
+        "wellness"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.95,
+      "validFrom": 1791068400000,
+      "source": "chat",
+      "observedAt": 1791068400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0089:f01",
+      "memberId": "ny-0089",
+      "kind": "interest",
+      "value": "writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1791068400000,
+      "source": "chat",
+      "observedAt": 1791348120000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0089:f02",
+      "memberId": "ny-0089",
+      "kind": "interest",
+      "value": "rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1791068400000,
+      "source": "chat",
+      "observedAt": 1791627840000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0089:f03",
+      "memberId": "ny-0089",
+      "kind": "interest",
+      "value": "chess",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1791068400000,
+      "source": "chat",
+      "observedAt": 1791151559999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0089:f04",
+      "memberId": "ny-0089",
+      "kind": "offer",
+      "value": "I can host a casual board game night where nobody has to be an expert.",
+      "tags": [
+        "board_games",
+        "hosting",
+        "host"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791068400000,
+      "source": "chat",
+      "observedAt": 1791431280000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0089:f05",
+      "memberId": "ny-0089",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 21-38",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:21-38"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791068400000,
+      "source": "chat",
+      "observedAt": 1791711000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0089:f06",
+      "memberId": "ny-0089",
+      "kind": "fact",
+      "value": "lives near Astoria",
+      "tags": [
+        "neighborhood",
+        "astoria"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791068400000,
+      "source": "chat",
+      "observedAt": 1791234719999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0089:f07",
+      "memberId": "ny-0089",
+      "kind": "fact",
+      "value": "works as board game cafe host",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791068400000,
+      "source": "chat",
+      "observedAt": 1791514439999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0089:f08",
+      "memberId": "ny-0089",
+      "kind": "availability_pattern",
+      "value": "Wed/Thu evenings after 7, plus flexible weekend mornings",
+      "tags": [
+        "evening:wed",
+        "evening:thu",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791068400000,
+      "source": "chat",
+      "observedAt": 1791794160000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0089:s09",
+      "memberId": "ny-0089",
+      "kind": "interest",
+      "value": "subscribes to newsletters about chess",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.67,
+      "validFrom": 1783678805940,
+      "source": "gmail",
+      "observedAt": 1783678805940,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0089:s10",
+      "memberId": "ny-0089",
+      "kind": "interest",
+      "value": "buys tickets for rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1784692652573,
+      "source": "gmail",
+      "observedAt": 1784692652573,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0089:s11",
+      "memberId": "ny-0089",
+      "kind": "fact",
+      "value": "work email domain suggests a 20-person board game cafe",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.55,
+      "validFrom": 1786692671174,
+      "source": "gmail",
+      "observedAt": 1786692671174,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0089:s12",
+      "memberId": "ny-0089",
+      "kind": "availability_pattern",
+      "value": "calendar invites cluster on wed/thu evenings",
+      "tags": [
+        "evening:wed",
+        "evening:thu"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.57,
+      "validFrom": 1785656057506,
+      "source": "gmail",
+      "observedAt": 1785656057506,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0089:s13",
+      "memberId": "ny-0089",
+      "kind": "fact",
+      "value": "pharmacy receipts suggest an ongoing health matter",
+      "tags": [
+        "sensitive",
+        "sensitive:health"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.6,
+      "validFrom": 1786122358681,
+      "source": "gmail",
+      "observedAt": 1786122358681,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "health"
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0089:s14",
+      "memberId": "ny-0089",
+      "kind": "availability_pattern",
+      "value": "calendar usually free thu evenings",
+      "tags": [
+        "evening:thu"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1781101444986,
+      "source": "google_calendar",
+      "observedAt": 1781101444986,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0089:interview:01",
+      "memberId": "ny-0089",
+      "kind": "trait",
+      "value": "I tend to get into the details of one topic at a time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0089:interview:02",
+      "memberId": "ny-0089",
+      "kind": "interest",
+      "value": "I'm curious about short walking meditations that fit around ordinary errands.",
+      "tags": [
+        "meditation",
+        "walking_meditation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0089:i0",
+      "memberId": "ny-0089",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I want to meet someone for a low-stakes date that might start with coffee, a game, or a walk and turn into a real connection. (format: one_to_one; tags: romance)",
+      "desiredPeople": "someone playful, open to spontaneous plans, and comfortable with casual one-on-one dates",
+      "horizonDays": 90,
+      "status": "paused",
+      "createdAt": 1791820800000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0089:i1",
+      "memberId": "ny-0089",
+      "objective": "join a writing group",
+      "category": "growth",
+      "details": "I want to join a writing group where we can share drafts, try weird prompts, and give kind but useful notes. (format: small_group; tags: writing,writing_editor,writing)",
+      "desiredPeople": "people who write consistently, don’t take themselves too seriously, and are easy to say yes with",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0089",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Astoria",
+        "Riverdale"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0200",
+      "to": "ny-0089",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791068400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0030",
+      "to": "ny-0089",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1791068400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0044",
+      "to": "ny-0089",
+      "type": "knows",
+      "strength": 0.88,
+      "explicit": true,
+      "createdAt": 1791068400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0089",
+      "to": "ny-0098",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1791723600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0089",
+      "to": "ny-0125",
+      "type": "knows",
+      "strength": 0.28,
+      "explicit": true,
+      "createdAt": 1791558000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0089",
+      "to": "ny-0138",
+      "type": "knows",
+      "strength": 0.8,
+      "explicit": true,
+      "createdAt": 1791068400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0089",
+      "to": "ny-0158",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1791068400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0089",
+      "to": "ny-0166",
+      "type": "knows",
+      "strength": 0.83,
+      "explicit": true,
+      "createdAt": 1791068400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0089",
+      "to": "ny-0198",
+      "type": "knows",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1791068400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0089",
+      "to": "ny-0200",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1791068400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0089",
+      "to": "ny-0202",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1791068400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0089",
+      "to": "ny-0222",
+      "type": "knows",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1791068400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0089",
+      "to": "ny-0233",
+      "type": "knows",
+      "strength": 0.38,
+      "explicit": true,
+      "createdAt": 1791068400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0089",
+      "to": "ny-0241",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1791068400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0166",
+      "to": "ny-0089",
+      "type": "vouched_for",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1791932400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0089",
+    "name": "Priya Dalgarde",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "very_active",
+    "gender": "woman",
+    "community": "nyc:sports_games",
+    "workplace": {
+      "id": "wp-nyc-24",
+      "descriptor": "a 20-person board game cafe in Riverdale"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        4
+      ],
+      "homeArea": "Astoria",
+      "workArea": "Riverdale"
+    },
+    "relationships": [
+      {
+        "to": "ny-0030",
+        "type": "friend",
+        "closeness": 0.55
+      },
+      {
+        "to": "ny-0044",
+        "type": "friend",
+        "closeness": 0.88
+      },
+      {
+        "to": "ny-0098",
+        "type": "coworker",
+        "closeness": 0.49
+      },
+      {
+        "to": "ny-0125",
+        "type": "friend",
+        "closeness": 0.28
+      },
+      {
+        "to": "ny-0138",
+        "type": "friend",
+        "closeness": 0.8
+      },
+      {
+        "to": "ny-0158",
+        "type": "coworker",
+        "closeness": 0.69
+      },
+      {
+        "to": "ny-0166",
+        "type": "friend",
+        "closeness": 0.83
+      },
+      {
+        "to": "ny-0198",
+        "type": "coworker",
+        "closeness": 0.58
+      },
+      {
+        "to": "ny-0200",
+        "type": "friend",
+        "closeness": 0.42
+      },
+      {
+        "to": "ny-0202",
+        "type": "friend",
+        "closeness": 0.91
+      },
+      {
+        "to": "ny-0222",
+        "type": "friend",
+        "closeness": 0.85
+      },
+      {
+        "to": "ny-0233",
+        "type": "coworker",
+        "closeness": 0.38
+      },
+      {
+        "to": "ny-0241",
+        "type": "friend",
+        "closeness": 0.56
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "meditation",
+        "tennis",
+        "writing",
+        "hiking",
+        "rock_music",
+        "chess"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.85,
+          "lapsesAt": 1799559374172
+        },
+        {
+          "id": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "strength": 0.55,
+          "lapsesAt": 1812869576879
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          21,
+          38
+        ]
+      },
+      "socialEnergy": 0.9068137048835774,
+      "preferredGroupSize": 4,
+      "capacity": 0.870862076086463,
+      "responsiveness": {
+        "latencyMedianMin": 10,
+        "latencySigma": 0.8,
+        "ignoreProb": 0.028991376816485996
+      },
+      "verbosity": 0.7109372053916785,
+      "style": "chatty",
+      "flakiness": 0.0625406899906381,
+      "honesty": 0.8918545005726628,
+      "openness": 0.4431930464937336,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "meditation",
+        "tennis",
+        "writing",
+        "hiking",
+        "rock_music",
+        "chess"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Priya, 29, is a she/her from Astoria who works the front of a 20-person Riverdale board game cafe, where she helps guests choose games and keeps the table queue moving. She fills her week with meditation, tennis, hiking, rock music, chess, and writing projects she starts on a whim.",
+      "voiceSample": "hey!! can you find a chill walking route near Astoria Park that I could do before 8? I’m also down to do a 10-minute meditation stop if it isn’t annoying"
+    },
+    "personaTexture": {
+      "occupation": "board game cafe host",
+      "routine": "She usually gets up around 6 a.m., squeezes in meditation or a short walk, then works her cafe shift and leaves room for tennis, chess, or a hiking loop when the day opens up. Wednesdays and Thursdays are her freest evenings, while sleep time hovers around 11 p.m.",
+      "availability": "Wed/Thu evenings after 7, plus flexible weekend mornings",
+      "voiceSamples": [
+        "hey!! can you find a chill walking route near Astoria Park that I could do before 8? I’m also down to do a 10-minute meditation stop if it isn’t annoying",
+        "please make a quick plan for Thursday: board game cafe shift, then a tennis rally, then something where I can write down weird ideas? I keep saying yes to too many things lol",
+        "help me brainstorm a writing group prompt that feels like a tiny heist but still hopeful? I want to sound smart but not try too hard 🙃"
+      ],
+      "offers": [
+        "I can host a casual board game night where nobody has to be an expert.",
+        "Happy to join a flexible group walk and keep the pace easy.",
+        "Can be your hype person before a first draft or a tennis rally."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 12,
+        "interests": [
+          "meditation",
+          "writing",
+          "rock_music",
+          "chess"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791687701432,
+          "lastSyncAt": 1791761513768,
+          "observations": 5
+        },
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791414483616,
+          "lastSyncAt": 1791645364590,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "ny-0089:s09": {
+          "truth": "correct"
+        },
+        "ny-0089:s10": {
+          "truth": "correct"
+        },
+        "ny-0089:s11": {
+          "truth": "correct"
+        },
+        "ny-0089:s12": {
+          "truth": "correct"
+        },
+        "ny-0089:s13": {
+          "truth": "wrong_inference",
+          "note": "buying for a relative"
+        },
+        "ny-0089:s14": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0089",
+    "trueAge": 29,
+    "birth": {
+      "date": "1997-06-28",
+      "localTime": "07:31",
+      "timeZone": "America/New_York",
+      "city": "Newark, NJ",
+      "latitude": 40.74,
+      "longitude": -74.17,
+      "utc": "1997-06-28T11:31:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Leo",
+      "sunLongitude": 96.8059,
+      "ascendantLongitude": 121.1313
+    }
+  },
+  "dating": {
+    "memberId": "ny-0089",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:astoria",
+    "maxMiles": 25,
+    "goal": "unsure",
+    "free": [
+      "thu_eve",
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:21-38"
+    ],
+    "interests": [
+      "chess",
+      "meditation",
+      "writing"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0089/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 66698,
+      "sha256": "cdecb0466a03dfb9741fc60ee6992ebaf6f0eabb7300a3cfddfd19645edaea41"
+    },
+    {
+      "path": "../images/ny-0089/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68890,
+      "sha256": "38a47aa7c239a9a83221276c70999f624a07bcb70803e71d589a58822a35d7ba"
+    },
+    {
+      "path": "../images/ny-0089/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 85430,
+      "sha256": "30f99dffedb076024ec41f3bc1d0ff55b324f4fe25e283722c896149079c68a5"
+    }
+  ]
+}

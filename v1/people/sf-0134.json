@@ -1,0 +1,644 @@
+{
+  "synthetic": true,
+  "id": "sf-0134",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0134",
+    "name": "Cyrus Hokuarez",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "joinedAt": 1772211600000,
+    "age": 43,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Bernal Heights",
+      "occupation": "Customer Support Lead",
+      "bio": "I lead a customer support team and live in Bernal Heights. I'm fascinated by how much information two people on a sailboat can get across with a nod and three words.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "Hey! Can you skim my pitch deck notes and tell me if the opening slides feel too dense?"
+        ]
+      },
+      "routine": "He wakes around 7am, works in SoMa, and aims for bed by 10pm. His open evenings are Monday, Tuesday, Thursday, and Saturday, usually split between pickup basketball, board games, or quiet evenings.",
+      "availability": "Mon/Tue/Thu evenings after 7, plus Saturday evenings",
+      "contact": {
+        "phone": "+1-510-555-0194",
+        "email": "member+sf-0134@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 6,
+      "birth": {
+        "date": "1983-01-25",
+        "localTime": "03:28",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1983-01-25T11:28:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Sagittarius",
+        "sunLongitude": 304.9259,
+        "ascendantLongitude": 247.7116
+      },
+      "detail": {
+        "background": "Cyrus, 43, lives near Bernal Heights. Works as Customer Support Lead. Into sailing.",
+        "personality": {
+          "motivation": "I like putting a familiar thing to an unexpected use.",
+          "firstImpression": "I start a lot of conversations by admitting I've never tried something."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "It helps to try something new with another person who's still learning.",
+            "facetId": "sf-0134:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Bernal Heights",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0134:f00",
+      "memberId": "sf-0134",
+      "kind": "interest",
+      "value": "sailing",
+      "tags": [
+        "sailing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1772211600000,
+      "source": "chat",
+      "observedAt": 1772211600000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0134:f01",
+      "memberId": "sf-0134",
+      "kind": "fact",
+      "value": "lives near Bernal Heights",
+      "tags": [
+        "neighborhood",
+        "bernal_heights"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1772211600000,
+      "source": "chat",
+      "observedAt": 1779468336000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0134:f02",
+      "memberId": "sf-0134",
+      "kind": "fact",
+      "value": "works as Customer Support Lead",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1772211600000,
+      "source": "chat",
+      "observedAt": 1786725072000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0134:f03",
+      "memberId": "sf-0134",
+      "kind": "availability_pattern",
+      "value": "Mon/Tue/Thu evenings after 7, plus Saturday evenings",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:thu",
+        "evening:sat",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1772211600000,
+      "source": "chat",
+      "observedAt": 1774369007999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0134:interview:01",
+      "memberId": "sf-0134",
+      "kind": "trait",
+      "value": "It helps to try something new with another person who's still learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0134:i0",
+      "memberId": "sf-0134",
+      "objective": "get feedback on a pitch deck",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1772211600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0134",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Bernal Heights",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0010",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791352800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0063",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789682400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0163",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775232000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0195",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775966400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0222",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783454400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0229",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777626000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0246",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1779454800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0027",
+      "to": "sf-0134",
+      "type": "knows",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1788955200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0019",
+      "to": "sf-0134",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1785744000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0159",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1791075600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0163",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1775232000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0167",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1791518400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0195",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1775966400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0229",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1777626000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0246",
+      "type": "knows",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1779454800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0010",
+      "type": "vouched_for",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1791352800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0063",
+      "type": "vouched_for",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1789682400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0195",
+      "type": "vouched_for",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1775966400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0222",
+      "type": "vouched_for",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1783454400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0229",
+      "type": "vouched_for",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1777626000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0134",
+    "name": "Cyrus Hokuarez",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:tech",
+    "workplace": {
+      "id": "wp-sf-03",
+      "descriptor": "a 600-person developer-tools startup in SoMa"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "homeArea": "Bernal Heights",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "ny-0027",
+        "type": "friend",
+        "closeness": 0.75
+      },
+      {
+        "to": "sf-0019",
+        "type": "friend",
+        "closeness": 0.71
+      },
+      {
+        "to": "sf-0159",
+        "type": "coworker",
+        "closeness": 0.59
+      },
+      {
+        "to": "sf-0163",
+        "type": "friend",
+        "closeness": 0.51
+      },
+      {
+        "to": "sf-0167",
+        "type": "coworker",
+        "closeness": 0.64
+      },
+      {
+        "to": "sf-0195",
+        "type": "friend",
+        "closeness": 0.74
+      },
+      {
+        "to": "sf-0229",
+        "type": "friend",
+        "closeness": 0.74
+      },
+      {
+        "to": "sf-0246",
+        "type": "friend",
+        "closeness": 0.58
+      }
+    ],
+    "hidden": {
+      "trueAge": 43,
+      "interests": [
+        "startups",
+        "sailing",
+        "crypto",
+        "basketball",
+        "board_games"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "pitch_feedback",
+          "text": "get feedback on a pitch deck",
+          "category": "help",
+          "strength": 0.55,
+          "lapsesAt": 1772275720851
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.86,
+          "lapsesAt": 1796002024198
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          35,
+          49
+        ]
+      },
+      "socialEnergy": 0.6774479061867501,
+      "preferredGroupSize": 3,
+      "capacity": 0.4641872196330958,
+      "responsiveness": {
+        "latencyMedianMin": 42,
+        "latencySigma": 1,
+        "ignoreProb": 0.08371426784724983
+      },
+      "verbosity": 0.14881272102047632,
+      "style": "chatty",
+      "flakiness": 0.09539749665978738,
+      "honesty": 0.9864876065403223,
+      "openness": 0.5657912450473812,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "startups",
+        "sailing",
+        "crypto",
+        "basketball",
+        "board_games"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "pitch_feedback",
+          "text": "get feedback on a pitch deck",
+          "category": "help",
+          "statedAt": 1772211600000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1772298000000
+        }
+      ],
+      "claimedAge": 43,
+      "bio": "Cyrus is a 43-year-old Bernal Heights resident who leads customer support for a 600-person developer-tools startup in SoMa. He wakes around 7am, keeps a 10pm bedtime, and has open evenings on Monday, Tuesday, Thursday, and Saturday. Outside work, he leans into pickup basketball at Lake Merced, board games, and light sailing plans.",
+      "voiceSample": "Hey! Can you skim my pitch deck notes and tell me if the opening slides feel too dense?"
+    },
+    "personaTexture": {
+      "occupation": "Customer Support Lead",
+      "routine": "He wakes around 7am, works in SoMa, and aims for bed by 10pm. His open evenings are Monday, Tuesday, Thursday, and Saturday, usually split between pickup basketball, board games, or quiet evenings.",
+      "availability": "Mon/Tue/Thu evenings after 7, plus Saturday evenings",
+      "voiceSamples": [
+        "Hey! Can you skim my pitch deck notes and tell me if the opening slides feel too dense?",
+        "I’m thinking pickup basketball at Lake Merced on Thursday. Best time to show up without it being packed?",
+        "Need two low-key board-game ideas we can do outside. No bars, please."
+      ],
+      "offers": [
+        "I can give quick, honest notes on a pitch deck.",
+        "I can bring a casual board-game night to a public park.",
+        "I can help coordinate a low-pressure pickup basketball group."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 6,
+        "interests": [
+          "sailing"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0134",
+    "trueAge": 43,
+    "birth": {
+      "date": "1983-01-25",
+      "localTime": "03:28",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1983-01-25T11:28:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Sagittarius",
+      "sunLongitude": 304.9259,
+      "ascendantLongitude": 247.7116
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0134/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 57104,
+      "sha256": "aae29a0790da8f58de48a2ddab7698c59efb84a0f28eadada981a3ba4cccb271"
+    }
+  ]
+}

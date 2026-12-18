@@ -1,0 +1,408 @@
+{
+  "synthetic": true,
+  "id": "sf-0080",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0080",
+    "name": "Isabela Quinthorne",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0108",
+    "joinedAt": 1789722000000,
+    "age": 39,
+    "unansweredProactive": 1,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Financial District",
+      "bio": "I live downtown and enjoy repairing fountain pens. I have a small collection of inks that look identical until I spread the pages out beside the window.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-415-555-0115",
+        "email": "member+sf-0080@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 2,
+      "birth": {
+        "date": "1987-02-05",
+        "localTime": "04:16",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1987-02-05T12:16:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Sagittarius",
+        "sunLongitude": 316.1583,
+        "ascendantLongitude": 267.3308
+      },
+      "detail": {
+        "background": "Isabela, 39, in San Francisco. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "I like putting a familiar thing to an unexpected use.",
+          "firstImpression": "I start a lot of conversations by admitting I've never tried something."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Financial District",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "10005"
+  },
+  "facets": [],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0080",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Financial District",
+        "Mission Bay"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0108",
+      "to": "sf-0080",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789722000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0037",
+      "to": "sf-0080",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1789722000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0077",
+      "to": "sf-0080",
+      "type": "knows",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1789722000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0080",
+      "to": "sf-0112",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1789722000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0080",
+      "to": "sf-0162",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1790348400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0080",
+      "to": "sf-0166",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0080",
+      "to": "sf-0203",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1790578800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0080",
+      "to": "sf-0230",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1790636400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0108",
+      "to": "sf-0080",
+      "type": "vouched_for",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1789722000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0112",
+      "to": "sf-0080",
+      "type": "vouched_for",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1789981200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0080",
+    "name": "Isabela Quinthorne",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "sf:arts",
+    "workplace": {
+      "id": "wp-sf-08",
+      "descriptor": "a 600-person independent film production company in Mission Bay"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "homeArea": "Financial District",
+      "workArea": "Mission Bay"
+    },
+    "relationships": [
+      {
+        "to": "sf-0037",
+        "type": "coworker",
+        "closeness": 0.33
+      },
+      {
+        "to": "sf-0077",
+        "type": "coworker",
+        "closeness": 0.6
+      },
+      {
+        "to": "sf-0112",
+        "type": "friend",
+        "closeness": 0.62
+      },
+      {
+        "to": "sf-0162",
+        "type": "coworker",
+        "closeness": 0.44
+      },
+      {
+        "to": "sf-0166",
+        "type": "coworker",
+        "closeness": 0.33
+      },
+      {
+        "to": "sf-0203",
+        "type": "coworker",
+        "closeness": 0.62
+      },
+      {
+        "to": "sf-0230",
+        "type": "coworker",
+        "closeness": 0.49
+      }
+    ],
+    "hidden": {
+      "trueAge": 39,
+      "interests": [
+        "parenting",
+        "film",
+        "photography",
+        "theater",
+        "meditation"
+      ],
+      "skills": [
+        "photography_pro",
+        "climate_policy"
+      ],
+      "desires": [
+        {
+          "id": "film_buddies",
+          "text": "find people to see films with",
+          "category": "social",
+          "strength": 0.63,
+          "lapsesAt": 1893299315602
+        }
+      ],
+      "boundaries": [
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          34,
+          47
+        ]
+      },
+      "socialEnergy": 0.050435639398740656,
+      "preferredGroupSize": 2,
+      "capacity": 0.4617244178651044,
+      "responsiveness": {
+        "latencyMedianMin": 146,
+        "latencySigma": 1,
+        "ignoreProb": 0.20015386160236218
+      },
+      "verbosity": 0.3344989209552801,
+      "style": "formal",
+      "flakiness": 0.11031070552222738,
+      "honesty": 0.894208416424226,
+      "openness": 0.3598452862906649,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "parenting",
+        "film",
+        "photography",
+        "theater",
+        "meditation"
+      ],
+      "statedSkills": [
+        "photography_pro",
+        "climate_policy"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "film_buddies",
+          "text": "find people to see films with",
+          "category": "social",
+          "statedAt": 1789894800000
+        }
+      ],
+      "claimedAge": 39,
+      "bio": "Isabela, 39, is a climate initiatives coordinator at a 600-person independent film production company in Mission Bay. She has a steady interest in parenting, film, photography, theater, and meditation, and she usually prefers one-on-one or very small-group settings. She lives in the Financial District and feels most at ease in quiet, low-noise public spots.",
+      "voiceSample": "Please suggest two upcoming film screenings that are suitable for a one-on-one conversation."
+    },
+    "personaTexture": {
+      "occupation": "Climate Initiatives Coordinator",
+      "routine": "She wakes around 6:00 a.m. and sleeps around 12:00 a.m., keeping Monday, Tuesday, Friday, and Saturday evenings open for film, meditation, or one-on-one plans. Her week generally includes work in Mission Bay, short photography walks, and a brief evening practice before bed.",
+      "availability": "Mon, Tue, Fri, Sat evenings after 7",
+      "voiceSamples": [
+        "Please suggest two upcoming film screenings that are suitable for a one-on-one conversation.",
+        "Could you draft a brief, courteous invitation for a quiet post-screening walk?",
+        "Please list three options for a short meditation break before Friday evening."
+      ],
+      "offers": [
+        "I can help shortlist a film or theater option that avoids loud venues.",
+        "I can share simple portrait framing ideas if someone is gathering photos.",
+        "I can suggest a quiet route for a brief walk after a screening."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 2,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0080",
+    "trueAge": 39,
+    "birth": {
+      "date": "1987-02-05",
+      "localTime": "04:16",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1987-02-05T12:16:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Sagittarius",
+      "sunLongitude": 316.1583,
+      "ascendantLongitude": 267.3308
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0080/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 54664,
+      "sha256": "6178bc112bb3ca5facb007d2b2069f9afaffb11a7dd3cba32dba3be54018f36a"
+    }
+  ]
+}

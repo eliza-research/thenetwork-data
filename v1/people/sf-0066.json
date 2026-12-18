@@ -1,0 +1,526 @@
+{
+  "synthetic": true,
+  "id": "sf-0066",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0066",
+    "name": "Camila Iloond",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0212",
+    "joinedAt": 1789786800000,
+    "age": 27,
+    "unansweredProactive": 1,
+    "connectedSources": [
+      {
+        "source": "eventbrite",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790254784850,
+        "lastSyncAt": 1791740848865,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Potrero Hill",
+      "occupation": "housing data analyst",
+      "bio": "I analyze housing data on Potrero Hill 🏠 I want to try shaping a few of my favorite rooflines in clay and see if anyone recognizes the block.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": [
+          "hey! 🏺 can u check if i have room for a pottery class this thursday? ✨"
+        ]
+      },
+      "contact": {
+        "phone": "+1-628-555-0107",
+        "email": "member+sf-0066@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 12,
+      "birth": {
+        "date": "1999-03-12",
+        "localTime": "21:01",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1999-03-13T02:01:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Libra",
+        "sunLongitude": 352.0502,
+        "ascendantLongitude": 208.8572
+      },
+      "detail": {
+        "background": "Camila, 27, lives near Potrero Hill. Works as housing data analyst. Into ceramics.",
+        "personality": {
+          "motivation": "I make up stories to go with things I see from the window.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like staying with one question for a good long while.",
+            "facetId": "sf-0066:interview:01"
+          },
+          {
+            "question": "What part of ceramics draws you in?",
+            "answer": "I'm curious about hand-built cups with thumb rests instead of handles.",
+            "facetId": "sf-0066:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Potrero Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94107"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0066:f00",
+      "memberId": "sf-0066",
+      "kind": "interest",
+      "value": "ceramics",
+      "tags": [
+        "ceramics",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1789786800000,
+      "source": "chat",
+      "observedAt": 1789786800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0066:f01",
+      "memberId": "sf-0066",
+      "kind": "boundary",
+      "value": "I keep meetups non-romantic unless someone specifically asks.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789786800000,
+      "source": "chat",
+      "observedAt": 1790540712000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0066:f02",
+      "memberId": "sf-0066",
+      "kind": "fact",
+      "value": "lives near Potrero Hill",
+      "tags": [
+        "neighborhood",
+        "potrero_hill"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789786800000,
+      "source": "chat",
+      "observedAt": 1791294624000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0066:f03",
+      "memberId": "sf-0066",
+      "kind": "fact",
+      "value": "works as housing data analyst",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789786800000,
+      "source": "chat",
+      "observedAt": 1790010935999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0066:interview:01",
+      "memberId": "sf-0066",
+      "kind": "trait",
+      "value": "I like staying with one question for a good long while.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0066:interview:02",
+      "memberId": "sf-0066",
+      "kind": "interest",
+      "value": "I'm curious about hand-built cups with thumb rests instead of handles.",
+      "tags": [
+        "ceramics",
+        "handbuilding"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0066:i0",
+      "memberId": "sf-0066",
+      "objective": "try ceramics",
+      "category": "growth",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790564400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0066",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Potrero Hill"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0212",
+      "to": "sf-0066",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789786800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0066",
+      "to": "sf-0152",
+      "type": "knows",
+      "strength": 0.27,
+      "explicit": true,
+      "createdAt": 1789786800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0066",
+      "to": "sf-0220",
+      "type": "knows",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1789786800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0066",
+      "to": "sf-0238",
+      "type": "knows",
+      "strength": 0.25,
+      "explicit": true,
+      "createdAt": 1789786800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0212",
+      "to": "sf-0066",
+      "type": "vouched_for",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1789786800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0066",
+    "name": "Camila Iloond",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:ideas_civic",
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        5
+      ],
+      "homeArea": "Potrero Hill",
+      "workArea": "Potrero Hill"
+    },
+    "relationships": [
+      {
+        "to": "sf-0152",
+        "type": "friend",
+        "closeness": 0.27
+      },
+      {
+        "to": "sf-0220",
+        "type": "friend",
+        "closeness": 0.5
+      },
+      {
+        "to": "sf-0238",
+        "type": "friend",
+        "closeness": 0.25
+      }
+    ],
+    "hidden": {
+      "trueAge": 27,
+      "interests": [
+        "ceramics",
+        "urbanism",
+        "volunteering",
+        "electronic_music",
+        "books",
+        "cooking",
+        "ai"
+      ],
+      "skills": [
+        "hosting",
+        "pottery_wheel"
+      ],
+      "desires": [
+        {
+          "id": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "strength": 0.52,
+          "lapsesAt": 1813658161561
+        },
+        {
+          "id": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "strength": 0.6,
+          "lapsesAt": 1794615212714
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights",
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          19,
+          31
+        ]
+      },
+      "socialEnergy": 0.6144934437158529,
+      "preferredGroupSize": 3,
+      "capacity": 0.4734735966712196,
+      "responsiveness": {
+        "latencyMedianMin": 63,
+        "latencySigma": 1,
+        "ignoreProb": 0.13569422973563303
+      },
+      "verbosity": 0.32680972900613536,
+      "style": "emoji-heavy",
+      "flakiness": 0.09277314234831077,
+      "honesty": 0.8777275329455733,
+      "openness": 0.4211149628649554,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "ceramics",
+        "urbanism",
+        "volunteering",
+        "electronic_music",
+        "books",
+        "cooking",
+        "ai"
+      ],
+      "statedSkills": [
+        "hosting",
+        "pottery_wheel"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "statedAt": 1790564400000
+        },
+        {
+          "desireId": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "statedAt": 1790046000000
+        }
+      ],
+      "claimedAge": 27,
+      "bio": "Camila, 27, is a housing data analyst in Potrero Hill who studies how new buildings reshape block-level life. She hosts small six-person dinners and likes learning wheel-throwing in a community ceramics space.",
+      "voiceSample": "hey! 🏺 can u check if i have room for a pottery class this thursday? ✨"
+    },
+    "personaTexture": {
+      "occupation": "housing data analyst",
+      "routine": "Wakes around 6am and sleeps around 10pm, with Sun/Tue/Fri evenings kept for cooking, pottery, or music. Weeknights stay low-key and end before 9.",
+      "availability": "Sun/Tue/Fri evenings, no weeknights after 9",
+      "voiceSamples": [
+        "hey! 🏺 can u check if i have room for a pottery class this thursday? ✨",
+        "reminder for 5:45 to preheat oven for sunday dinner? 🍲🫶🙏",
+        "need 3 electronic music tracks for a walk near Bernal Heights Park? 🎧🔥🚶"
+      ],
+      "offers": [
+        "I can host a small dinner and walk through neighborhood housing stories.",
+        "I can help someone plan a first pottery session without pressure.",
+        "I can share urbanism reading recs and an electronic music playlist."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 12,
+        "interests": [
+          "ceramics"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "eventbrite",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790254784850,
+          "lastSyncAt": 1791740848865,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0066",
+    "trueAge": 27,
+    "birth": {
+      "date": "1999-03-12",
+      "localTime": "21:01",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1999-03-13T02:01:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Libra",
+      "sunLongitude": 352.0502,
+      "ascendantLongitude": 208.8572
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0066/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65976,
+      "sha256": "7f76a3c9f7336e34b33bc48d388896b8acbdbae6fda729f135362e741148a8be"
+    },
+    {
+      "path": "../images/sf-0066/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 76365,
+      "sha256": "d01d410bb2833f594d28bb637baad916e019cbfd70f7b25a12ed12f03bce6a08"
+    }
+  ]
+}

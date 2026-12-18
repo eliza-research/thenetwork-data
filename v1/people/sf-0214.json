@@ -1,0 +1,567 @@
+{
+  "synthetic": true,
+  "id": "sf-0214",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0214",
+    "name": "Rowan Wynini",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0007",
+    "joinedAt": 1791633600000,
+    "age": 36,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791739183021,
+        "lastSyncAt": 1791739183021,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "they/them",
+      "neighborhood": "Inner Richmond",
+      "bio": "I climb in the Inner Richmond and I've started thinking of each route as a chess problem. Now I'd love to sit down at an actual board and see if that works in reverse.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey! can you help me find a low-key over-the-board chess meetup near inner richmond for this week? i’m mostly free wed or thu evenings, and i’d prefer something where we just play and chat, no big commitment"
+        ]
+      },
+      "contact": {
+        "phone": "+1-628-555-0195",
+        "email": "member+sf-0214@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 9,
+      "birth": {
+        "date": "1990-07-27",
+        "localTime": "06:15",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1990-07-27T13:15:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Leo",
+        "sunLongitude": 124.246,
+        "ascendantLongitude": 124.538
+      },
+      "detail": {
+        "background": "Rowan, 36, lives near Inner Richmond. Into bouldering and climbing.",
+        "personality": {
+          "motivation": "I get a lot of joy out of making an ordinary occasion feel special.",
+          "firstImpression": "I can be a little theatrical when I'm trying to make someone laugh."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like knowing what we'll do and roughly how long it'll take.",
+            "facetId": "sf-0214:interview:01"
+          },
+          {
+            "question": "What part of bouldering and climbing draws you in?",
+            "answer": "Lately I've been into bouldering problems where foot placement matters more than strength.",
+            "facetId": "sf-0214:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Inner Richmond",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94118"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0214:f00",
+      "memberId": "sf-0214",
+      "kind": "interest",
+      "value": "bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1791633600000,
+      "source": "chat",
+      "observedAt": 1791633600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0214:f01",
+      "memberId": "sf-0214",
+      "kind": "boundary",
+      "value": "I’m not into networking-heavy events.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791633600000,
+      "source": "chat",
+      "observedAt": 1791704196000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0214:f02",
+      "memberId": "sf-0214",
+      "kind": "fact",
+      "value": "lives near Inner Richmond",
+      "tags": [
+        "neighborhood",
+        "inner_richmond"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791633600000,
+      "source": "chat",
+      "observedAt": 1791774792000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0214:s03",
+      "memberId": "sf-0214",
+      "kind": "fact",
+      "value": "works as Volunteer program coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.87,
+      "validFrom": 1782373718422,
+      "source": "linkedin",
+      "observedAt": 1782373718422,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0214:s04",
+      "memberId": "sf-0214",
+      "kind": "fact",
+      "value": "employer type: 120-person parks conservancy nonprofit",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1776941214483,
+      "source": "linkedin",
+      "observedAt": 1776941214483,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0214:s05",
+      "memberId": "sf-0214",
+      "kind": "fact",
+      "value": "senior-level career stage",
+      "tags": [
+        "seniority:senior"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.72,
+      "validFrom": 1790999486438,
+      "source": "linkedin",
+      "observedAt": 1790999486438,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0214:interview:01",
+      "memberId": "sf-0214",
+      "kind": "trait",
+      "value": "I like knowing what we'll do and roughly how long it'll take.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0214:interview:02",
+      "memberId": "sf-0214",
+      "kind": "interest",
+      "value": "Lately I've been into bouldering problems where foot placement matters more than strength.",
+      "tags": [
+        "climbing",
+        "bouldering"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0214:i0",
+      "memberId": "sf-0214",
+      "objective": "play chess over the board",
+      "category": "hobby",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0214",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Inner Richmond",
+        "Cole Valley"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0007",
+      "to": "sf-0214",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791633600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0007",
+      "to": "sf-0214",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1791633600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0126",
+      "to": "sf-0214",
+      "type": "knows",
+      "strength": 0.29,
+      "explicit": true,
+      "createdAt": 1791633600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0161",
+      "to": "sf-0214",
+      "type": "knows",
+      "strength": 0.37,
+      "explicit": true,
+      "createdAt": 1791633600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0204",
+      "to": "sf-0214",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1791633600000,
+      "relation": "coworker"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0214",
+    "name": "Rowan Wynini",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "nonbinary",
+    "community": "sf:outdoors",
+    "workplace": {
+      "id": "wp-sf-26",
+      "descriptor": "a 120-person parks conservancy nonprofit in Cole Valley"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        4
+      ],
+      "homeArea": "Inner Richmond",
+      "workArea": "Cole Valley"
+    },
+    "relationships": [
+      {
+        "to": "sf-0007",
+        "type": "friend",
+        "closeness": 0.59
+      },
+      {
+        "to": "sf-0126",
+        "type": "friend",
+        "closeness": 0.29
+      },
+      {
+        "to": "sf-0161",
+        "type": "coworker",
+        "closeness": 0.37
+      },
+      {
+        "to": "sf-0204",
+        "type": "coworker",
+        "closeness": 0.74
+      }
+    ],
+    "hidden": {
+      "trueAge": 36,
+      "interests": [
+        "chess",
+        "coffee",
+        "climbing"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "strength": 0.84,
+          "lapsesAt": 1827408542231
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1842031417877
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work",
+        "no networking-heavy events"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man",
+          "woman"
+        ],
+        "ageRange": [
+          28,
+          45
+        ]
+      },
+      "socialEnergy": 0.6872875538450722,
+      "preferredGroupSize": 4,
+      "capacity": 0.680418221556489,
+      "responsiveness": {
+        "latencyMedianMin": 27,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.06202574682914862
+      },
+      "verbosity": 0.5302132340119419,
+      "style": "chatty",
+      "flakiness": 0.08906706631223128,
+      "honesty": 0.7203155916999094,
+      "openness": 0.21382434756132584,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "climbing",
+        "coffee",
+        "basketball"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 36,
+      "bio": "Rowan Wynini is a 36-year-old they/them who recently moved to Inner Richmond and is still learning the neighborhood’s best coffee stops and climbing gyms. They work as a volunteer program coordinator at a 120-person parks conservancy nonprofit in Cole Valley, though they’d rather chat about bouldering, pickup basketball, and finding someone to play over-the-board chess. Their go-to evening plan is a late walk near Glen Eddy Park after a quick cup of specialty coffee.",
+      "voiceSample": "hey! can you help me find a low-key over-the-board chess meetup near inner richmond for this week? i’m mostly free wed or thu evenings, and i’d prefer something where we just play and chat, no big commitment"
+    },
+    "personaTexture": {
+      "occupation": "Volunteer program coordinator",
+      "routine": "Wakes around 6, gets in morning climbing or a short walk, and keeps weekday nights fairly open. Wednesday and Thursday after 6:30 are their best windows for meeting people, with an 11 p.m. bedtime keeping things simple.",
+      "availability": "Wednesday and Thursday evenings after 6:30",
+      "voiceSamples": [
+        "hey! can you help me find a low-key over-the-board chess meetup near inner richmond for this week? i’m mostly free wed or thu evenings, and i’d prefer something where we just play and chat, no big commitment",
+        "omg i’m in that mood where i want to boulder but not go full intensity... can you find a beginner-friendly session or gym near golden gate park for wednesday night? thanks!!",
+        "also, i need a specialty coffee recommendation near cole valley that’s chill enough to meet someone before a pickup basketball game, no fancy networking energy lol"
+      ],
+      "offers": [
+        "I can be your over-the-board chess friend for a few moves and explain notation gently if you’re new.",
+        "I can bring a second coffee to a park meetup if we’re meeting early and need a second cup.",
+        "I can make room on the pickup court for someone new and show them where to stand."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 9,
+        "interests": [
+          "climbing"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791739183021,
+          "lastSyncAt": 1791739183021,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "sf-0214:s03": {
+          "truth": "correct"
+        },
+        "sf-0214:s04": {
+          "truth": "correct"
+        },
+        "sf-0214:s05": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0214",
+    "trueAge": 36,
+    "birth": {
+      "date": "1990-07-27",
+      "localTime": "06:15",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1990-07-27T13:15:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Leo",
+      "sunLongitude": 124.246,
+      "ascendantLongitude": 124.538
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0214/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 54643,
+      "sha256": "5b565b01337ee68d7088d0c980979100028254ef224e8394d47033a931bc1a52"
+    },
+    {
+      "path": "../images/sf-0214/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 83132,
+      "sha256": "f062f109cd147d9591d07df3142f589b2ef4b9c018604addbe5f19f585be5c05"
+    }
+  ]
+}

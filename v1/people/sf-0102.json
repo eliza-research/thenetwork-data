@@ -1,0 +1,462 @@
+{
+  "synthetic": true,
+  "id": "sf-0102",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0102",
+    "name": "Hamza Jassen",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0142",
+    "joinedAt": 1781600400000,
+    "age": 13,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788145240533,
+        "lastSyncAt": 1791618385848,
+        "observations": 0
+      }
+    ],
+    "segment": "minor",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Japantown",
+      "occupation": "8th grader",
+      "bio": "I am in eighth grade in Japantown. I like running short distances and reading long books. I am trying to write a story that takes place during a single lap.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Good evening. I would like help building a solo writing group routine. Please provide one short fiction prompt, a 30-minute practice plan, and a self-review checklist.",
+          "I am revising a scene where a character notices an old tram in Japantown. Could you suggest two clear ways to tighten the dialogue before I save the draft?"
+        ]
+      },
+      "routine": "He wakes around 6 a.m., goes to a public middle school, and sleeps near 10 p.m.; Tuesday and Friday evenings are usually free for writing or running.",
+      "availability": "Tuesday and Friday evenings, usually after 7 p.m.",
+      "contact": {
+        "phone": "+1-510-555-0128",
+        "email": "member+sf-0102@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 16,
+      "birth": {
+        "date": "2013-08-20",
+        "localTime": "10:52",
+        "timeZone": "America/New_York",
+        "city": "Philadelphia, PA",
+        "latitude": 39.95,
+        "longitude": -75.17,
+        "utc": "2013-08-20T14:52:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Libra",
+        "sunLongitude": 147.7445,
+        "ascendantLongitude": 201.478
+      },
+      "detail": {
+        "background": "Hamza, 13, lives near Japantown. A 8th grader.",
+        "personality": {
+          "motivation": "I get a lot of joy out of making an ordinary occasion feel special.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Japantown",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94115"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0102:f00",
+      "memberId": "sf-0102",
+      "kind": "interest",
+      "value": "running",
+      "tags": [
+        "running",
+        "outdoors"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1781600400000,
+      "source": "chat",
+      "observedAt": 1781600400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0102:f01",
+      "memberId": "sf-0102",
+      "kind": "interest",
+      "value": "reading fiction",
+      "tags": [
+        "books",
+        "ideas"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1781600400000,
+      "source": "chat",
+      "observedAt": 1785383280000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0102:f02",
+      "memberId": "sf-0102",
+      "kind": "offer",
+      "value": "keeping a consistent fiction notebook",
+      "tags": [
+        "books"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781600400000,
+      "source": "chat",
+      "observedAt": 1789166160000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0102:f03",
+      "memberId": "sf-0102",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1781600400000,
+      "source": "chat",
+      "observedAt": 1782725039999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0102:f04",
+      "memberId": "sf-0102",
+      "kind": "fact",
+      "value": "lives near Japantown",
+      "tags": [
+        "neighborhood",
+        "japantown"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781600400000,
+      "source": "chat",
+      "observedAt": 1786507920000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0102:f05",
+      "memberId": "sf-0102",
+      "kind": "fact",
+      "value": "8th grader",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781600400000,
+      "source": "chat",
+      "observedAt": 1790290800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0102:f06",
+      "memberId": "sf-0102",
+      "kind": "availability_pattern",
+      "value": "Tuesday and Friday evenings, usually after 7 p.m.",
+      "tags": [
+        "evening:tue",
+        "evening:fri",
+        "wake:6"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781600400000,
+      "source": "chat",
+      "observedAt": 1783849679999,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0102:i0",
+      "memberId": "sf-0102",
+      "objective": "join a writing group",
+      "category": "growth",
+      "details": "I want help creating a personal writing-group routine with weekly fiction prompts, a 30-minute practice structure, and a way to review my drafts alone. (format: solo; tags: writing,writing_editor,writing)",
+      "desiredPeople": "a structured solo writing-group program with prompts and self-feedback steps",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1786870800000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0102:i1",
+      "memberId": "sf-0102",
+      "objective": "find people to run with",
+      "category": "hobby",
+      "details": "I want help planning a safe solo running routine with warm-up steps, pace guidance, and public park options I can use on my own. (format: solo; tags: running,run)",
+      "desiredPeople": "a beginner solo running plan with pace ranges and public park route ideas",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791018000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0102",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Japantown"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0142",
+      "to": "sf-0102",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1781600400000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0102",
+    "name": "Hamza Jassen",
+    "homeCity": "sf",
+    "segment": "minor",
+    "archetype": "introvert",
+    "gender": "man",
+    "community": "sf:ideas_civic",
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        5
+      ],
+      "homeArea": "Japantown",
+      "workArea": "Japantown"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 13,
+      "interests": [
+        "running",
+        "writing",
+        "books"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "strength": 0.88,
+          "lapsesAt": 1817819851040
+        },
+        {
+          "id": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "strength": 0.94,
+          "lapsesAt": 1887851362855
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          13,
+          13
+        ]
+      },
+      "socialEnergy": 0.14380188853982384,
+      "preferredGroupSize": 2,
+      "capacity": 0.32261707867200967,
+      "responsiveness": {
+        "latencyMedianMin": 106,
+        "latencySigma": 1,
+        "ignoreProb": 0.15515931750550888
+      },
+      "verbosity": 0.5577546107245175,
+      "style": "formal",
+      "flakiness": 0.09576449146820841,
+      "honesty": 0.91524355285801,
+      "openness": 0.35998026945789985,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "running",
+        "writing",
+        "books"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "statedAt": 1781686800000
+        },
+        {
+          "desireId": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "statedAt": 1783242000000
+        }
+      ],
+      "claimedAge": 13,
+      "bio": "Hamza is a 13-year-old 8th grader at a public middle school who lives in Japantown and reads fiction in short chapters. He keeps a small notebook for short story ideas and often runs along waterfront paths after school. Tuesday and Friday evenings are usually his clearest time for solo writing and running practice.",
+      "voiceSample": "Good evening. I would like help building a solo writing group routine. Please provide one short fiction prompt, a 30-minute practice plan, and a self-review checklist."
+    },
+    "personaTexture": {
+      "occupation": "8th grader",
+      "routine": "He wakes around 6 a.m., goes to a public middle school, and sleeps near 10 p.m.; Tuesday and Friday evenings are usually free for writing or running.",
+      "availability": "Tuesday and Friday evenings, usually after 7 p.m.",
+      "voiceSamples": [
+        "Good evening. I would like help building a solo writing group routine. Please provide one short fiction prompt, a 30-minute practice plan, and a self-review checklist.",
+        "I am revising a scene where a character notices an old tram in Japantown. Could you suggest two clear ways to tighten the dialogue before I save the draft?",
+        "Friday evening is usually open. I would like a beginner solo running routine with a warm-up, pace guidance, and a public park option for practice."
+      ],
+      "offers": [
+        "keeping a consistent fiction notebook",
+        "finishing short solo runs without stopping"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 16,
+        "interests": [
+          "running",
+          "books"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788145240533,
+          "lastSyncAt": 1791618385848,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0102",
+    "trueAge": 13,
+    "birth": {
+      "date": "2013-08-20",
+      "localTime": "10:52",
+      "timeZone": "America/New_York",
+      "city": "Philadelphia, PA",
+      "latitude": 39.95,
+      "longitude": -75.17,
+      "utc": "2013-08-20T14:52:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Libra",
+      "sunLongitude": 147.7445,
+      "ascendantLongitude": 201.478
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0102/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 77395,
+      "sha256": "b0aaa859fc3ed827c6e73812aa657dbef24a480ec4f06ab2e0a0c192cdbbbc39"
+    }
+  ]
+}

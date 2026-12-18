@@ -1,0 +1,645 @@
+{
+  "synthetic": true,
+  "id": "ny-0036",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0036",
+    "name": "Wei Faraanza",
+    "homeCity": "nyc",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional",
+        "events",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0223",
+    "joinedAt": 1777132800000,
+    "age": 38,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "East Village",
+      "borough": "Manhattan",
+      "occupation": "urban systems product manager",
+      "bio": "I work on city systems, and I learn a lot by watching a family get a stroller around one awkward corner. I keep a sketchbook of better crossings for the East Village.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hi, can you help me brainstorm a simple hardware prototype I could finish over a few Wednesday evenings?"
+        ]
+      },
+      "routine": "His typical week runs from about 7am to 10pm, filled with school drop-offs, work, and bedtime routines. Wednesday evenings are his main open window for climbing, a short theater outing, or a focused hardware session.",
+      "availability": "Wednesday evenings around 6-9, plus quiet Sunday mornings",
+      "contact": {
+        "phone": "+1-646-555-0183",
+        "email": "member+ny-0036@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 9,
+      "birth": {
+        "date": "1987-10-15",
+        "localTime": "05:58",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1987-10-15T09:58:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Libra",
+        "sunLongitude": 201.5135,
+        "ascendantLongitude": 187.0582
+      },
+      "detail": {
+        "background": "Wei, 38, lives near East Village. Works as urban systems product manager. Into urbanism and housing, parenting.",
+        "personality": {
+          "motivation": "I keep changing my mind because I can see both sides.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like to agree on a time and a place before I commit.",
+            "facetId": "ny-0036:interview:01"
+          },
+          {
+            "question": "What part of urbanism and housing draws you in?",
+            "answer": "Lately I've been into how street design changes a walk to the bus stop.",
+            "facetId": "ny-0036:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "East Village",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10003"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0036:f00",
+      "memberId": "ny-0036",
+      "kind": "interest",
+      "value": "urbanism and housing",
+      "tags": [
+        "urbanism",
+        "civic"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1777132800000,
+      "source": "chat",
+      "observedAt": 1777132800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0036:f01",
+      "memberId": "ny-0036",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.74,
+      "validFrom": 1777132800000,
+      "source": "chat",
+      "observedAt": 1782568692000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0036:f02",
+      "memberId": "ny-0036",
+      "kind": "skill",
+      "value": "experienced climber who likes taking beginners",
+      "tags": [
+        "climbing_belay",
+        "climbing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777132800000,
+      "source": "chat",
+      "observedAt": 1788004584000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0036:f03",
+      "memberId": "ny-0036",
+      "kind": "preference",
+      "value": "Open to dating; interested in women, ages 30-44",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:age:30-44"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777132800000,
+      "source": "chat",
+      "observedAt": 1778748875999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0036:f04",
+      "memberId": "ny-0036",
+      "kind": "fact",
+      "value": "lives near East Village",
+      "tags": [
+        "neighborhood",
+        "east_village"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777132800000,
+      "source": "chat",
+      "observedAt": 1784184768000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0036:f05",
+      "memberId": "ny-0036",
+      "kind": "fact",
+      "value": "works as urban systems product manager",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777132800000,
+      "source": "chat",
+      "observedAt": 1789620660000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0036:f06",
+      "memberId": "ny-0036",
+      "kind": "availability_pattern",
+      "value": "Wednesday evenings around 6-9, plus quiet Sunday mornings",
+      "tags": [
+        "evening:wed",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777132800000,
+      "source": "chat",
+      "observedAt": 1780364951999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0036:interview:01",
+      "memberId": "ny-0036",
+      "kind": "trait",
+      "value": "I like to agree on a time and a place before I commit.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0036:interview:02",
+      "memberId": "ny-0036",
+      "kind": "interest",
+      "value": "Lately I've been into how street design changes a walk to the bus stop.",
+      "tags": [
+        "urbanism",
+        "pedestrian_design"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0036:i0",
+      "memberId": "ny-0036",
+      "objective": "find a hardware collaborator for a side project",
+      "category": "professional",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0036",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "East Village"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0036",
+      "to": "ny-0038",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787151600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0036",
+      "to": "ny-0201",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786712400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0036",
+      "to": "ny-0214",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783843200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0223",
+      "to": "ny-0036",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777132800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0036",
+      "to": "ny-0201",
+      "type": "knows",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1786712400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0036",
+      "to": "ny-0223",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1777132800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0036",
+      "to": "ny-0235",
+      "type": "knows",
+      "strength": 0.46,
+      "explicit": true,
+      "createdAt": 1785135600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0036",
+      "to": "ny-0038",
+      "type": "vouched_for",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1787151600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0223",
+      "to": "ny-0036",
+      "type": "vouched_for",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1777132800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0036",
+    "name": "Wei Faraanza",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "man",
+    "community": "nyc:family",
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        3
+      ],
+      "homeArea": "East Village",
+      "workArea": "East Village"
+    },
+    "relationships": [
+      {
+        "to": "ny-0201",
+        "type": "friend",
+        "closeness": 0.92
+      },
+      {
+        "to": "ny-0223",
+        "type": "friend",
+        "closeness": 0.53
+      },
+      {
+        "to": "ny-0235",
+        "type": "friend",
+        "closeness": 0.46
+      }
+    ],
+    "hidden": {
+      "trueAge": 38,
+      "interests": [
+        "philosophy",
+        "urbanism",
+        "theater",
+        "hardware",
+        "climbing",
+        "parenting"
+      ],
+      "skills": [
+        "climbing_belay"
+      ],
+      "desires": [
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.47,
+          "lapsesAt": 1802678265901
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.83,
+          "lapsesAt": 1826333167243
+        },
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.7,
+          "lapsesAt": 1813499847664
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.49,
+          "lapsesAt": 1813132330802
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work",
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          30,
+          44
+        ]
+      },
+      "socialEnergy": 0.5803562301865692,
+      "preferredGroupSize": 3,
+      "capacity": 0.23335773147786823,
+      "responsiveness": {
+        "latencyMedianMin": 218,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.2313080689264621
+      },
+      "verbosity": 0.49994137883068374,
+      "style": "warm",
+      "flakiness": 0.16384772587171348,
+      "honesty": 0.9687172157340683,
+      "openness": 0.6242061965557815,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "philosophy",
+        "urbanism",
+        "theater",
+        "hardware",
+        "climbing",
+        "parenting"
+      ],
+      "statedSkills": [
+        "climbing_belay"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1778860800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1778169600000
+        },
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1777219200000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1777824000000
+        }
+      ],
+      "claimedAge": 38,
+      "bio": "Wei is a 38-year-old East Village dad of two young kids who works as an urban systems product manager and spends his rare free time sketching a small hardware project. He likes slow walks by the East River, neighborhood theater nights, and helping first-time climbers find their feet.",
+      "voiceSample": "Hi, can you help me brainstorm a simple hardware prototype I could finish over a few Wednesday evenings?"
+    },
+    "personaTexture": {
+      "occupation": "urban systems product manager",
+      "routine": "His typical week runs from about 7am to 10pm, filled with school drop-offs, work, and bedtime routines. Wednesday evenings are his main open window for climbing, a short theater outing, or a focused hardware session.",
+      "availability": "Wednesday evenings around 6-9, plus quiet Sunday mornings",
+      "voiceSamples": [
+        "Hi, can you help me brainstorm a simple hardware prototype I could finish over a few Wednesday evenings?",
+        "Can you suggest two low-key ways to meet parents around Tompkins Square Park without making it feel like a whole thing?",
+        "Please help me draft a warm, short reply to a potential climbing partner. I want to sound easygoing and mention I'm not around after 9 on weeknights."
+      ],
+      "offers": [
+        "I can run a patient beginner climbing session and keep it low-pressure.",
+        "I can help someone sketch a simple plan for a small hardware project.",
+        "I can suggest a few easy East Side walks or low-key local theater shows."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 9,
+        "interests": [
+          "urbanism",
+          "parenting"
+        ],
+        "skills": [
+          "climbing_belay"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0036",
+    "trueAge": 38,
+    "birth": {
+      "date": "1987-10-15",
+      "localTime": "05:58",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1987-10-15T09:58:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Libra",
+      "sunLongitude": 201.5135,
+      "ascendantLongitude": 187.0582
+    }
+  },
+  "dating": {
+    "memberId": "ny-0036",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:east_village",
+    "maxMiles": 8,
+    "goal": "casual",
+    "free": [
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:age:30-44"
+    ],
+    "interests": [
+      "parenting",
+      "urbanism"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0036/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 64164,
+      "sha256": "cc9b009dd596ba23a271ea9de0e4d745e3c3a11b8a21401045d4b847853bfeac"
+    }
+  ]
+}

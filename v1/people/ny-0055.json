@@ -1,0 +1,674 @@
+{
+  "synthetic": true,
+  "id": "ny-0055",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0055",
+    "name": "Rania Belamba",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0179",
+    "joinedAt": 1784016000000,
+    "age": 30,
+    "unansweredProactive": 1,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Gramercy",
+      "borough": "Manhattan",
+      "occupation": "Volunteer Programs Coordinator",
+      "bio": "I coordinate volunteers in Gramercy. On walks I have been borrowing a trick from the dogs I pass, stopping long enough to give one small thing my full attention.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Please draft a short couch-moving request after my return.",
+          "Please note no weeknight messages after 9 p.m."
+        ]
+      },
+      "routine": "She wakes around 7 a.m., sleeps around 1 a.m., and keeps Tuesday and Saturday evenings open; weeknight communication ends by 9 p.m.",
+      "availability": "Currently in San Francisco for seven days; Tuesday and Saturday evenings, weeknights before 9 p.m.",
+      "contact": {
+        "phone": "+1-212-555-0196",
+        "email": "member+ny-0055@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 12,
+      "birth": {
+        "date": "1995-10-30",
+        "localTime": "01:17",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1995-10-30T06:17:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Virgo",
+        "sunLongitude": 216.35,
+        "ascendantLongitude": 154.9526
+      },
+      "detail": {
+        "background": "Rania, 30, lives near Gramercy. Works as Volunteer Programs Coordinator. Into dogs, meditation.",
+        "personality": {
+          "motivation": "I keep coming back to the same puzzle until I understand why it works.",
+          "firstImpression": "I usually ask how things work before I join in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like having a regular time on the calendar.",
+            "facetId": "ny-0055:interview:01"
+          },
+          {
+            "question": "What part of meditation draws you in?",
+            "answer": "I'm curious about short walking meditations that fit around ordinary errands.",
+            "facetId": "ny-0055:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Gramercy",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10010"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0055:f00",
+      "memberId": "ny-0055",
+      "kind": "interest",
+      "value": "dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1784016000000,
+      "source": "chat",
+      "observedAt": 1784016000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0055:f01",
+      "memberId": "ny-0055",
+      "kind": "interest",
+      "value": "meditation",
+      "tags": [
+        "meditation",
+        "wellness"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1784016000000,
+      "source": "chat",
+      "observedAt": 1786905108000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0055:f02",
+      "memberId": "ny-0055",
+      "kind": "skill",
+      "value": "teaches sailing",
+      "tags": [
+        "sailing_instructor",
+        "sailing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784016000000,
+      "source": "chat",
+      "observedAt": 1789794216000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0055:f03",
+      "memberId": "ny-0055",
+      "kind": "offer",
+      "value": "I can share a calm cycling route through Central Park.",
+      "tags": [
+        "cycling"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784016000000,
+      "source": "chat",
+      "observedAt": 1784874923999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0055:f04",
+      "memberId": "ny-0055",
+      "kind": "boundary",
+      "value": "I do not take messages after 9 p.m. on weeknights.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784016000000,
+      "source": "chat",
+      "observedAt": 1787764032000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0055:f05",
+      "memberId": "ny-0055",
+      "kind": "fact",
+      "value": "lives near Gramercy",
+      "tags": [
+        "neighborhood",
+        "gramercy"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784016000000,
+      "source": "chat",
+      "observedAt": 1790653140000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0055:f06",
+      "memberId": "ny-0055",
+      "kind": "fact",
+      "value": "works as Volunteer Programs Coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784016000000,
+      "source": "chat",
+      "observedAt": 1785733847999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0055:f07",
+      "memberId": "ny-0055",
+      "kind": "availability_pattern",
+      "value": "Currently in San Francisco for seven days; Tuesday and Saturday evenings, weeknights before 9 p.m.",
+      "tags": [
+        "evening:tue",
+        "evening:sat",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784016000000,
+      "source": "chat",
+      "observedAt": 1788622955999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0055:interview:01",
+      "memberId": "ny-0055",
+      "kind": "trait",
+      "value": "I like having a regular time on the calendar.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0055:interview:02",
+      "memberId": "ny-0055",
+      "kind": "interest",
+      "value": "I'm curious about short walking meditations that fit around ordinary errands.",
+      "tags": [
+        "meditation",
+        "walking_meditation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0055:i0",
+      "memberId": "ny-0055",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need one local helper to carry a couch from the pickup point to a second-floor Gramercy home on the Saturday after my San Francisco trip. (format: small_group; tags: moving_help)",
+      "desiredPeople": "A reliable local helper available for a Saturday move",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1788249600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0055",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Gramercy",
+        "Upper East Side"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "ny-0055",
+      "city": "sf",
+      "type": "temporary",
+      "areas": [],
+      "from": 1791529200000,
+      "to": 1792134000000
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0179",
+      "to": "ny-0055",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784016000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0011",
+      "to": "ny-0055",
+      "type": "knows",
+      "strength": 0.34,
+      "explicit": true,
+      "createdAt": 1791151200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0055",
+      "to": "ny-0059",
+      "type": "knows",
+      "strength": 0.4,
+      "explicit": true,
+      "createdAt": 1784016000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0055",
+      "to": "ny-0070",
+      "type": "knows",
+      "strength": 0.34,
+      "explicit": true,
+      "createdAt": 1784505600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0055",
+      "to": "ny-0146",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1785837600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0055",
+      "to": "ny-0172",
+      "type": "knows",
+      "strength": 0.96,
+      "explicit": true,
+      "createdAt": 1784016000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0055",
+      "to": "ny-0179",
+      "type": "knows",
+      "strength": 0.99,
+      "explicit": true,
+      "createdAt": 1784016000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0055",
+      "to": "ny-0194",
+      "type": "knows",
+      "strength": 0.37,
+      "explicit": true,
+      "createdAt": 1784203200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0055",
+      "to": "sf-0022",
+      "type": "knows",
+      "strength": 0.39,
+      "explicit": true,
+      "createdAt": 1787461200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0055",
+      "to": "sf-0145",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1784646000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0179",
+      "to": "ny-0055",
+      "type": "vouched_for",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1784016000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0055",
+    "name": "Rania Belamba",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "woman",
+    "community": "nyc:outdoors",
+    "workplace": {
+      "id": "wp-nyc-26",
+      "descriptor": "a 45-person parks conservancy nonprofit in Upper East Side"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        6
+      ],
+      "homeArea": "Gramercy",
+      "workArea": "Upper East Side"
+    },
+    "relationships": [
+      {
+        "to": "ny-0011",
+        "type": "friend",
+        "closeness": 0.34
+      },
+      {
+        "to": "ny-0059",
+        "type": "coworker",
+        "closeness": 0.4
+      },
+      {
+        "to": "ny-0070",
+        "type": "coworker",
+        "closeness": 0.34
+      },
+      {
+        "to": "ny-0129",
+        "type": "ex",
+        "closeness": 0.38
+      },
+      {
+        "to": "ny-0146",
+        "type": "friend",
+        "closeness": 0.45
+      },
+      {
+        "to": "ny-0172",
+        "type": "friend",
+        "closeness": 0.96
+      },
+      {
+        "to": "ny-0179",
+        "type": "friend",
+        "closeness": 0.99
+      },
+      {
+        "to": "ny-0194",
+        "type": "coworker",
+        "closeness": 0.37
+      },
+      {
+        "to": "sf-0022",
+        "type": "friend",
+        "closeness": 0.39
+      },
+      {
+        "to": "sf-0145",
+        "type": "friend",
+        "closeness": 0.55
+      }
+    ],
+    "hidden": {
+      "trueAge": 30,
+      "interests": [
+        "dogs",
+        "cycling",
+        "meditation",
+        "sailing"
+      ],
+      "skills": [
+        "sailing_instructor"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.48,
+          "lapsesAt": 1790158183066
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work",
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          23,
+          37
+        ]
+      },
+      "socialEnergy": 0.4780207305211054,
+      "preferredGroupSize": 3,
+      "capacity": 0.6269164460157945,
+      "responsiveness": {
+        "latencyMedianMin": 71,
+        "latencySigma": 1,
+        "ignoreProb": 0.132737332363194
+      },
+      "verbosity": 0.3246394698600355,
+      "style": "formal",
+      "flakiness": 0.1323297030624453,
+      "honesty": 0.9282194483559578,
+      "openness": 0.49011923683569264,
+      "trips": [
+        {
+          "city": "sf",
+          "fromDay": -3,
+          "toDay": 3
+        }
+      ],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "dogs",
+        "cycling",
+        "meditation",
+        "sailing"
+      ],
+      "statedSkills": [
+        "sailing_instructor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1785657600000
+        }
+      ],
+      "claimedAge": 30,
+      "bio": "Rania Belamba, 30, is based in Gramercy and splits time between New York City and San Francisco. She coordinates volunteer programs for a 45-person parks conservancy nonprofit in Upper East Side and teaches sailing on weekends. She cycles through Central Park and prefers early starts.",
+      "voiceSample": "Please draft a short couch-moving request after my return."
+    },
+    "personaTexture": {
+      "occupation": "Volunteer Programs Coordinator",
+      "routine": "She wakes around 7 a.m., sleeps around 1 a.m., and keeps Tuesday and Saturday evenings open; weeknight communication ends by 9 p.m.",
+      "availability": "Currently in San Francisco for seven days; Tuesday and Saturday evenings, weeknights before 9 p.m.",
+      "voiceSamples": [
+        "Please draft a short couch-moving request after my return.",
+        "Please note no weeknight messages after 9 p.m.",
+        "Please find a calm Saturday cycling route near Central Park."
+      ],
+      "offers": [
+        "I can share a calm cycling route through Central Park.",
+        "I can help plan a simple sailing session near Riverside Park.",
+        "I can assist with a short weekend dog walk."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 12,
+        "interests": [
+          "dogs",
+          "meditation"
+        ],
+        "skills": [
+          "sailing_instructor"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0055",
+    "trueAge": 30,
+    "birth": {
+      "date": "1995-10-30",
+      "localTime": "01:17",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1995-10-30T06:17:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Virgo",
+      "sunLongitude": 216.35,
+      "ascendantLongitude": 154.9526
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0055/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65166,
+      "sha256": "2f687cf4b5a2caa8d0575a230ec2b63861f5388412f3732b096c7224cce2f08c"
+    }
+  ]
+}

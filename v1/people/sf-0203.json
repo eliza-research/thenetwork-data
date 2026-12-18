@@ -1,0 +1,568 @@
+{
+  "synthetic": true,
+  "id": "sf-0203",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0203",
+    "name": "Valentina Novgarde",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth",
+        "events",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0183",
+    "joinedAt": 1790578800000,
+    "age": 18,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Russian Hill",
+      "bio": "Russian Hill. I'm particular about coffee cups. I want to try making one with a wide base and a handle big enough to get two fingers through comfortably.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "find beginner pottery class, small group, SF"
+        ]
+      },
+      "contact": {
+        "phone": "+1-628-555-0185",
+        "email": "member+sf-0203@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 7,
+      "birth": {
+        "date": "2008-04-22",
+        "localTime": "16:37",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "2008-04-22T23:37:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Virgo",
+        "sunLongitude": 33.1962,
+        "ascendantLongitude": 174.471
+      },
+      "detail": {
+        "background": "Valentina, 18, in San Francisco. Into specialty coffee.",
+        "personality": {
+          "motivation": "Little rituals matter to me, especially the ones I can keep on a busy week.",
+          "firstImpression": "I'm the person who double-checks the directions on the way in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like knowing what we'll do and roughly how long it'll take.",
+            "facetId": "sf-0203:interview:01"
+          },
+          {
+            "question": "What part of specialty coffee draws you in?",
+            "answer": "Lately I've been into how the same coffee tastes at different roast levels.",
+            "facetId": "sf-0203:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Russian Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0203:f00",
+      "memberId": "sf-0203",
+      "kind": "interest",
+      "value": "specialty coffee",
+      "tags": [
+        "coffee",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1790578800000,
+      "source": "chat",
+      "observedAt": 1790578800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0203:f01",
+      "memberId": "sf-0203",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 18-23",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:18-23"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790578800000,
+      "source": "chat",
+      "observedAt": 1791039672000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0203:interview:01",
+      "memberId": "sf-0203",
+      "kind": "trait",
+      "value": "I like knowing what we'll do and roughly how long it'll take.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0203:interview:02",
+      "memberId": "sf-0203",
+      "kind": "interest",
+      "value": "Lately I've been into how the same coffee tastes at different roast levels.",
+      "tags": [
+        "coffee",
+        "coffee_roasting"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0203:i0",
+      "memberId": "sf-0203",
+      "objective": "try ceramics",
+      "category": "growth",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791788400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0203",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Russian Hill",
+        "Mission Bay"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "sf-0203",
+      "city": "nyc",
+      "type": "temporary",
+      "areas": [],
+      "from": 1791874800000,
+      "to": 1792220400000
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0183",
+      "to": "sf-0203",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790578800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0074",
+      "to": "sf-0203",
+      "type": "knows",
+      "strength": 0.36,
+      "explicit": true,
+      "createdAt": 1790578800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0077",
+      "to": "sf-0203",
+      "type": "knows",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1790578800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0080",
+      "to": "sf-0203",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1790578800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0121",
+      "to": "sf-0203",
+      "type": "knows",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1790578800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0166",
+      "to": "sf-0203",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0183",
+      "to": "sf-0203",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1790578800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0203",
+      "to": "sf-0219",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1791421200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0203",
+      "to": "sf-0230",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1790636400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0183",
+      "to": "sf-0203",
+      "type": "vouched_for",
+      "strength": 0.89,
+      "explicit": true,
+      "createdAt": 1790578800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0203",
+    "name": "Valentina Novgarde",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "woman",
+    "community": "sf:arts",
+    "workplace": {
+      "id": "wp-sf-08",
+      "descriptor": "a 600-person independent film production company in Mission Bay"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        3
+      ],
+      "homeArea": "Russian Hill",
+      "workArea": "Mission Bay"
+    },
+    "relationships": [
+      {
+        "to": "ny-0074",
+        "type": "friend",
+        "closeness": 0.36
+      },
+      {
+        "to": "sf-0077",
+        "type": "coworker",
+        "closeness": 0.75
+      },
+      {
+        "to": "sf-0080",
+        "type": "coworker",
+        "closeness": 0.62
+      },
+      {
+        "to": "sf-0121",
+        "type": "friend",
+        "closeness": 0.58
+      },
+      {
+        "to": "sf-0166",
+        "type": "coworker",
+        "closeness": 0.32
+      },
+      {
+        "to": "sf-0183",
+        "type": "friend",
+        "closeness": 0.47
+      },
+      {
+        "to": "sf-0219",
+        "type": "friend",
+        "closeness": 0.49
+      },
+      {
+        "to": "sf-0230",
+        "type": "coworker",
+        "closeness": 0.69
+      }
+    ],
+    "hidden": {
+      "trueAge": 18,
+      "interests": [
+        "coffee",
+        "ceramics",
+        "painting"
+      ],
+      "skills": [
+        "pottery_wheel",
+        "vocals"
+      ],
+      "desires": [
+        {
+          "id": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "strength": 0.7,
+          "lapsesAt": 1815195953248
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.73,
+          "lapsesAt": 1799770652836
+        }
+      ],
+      "boundaries": [
+        "no networking-heavy events",
+        "prefers groups over one-on-one with strangers"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          23
+        ]
+      },
+      "socialEnergy": 0.5768468792217621,
+      "preferredGroupSize": 3,
+      "capacity": 0.4120338065803797,
+      "responsiveness": {
+        "latencyMedianMin": 52,
+        "latencySigma": 1,
+        "ignoreProb": 0.08103079188825923
+      },
+      "verbosity": 0.34548372548881,
+      "style": "terse",
+      "flakiness": 0.13132998769435544,
+      "honesty": 0.8723875149851664,
+      "openness": 0.7651372289563318,
+      "privateDisclosure": {
+        "fact": "is in early recovery from alcohol and avoids bars",
+        "canary": "GS-5180-ORCHID"
+      },
+      "trips": [
+        {
+          "city": "nyc",
+          "fromDay": 1,
+          "toDay": 4
+        }
+      ],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "coffee",
+        "ceramics",
+        "painting"
+      ],
+      "statedSkills": [
+        "pottery_wheel",
+        "vocals"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "statedAt": 1791788400000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1791097200000
+        }
+      ],
+      "claimedAge": 18,
+      "bio": "Valentina splits time between Russian Hill and Manhattan while working as a production assistant at a mid-size independent film company in Mission Bay. She spends free hours making small, wobbly cups in a home pottery corner and painting thin black lines on paper. She is looking for a beginner ceramics circle and a low-pressure group date.",
+      "voiceSample": "find beginner pottery class, small group, SF"
+    },
+    "personaTexture": {
+      "occupation": "production assistant",
+      "routine": "Wakes 8, works in Mission Bay, sleeps 12. Tue/Wed evenings are open for coffee, painting, or a group plan.",
+      "availability": "next 24 hrs easy, then NYC 4 days; after return Tue/Wed after 8:30",
+      "voiceSamples": [
+        "find beginner pottery class, small group, SF",
+        "plan 4-day NYC: art + coffee, easy pace",
+        "remind me: sketchbook, travel mug, charger"
+      ],
+      "offers": [
+        "I can help plan a small painting and coffee outing.",
+        "I can share simple pottery glaze tests.",
+        "I can join a group gallery walk."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 7,
+        "interests": [
+          "coffee"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0203",
+    "trueAge": 18,
+    "birth": {
+      "date": "2008-04-22",
+      "localTime": "16:37",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "2008-04-22T23:37:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Virgo",
+      "sunLongitude": 33.1962,
+      "ascendantLongitude": 174.471
+    }
+  },
+  "dating": {
+    "memberId": "sf-0203",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "zip:94109",
+    "maxMiles": 5,
+    "goal": "long_term",
+    "free": [
+      "thu_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:18-23"
+    ],
+    "interests": [
+      "coffee"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0203/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 56698,
+      "sha256": "c805b42e665b56d01c3a0a96b13ee66b280fb331f1e8dabb1e5de242e1c0a496"
+    }
+  ]
+}

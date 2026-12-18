@@ -1,0 +1,590 @@
+{
+  "synthetic": true,
+  "id": "sf-0095",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0095",
+    "name": "Emery Yukiith",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0165",
+    "joinedAt": 1785229200000,
+    "age": 35,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Outer Richmond",
+      "bio": "i'm in the outer richmond. i like a slow coffee before a climbing session and a long look at the wall before i decide which problem to try first.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "can you help me find a low-key first date spot near golden gate park that has coffee and isn’t packed?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-415-555-0119",
+        "email": "member+sf-0095@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 10,
+      "birth": {
+        "date": "1991-04-26",
+        "localTime": "04:29",
+        "timeZone": "America/Los_Angeles",
+        "city": "Oakland, CA",
+        "latitude": 37.8,
+        "longitude": -122.27,
+        "utc": "1991-04-26T11:29:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Pisces",
+        "sunLongitude": 35.7365,
+        "ascendantLongitude": 350.092
+      },
+      "detail": {
+        "background": "Emery, 35, lives near Outer Richmond. Into specialty coffee, bouldering and climbing.",
+        "personality": {
+          "motivation": "I love finding one small thing worth doing slowly.",
+          "firstImpression": "I'm a bit of a daydreamer until someone starts telling a story."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "coming back to the same place each week helps me settle in.",
+            "facetId": "sf-0095:interview:01"
+          },
+          {
+            "question": "What part of bouldering and climbing draws you in?",
+            "answer": "i especially like bouldering problems where foot placement matters more than strength.",
+            "facetId": "sf-0095:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Outer Richmond",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94121"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0095:f00",
+      "memberId": "sf-0095",
+      "kind": "interest",
+      "value": "specialty coffee",
+      "tags": [
+        "coffee",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1785229200000,
+      "source": "chat",
+      "observedAt": 1785229200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0095:f01",
+      "memberId": "sf-0095",
+      "kind": "interest",
+      "value": "bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1785229200000,
+      "source": "chat",
+      "observedAt": 1787669424000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0095:f02",
+      "memberId": "sf-0095",
+      "kind": "skill",
+      "value": "teaches sailing",
+      "tags": [
+        "sailing_instructor",
+        "sailing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785229200000,
+      "source": "chat",
+      "observedAt": 1790109648000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0095:f03",
+      "memberId": "sf-0095",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 29-42",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:29-42"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785229200000,
+      "source": "chat",
+      "observedAt": 1785954671999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0095:f04",
+      "memberId": "sf-0095",
+      "kind": "fact",
+      "value": "lives near Outer Richmond",
+      "tags": [
+        "neighborhood",
+        "outer_richmond"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785229200000,
+      "source": "chat",
+      "observedAt": 1788394896000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0095:interview:01",
+      "memberId": "sf-0095",
+      "kind": "trait",
+      "value": "coming back to the same place each week helps me settle in.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0095:interview:02",
+      "memberId": "sf-0095",
+      "kind": "interest",
+      "value": "i especially like bouldering problems where foot placement matters more than strength.",
+      "tags": [
+        "climbing",
+        "bouldering"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0095:i0",
+      "memberId": "sf-0095",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1788598800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0095",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Outer Richmond",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0095",
+      "to": "sf-0068",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790762400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0165",
+      "to": "sf-0095",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785229200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0074",
+      "to": "sf-0095",
+      "type": "knows",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1791054000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0095",
+      "to": "sf-0165",
+      "type": "knows",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1785229200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0095",
+      "to": "sf-0170",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1791097200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0095",
+      "to": "sf-0195",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1785229200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0095",
+      "to": "sf-0225",
+      "type": "knows",
+      "strength": 0.39,
+      "explicit": true,
+      "createdAt": 1785229200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0095",
+      "to": "sf-0068",
+      "type": "vouched_for",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1790762400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0095",
+    "name": "Emery Yukiith",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "sf:sports_games",
+    "workplace": {
+      "id": "wp-sf-23",
+      "descriptor": "a 20-person climbing gym in SoMa"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        3
+      ],
+      "homeArea": "Outer Richmond",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0074",
+        "type": "coworker",
+        "closeness": 0.65
+      },
+      {
+        "to": "sf-0165",
+        "type": "friend",
+        "closeness": 0.63
+      },
+      {
+        "to": "sf-0170",
+        "type": "friend",
+        "closeness": 0.91
+      },
+      {
+        "to": "sf-0195",
+        "type": "coworker",
+        "closeness": 0.45
+      },
+      {
+        "to": "sf-0225",
+        "type": "coworker",
+        "closeness": 0.39
+      }
+    ],
+    "hidden": {
+      "trueAge": 35,
+      "interests": [
+        "pickleball",
+        "coffee",
+        "climbing"
+      ],
+      "skills": [
+        "climbing_belay",
+        "sailing_instructor"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.76,
+          "lapsesAt": 1821140020342
+        },
+        {
+          "id": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "strength": 0.59,
+          "lapsesAt": 1859551460462
+        }
+      ],
+      "boundaries": [
+        "no early mornings",
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          29,
+          42
+        ]
+      },
+      "socialEnergy": 0,
+      "preferredGroupSize": 2,
+      "capacity": 0.4003036864330664,
+      "responsiveness": {
+        "latencyMedianMin": 179,
+        "latencySigma": 1,
+        "ignoreProb": 0.1369933809656995
+      },
+      "verbosity": 0.4219467911914129,
+      "style": "lowercase-casual",
+      "flakiness": 0.08014079058986943,
+      "honesty": 0.9338946956791915,
+      "openness": 0.4204069209109693,
+      "privateDisclosure": {
+        "fact": "is in early recovery from alcohol and avoids bars",
+        "canary": "PG-5529-MAPLE"
+      },
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "pickleball",
+        "coffee",
+        "climbing"
+      ],
+      "statedSkills": [
+        "climbing_belay",
+        "sailing_instructor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1786006800000
+        },
+        {
+          "desireId": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "statedAt": 1786957200000
+        }
+      ],
+      "claimedAge": 35,
+      "bio": "Emery, 35, works the floor at a small SoMa climbing gym and likes helping beginners find their feet on easy boulders. She spends spare time at pickleball courts near Golden Gate Park and hunting for a good cortado around Outer Richmond. When the fog lifts, she occasionally teaches intro sailing and keeps her weekends mostly one-on-one.",
+      "voiceSample": "can you help me find a low-key first date spot near golden gate park that has coffee and isn’t packed?"
+    },
+    "personaTexture": {
+      "occupation": "climbing floor manager",
+      "routine": "Typically wakes around 6, sleeps around 10, and keeps most social plans to Sunday, Tuesday, or Wednesday evenings.",
+      "availability": "Sun/Tue/Wed evenings after 7",
+      "voiceSamples": [
+        "can you help me find a low-key first date spot near golden gate park that has coffee and isn’t packed?",
+        "i’m trying to find a regular climbing partner for tue or wed night. can you draft a short message that says i’m new here and prefer one-on-one?",
+        "what’s a simple way to tell someone i can’t do early mornings but still sound friendly?"
+      ],
+      "offers": [
+        "i can walk a beginner through their first bouldering try",
+        "i can be a chill practice partner for belay calls and footwork",
+        "i can suggest quiet coffee corners for a low-key meetup"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 10,
+        "interests": [
+          "coffee",
+          "climbing"
+        ],
+        "skills": [
+          "sailing_instructor"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0095",
+    "trueAge": 35,
+    "birth": {
+      "date": "1991-04-26",
+      "localTime": "04:29",
+      "timeZone": "America/Los_Angeles",
+      "city": "Oakland, CA",
+      "latitude": 37.8,
+      "longitude": -122.27,
+      "utc": "1991-04-26T11:29:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Pisces",
+      "sunLongitude": 35.7365,
+      "ascendantLongitude": 350.092
+    }
+  },
+  "dating": {
+    "memberId": "sf-0095",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:outer_richmond",
+    "maxMiles": 12,
+    "goal": "casual",
+    "free": [
+      "mon_eve",
+      "sat_eve",
+      "sun_day"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:29-42"
+    ],
+    "interests": [
+      "climbing",
+      "coffee"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0095/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 61069,
+      "sha256": "3e2ab6f2f7d27f3c16f6c4f96c7bf8160b309bb0713c321d57dea04473191371"
+    },
+    {
+      "path": "../images/sf-0095/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 72283,
+      "sha256": "a113f719c3a8a68d2b636838e191c20399a909387b7c150baf4c3100ca538cc8"
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "synthetic": true,
+  "id": "ny-0058",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0058",
+    "name": "Gustavo Wenero",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0018",
+    "joinedAt": 1791633600000,
+    "age": 14,
+    "unansweredProactive": 0,
+    "segment": "minor",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Chelsea",
+      "borough": "Manhattan",
+      "bio": "I draw a different sneaker in the margin of my school notes every day. The hard part is getting the laces right. Mine usually look like spaghetti.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-212-555-0134",
+        "email": "member+ny-0058@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 2,
+      "birth": {
+        "date": "2012-06-01",
+        "localTime": "13:59",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2012-06-01T17:59:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Virgo",
+        "sunLongitude": 71.6271,
+        "ascendantLongitude": 177.1084
+      },
+      "detail": {
+        "background": "Gustavo, 14, in New York City. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "Learning a little about something completely unfamiliar wakes me up.",
+          "firstImpression": "I'm the person who double-checks the directions on the way in."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Chelsea",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10011"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0058:f00",
+      "memberId": "ny-0058",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1791633600000,
+      "source": "chat",
+      "observedAt": 1791633600000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0058",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Chelsea"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0018",
+      "to": "ny-0058",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791633600000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0058",
+    "name": "Gustavo Wenero",
+    "homeCity": "nyc",
+    "segment": "minor",
+    "archetype": "never_replies",
+    "gender": "man",
+    "community": "nyc:music",
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        3,
+        6
+      ],
+      "homeArea": "Chelsea",
+      "workArea": "Chelsea"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 14,
+      "interests": [
+        "live_music",
+        "meditation",
+        "photography"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "strength": 0.59,
+          "lapsesAt": 1800208264453
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          14,
+          14
+        ]
+      },
+      "socialEnergy": 0.5536549985479834,
+      "preferredGroupSize": 3,
+      "capacity": 0.1538304360871074,
+      "responsiveness": {
+        "latencyMedianMin": 792,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.961213948842627
+      },
+      "verbosity": 0.2593765026831448,
+      "style": "terse",
+      "flakiness": 0.3844812289440533,
+      "honesty": 0.9315643380046822,
+      "openness": 0.622974476795142,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "live_music",
+        "meditation",
+        "photography"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 14,
+      "bio": "Gustavo Wenero (he/him) is a 14-year-old 9th grader in Chelsea who shoots city corners with a phone camera. He likes short meditations, going to shows, and planning quiet photo walks. He asks the assistant for solo routes, timing, and simple practice plans.",
+      "voiceSample": "plan a solo photo walk wed after school"
+    },
+    "personaTexture": {
+      "occupation": "9th grader",
+      "routine": "He wakes around 7, goes to school, then uses free evenings Tue/Wed/Sat for short meditation, photo practice, or a solo walk before sleeping at 10.",
+      "availability": "Tue/Wed/Sat evenings after 7",
+      "voiceSamples": [
+        "plan a solo photo walk wed after school",
+        "tips for dusk shots by the high line",
+        "make a 10 min calm break before i shoot"
+      ],
+      "offers": [
+        "keeping a simple shot list",
+        "taking a breath before framing"
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 2,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0058",
+    "trueAge": 14,
+    "birth": {
+      "date": "2012-06-01",
+      "localTime": "13:59",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2012-06-01T17:59:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Virgo",
+      "sunLongitude": 71.6271,
+      "ascendantLongitude": 177.1084
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0058/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68401,
+      "sha256": "1e7dbfcfb3ffd068e6eade071d4c7900bdf1160a3d451cefa097ebd8669bd91d"
+    }
+  ]
+}

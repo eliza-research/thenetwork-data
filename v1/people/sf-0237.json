@@ -1,0 +1,524 @@
+{
+  "synthetic": true,
+  "id": "sf-0237",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0237",
+    "name": "Kiri Fenward",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0195",
+    "joinedAt": 1789131600000,
+    "age": 43,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790382608785,
+        "lastSyncAt": 1791685275662,
+        "observations": 0
+      },
+      {
+        "source": "personal_website",
+        "link": "found_profile",
+        "status": "pending_confirmation",
+        "subject": "self",
+        "connectedAt": 1790587985553,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Nob Hill",
+      "bio": "I live on Nob Hill and keep a stack of games ready for rainy afternoons. I'd love to dust off the wooden chess set and play a slow game across the table.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hi! Could you help me find a few over-the-board chess meetups that feel relaxed, plus a short note on what to bring?"
+        ]
+      },
+      "routine": "Her week is steady: a 6am wake-up, a midday walk near Nob Hill, and open evenings Mon, Fri, and Sat for chess, board games, or a film; she usually winds down by midnight.",
+      "availability": "Mon/Fri/Sat evenings after 7, with some Saturday afternoons open",
+      "contact": {
+        "phone": "+1-510-555-0146",
+        "email": "member+sf-0237@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 6,
+      "birth": {
+        "date": "1983-06-19",
+        "localTime": "22:44",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1983-06-20T05:44:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Aquarius",
+        "sunLongitude": 88.3555,
+        "ascendantLongitude": 303.3055
+      },
+      "detail": {
+        "background": "Kiri, 43, lives near Nob Hill. Into board games.",
+        "personality": {
+          "motivation": "I love bringing a question from one part of my life into another.",
+          "firstImpression": "I'll often come in with a slightly odd question I've been saving up."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I get to know people best when we have a repeating plan.",
+            "facetId": "sf-0237:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Nob Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0237:f00",
+      "memberId": "sf-0237",
+      "kind": "interest",
+      "value": "board games",
+      "tags": [
+        "board_games",
+        "play"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1789131600000,
+      "source": "chat",
+      "observedAt": 1789131600000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0237:f01",
+      "memberId": "sf-0237",
+      "kind": "skill",
+      "value": "rated chess player",
+      "tags": [
+        "chess_strong",
+        "chess"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789131600000,
+      "source": "chat",
+      "observedAt": 1790127936000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0237:f02",
+      "memberId": "sf-0237",
+      "kind": "fact",
+      "value": "lives near Nob Hill",
+      "tags": [
+        "neighborhood",
+        "nob_hill"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789131600000,
+      "source": "chat",
+      "observedAt": 1791124272000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0237:f03",
+      "memberId": "sf-0237",
+      "kind": "availability_pattern",
+      "value": "Mon/Fri/Sat evenings after 7, with some Saturday afternoons open",
+      "tags": [
+        "evening:mon",
+        "evening:fri",
+        "evening:sat",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789131600000,
+      "source": "chat",
+      "observedAt": 1789427807999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0237:interview:01",
+      "memberId": "sf-0237",
+      "kind": "trait",
+      "value": "I get to know people best when we have a repeating plan.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0237:i0",
+      "memberId": "sf-0237",
+      "objective": "play chess over the board",
+      "category": "hobby",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789822800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0237",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Nob Hill"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0195",
+      "to": "sf-0237",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789131600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0154",
+      "to": "sf-0237",
+      "type": "knows",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1789131600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0074",
+      "to": "sf-0237",
+      "type": "knows",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1791054000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0195",
+      "to": "sf-0237",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1789131600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0195",
+      "to": "sf-0237",
+      "type": "vouched_for",
+      "strength": 0.87,
+      "explicit": true,
+      "createdAt": 1789131600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0237",
+    "name": "Kiri Fenward",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:sports_games",
+    "routine": {
+      "wake": 6,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        5,
+        6
+      ],
+      "homeArea": "Nob Hill",
+      "workArea": "Nob Hill"
+    },
+    "relationships": [
+      {
+        "to": "ny-0154",
+        "type": "friend",
+        "closeness": 0.5
+      },
+      {
+        "to": "sf-0074",
+        "type": "friend",
+        "closeness": 0.85
+      },
+      {
+        "to": "sf-0195",
+        "type": "friend",
+        "closeness": 0.62
+      }
+    ],
+    "hidden": {
+      "trueAge": 43,
+      "interests": [
+        "chess",
+        "yoga",
+        "film",
+        "ai",
+        "board_games"
+      ],
+      "skills": [
+        "interview_practice",
+        "chess_strong"
+      ],
+      "desires": [
+        {
+          "id": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "strength": 0.72,
+          "lapsesAt": 1792929164796
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          39,
+          48
+        ]
+      },
+      "socialEnergy": 0.38111170237639264,
+      "preferredGroupSize": 3,
+      "capacity": 0.5362525964355362,
+      "responsiveness": {
+        "latencyMedianMin": 57,
+        "latencySigma": 1,
+        "ignoreProb": 0.14918969475773047
+      },
+      "verbosity": 0.4308598260471247,
+      "style": "warm",
+      "flakiness": 0.04555175771442285,
+      "honesty": 0.9189816173282452,
+      "openness": 0.5669485332485475,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "chess",
+        "yoga",
+        "film",
+        "ai",
+        "board_games"
+      ],
+      "statedSkills": [
+        "interview_practice",
+        "chess_strong"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "statedAt": 1789822800000
+        }
+      ],
+      "claimedAge": 43,
+      "bio": "Kiri is a 43-year-old AI program manager in Nob Hill who spends part of her week designing interview simulations and reviewing model outputs. She keeps a wooden chess board in her entryway, walks through Washington Square Park when she can, and prefers evenings that move at a calm pace.",
+      "voiceSample": "Hi! Could you help me find a few over-the-board chess meetups that feel relaxed, plus a short note on what to bring?"
+    },
+    "personaTexture": {
+      "occupation": "AI program manager",
+      "routine": "Her week is steady: a 6am wake-up, a midday walk near Nob Hill, and open evenings Mon, Fri, and Sat for chess, board games, or a film; she usually winds down by midnight.",
+      "availability": "Mon/Fri/Sat evenings after 7, with some Saturday afternoons open",
+      "voiceSamples": [
+        "Hi! Could you help me find a few over-the-board chess meetups that feel relaxed, plus a short note on what to bring?",
+        "Thanks. For a quiet evening, what film would you pick? I want strong visuals and a calm arc, not too much drama.",
+        "Can you sketch a Friday plan for me? Two board games, one chess idea, and a reminder to keep things easy."
+      ],
+      "offers": [
+        "I can run a short mock interview and give gentle, specific notes afterward.",
+        "I can play a casual over-the-board chess game and help review one idea from the opening.",
+        "I can suggest a low-key film or board game that fits a quiet evening."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 6,
+        "interests": [
+          "board_games"
+        ],
+        "skills": [
+          "chess_strong"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790382608785,
+          "lastSyncAt": 1791685275662,
+          "observations": 0
+        },
+        {
+          "source": "personal_website",
+          "link": "found_profile",
+          "status": "pending_confirmation",
+          "subject": "self",
+          "connectedAt": 1790587985553,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0237",
+    "trueAge": 43,
+    "birth": {
+      "date": "1983-06-19",
+      "localTime": "22:44",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1983-06-20T05:44:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Aquarius",
+      "sunLongitude": 88.3555,
+      "ascendantLongitude": 303.3055
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0237/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68214,
+      "sha256": "8c3f1af5ab40f8b1d62aac579a8ce121922fa97e979644e20ce005a7ceb1d8cb"
+    },
+    {
+      "path": "../images/sf-0237/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 83959,
+      "sha256": "ca29b9183aceef12a1903664c27f9419bbe2d5eff97345d45a62b67e25b75fe6"
+    },
+    {
+      "path": "../images/sf-0237/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 62710,
+      "sha256": "0a2298cf14e6d3fecfea43e3effaf1633a998fd590a2bd900561829bd65797ea"
+    },
+    {
+      "path": "../images/sf-0237/04.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 70879,
+      "sha256": "c0d11f87a7c619875168ff408cd9ecb5feb95a7354443286fe89ba72a22a1681"
+    }
+  ]
+}

@@ -1,0 +1,709 @@
+{
+  "synthetic": true,
+  "id": "ny-0009",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0009",
+    "name": "Sunita Yukiora",
+    "homeCity": "nyc",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0092",
+    "joinedAt": 1782216000000,
+    "age": 47,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "x",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789179008989,
+        "lastSyncAt": 1789179008989,
+        "observations": 1
+      },
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789587869214,
+        "lastSyncAt": 1791595829944,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "East Village",
+      "borough": "Manhattan",
+      "occupation": "After-school program coordinator",
+      "bio": "After the last kid leaves the program I put on electronic music and walk home through the East Village. Usually thinking about a question somebody asked at snack time.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "plan a short Tue. coffee near Tompkins Square Park. low-key.",
+          "give 2 calm electronic music ideas. short list."
+        ]
+      },
+      "routine": "Wakes at 7, sleeps at 10, and keeps Tuesday nights as the main free evening.",
+      "availability": "Tuesday nights after 7:30",
+      "contact": {
+        "phone": "+1-718-555-0109",
+        "email": "member+ny-0009@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 14,
+      "birth": {
+        "date": "1979-02-15",
+        "localTime": "08:13",
+        "timeZone": "America/New_York",
+        "city": "Baltimore, MD",
+        "latitude": 39.29,
+        "longitude": -76.61,
+        "utc": "1979-02-15T13:13:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Pisces",
+        "sunLongitude": 326.2585,
+        "ascendantLongitude": 354.2456
+      },
+      "detail": {
+        "background": "Sunita, 47, lives near East Village. Works as After-school program coordinator. Into philosophy, electronic music, specialty coffee.",
+        "personality": {
+          "motivation": "I like putting a familiar thing to an unexpected use.",
+          "firstImpression": "I tend to notice the mood of the room before I notice the names."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I prefer a little time to listen before I tell my own story.",
+            "facetId": "ny-0009:interview:01"
+          },
+          {
+            "question": "What part of specialty coffee draws you in?",
+            "answer": "I keep coming back to how the same coffee tastes at different roast levels.",
+            "facetId": "ny-0009:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "East Village",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10003"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0009:f00",
+      "memberId": "ny-0009",
+      "kind": "interest",
+      "value": "philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.77,
+      "validFrom": 1782216000000,
+      "source": "chat",
+      "observedAt": 1782216000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0009:f01",
+      "memberId": "ny-0009",
+      "kind": "interest",
+      "value": "electronic music",
+      "tags": [
+        "electronic_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1782216000000,
+      "source": "chat",
+      "observedAt": 1785771108000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0009:f02",
+      "memberId": "ny-0009",
+      "kind": "interest",
+      "value": "specialty coffee",
+      "tags": [
+        "coffee",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.85,
+      "validFrom": 1782216000000,
+      "source": "chat",
+      "observedAt": 1789326216000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0009:f03",
+      "memberId": "ny-0009",
+      "kind": "offer",
+      "value": "I can listen to a pitch and give short, sharp feedback.",
+      "tags": [
+        "pitch_feedback"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782216000000,
+      "source": "chat",
+      "observedAt": 1783272923999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0009:f04",
+      "memberId": "ny-0009",
+      "kind": "fact",
+      "value": "lives near East Village",
+      "tags": [
+        "neighborhood",
+        "east_village"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782216000000,
+      "source": "chat",
+      "observedAt": 1786828032000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0009:f05",
+      "memberId": "ny-0009",
+      "kind": "fact",
+      "value": "works as After-school program coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782216000000,
+      "source": "chat",
+      "observedAt": 1790383140000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0009:f06",
+      "memberId": "ny-0009",
+      "kind": "availability_pattern",
+      "value": "Tuesday nights after 7:30",
+      "tags": [
+        "evening:tue",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782216000000,
+      "source": "chat",
+      "observedAt": 1784329847999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0009:s07",
+      "memberId": "ny-0009",
+      "kind": "interest",
+      "value": "posts about philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.75,
+      "validFrom": 1786185500800,
+      "source": "x",
+      "observedAt": 1786185500800,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0009:s08",
+      "memberId": "ny-0009",
+      "kind": "interest",
+      "value": "listens to a lot of electronic music",
+      "tags": [
+        "electronic_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.63,
+      "validFrom": 1780949854596,
+      "source": "spotify",
+      "observedAt": 1780949854596,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0009:interview:01",
+      "memberId": "ny-0009",
+      "kind": "trait",
+      "value": "I prefer a little time to listen before I tell my own story.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0009:interview:02",
+      "memberId": "ny-0009",
+      "kind": "interest",
+      "value": "I keep coming back to how the same coffee tastes at different roast levels.",
+      "tags": [
+        "coffee",
+        "coffee_roasting"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0009:i0",
+      "memberId": "ny-0009",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to make a few new friends in the city through short, low-key meetups near East Village. (format: small_group; tags: friends)",
+      "desiredPeople": "nearby adults who like specialty coffee, electronic music, and brief conversations",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790769600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0009",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "East Village",
+        "Flushing"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0009",
+      "to": "ny-0160",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786874400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0092",
+      "to": "ny-0009",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782216000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0009",
+      "to": "ny-0015",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1785682800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0009",
+      "to": "ny-0029",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1783749600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0009",
+      "to": "ny-0142",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1782216000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0009",
+      "to": "ny-0160",
+      "type": "knows",
+      "strength": 0.87,
+      "explicit": true,
+      "createdAt": 1786874400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0009",
+      "to": "ny-0181",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1789506000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0009",
+      "to": "ny-0201",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1786712400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0009",
+      "to": "sf-0092",
+      "type": "knows",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1782216000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0009",
+      "to": "ny-0160",
+      "type": "vouched_for",
+      "strength": 0.89,
+      "explicit": true,
+      "createdAt": 1786874400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0009",
+    "name": "Sunita Yukiora",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "woman",
+    "community": "nyc:family",
+    "workplace": {
+      "id": "wp-nyc-19",
+      "descriptor": "a 600-person public elementary school in Flushing"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        2
+      ],
+      "homeArea": "East Village",
+      "workArea": "Flushing"
+    },
+    "relationships": [
+      {
+        "to": "ny-0015",
+        "type": "coworker",
+        "closeness": 0.62
+      },
+      {
+        "to": "ny-0029",
+        "type": "friend",
+        "closeness": 0.72
+      },
+      {
+        "to": "ny-0142",
+        "type": "coworker",
+        "closeness": 0.47
+      },
+      {
+        "to": "ny-0160",
+        "type": "friend",
+        "closeness": 0.87
+      },
+      {
+        "to": "ny-0181",
+        "type": "friend",
+        "closeness": 0.32
+      },
+      {
+        "to": "ny-0201",
+        "type": "coworker",
+        "closeness": 0.41
+      },
+      {
+        "to": "sf-0092",
+        "type": "friend",
+        "closeness": 0.66
+      }
+    ],
+    "hidden": {
+      "trueAge": 47,
+      "interests": [
+        "philosophy",
+        "electronic_music",
+        "coffee",
+        "parenting"
+      ],
+      "skills": [
+        "piano",
+        "pitch_feedback"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.47,
+          "lapsesAt": 1797779854471
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          39,
+          56
+        ]
+      },
+      "socialEnergy": 0.5742567533785682,
+      "preferredGroupSize": 3,
+      "capacity": 0.08555967788146436,
+      "responsiveness": {
+        "latencyMedianMin": 116,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.19533861142262143
+      },
+      "verbosity": 0.2514490781884363,
+      "style": "terse",
+      "flakiness": 0.1560892714290531,
+      "honesty": 0.9157570357201621,
+      "openness": 0.6066415030244726,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "philosophy",
+        "electronic_music",
+        "coffee",
+        "parenting"
+      ],
+      "statedSkills": [
+        "piano",
+        "pitch_feedback"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1782993600000
+        }
+      ],
+      "claimedAge": 47,
+      "bio": "Sunita (she/her) is a 47-year-old East Village parent who commutes to a 600-student public elementary school in Flushing. She makes time for specialty coffee near Tompkins Square Park, quiet electronic music, and short Tuesday evenings. She plays piano and gives blunt, useful feedback on pitch decks.",
+      "voiceSample": "plan a short Tue. coffee near Tompkins Square Park. low-key."
+    },
+    "personaTexture": {
+      "occupation": "After-school program coordinator",
+      "routine": "Wakes at 7, sleeps at 10, and keeps Tuesday nights as the main free evening.",
+      "availability": "Tuesday nights after 7:30",
+      "voiceSamples": [
+        "plan a short Tue. coffee near Tompkins Square Park. low-key.",
+        "give 2 calm electronic music ideas. short list.",
+        "remind me: no work talk. keep plans brief."
+      ],
+      "offers": [
+        "I can listen to a pitch and give short, sharp feedback.",
+        "I can share piano practice tips.",
+        "I can send a small electronic music playlist."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 14,
+        "interests": [
+          "philosophy",
+          "electronic_music",
+          "coffee"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "x",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789179008989,
+          "lastSyncAt": 1789179008989,
+          "observations": 1
+        },
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789587869214,
+          "lastSyncAt": 1791595829944,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "ny-0009:s07": {
+          "truth": "correct"
+        },
+        "ny-0009:s08": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0009",
+    "trueAge": 47,
+    "birth": {
+      "date": "1979-02-15",
+      "localTime": "08:13",
+      "timeZone": "America/New_York",
+      "city": "Baltimore, MD",
+      "latitude": 39.29,
+      "longitude": -76.61,
+      "utc": "1979-02-15T13:13:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Pisces",
+      "sunLongitude": 326.2585,
+      "ascendantLongitude": 354.2456
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0009/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67422,
+      "sha256": "6e17405ddb38d075388934712c698bf14dc2e01b5a2476a3a2d57c11fbaf08b3"
+    },
+    {
+      "path": "../images/ny-0009/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65723,
+      "sha256": "e00f3ff15e2b1bcf016371eee74808e33a33033a36b9e89f64b4fe709bd90b80"
+    }
+  ]
+}

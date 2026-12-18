@@ -1,0 +1,288 @@
+{
+  "synthetic": true,
+  "id": "sf-0013",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0013",
+    "name": "Shay Faraamba",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0108",
+    "joinedAt": 1787137200000,
+    "age": 14,
+    "unansweredProactive": 0,
+    "segment": "minor",
+    "profile": {
+      "pronouns": "they/them",
+      "neighborhood": "Nob Hill",
+      "bio": "I'm thirteen and I've started a list of the steepest streets on Nob Hill. My legs would like to file a formal complaint about the amount of research involved.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-628-555-0155",
+        "email": "member+sf-0013@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 3,
+      "birth": {
+        "date": "2012-02-03",
+        "localTime": "09:13",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "2012-02-03T17:13:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Pisces",
+        "sunLongitude": 314.2713,
+        "ascendantLongitude": 358.5618
+      },
+      "detail": {
+        "background": "Shay, 14, in San Francisco. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "I keep trying to find a simpler way for people to share what they know.",
+          "firstImpression": "I'm a bit of a daydreamer until someone starts telling a story."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Nob Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0013:f00",
+      "memberId": "sf-0013",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1787137200000,
+      "source": "chat",
+      "observedAt": 1787137200000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0013",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Nob Hill"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0108",
+      "to": "sf-0013",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787137200000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0013",
+    "name": "Shay Faraamba",
+    "homeCity": "sf",
+    "segment": "minor",
+    "archetype": "never_replies",
+    "gender": "nonbinary",
+    "community": "sf:sports_games",
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1
+      ],
+      "homeArea": "Nob Hill",
+      "workArea": "Nob Hill"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 14,
+      "interests": [
+        "coffee",
+        "dogs",
+        "photography",
+        "urbanism",
+        "pickleball",
+        "chess"
+      ],
+      "skills": [
+        "chess_strong"
+      ],
+      "desires": [
+        {
+          "id": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "strength": 0.41,
+          "lapsesAt": 1802871236496
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          14,
+          14
+        ]
+      },
+      "socialEnergy": 0.2650069660602229,
+      "preferredGroupSize": 3,
+      "capacity": 0.1547327626070658,
+      "responsiveness": {
+        "latencyMedianMin": 714,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.9203689802336991
+      },
+      "verbosity": 0.0072324451055817,
+      "style": "sarcastic",
+      "flakiness": 0.41073170294083305,
+      "honesty": 0.85,
+      "openness": 0.27400225921494925,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "coffee",
+        "dogs",
+        "photography",
+        "urbanism",
+        "pickleball",
+        "chess"
+      ],
+      "statedSkills": [
+        "chess_strong"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "statedAt": 1787569200000
+        }
+      ],
+      "claimedAge": 14,
+      "bio": "Shay is a 14-year-old 9th grader in Nob Hill who collects photos of dogs, streetcar wires, and tiny apartment signs. They take their chess rating seriously and ask a lot of sharp questions about housing, coffee, and why the sidewalk is the way it is.",
+      "voiceSample": "otc. tragic."
+    },
+    "personaTexture": {
+      "occupation": "9th grader",
+      "routine": "Wakes around 6 for school, then does chess homework and photography walks. Keeps Sunday and Monday evenings for solo OTC practice, dog pics, and decaf coffee experiments.",
+      "availability": "Sun/Mon evenings, 6–10",
+      "voiceSamples": [
+        "otc. tragic.",
+        "tactics. quick.",
+        "dog pic. roast."
+      ],
+      "offers": [
+        "rated chess play",
+        "street photography of dogs and urban details"
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 3,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0013",
+    "trueAge": 14,
+    "birth": {
+      "date": "2012-02-03",
+      "localTime": "09:13",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "2012-02-03T17:13:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Pisces",
+      "sunLongitude": 314.2713,
+      "ascendantLongitude": 358.5618
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0013/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 71906,
+      "sha256": "392da7e25097437b9922a393d102eb13a2c949f4469fc1cc0e9711c8437b2d4a"
+    }
+  ]
+}

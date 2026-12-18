@@ -1,0 +1,501 @@
+{
+  "synthetic": true,
+  "id": "sf-0021",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0021",
+    "name": "Lucia Venaki",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0165",
+    "joinedAt": 1783209600000,
+    "age": 32,
+    "unansweredProactive": 2,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Dogpatch",
+      "bio": "I write little mysteries set in Dogpatch ✍️ Lately I've wanted to take a camera along and collect clues from the old painted doors and the shapes of their shadows.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": [
+          "plan 📷 walk?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-415-555-0132",
+        "email": "member+sf-0021@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 6,
+      "birth": {
+        "date": "1994-03-11",
+        "localTime": "06:00",
+        "timeZone": "America/Chicago",
+        "city": "Austin, TX",
+        "latitude": 30.27,
+        "longitude": -97.74,
+        "utc": "1994-03-11T12:00:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Pisces",
+        "sunLongitude": 350.6807,
+        "ascendantLongitude": 333.1099
+      },
+      "detail": {
+        "background": "Lucia, 32, lives near Dogpatch. Into writing.",
+        "personality": {
+          "motivation": "I find it easier to describe a memory through color or sound.",
+          "firstImpression": "I tend to notice the mood of the room before I notice the names."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I get to know people best when we have a repeating plan.",
+            "facetId": "sf-0021:interview:01"
+          },
+          {
+            "question": "What part of writing draws you in?",
+            "answer": "I keep coming back to short stories told from an unexpected point of view.",
+            "facetId": "sf-0021:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Dogpatch",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94107"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0021:f00",
+      "memberId": "sf-0021",
+      "kind": "interest",
+      "value": "writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1783209600000,
+      "source": "chat",
+      "observedAt": 1783209600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0021:f01",
+      "memberId": "sf-0021",
+      "kind": "fact",
+      "value": "lives near Dogpatch",
+      "tags": [
+        "neighborhood",
+        "dogpatch"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783209600000,
+      "source": "chat",
+      "observedAt": 1786397076000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0021:interview:01",
+      "memberId": "sf-0021",
+      "kind": "trait",
+      "value": "I get to know people best when we have a repeating plan.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0021:interview:02",
+      "memberId": "sf-0021",
+      "kind": "interest",
+      "value": "I keep coming back to short stories told from an unexpected point of view.",
+      "tags": [
+        "writing",
+        "short_fiction"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0021:i0",
+      "memberId": "sf-0021",
+      "objective": "go on photo walks",
+      "category": "hobby",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1784160000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0021",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Dogpatch"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0165",
+      "to": "sf-0021",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783209600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0021",
+      "to": "sf-0132",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1785333600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0021",
+      "to": "sf-0152",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1783209600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0021",
+      "to": "sf-0165",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1783209600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0021",
+      "to": "sf-0238",
+      "type": "knows",
+      "strength": 0.35,
+      "explicit": true,
+      "createdAt": 1783242000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0021",
+      "to": "sf-0132",
+      "type": "vouched_for",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1786111200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0165",
+      "to": "sf-0021",
+      "type": "vouched_for",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1783209600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0021",
+    "name": "Lucia Venaki",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "never_replies",
+    "gender": "woman",
+    "community": "sf:ideas_civic",
+    "routine": {
+      "wake": 9,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        3,
+        6
+      ],
+      "homeArea": "Dogpatch",
+      "workArea": "Dogpatch"
+    },
+    "relationships": [
+      {
+        "to": "sf-0132",
+        "type": "friend",
+        "closeness": 0.49
+      },
+      {
+        "to": "sf-0152",
+        "type": "friend",
+        "closeness": 0.42
+      },
+      {
+        "to": "sf-0165",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "sf-0238",
+        "type": "friend",
+        "closeness": 0.35
+      }
+    ],
+    "hidden": {
+      "trueAge": 32,
+      "interests": [
+        "gardening",
+        "photography",
+        "writing",
+        "dogs",
+        "meditation"
+      ],
+      "skills": [
+        "writing_editor",
+        "photography_pro"
+      ],
+      "desires": [
+        {
+          "id": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "strength": 0.41,
+          "lapsesAt": 1807101857878
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.55,
+          "lapsesAt": 1787351011518
+        }
+      ],
+      "boundaries": [
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          28,
+          37
+        ]
+      },
+      "socialEnergy": 0.2763812249488442,
+      "preferredGroupSize": 3,
+      "capacity": 0,
+      "responsiveness": {
+        "latencyMedianMin": 592,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.9487896210519167
+      },
+      "verbosity": 0.008690647526133313,
+      "style": "emoji-heavy",
+      "flakiness": 0.395484150725855,
+      "honesty": 0.9661064759595319,
+      "openness": 0.4213647739387596,
+      "privateDisclosure": {
+        "fact": "is grieving a parent who died this spring",
+        "canary": "WT-6312-COBALT"
+      },
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "gardening",
+        "photography",
+        "writing",
+        "dogs",
+        "meditation"
+      ],
+      "statedSkills": [
+        "writing_editor",
+        "photography_pro"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "statedAt": 1784160000000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1783900800000
+        }
+      ],
+      "claimedAge": 32,
+      "bio": "Lucia, 32, lives in Dogpatch and shoots natural-light portraits around Golden Gate Park. She also edits short-form writing for local makers. She is often mid-project, so she replies in bursts.",
+      "voiceSample": "plan 📷 walk?"
+    },
+    "personaTexture": {
+      "occupation": "portrait photographer & copy editor",
+      "routine": "She wakes around 9 and sleeps by 11. Sun, Wed, and Sat evenings are her open blocks for photo walks or moving the couch.",
+      "availability": "Sun/Wed/Sat evenings, usually 7-10",
+      "voiceSamples": [
+        "plan 📷 walk?",
+        "need 🛋️ hands",
+        "quiet 🌿 spot?"
+      ],
+      "offers": [
+        "I can proofread a short bio",
+        "I can shoot a quick portrait set",
+        "I can help plan a quiet walk"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 6,
+        "interests": [
+          "writing"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0021",
+    "trueAge": 32,
+    "birth": {
+      "date": "1994-03-11",
+      "localTime": "06:00",
+      "timeZone": "America/Chicago",
+      "city": "Austin, TX",
+      "latitude": 30.27,
+      "longitude": -97.74,
+      "utc": "1994-03-11T12:00:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Pisces",
+      "sunLongitude": 350.6807,
+      "ascendantLongitude": 333.1099
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0021/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59478,
+      "sha256": "09a5f94eb5de54447cf90bc64a3e67cab4b5a3dbd54e093177b4a83e6223016d"
+    },
+    {
+      "path": "../images/sf-0021/02.jpg",
+      "kind": "candid",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 76160,
+      "sha256": "f0d6329980687602a6d6ca3b6f09ad8489aa4c508c3376a2caef6189756a2f8d"
+    },
+    {
+      "path": "../images/sf-0021/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 78127,
+      "sha256": "8b6b978c5b8f35eb2638741a70391b8af24dab725bcc06038991c889dedeb164"
+    }
+  ]
+}

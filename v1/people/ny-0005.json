@@ -1,0 +1,809 @@
+{
+  "synthetic": true,
+  "id": "ny-0005",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0005",
+    "name": "Bilal Peravale",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0223",
+    "joinedAt": 1786582800000,
+    "age": 26,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788574804838,
+        "lastSyncAt": 1788574804838,
+        "observations": 3
+      },
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787966866935,
+        "lastSyncAt": 1791705891949,
+        "observations": 4
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Financial District",
+      "borough": "Manhattan",
+      "occupation": "Product designer",
+      "bio": "The best design lesson I've had lately came from watching a friend try to read a game token upside down. I'd love to try making a set in clay.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hey, can you help me find a beginner pottery class near Tribeca for this Sunday?",
+          "I’m thinking of a simple dinner for four—could you suggest a menu I can prep on Wednesday?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-917-555-0123",
+        "email": "member+ny-0005@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 16,
+      "birth": {
+        "date": "2000-06-16",
+        "localTime": "13:15",
+        "timeZone": "America/Chicago",
+        "city": "Chicago, IL",
+        "latitude": 41.88,
+        "longitude": -87.63,
+        "utc": "2000-06-16T18:15:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Libra",
+        "sunLongitude": 85.8869,
+        "ascendantLongitude": 181.1305
+      },
+      "detail": {
+        "background": "Bilal, 26, lives near Financial District. Works as Product designer. Into board games.",
+        "personality": {
+          "motivation": "Learning a little about something completely unfamiliar wakes me up.",
+          "firstImpression": "I often ask what everyone else feels like doing first."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like having a regular time on the calendar.",
+            "facetId": "ny-0005:interview:01"
+          },
+          {
+            "question": "What part of board games draws you in?",
+            "answer": "I'm curious about cooperative board games we can learn in a practice round.",
+            "facetId": "ny-0005:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Financial District",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10005"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0005:f00",
+      "memberId": "ny-0005",
+      "kind": "interest",
+      "value": "board games",
+      "tags": [
+        "board_games",
+        "play"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1786582800000,
+      "source": "chat",
+      "observedAt": 1786582800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0005:f01",
+      "memberId": "ny-0005",
+      "kind": "skill",
+      "value": "throws pottery",
+      "tags": [
+        "pottery_wheel",
+        "ceramics"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786582800000,
+      "source": "chat",
+      "observedAt": 1788522192000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0005:f02",
+      "memberId": "ny-0005",
+      "kind": "offer",
+      "value": "host a small, low-key dinner",
+      "tags": [
+        "hosting",
+        "host"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786582800000,
+      "source": "chat",
+      "observedAt": 1790461584000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0005:f03",
+      "memberId": "ny-0005",
+      "kind": "boundary",
+      "value": "I don’t do loud venues.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786582800000,
+      "source": "chat",
+      "observedAt": 1787159375999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0005:f04",
+      "memberId": "ny-0005",
+      "kind": "fact",
+      "value": "lives near Financial District",
+      "tags": [
+        "neighborhood",
+        "financial_district"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786582800000,
+      "source": "chat",
+      "observedAt": 1789098768000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0005:f05",
+      "memberId": "ny-0005",
+      "kind": "fact",
+      "value": "works as Product designer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786582800000,
+      "source": "chat",
+      "observedAt": 1791038160000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0005:s06",
+      "memberId": "ny-0005",
+      "kind": "fact",
+      "value": "works as associate consultant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.73,
+      "validFrom": 1745012307947,
+      "source": "linkedin",
+      "observedAt": 1745012307947,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0005:s07",
+      "memberId": "ny-0005",
+      "kind": "fact",
+      "value": "employer type: law firm",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.7,
+      "validFrom": 1729897162268,
+      "source": "linkedin",
+      "observedAt": 1729897162268,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0005:s08",
+      "memberId": "ny-0005",
+      "kind": "fact",
+      "value": "mid-level career stage",
+      "tags": [
+        "seniority:mid"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.79,
+      "validFrom": 1777074624781,
+      "source": "linkedin",
+      "observedAt": 1777074624781,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0005:s09",
+      "memberId": "ny-0005",
+      "kind": "interest",
+      "value": "subscribes to newsletters about cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.63,
+      "validFrom": 1781439071775,
+      "source": "gmail",
+      "observedAt": 1781439071775,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0005:s10",
+      "memberId": "ny-0005",
+      "kind": "interest",
+      "value": "receipts suggest a board games habit",
+      "tags": [
+        "board_games",
+        "play"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.58,
+      "validFrom": 1786260053267,
+      "source": "gmail",
+      "observedAt": 1786260053267,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0005:s11",
+      "memberId": "ny-0005",
+      "kind": "interest",
+      "value": "receipts suggest a specialty coffee habit",
+      "tags": [
+        "coffee",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.46,
+      "validFrom": 1783502388874,
+      "source": "gmail",
+      "observedAt": 1783502388874,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0005:s12",
+      "memberId": "ny-0005",
+      "kind": "interest",
+      "value": "buys tickets for film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.75,
+      "validFrom": 1782441359859,
+      "source": "gmail",
+      "observedAt": 1782441359859,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0005:interview:01",
+      "memberId": "ny-0005",
+      "kind": "trait",
+      "value": "I like having a regular time on the calendar.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0005:interview:02",
+      "memberId": "ny-0005",
+      "kind": "interest",
+      "value": "I'm curious about cooperative board games we can learn in a practice round.",
+      "tags": [
+        "board_games",
+        "cooperative_games"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0005:i0",
+      "memberId": "ny-0005",
+      "objective": "try ceramics",
+      "category": "growth",
+      "details": "I want to try ceramics by taking a beginner wheel-throwing class soon. (format: small_group; tags: ceramics,pottery_wheel,ceramics)",
+      "desiredPeople": "curious beginners who like slow, hands-on pottery sessions",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789779600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0005",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Financial District",
+        "Tribeca"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0223",
+      "to": "ny-0005",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786582800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0005",
+      "to": "ny-0010",
+      "type": "knows",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1786582800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0005",
+      "to": "ny-0015",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1786582800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0005",
+      "to": "ny-0027",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1788955200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0005",
+      "to": "ny-0122",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1791410400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0005",
+      "to": "ny-0132",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1786582800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0005",
+      "to": "ny-0139",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1791140400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0005",
+      "to": "ny-0178",
+      "type": "knows",
+      "strength": 0.67,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0005",
+      "to": "ny-0223",
+      "type": "knows",
+      "strength": 0.8,
+      "explicit": true,
+      "createdAt": 1786582800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0005",
+      "to": "ny-0015",
+      "type": "vouched_for",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1787274000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0223",
+      "to": "ny-0005",
+      "type": "vouched_for",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1786582800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0005",
+    "name": "Bilal Peravale",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "nyc:arts",
+    "workplace": {
+      "id": "wp-nyc-07",
+      "descriptor": "a 20-person design studio in Tribeca"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "homeArea": "Financial District",
+      "workArea": "Tribeca"
+    },
+    "relationships": [
+      {
+        "to": "ny-0010",
+        "type": "friend",
+        "closeness": 0.85
+      },
+      {
+        "to": "ny-0015",
+        "type": "friend",
+        "closeness": 0.74
+      },
+      {
+        "to": "ny-0027",
+        "type": "coworker",
+        "closeness": 0.69
+      },
+      {
+        "to": "ny-0122",
+        "type": "coworker",
+        "closeness": 0.41
+      },
+      {
+        "to": "ny-0132",
+        "type": "friend",
+        "closeness": 0.91
+      },
+      {
+        "to": "ny-0139",
+        "type": "coworker",
+        "closeness": 0.57
+      },
+      {
+        "to": "ny-0178",
+        "type": "coworker",
+        "closeness": 0.67
+      },
+      {
+        "to": "ny-0223",
+        "type": "friend",
+        "closeness": 0.8
+      }
+    ],
+    "hidden": {
+      "trueAge": 26,
+      "interests": [
+        "film",
+        "ceramics",
+        "volunteering",
+        "board_games",
+        "cooking"
+      ],
+      "skills": [
+        "pottery_wheel",
+        "hosting"
+      ],
+      "desires": [
+        {
+          "id": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "strength": 0.46,
+          "lapsesAt": 1806013355113
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights",
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          18,
+          34
+        ]
+      },
+      "socialEnergy": 0.548459478762403,
+      "preferredGroupSize": 3,
+      "capacity": 0.6180671117648582,
+      "responsiveness": {
+        "latencyMedianMin": 32,
+        "latencySigma": 1,
+        "ignoreProb": 0.1062326677309409
+      },
+      "verbosity": 0.39388090060816877,
+      "style": "warm",
+      "flakiness": 0.03995472964312805,
+      "honesty": 0.7644359437399544,
+      "openness": 0.5155572630368062,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "volunteering",
+        "ceramics",
+        "board_games",
+        "cooking",
+        "pickleball"
+      ],
+      "statedSkills": [
+        "pottery_wheel",
+        "hosting",
+        "drums"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "statedAt": 1787187600000
+        }
+      ],
+      "claimedAge": 26,
+      "bio": "Bilal is a 26-year-old product designer at a 20-person Tribeca studio, where he refines client workflows between usability notes. He lives in the Financial District with a quiet routine centered on pottery, low-key dinners, and occasional pickup games of pickleball. On Sunday mornings he likes to find a slow studio session or a board-game table before the week starts.",
+      "voiceSample": "Hey, can you help me find a beginner pottery class near Tribeca for this Sunday?"
+    },
+    "personaTexture": {
+      "occupation": "Product designer",
+      "routine": "He wakes around 8 a.m., works in Tribeca, and keeps Sunday, Tuesday, Thursday, and Friday evenings for dinners, board games, or pottery practice. He aims to be in bed by 10 p.m.",
+      "availability": "Sun/Tue/Thu/Fri evenings, weeknights before 9",
+      "voiceSamples": [
+        "Hey, can you help me find a beginner pottery class near Tribeca for this Sunday?",
+        "I’m thinking of a simple dinner for four—could you suggest a menu I can prep on Wednesday?",
+        "Can you plan a quiet board-game night for Thursday? Nothing too loud, please. Thanks!"
+      ],
+      "offers": [
+        "host a small, low-key dinner",
+        "run a board-game night for a mixed group",
+        "share beginner pottery tips"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 16,
+        "interests": [
+          "board_games"
+        ],
+        "skills": [
+          "pottery_wheel"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788574804838,
+          "lastSyncAt": 1788574804838,
+          "observations": 3
+        },
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787966866935,
+          "lastSyncAt": 1791705891949,
+          "observations": 4
+        }
+      ],
+      "observationTruth": {
+        "ny-0005:s06": {
+          "truth": "stale",
+          "note": "profile not updated since an old job"
+        },
+        "ny-0005:s07": {
+          "truth": "stale",
+          "note": "previous employer"
+        },
+        "ny-0005:s08": {
+          "truth": "correct"
+        },
+        "ny-0005:s09": {
+          "truth": "correct"
+        },
+        "ny-0005:s10": {
+          "truth": "correct"
+        },
+        "ny-0005:s11": {
+          "truth": "wrong_inference",
+          "note": "gift purchase read as their own hobby"
+        },
+        "ny-0005:s12": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0005",
+    "trueAge": 26,
+    "birth": {
+      "date": "2000-06-16",
+      "localTime": "13:15",
+      "timeZone": "America/Chicago",
+      "city": "Chicago, IL",
+      "latitude": 41.88,
+      "longitude": -87.63,
+      "utc": "2000-06-16T18:15:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Libra",
+      "sunLongitude": 85.8869,
+      "ascendantLongitude": 181.1305
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0005/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67961,
+      "sha256": "7f95e7ac64aa69f2d1aabcb1fc059edeec9dc213e0088f916db51825c045cc54"
+    }
+  ]
+}

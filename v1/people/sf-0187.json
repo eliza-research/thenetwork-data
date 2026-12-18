@@ -1,0 +1,958 @@
+{
+  "synthetic": true,
+  "id": "sf-0187",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0187",
+    "name": "Thabo Rosthorne",
+    "homeCity": "sf",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "hobby"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0081",
+    "joinedAt": 1788778800000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "strava",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791019915602,
+        "lastSyncAt": 1791650276107,
+        "observations": 2
+      },
+      {
+        "source": "github",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790436011589,
+        "lastSyncAt": 1791763480940,
+        "observations": 0
+      },
+      {
+        "source": "ai_memory",
+        "link": "paste",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789475513325,
+        "lastSyncAt": 1789475513325,
+        "observations": 2
+      },
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789873082207,
+        "lastSyncAt": 1791689324878,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Russian Hill",
+      "occupation": "Bike Shop Repair Lead",
+      "bio": "I lead repairs at a bike shop on Russian Hill. I hike with rock songs stuck in my head and come back with half a page of lyrics and another idea for a band.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey can you lock in the couch move for Wednesday evening? I need it before 9, and if we can keep it to two people and one careful trip down the Russian Hill stairs, that would be great — also remind me to grab the door mat so we don’t bend the corner",
+          "random planning brain: I want to scout two possible band practices, one Thursday before 9 and one Saturday after 6? Can you make a short list of options and remind me I’m bringing song ideas, not an amp? I’d love to have a clear yes/no by tonight",
+          "can you also keep a little checklist for my writing night: take the dog to the park at 7:30, pick a climate-tech song hook, and text me a gentle reminder at 8:50 to pack up before I sleep at 11? if the dog meetup group asks for Saturday, nudge me to say yes if I’m free"
+        ]
+      },
+      "routine": "He wakes around 7, works shop mornings, and saves his biggest yeses for Sunday, Wednesday, Thursday, and Saturday evenings. He usually sleeps by 11 and keeps the other weeknights soft and early.",
+      "availability": "before 9 on weeknights; Sunday, Wednesday, Thursday, and Saturday evenings",
+      "contact": {
+        "phone": "+1-628-555-0159",
+        "email": "member+sf-0187@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 160,
+      "birth": {
+        "date": "1997-04-07",
+        "localTime": "00:59",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1997-04-07T07:59:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Sagittarius",
+        "sunLongitude": 17.5432,
+        "ascendantLongitude": 264.0021
+      },
+      "detail": {
+        "background": "Thabo is a 29-year-old Russian Hill neighbor who leads repairs at a 35-person SoMa bike shop and usually spends Wednesday nights testing new climbing routes near Twin Peaks. He says yes quickly to dog meetups, climate-tech brainstorming, and hiking side quests, and he keeps a notebook of rock lyrics in his work bag. He’s hunting for a small band lineup that can carry his singing and keep first rehearsals low-key.",
+        "personality": {
+          "motivation": "I like being the first to try something, even if I look silly.",
+          "firstImpression": "I'm apt to ask about the most interesting thing you saw on the way over."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like knowing what we'll do and roughly how long it'll take.",
+            "facetId": "sf-0187:interview:01"
+          },
+          {
+            "question": "What part of writing draws you in?",
+            "answer": "Lately I've been into short stories told from an unexpected point of view.",
+            "facetId": "sf-0187:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Russian Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0187:f00",
+      "memberId": "sf-0187",
+      "kind": "interest",
+      "value": "rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.76,
+      "validFrom": 1788778800000,
+      "source": "chat",
+      "observedAt": 1788778800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0187:f01",
+      "memberId": "sf-0187",
+      "kind": "interest",
+      "value": "dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1788778800000,
+      "source": "chat",
+      "observedAt": 1789905672000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0187:f02",
+      "memberId": "sf-0187",
+      "kind": "interest",
+      "value": "climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.7,
+      "validFrom": 1788778800000,
+      "source": "chat",
+      "observedAt": 1791032544000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0187:f03",
+      "memberId": "sf-0187",
+      "kind": "interest",
+      "value": "writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1788778800000,
+      "source": "chat",
+      "observedAt": 1789113815999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0187:f04",
+      "memberId": "sf-0187",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1788778800000,
+      "source": "chat",
+      "observedAt": 1790240688000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0187:f05",
+      "memberId": "sf-0187",
+      "kind": "skill",
+      "value": "sings",
+      "tags": [
+        "vocals",
+        "rock_music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788778800000,
+      "source": "chat",
+      "observedAt": 1791367560000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0187:f06",
+      "memberId": "sf-0187",
+      "kind": "offer",
+      "value": "I can be a fast second pair of hands for a couch, bike, or plant move.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788778800000,
+      "source": "chat",
+      "observedAt": 1789448831999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0187:f07",
+      "memberId": "sf-0187",
+      "kind": "offer",
+      "value": "I can bring a dog to a park hangout and keep the afternoon friendly.",
+      "tags": [
+        "dogs"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788778800000,
+      "source": "chat",
+      "observedAt": 1790575703999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0187:f08",
+      "memberId": "sf-0187",
+      "kind": "offer",
+      "value": "I can draft a simple setlist and lyric outline for a first band rehearsal.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788778800000,
+      "source": "chat",
+      "observedAt": 1791702576000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0187:f09",
+      "memberId": "sf-0187",
+      "kind": "boundary",
+      "value": "I’m out after 9pm on weeknights.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788778800000,
+      "source": "chat",
+      "observedAt": 1789783848000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0187:f10",
+      "memberId": "sf-0187",
+      "kind": "boundary",
+      "value": "I’m not doing loud venue plans right now.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788778800000,
+      "source": "chat",
+      "observedAt": 1790910720000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0187:f11",
+      "memberId": "sf-0187",
+      "kind": "fact",
+      "value": "lives near Russian Hill",
+      "tags": [
+        "neighborhood",
+        "russian_hill"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788778800000,
+      "source": "chat",
+      "observedAt": 1788991992000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0187:f12",
+      "memberId": "sf-0187",
+      "kind": "fact",
+      "value": "works as Bike Shop Repair Lead",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788778800000,
+      "source": "chat",
+      "observedAt": 1790118863999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0187:f13",
+      "memberId": "sf-0187",
+      "kind": "availability_pattern",
+      "value": "before 9 on weeknights; Sunday, Wednesday, Thursday, and Saturday evenings",
+      "tags": [
+        "evening:sun",
+        "evening:wed",
+        "evening:thu",
+        "evening:sat",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788778800000,
+      "source": "chat",
+      "observedAt": 1791245735999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0187:s14",
+      "memberId": "sf-0187",
+      "kind": "fact",
+      "value": "hiking routes start around Russian Hill",
+      "tags": [
+        "place",
+        "russian_hill"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.66,
+      "validFrom": 1791283697076,
+      "source": "strava",
+      "observedAt": 1791283697076,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0187:s15",
+      "memberId": "sf-0187",
+      "kind": "availability_pattern",
+      "value": "usually hiking around 7am on weekdays",
+      "tags": [
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1786109966504,
+      "source": "strava",
+      "observedAt": 1786109966504,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0187:s16",
+      "memberId": "sf-0187",
+      "kind": "interest",
+      "value": "assistant memory mentions dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1785749355193,
+      "source": "ai_memory",
+      "observedAt": 1785749355193,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0187:s17",
+      "memberId": "sf-0187",
+      "kind": "goal",
+      "value": "wants to start a rock band",
+      "tags": [
+        "rock_music",
+        "guitar",
+        "drums",
+        "bass",
+        "vocals",
+        "band"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1775410704001,
+      "source": "ai_memory",
+      "observedAt": 1775410704001,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0187:s18",
+      "memberId": "sf-0187",
+      "kind": "interest",
+      "value": "listens to a lot of rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1790996023125,
+      "source": "spotify",
+      "observedAt": 1790996023125,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0187:interview:01",
+      "memberId": "sf-0187",
+      "kind": "trait",
+      "value": "I like knowing what we'll do and roughly how long it'll take.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0187:interview:02",
+      "memberId": "sf-0187",
+      "kind": "interest",
+      "value": "Lately I've been into short stories told from an unexpected point of view.",
+      "tags": [
+        "writing",
+        "short_fiction"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0187:i0",
+      "memberId": "sf-0187",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need one or two steady people to help move my couch from Russian Hill to my new spot before 9pm this week, ideally with a clear plan for the stairs. (format: small_group; tags: moving_help)",
+      "desiredPeople": "a patient helper who can lift, walk, and keep up with a short timeline",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791370800000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0187:i1",
+      "memberId": "sf-0187",
+      "objective": "start a rock band",
+      "category": "hobby",
+      "details": "I want to start a small rock band where I can sing, test a few songs I’m writing, and keep the first rehearsals at a calm, non-venue-y level. (format: small_group; tags: rock_music,guitar,drums,bass,vocals,band)",
+      "desiredPeople": "musicians who like rock writing and are okay with a low-pressure first meet",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789815600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0187",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Russian Hill",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0081",
+      "to": "sf-0187",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788778800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0081",
+      "to": "sf-0187",
+      "type": "knows",
+      "strength": 0.8,
+      "explicit": true,
+      "createdAt": 1788778800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0091",
+      "to": "sf-0187",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1790301600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0103",
+      "to": "sf-0187",
+      "type": "knows",
+      "strength": 0.97,
+      "explicit": true,
+      "createdAt": 1788778800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0126",
+      "to": "sf-0187",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1788778800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0135",
+      "to": "sf-0187",
+      "type": "knows",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1788778800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0141",
+      "to": "sf-0187",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1791673200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0187",
+      "to": "sf-0223",
+      "type": "knows",
+      "strength": 0.54,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0081",
+      "to": "sf-0187",
+      "type": "vouched_for",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1788778800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0187",
+    "name": "Thabo Rosthorne",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "very_active",
+    "gender": "man",
+    "community": "sf:outdoors",
+    "workplace": {
+      "id": "wp-sf-25",
+      "descriptor": "a 35-person bike shop in SoMa"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        3,
+        4,
+        6
+      ],
+      "homeArea": "Russian Hill",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0081",
+        "type": "friend",
+        "closeness": 0.8
+      },
+      {
+        "to": "sf-0091",
+        "type": "friend",
+        "closeness": 0.56
+      },
+      {
+        "to": "sf-0103",
+        "type": "friend",
+        "closeness": 0.97
+      },
+      {
+        "to": "sf-0126",
+        "type": "coworker",
+        "closeness": 0.73
+      },
+      {
+        "to": "sf-0135",
+        "type": "friend",
+        "closeness": 0.78
+      },
+      {
+        "to": "sf-0141",
+        "type": "coworker",
+        "closeness": 0.49
+      },
+      {
+        "to": "sf-0223",
+        "type": "coworker",
+        "closeness": 0.54
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "rock_music",
+        "dogs",
+        "climate_tech",
+        "writing",
+        "hiking"
+      ],
+      "skills": [
+        "vocals"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.6,
+          "lapsesAt": 1792688668700
+        },
+        {
+          "id": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "strength": 0.86,
+          "lapsesAt": 1798946185441
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights",
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          21,
+          36
+        ]
+      },
+      "socialEnergy": 0.7867018081878809,
+      "preferredGroupSize": 4,
+      "capacity": 0.8192387956063715,
+      "responsiveness": {
+        "latencyMedianMin": 11,
+        "latencySigma": 0.8,
+        "ignoreProb": 0.03080809485542879
+      },
+      "verbosity": 0.8573546271009475,
+      "style": "chatty",
+      "flakiness": 0.07071144147913239,
+      "honesty": 0.9244712628773414,
+      "openness": 0.9732185378467684,
+      "trips": [],
+      "richness": "very_rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "rock_music",
+        "dogs",
+        "climate_tech",
+        "writing",
+        "hiking"
+      ],
+      "statedSkills": [
+        "vocals"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1788778800000
+        },
+        {
+          "desireId": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "statedAt": 1789815600000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Thabo is a 29-year-old Russian Hill neighbor who leads repairs at a 35-person SoMa bike shop and usually spends Wednesday nights testing new climbing routes near Twin Peaks. He says yes quickly to dog meetups, climate-tech brainstorming, and hiking side quests, and he keeps a notebook of rock lyrics in his work bag. He’s hunting for a small band lineup that can carry his singing and keep first rehearsals low-key.",
+      "voiceSample": "hey can you lock in the couch move for Wednesday evening? I need it before 9, and if we can keep it to two people and one careful trip down the Russian Hill stairs, that would be great — also remind me to grab the door mat so we don’t bend the corner"
+    },
+    "personaTexture": {
+      "occupation": "Bike Shop Repair Lead",
+      "routine": "He wakes around 7, works shop mornings, and saves his biggest yeses for Sunday, Wednesday, Thursday, and Saturday evenings. He usually sleeps by 11 and keeps the other weeknights soft and early.",
+      "availability": "before 9 on weeknights; Sunday, Wednesday, Thursday, and Saturday evenings",
+      "voiceSamples": [
+        "hey can you lock in the couch move for Wednesday evening? I need it before 9, and if we can keep it to two people and one careful trip down the Russian Hill stairs, that would be great — also remind me to grab the door mat so we don’t bend the corner",
+        "random planning brain: I want to scout two possible band practices, one Thursday before 9 and one Saturday after 6? Can you make a short list of options and remind me I’m bringing song ideas, not an amp? I’d love to have a clear yes/no by tonight",
+        "can you also keep a little checklist for my writing night: take the dog to the park at 7:30, pick a climate-tech song hook, and text me a gentle reminder at 8:50 to pack up before I sleep at 11? if the dog meetup group asks for Saturday, nudge me to say yes if I’m free"
+      ],
+      "offers": [
+        "I can be a fast second pair of hands for a couch, bike, or plant move.",
+        "I can bring a dog to a park hangout and keep the afternoon friendly.",
+        "I can draft a simple setlist and lyric outline for a first band rehearsal."
+      ]
+    },
+    "knowledge": {
+      "richness": "very_rich",
+      "chat": {
+        "messages": 160,
+        "interests": [
+          "rock_music",
+          "dogs",
+          "climate_tech",
+          "writing",
+          "hiking"
+        ],
+        "skills": [
+          "vocals"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "strava",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791019915602,
+          "lastSyncAt": 1791650276107,
+          "observations": 2
+        },
+        {
+          "source": "github",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790436011589,
+          "lastSyncAt": 1791763480940,
+          "observations": 0
+        },
+        {
+          "source": "ai_memory",
+          "link": "paste",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789475513325,
+          "lastSyncAt": 1789475513325,
+          "observations": 2
+        },
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789873082207,
+          "lastSyncAt": 1791689324878,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "sf-0187:s14": {
+          "truth": "correct"
+        },
+        "sf-0187:s15": {
+          "truth": "correct"
+        },
+        "sf-0187:s16": {
+          "truth": "correct"
+        },
+        "sf-0187:s17": {
+          "truth": "correct"
+        },
+        "sf-0187:s18": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0187",
+    "trueAge": 29,
+    "birth": {
+      "date": "1997-04-07",
+      "localTime": "00:59",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1997-04-07T07:59:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Sagittarius",
+      "sunLongitude": 17.5432,
+      "ascendantLongitude": 264.0021
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0187/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 70793,
+      "sha256": "e653536b36434ad61ab65b108872cec04b5678729f54f57808f5d30118a421b8"
+    }
+  ]
+}

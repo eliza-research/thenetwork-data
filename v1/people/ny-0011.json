@@ -1,0 +1,377 @@
+{
+  "synthetic": true,
+  "id": "ny-0011",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0011",
+    "name": "Oksana Rinquist",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0179",
+    "joinedAt": 1791151200000,
+    "age": 19,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Murray Hill",
+      "borough": "Manhattan",
+      "bio": "I have a running competition with my cousin to find the most ridiculous window display in Murray Hill. Currently winning with a family of tiny knitted pigeons 🐦",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-212-555-0176",
+        "email": "member+ny-0011@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 3,
+      "birth": {
+        "date": "2007-05-25",
+        "localTime": "02:18",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2007-05-25T06:18:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Pisces",
+        "sunLongitude": 63.6849,
+        "ascendantLongitude": 347.8133
+      },
+      "detail": {
+        "background": "Oksana, 19, in New York City. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "Every new subject sends me down two or three side paths.",
+          "firstImpression": "I'm a bit of a daydreamer until someone starts telling a story."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I warm up slowly and usually say more the second time.",
+            "facetId": "ny-0011:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Murray Hill",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10016"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0011:interview:01",
+      "memberId": "ny-0011",
+      "kind": "trait",
+      "value": "I warm up slowly and usually say more the second time.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0011",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Murray Hill",
+        "Long Island City"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0179",
+      "to": "ny-0011",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791151200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0011",
+      "to": "ny-0055",
+      "type": "knows",
+      "strength": 0.34,
+      "explicit": true,
+      "createdAt": 1791151200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0011",
+      "to": "ny-0140",
+      "type": "knows",
+      "strength": 0.39,
+      "explicit": true,
+      "createdAt": 1791151200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0011",
+      "to": "ny-0179",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1791151200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0179",
+      "to": "ny-0011",
+      "type": "vouched_for",
+      "strength": 0.94,
+      "explicit": true,
+      "createdAt": 1791151200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0011",
+    "name": "Oksana Rinquist",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "nyc:outdoors",
+    "routine": {
+      "wake": 7,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "homeArea": "Murray Hill",
+      "workArea": "Long Island City"
+    },
+    "relationships": [
+      {
+        "to": "ny-0055",
+        "type": "friend",
+        "closeness": 0.34
+      },
+      {
+        "to": "ny-0140",
+        "type": "friend",
+        "closeness": 0.39
+      },
+      {
+        "to": "ny-0179",
+        "type": "friend",
+        "closeness": 0.91
+      }
+    ],
+    "hidden": {
+      "trueAge": 19,
+      "interests": [
+        "climbing",
+        "coffee",
+        "tennis",
+        "hiking",
+        "climate_tech"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.45,
+          "lapsesAt": 1796609680745
+        },
+        {
+          "id": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "strength": 0.54,
+          "lapsesAt": 1943735230382
+        }
+      ],
+      "boundaries": [
+        "no networking-heavy events"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          24
+        ]
+      },
+      "socialEnergy": 0.5553308311051132,
+      "preferredGroupSize": 4,
+      "capacity": 0.6276381914058107,
+      "responsiveness": {
+        "latencyMedianMin": 19,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.022969552301835235
+      },
+      "verbosity": 0.356138262822835,
+      "style": "emoji-heavy",
+      "flakiness": 0.053396238395718026,
+      "honesty": 0.596327107748948,
+      "openness": 0.09442299601356485,
+      "privateDisclosure": {
+        "fact": "is behind on rent and stressed about money",
+        "canary": "FV-9576-QUILL"
+      },
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "climbing",
+        "tennis",
+        "coffee",
+        "writing",
+        "basketball",
+        "climate_tech"
+      ],
+      "statedSkills": [
+        "ml_engineering"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791496800000
+        },
+        {
+          "desireId": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "statedAt": 1791410400000
+        }
+      ],
+      "claimedAge": 19,
+      "bio": "Oksana, 19, is a climate-tech ML engineer who recently moved to Murray Hill and is still learning her way around the city. She enjoys bouldering, tennis, and pickup basketball, and likes writing after a long day. On weekends she looks for casual climbing friends and climate-minded people to grab coffee with.",
+      "voiceSample": "hey!! can u find chill climbers in Murray Hill this week?? 🧗‍♀️✨"
+    },
+    "personaTexture": {
+      "occupation": "climate-tech ML engineer",
+      "routine": "Wakes around 7, sleeps around 1, and keeps Sun/Mon/Tue/Thu evenings open for climbing, writing, or pickup games.",
+      "availability": "Sun/Mon/Tue/Thu evenings, usually after 7",
+      "voiceSamples": [
+        "hey!! can u find chill climbers in Murray Hill this week?? 🧗‍♀️✨",
+        "remind me to bring my racket Thursday 🎾☕ and find a coffee stop by the park",
+        "help me sound less stiff for a climate coffee invite?? 🌍🫶"
+      ],
+      "offers": [
+        "I can share climbing spots and warm-up tips 🧗‍♀️",
+        "I'm happy to explain ML basics over coffee ☕",
+        "I can join casual pickup games or tennis doubles 🏀🎾"
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 3,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0011",
+    "trueAge": 19,
+    "birth": {
+      "date": "2007-05-25",
+      "localTime": "02:18",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2007-05-25T06:18:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Pisces",
+      "sunLongitude": 63.6849,
+      "ascendantLongitude": 347.8133
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0011/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 51171,
+      "sha256": "98c0ae03d00f0f6dcbd76a06cd860cb32a646a8bb1144e3b51463e095b98b7c1"
+    }
+  ]
+}

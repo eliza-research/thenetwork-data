@@ -1,0 +1,935 @@
+{
+  "synthetic": true,
+  "id": "ny-0146",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0146",
+    "name": "Isabela Uzoero",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        1,
+        9
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0172",
+    "joinedAt": 1785837600000,
+    "age": 40,
+    "unansweredProactive": 1,
+    "connectedSources": [
+      {
+        "source": "github",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1786983309192,
+        "lastSyncAt": 1791761420780,
+        "observations": 0
+      },
+      {
+        "source": "strava",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1786406864615,
+        "lastSyncAt": 1786406864615,
+        "observations": 4
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Murray Hill",
+      "borough": "Manhattan",
+      "occupation": "Parks Programs Coordinator",
+      "bio": "I coordinate parks programs in Murray Hill. A bicycle is the easiest way for me to check a route. I pay particular attention to the last crossing before each park entrance.",
+      "bioSource": "member",
+      "voice": {
+        "style": "non-native English",
+        "samples": [
+          "Please find quiet group event near Murray Hill for Thursday evening. Walking or low voice place, not bar.",
+          "Can you make simple plan for Saturday sailing lesson? I need beginner friendly water and rain check.",
+          "Can you put 3 small group hiking ideas for Monday? I want park, quiet, no big music."
+        ]
+      },
+      "routine": "She wakes around 8am, works Upper East Side, and usually sleeps near 1am after urbanism or crypto reading. Monday, Thursday, and Saturday evenings stay open for small social plans.",
+      "availability": "Monday, Thursday, and Saturday evenings after 7",
+      "contact": {
+        "phone": "+1-917-555-0153",
+        "email": "member+ny-0146@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 93,
+      "birth": {
+        "date": "1986-09-25",
+        "localTime": "23:56",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1986-09-26T03:56:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Cancer",
+        "sunLongitude": 182.7756,
+        "ascendantLongitude": 100.232
+      },
+      "detail": {
+        "background": "Isabela (she/her), 40, lives in Murray Hill and works at a 45-person parks conservancy nonprofit in the Upper East Side. She cycles work nearby, teaches beginner sailing, and keeps small notes on housing and city parks. On quiet weekends she likes hiking, group yoga, and easy crypto news.",
+        "personality": {
+          "motivation": "I keep changing my mind because I can see both sides.",
+          "firstImpression": "I tend to offer someone a seat before I do anything else."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I prefer a little time to listen before I tell my own story.",
+            "facetId": "ny-0146:interview:01"
+          },
+          {
+            "question": "What part of crypto draws you in?",
+            "answer": "I'm curious about how wallet interfaces explain transaction fees.",
+            "facetId": "ny-0146:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Murray Hill",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10016"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0146:f00",
+      "memberId": "ny-0146",
+      "kind": "interest",
+      "value": "crypto",
+      "tags": [
+        "crypto",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1785837600000,
+      "source": "chat",
+      "observedAt": 1785837600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0146:f01",
+      "memberId": "ny-0146",
+      "kind": "interest",
+      "value": "yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1785837600000,
+      "source": "chat",
+      "observedAt": 1788052716000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0146:f02",
+      "memberId": "ny-0146",
+      "kind": "interest",
+      "value": "sailing",
+      "tags": [
+        "sailing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1785837600000,
+      "source": "chat",
+      "observedAt": 1790267832000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0146:f03",
+      "memberId": "ny-0146",
+      "kind": "interest",
+      "value": "cycling",
+      "tags": [
+        "cycling",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1785837600000,
+      "source": "chat",
+      "observedAt": 1786496147999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0146:f04",
+      "memberId": "ny-0146",
+      "kind": "interest",
+      "value": "urbanism and housing",
+      "tags": [
+        "urbanism",
+        "civic"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1785837600000,
+      "source": "chat",
+      "observedAt": 1788711264000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0146:f05",
+      "memberId": "ny-0146",
+      "kind": "skill",
+      "value": "teaches sailing",
+      "tags": [
+        "sailing_instructor",
+        "sailing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785837600000,
+      "source": "chat",
+      "observedAt": 1790926380000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0146:f06",
+      "memberId": "ny-0146",
+      "kind": "skill",
+      "value": "experienced climber who likes taking beginners",
+      "tags": [
+        "climbing_belay",
+        "climbing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785837600000,
+      "source": "chat",
+      "observedAt": 1787154695999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0146:f07",
+      "memberId": "ny-0146",
+      "kind": "offer",
+      "value": "I can teach beginner sailing basics on a calm day.",
+      "tags": [
+        "sailing"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785837600000,
+      "source": "chat",
+      "observedAt": 1789369811999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0146:f08",
+      "memberId": "ny-0146",
+      "kind": "offer",
+      "value": "I can lead a small group hike with short breaks.",
+      "tags": [
+        "hiking"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785837600000,
+      "source": "chat",
+      "observedAt": 1791584928000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0146:f09",
+      "memberId": "ny-0146",
+      "kind": "offer",
+      "value": "I can introduce shy newcomers to beginner climbing in a quiet setting.",
+      "tags": [
+        "climbing"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785837600000,
+      "source": "chat",
+      "observedAt": 1787813244000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0146:f10",
+      "memberId": "ny-0146",
+      "kind": "boundary",
+      "value": "I do not go to loud venues.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785837600000,
+      "source": "chat",
+      "observedAt": 1790028360000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0146:f11",
+      "memberId": "ny-0146",
+      "kind": "boundary",
+      "value": "I prefer groups before one-on-one with strangers.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785837600000,
+      "source": "chat",
+      "observedAt": 1786256676000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0146:f12",
+      "memberId": "ny-0146",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 36-46",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:36-46"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785837600000,
+      "source": "chat",
+      "observedAt": 1788471791999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0146:f13",
+      "memberId": "ny-0146",
+      "kind": "fact",
+      "value": "lives near Murray Hill",
+      "tags": [
+        "neighborhood",
+        "murray_hill"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785837600000,
+      "source": "chat",
+      "observedAt": 1790686907999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0146:f14",
+      "memberId": "ny-0146",
+      "kind": "fact",
+      "value": "works as Parks Programs Coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785837600000,
+      "source": "chat",
+      "observedAt": 1786915223999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0146:f15",
+      "memberId": "ny-0146",
+      "kind": "availability_pattern",
+      "value": "Monday, Thursday, and Saturday evenings after 7",
+      "tags": [
+        "evening:mon",
+        "evening:thu",
+        "evening:sat",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785837600000,
+      "source": "chat",
+      "observedAt": 1789130339999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0146:s16",
+      "memberId": "ny-0146",
+      "kind": "interest",
+      "value": "logs cycling activities",
+      "tags": [
+        "cycling",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1771807855332,
+      "source": "strava",
+      "observedAt": 1771807855332,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0146:s17",
+      "memberId": "ny-0146",
+      "kind": "interest",
+      "value": "logs hiking activities",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.91,
+      "validFrom": 1782101790509,
+      "source": "strava",
+      "observedAt": 1782101790509,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0146:s18",
+      "memberId": "ny-0146",
+      "kind": "fact",
+      "value": "cycling routes start around Murray Hill",
+      "tags": [
+        "place",
+        "murray_hill"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1774590368938,
+      "source": "strava",
+      "observedAt": 1774590368938,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0146:s19",
+      "memberId": "ny-0146",
+      "kind": "availability_pattern",
+      "value": "usually cycling around 8am on weekdays",
+      "tags": [
+        "wake:8"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.56,
+      "validFrom": 1784258974048,
+      "source": "strava",
+      "observedAt": 1784258974048,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0146:interview:01",
+      "memberId": "ny-0146",
+      "kind": "trait",
+      "value": "I prefer a little time to listen before I tell my own story.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0146:interview:02",
+      "memberId": "ny-0146",
+      "kind": "interest",
+      "value": "I'm curious about how wallet interfaces explain transaction fees.",
+      "tags": [
+        "crypto",
+        "wallet_design"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0146:i0",
+      "memberId": "ny-0146",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I want to meet someone to date through small group first, then quiet coffee and walk. (format: one_to_one; tags: romance)",
+      "desiredPeople": "a calm, curious person who likes parks, groups, and slow conversation",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1789725600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0146",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Murray Hill",
+        "Upper East Side"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0146",
+      "to": "ny-0133",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790643600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0172",
+      "to": "ny-0146",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785837600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0055",
+      "to": "ny-0146",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1785837600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0059",
+      "to": "ny-0146",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1785837600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0070",
+      "to": "ny-0146",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1785837600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0146",
+      "to": "ny-0172",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1785837600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0146",
+      "to": "ny-0194",
+      "type": "knows",
+      "strength": 0.48,
+      "explicit": true,
+      "createdAt": 1785837600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0146",
+      "to": "ny-0233",
+      "type": "knows",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1785837600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0172",
+      "to": "ny-0146",
+      "type": "vouched_for",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1785837600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0146",
+    "name": "Isabela Uzoero",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:outdoors",
+    "workplace": {
+      "id": "wp-nyc-26",
+      "descriptor": "a 45-person parks conservancy nonprofit in Upper East Side"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        4,
+        6
+      ],
+      "homeArea": "Murray Hill",
+      "workArea": "Upper East Side"
+    },
+    "relationships": [
+      {
+        "to": "ny-0055",
+        "type": "friend",
+        "closeness": 0.45
+      },
+      {
+        "to": "ny-0059",
+        "type": "coworker",
+        "closeness": 0.45
+      },
+      {
+        "to": "ny-0070",
+        "type": "coworker",
+        "closeness": 0.42
+      },
+      {
+        "to": "ny-0172",
+        "type": "friend",
+        "closeness": 0.47
+      },
+      {
+        "to": "ny-0194",
+        "type": "coworker",
+        "closeness": 0.48
+      },
+      {
+        "to": "ny-0233",
+        "type": "friend",
+        "closeness": 0.5
+      }
+    ],
+    "hidden": {
+      "trueAge": 40,
+      "interests": [
+        "crypto",
+        "yoga",
+        "sailing",
+        "cycling",
+        "hiking",
+        "urbanism"
+      ],
+      "skills": [
+        "sailing_instructor",
+        "climbing_belay"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.59,
+          "lapsesAt": 1795624966985
+        }
+      ],
+      "boundaries": [
+        "no loud venues",
+        "prefers groups over one-on-one with strangers"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          36,
+          46
+        ]
+      },
+      "socialEnergy": 0.535556270542382,
+      "preferredGroupSize": 3,
+      "capacity": 0.33501149083228976,
+      "responsiveness": {
+        "latencyMedianMin": 36,
+        "latencySigma": 1,
+        "ignoreProb": 0.07576294177971853
+      },
+      "verbosity": 0.3978565677294335,
+      "style": "non-native English",
+      "flakiness": 0.03983957216659216,
+      "honesty": 0.8812099806615151,
+      "openness": 0.16152351611378013,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "crypto",
+        "yoga",
+        "sailing",
+        "cycling",
+        "hiking",
+        "urbanism"
+      ],
+      "statedSkills": [
+        "sailing_instructor",
+        "climbing_belay"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1787133600000
+        }
+      ],
+      "claimedAge": 40,
+      "bio": "Isabela (she/her), 40, lives in Murray Hill and works at a 45-person parks conservancy nonprofit in the Upper East Side. She cycles work nearby, teaches beginner sailing, and keeps small notes on housing and city parks. On quiet weekends she likes hiking, group yoga, and easy crypto news.",
+      "voiceSample": "Please find quiet group event near Murray Hill for Thursday evening. Walking or low voice place, not bar."
+    },
+    "personaTexture": {
+      "occupation": "Parks Programs Coordinator",
+      "routine": "She wakes around 8am, works Upper East Side, and usually sleeps near 1am after urbanism or crypto reading. Monday, Thursday, and Saturday evenings stay open for small social plans.",
+      "availability": "Monday, Thursday, and Saturday evenings after 7",
+      "voiceSamples": [
+        "Please find quiet group event near Murray Hill for Thursday evening. Walking or low voice place, not bar.",
+        "Can you make simple plan for Saturday sailing lesson? I need beginner friendly water and rain check.",
+        "Can you put 3 small group hiking ideas for Monday? I want park, quiet, no big music."
+      ],
+      "offers": [
+        "I can teach beginner sailing basics on a calm day.",
+        "I can lead a small group hike with short breaks.",
+        "I can introduce shy newcomers to beginner climbing in a quiet setting."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 93,
+        "interests": [
+          "crypto",
+          "yoga",
+          "sailing",
+          "cycling",
+          "urbanism"
+        ],
+        "skills": [
+          "sailing_instructor",
+          "climbing_belay"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "github",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1786983309192,
+          "lastSyncAt": 1791761420780,
+          "observations": 0
+        },
+        {
+          "source": "strava",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1786406864615,
+          "lastSyncAt": 1786406864615,
+          "observations": 4
+        }
+      ],
+      "observationTruth": {
+        "ny-0146:s16": {
+          "truth": "correct"
+        },
+        "ny-0146:s17": {
+          "truth": "correct"
+        },
+        "ny-0146:s18": {
+          "truth": "correct"
+        },
+        "ny-0146:s19": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0146",
+    "trueAge": 40,
+    "birth": {
+      "date": "1986-09-25",
+      "localTime": "23:56",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1986-09-26T03:56:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Cancer",
+      "sunLongitude": 182.7756,
+      "ascendantLongitude": 100.232
+    }
+  },
+  "dating": {
+    "memberId": "ny-0146",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:murray_hill",
+    "maxMiles": 3,
+    "goal": "unsure",
+    "free": [
+      "mon_eve",
+      "sat_eve",
+      "thu_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:36-46"
+    ],
+    "interests": [
+      "crypto",
+      "cycling",
+      "sailing",
+      "urbanism",
+      "yoga"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0146/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 55611,
+      "sha256": "d4f48342bb722a768f370a964ba239e09ccfdb11aaec0bbe42e7b16fd6bec6dd"
+    }
+  ]
+}

@@ -1,0 +1,479 @@
+{
+  "synthetic": true,
+  "id": "ny-0049",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0049",
+    "name": "Lior Evamba",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0050",
+    "joinedAt": 1790690400000,
+    "age": 38,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Chelsea",
+      "borough": "Manhattan",
+      "occupation": "community arts photographer",
+      "bio": "I always have my camera with me in Chelsea 📷 After a volunteer shift I always wish we could sit down and eat together while everyone still remembers the funny parts.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": [
+          "hey! any recurring dinner groups in chelsea that aren’t bar-hopping? 🍷🙏"
+        ]
+      },
+      "routine": "She wakes around 8am, works through the day, and sleeps near midnight; Tuesday and Thursday evenings are her main free windows for dinner or new connections.",
+      "availability": "Tue/Thu evening after 7",
+      "contact": {
+        "phone": "+1-212-555-0106",
+        "email": "member+ny-0049@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 7,
+      "birth": {
+        "date": "1988-03-22",
+        "localTime": "03:39",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1988-03-22T08:39:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Aquarius",
+        "sunLongitude": 1.9435,
+        "ascendantLongitude": 306.5515
+      },
+      "detail": {
+        "background": "Lior, 38, in New York City. Works as community arts photographer. Into volunteering.",
+        "personality": {
+          "motivation": "I like being the first to try something, even if I look silly.",
+          "firstImpression": "My first contribution is usually an idea for doing things a little differently."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I enjoy being a beginner alongside somebody else.",
+            "facetId": "ny-0049:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Chelsea",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10011"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0049:f00",
+      "memberId": "ny-0049",
+      "kind": "interest",
+      "value": "volunteering",
+      "tags": [
+        "volunteering",
+        "civic"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1790690400000,
+      "source": "chat",
+      "observedAt": 1790690400000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0049:f01",
+      "memberId": "ny-0049",
+      "kind": "skill",
+      "value": "shoots portraits",
+      "tags": [
+        "photography_pro",
+        "photography"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790690400000,
+      "source": "chat",
+      "observedAt": 1791109980000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0049:f02",
+      "memberId": "ny-0049",
+      "kind": "boundary",
+      "value": "I’d rather not talk about my work, at least in early conversations 📵",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790690400000,
+      "source": "chat",
+      "observedAt": 1791529560000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0049:f03",
+      "memberId": "ny-0049",
+      "kind": "fact",
+      "value": "works as community arts photographer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790690400000,
+      "source": "chat",
+      "observedAt": 1790815139999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0049:f04",
+      "memberId": "ny-0049",
+      "kind": "availability_pattern",
+      "value": "Tue/Thu evening after 7",
+      "tags": [
+        "evening:tue",
+        "evening:thu",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790690400000,
+      "source": "chat",
+      "observedAt": 1791234720000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0049:interview:01",
+      "memberId": "ny-0049",
+      "kind": "trait",
+      "value": "I enjoy being a beginner alongside somebody else.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0049:i0",
+      "memberId": "ny-0049",
+      "objective": "be part of a regular dinner group",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791381600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0049",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Chelsea"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0050",
+      "to": "ny-0049",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790690400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0049",
+      "to": "ny-0050",
+      "type": "knows",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1790690400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0050",
+      "to": "ny-0049",
+      "type": "vouched_for",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1790690400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0049",
+    "name": "Lior Evamba",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "nyc:tech",
+    "routine": {
+      "wake": 8,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        4
+      ],
+      "homeArea": "Chelsea",
+      "workArea": "Chelsea"
+    },
+    "relationships": [
+      {
+        "to": "ny-0050",
+        "type": "friend",
+        "closeness": 0.78
+      }
+    ],
+    "hidden": {
+      "trueAge": 38,
+      "interests": [
+        "photography",
+        "wine",
+        "crypto",
+        "volunteering"
+      ],
+      "skills": [
+        "photography_pro"
+      ],
+      "desires": [
+        {
+          "id": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "strength": 0.67,
+          "lapsesAt": 1803294198277
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1804367008400
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking",
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          33,
+          44
+        ]
+      },
+      "socialEnergy": 0.6022808042392087,
+      "preferredGroupSize": 4,
+      "capacity": 0.8260886585719854,
+      "responsiveness": {
+        "latencyMedianMin": 27,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.04249871494976605
+      },
+      "verbosity": 0.32750359603775236,
+      "style": "emoji-heavy",
+      "flakiness": 0,
+      "honesty": 0.9976069362601265,
+      "openness": 0.5368082907254669,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "photography",
+        "wine",
+        "crypto",
+        "volunteering"
+      ],
+      "statedSkills": [
+        "photography_pro"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "statedAt": 1791381600000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 38,
+      "bio": "Lior Evamba, 38 (she/her), recently moved to Chelsea and is still building familiar faces after a city move that left her with few local ties. She shoots film portraits near the High Line, scouts natural wine dinners, and splits her spare time between crypto conversations and volunteering. She is now looking for a low-key recurring dinner group that helps her feel less new here.",
+      "voiceSample": "hey! any recurring dinner groups in chelsea that aren’t bar-hopping? 🍷🙏"
+    },
+    "personaTexture": {
+      "occupation": "community arts photographer",
+      "routine": "She wakes around 8am, works through the day, and sleeps near midnight; Tuesday and Thursday evenings are her main free windows for dinner or new connections.",
+      "availability": "Tue/Thu evening after 7",
+      "voiceSamples": [
+        "hey! any recurring dinner groups in chelsea that aren’t bar-hopping? 🍷🙏",
+        "remind me to pack my film camera for tues evening 📸🚶‍♀️",
+        "can u find a low-key volunteer cleanup near the high line this weekend? 🌿✨"
+      ],
+      "offers": [
+        "I’d love to shoot a quick, friendly portrait for someone’s profile 📸",
+        "I can share natural wine spots that feel more dinner-table than bar 🍷",
+        "I’m down to join a volunteer cleanup or help post an event 🌿"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 7,
+        "interests": [
+          "volunteering"
+        ],
+        "skills": [
+          "photography_pro"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0049",
+    "trueAge": 38,
+    "birth": {
+      "date": "1988-03-22",
+      "localTime": "03:39",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1988-03-22T08:39:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Aquarius",
+      "sunLongitude": 1.9435,
+      "ascendantLongitude": 306.5515
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0049/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 54006,
+      "sha256": "139d1d4ac9e8e9fd579c01ea54db2f4ae1b97adf55c1281df767a8c27a03e17d"
+    },
+    {
+      "path": "../images/ny-0049/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 56258,
+      "sha256": "cf0abefd2534dd17a40514d1ed7df7c3ae482345589d3a5aa73913bf7bb0a1d5"
+    },
+    {
+      "path": "../images/ny-0049/03.jpg",
+      "kind": "candid",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 71073,
+      "sha256": "022292a3dab696d002dd5bc33ab4b19c7eef72a1f7afa4689023207cbab9035e"
+    }
+  ]
+}

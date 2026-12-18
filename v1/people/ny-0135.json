@@ -1,0 +1,301 @@
+{
+  "synthetic": true,
+  "id": "ny-0135",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0135",
+    "name": "Nayeli Hokuiku",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0105",
+    "joinedAt": 1791010800000,
+    "age": 14,
+    "unansweredProactive": 0,
+    "segment": "minor",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Park Slope",
+      "borough": "Brooklyn",
+      "bio": "my favorite school assignment this year was making a map of park slope from memory. i forgot a whole avenue but got every stoop with a cat on it.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-212-555-0109",
+        "email": "member+ny-0135@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 1,
+      "birth": {
+        "date": "2012-03-13",
+        "localTime": "09:12",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2012-03-13T13:12:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Taurus",
+        "sunLongitude": 353.3618,
+        "ascendantLongitude": 41.6274
+      },
+      "detail": {
+        "background": "Nayeli, 14, in New York City.",
+        "personality": {
+          "motivation": "A certain sound can bring a whole day back to me.",
+          "firstImpression": "People tell me I sound calm even when I'm a little nervous."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Park Slope",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11215"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0135:f00",
+      "memberId": "ny-0135",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1791010800000,
+      "source": "chat",
+      "observedAt": 1791010800000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0135:i0",
+      "memberId": "ny-0135",
+      "objective": "find something fun to do on weekends",
+      "category": "hobby",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0135",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Park Slope"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0105",
+      "to": "ny-0135",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791010800000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0135",
+    "name": "Nayeli Hokuiku",
+    "homeCity": "nyc",
+    "segment": "minor",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "nyc:wellness",
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "homeArea": "Park Slope",
+      "workArea": "Park Slope"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 14,
+      "interests": [
+        "live_music",
+        "yoga",
+        "volunteering",
+        "climbing"
+      ],
+      "skills": [
+        "photography_pro"
+      ],
+      "desires": [
+        {
+          "id": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "strength": 0.6,
+          "lapsesAt": 1799408864981
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          14,
+          14
+        ]
+      },
+      "socialEnergy": 0.5467804188430851,
+      "preferredGroupSize": 4,
+      "capacity": 0.5755655397861588,
+      "responsiveness": {
+        "latencyMedianMin": 45,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.06527615441777293
+      },
+      "verbosity": 0.3363867004747523,
+      "style": "lowercase-casual",
+      "flakiness": 0.08027900244827169,
+      "honesty": 0.9542999019497074,
+      "openness": 0.6849518157043986,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "live_music",
+        "yoga",
+        "volunteering",
+        "climbing"
+      ],
+      "statedSkills": [
+        "photography_pro"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 14,
+      "bio": "Nayeli is a 14-year-old from Park Slope, Brooklyn who likes bouldering, going to shows, and shooting portraits. She goes to a public high school and tries to keep her evenings simple with yoga, volunteering, or climbing practice. Her current goal is to make a steady solo plan that gets her closer to a regular climbing partner.",
+      "voiceSample": "plz help me make a solo climbing plan for mon wed thu fri after school"
+    },
+    "personaTexture": {
+      "occupation": "9th grader",
+      "routine": "she wakes around 7am, goes to a public high school, and keeps mon, wed, thu, and fri evenings open for bouldering, yoga, or volunteering. she sleeps around 10pm and likes to end the week with a show or a portrait walk.",
+      "availability": "mon wed thu fri after 7, sunday mornings",
+      "voiceSamples": [
+        "plz help me make a solo climbing plan for mon wed thu fri after school",
+        "can u give me a small yoga and volunteering schedule for this week",
+        "what could i practice so my portrait shots feel more confident at night"
+      ],
+      "offers": [
+        "shooting portraits in natural light",
+        "learning short bouldering routes"
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 1,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0135",
+    "trueAge": 14,
+    "birth": {
+      "date": "2012-03-13",
+      "localTime": "09:12",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2012-03-13T13:12:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Taurus",
+      "sunLongitude": 353.3618,
+      "ascendantLongitude": 41.6274
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0135/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 69856,
+      "sha256": "81a1b8f7b3d111c2392c2760f01c83663816a90cadc44c33221885f30ac3fa88"
+    }
+  ]
+}

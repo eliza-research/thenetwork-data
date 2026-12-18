@@ -1,0 +1,355 @@
+{
+  "synthetic": true,
+  "id": "ny-0101",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0101",
+    "name": "Nayeli Zanesco",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0019",
+    "joinedAt": 1791615600000,
+    "age": 35,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Tribeca",
+      "borough": "Manhattan",
+      "bio": "I bought a secondhand sewing machine in Tribeca thinking I'd shorten one pair of curtains. Three crooked tote bags later I seem to have acquired a permanent hobby.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-718-555-0170",
+        "email": "member+ny-0101@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 4,
+      "birth": {
+        "date": "1991-05-16",
+        "localTime": "07:28",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1991-05-16T11:28:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Gemini",
+        "sunLongitude": 55.1044,
+        "ascendantLongitude": 83.9598
+      },
+      "detail": {
+        "background": "Nayeli, 35, in New York City.",
+        "personality": {
+          "motivation": "Little rituals matter to me, especially the ones I can keep on a busy week.",
+          "firstImpression": "I'll happily follow a conversation through three changes of subject."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Tribeca",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10013"
+  },
+  "facets": [],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0101:i0",
+      "memberId": "ny-0101",
+      "objective": "meet some new people",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0101",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Tribeca",
+        "Financial District"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0019",
+      "to": "ny-0101",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791615600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0045",
+      "to": "ny-0101",
+      "type": "knows",
+      "strength": 0.46,
+      "explicit": true,
+      "createdAt": 1791615600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0101",
+      "to": "ny-0110",
+      "type": "knows",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1791615600000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0101",
+    "name": "Nayeli Zanesco",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "nyc:family",
+    "routine": {
+      "wake": 9,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        3
+      ],
+      "homeArea": "Tribeca",
+      "workArea": "Financial District"
+    },
+    "relationships": [
+      {
+        "to": "ny-0045",
+        "type": "friend",
+        "closeness": 0.46
+      },
+      {
+        "to": "ny-0110",
+        "type": "friend",
+        "closeness": 0.95
+      }
+    ],
+    "hidden": {
+      "trueAge": 35,
+      "interests": [
+        "parenting",
+        "running",
+        "ai"
+      ],
+      "skills": [
+        "ml_engineering",
+        "interview_practice"
+      ],
+      "desires": [
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.49,
+          "lapsesAt": 1811851654430
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1815537084698
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.62,
+          "lapsesAt": 1847650667856
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          30,
+          42
+        ]
+      },
+      "socialEnergy": 0.43164794383625527,
+      "preferredGroupSize": 4,
+      "capacity": 0.8832901637415452,
+      "responsiveness": {
+        "latencyMedianMin": 33,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.04320637956331431
+      },
+      "verbosity": 0.5474759479697253,
+      "style": "chatty",
+      "flakiness": 0.0864456361110694,
+      "honesty": 0.6572728704544716,
+      "openness": 0.5621941975507475,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "parenting",
+        "ai",
+        "basketball"
+      ],
+      "statedSkills": [
+        "ml_engineering",
+        "interview_practice",
+        "climate_policy"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 35,
+      "bio": "Nayeli Zanesco is a 35-year-old climate-policy ML engineer who recently moved to Tribeca with her preschooler. She’s using pickup basketball and parent-friendly walks near the Hudson to build a small circle in the city.",
+      "voiceSample": "hey! can you help me find casual pickup hoops near Washington Square Park on weeknights? i want people who are chill but still competitive lol"
+    },
+    "personaTexture": {
+      "occupation": "climate-policy ML engineer",
+      "routine": "She wakes around 9am, works through the day on climate models and mock interviews, and keeps Mon/Tue/Wed evenings open for basketball, parent meetups, or casual social plans.",
+      "availability": "Mon-Wed evenings after 7, plus Sunday mornings",
+      "voiceSamples": [
+        "hey! can you help me find casual pickup hoops near Washington Square Park on weeknights? i want people who are chill but still competitive lol",
+        "quick q—what’s a low-key way to meet other parents around Tribeca this week? maybe a stroller walk or something at a library? keep it easy",
+        "i’m planning a date but not too intense. can you suggest 3 public coffee spots near the High Line with good wifi? i want somewhere simple to bounce from if needed"
+      ],
+      "offers": [
+        "I can run a short mock interview for ML or data roles.",
+        "I can join a casual pickup basketball game and help organize one.",
+        "I can join a parent walk-and-talk and keep it light."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 4,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0101",
+    "trueAge": 35,
+    "birth": {
+      "date": "1991-05-16",
+      "localTime": "07:28",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1991-05-16T11:28:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Gemini",
+      "sunLongitude": 55.1044,
+      "ascendantLongitude": 83.9598
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0101/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 50115,
+      "sha256": "5b86fa547daaa44e123e92642cfbd3cf30a2a15d425280655a9cad04b82fe75e"
+    },
+    {
+      "path": "../images/ny-0101/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 56788,
+      "sha256": "21f87014b516f93e79872628ec2d46895c6206ad0675c0c966940c5df1f34e5c"
+    }
+  ]
+}

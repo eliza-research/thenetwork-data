@@ -1,0 +1,656 @@
+{
+  "synthetic": true,
+  "id": "ny-0142",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0142",
+    "name": "Nalani Harmere",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0103",
+    "joinedAt": 1780369200000,
+    "age": 27,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "personal_website",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1786661030565,
+        "lastSyncAt": 1786661030565,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Flatiron",
+      "borough": "Manhattan",
+      "occupation": "Family liaison",
+      "bio": "I'm a family liaison in Flatiron. I hear about so many clever rainy-day projects at work and I'd love to compare notes with other parents who have actually tried them.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey, can you find a small parent group near Flushing this month? i want low-pressure, maybe coffee or a playground walk, not a big event",
+          "i need couch help before my SF trip in about 16 days. can you plan a small group move, like two or three people, before my 7-day trip?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-917-555-0187",
+        "email": "member+ny-0142@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 39,
+      "birth": {
+        "date": "1998-11-26",
+        "localTime": "17:36",
+        "timeZone": "America/New_York",
+        "city": "Newark, NJ",
+        "latitude": 40.74,
+        "longitude": -74.17,
+        "utc": "1998-11-26T22:36:00Z",
+        "sunSign": "Sagittarius",
+        "risingSign": "Gemini",
+        "sunLongitude": 244.471,
+        "ascendantLongitude": 82.8327
+      },
+      "detail": {
+        "background": "Nalani, 27, lives near Flatiron. Works as Family liaison. Into parenting.",
+        "personality": {
+          "motivation": "I learn a lot when I get a little outside my usual routine.",
+          "firstImpression": "I start by asking a few questions and sometimes forget to introduce myself."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like figuring things out with someone who's also learning.",
+            "facetId": "ny-0142:interview:01"
+          },
+          {
+            "question": "What part of parenting draws you in?",
+            "answer": "I especially like free local activities that work for families with kids of different ages.",
+            "facetId": "ny-0142:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Flatiron",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10010"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0142:f00",
+      "memberId": "ny-0142",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.85,
+      "validFrom": 1780369200000,
+      "source": "chat",
+      "observedAt": 1780369200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0142:f01",
+      "memberId": "ny-0142",
+      "kind": "offer",
+      "value": "I can host a small parent dinner with a simple board-game setup",
+      "tags": [
+        "board_games",
+        "hosting",
+        "host"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780369200000,
+      "source": "chat",
+      "observedAt": 1784607624000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0142:f02",
+      "memberId": "ny-0142",
+      "kind": "boundary",
+      "value": "I prefer groups over one-on-one meetups with strangers.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780369200000,
+      "source": "chat",
+      "observedAt": 1788846048000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0142:f03",
+      "memberId": "ny-0142",
+      "kind": "fact",
+      "value": "lives near Flatiron",
+      "tags": [
+        "neighborhood",
+        "flatiron"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780369200000,
+      "source": "chat",
+      "observedAt": 1781629271999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0142:f04",
+      "memberId": "ny-0142",
+      "kind": "fact",
+      "value": "works as Family liaison",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780369200000,
+      "source": "chat",
+      "observedAt": 1785867696000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0142:interview:01",
+      "memberId": "ny-0142",
+      "kind": "trait",
+      "value": "I like figuring things out with someone who's also learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0142:interview:02",
+      "memberId": "ny-0142",
+      "kind": "interest",
+      "value": "I especially like free local activities that work for families with kids of different ages.",
+      "tags": [
+        "parenting",
+        "family_activities"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0142:i0",
+      "memberId": "ny-0142",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need a small group help moving a couch from my Flatiron apartment before my 7-day San Francisco trip in about 16 days. (format: small_group; tags: moving_help)",
+      "desiredPeople": "neighbors or parents near Flatiron or Flushing who can do a quick group couch move",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1780974000000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0142:i1",
+      "memberId": "ny-0142",
+      "objective": "meet other parents nearby",
+      "category": "social",
+      "details": "I want to meet other parents nearby, ideally through a small group activity like a playground walk or dinner. (format: small_group; tags: parenting,parents)",
+      "desiredPeople": "local elementary-school parents who like casual group dinners or park meetups",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791428400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0142",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Flatiron",
+        "Flushing"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0103",
+      "to": "ny-0142",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1780369200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0142",
+      "to": "ny-0074",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784836800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0009",
+      "to": "ny-0142",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1782216000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0015",
+      "to": "ny-0142",
+      "type": "knows",
+      "strength": 0.46,
+      "explicit": true,
+      "createdAt": 1785682800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0018",
+      "to": "ny-0142",
+      "type": "knows",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1784106000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0042",
+      "to": "ny-0142",
+      "type": "knows",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1788274800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0059",
+      "to": "ny-0142",
+      "type": "knows",
+      "strength": 0.46,
+      "explicit": true,
+      "createdAt": 1780369200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0103",
+      "to": "ny-0142",
+      "type": "knows",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1780369200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0142",
+      "to": "ny-0160",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1786874400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0142",
+      "to": "ny-0201",
+      "type": "knows",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1786712400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0142",
+      "to": "sf-0123",
+      "type": "knows",
+      "strength": 0.29,
+      "explicit": true,
+      "createdAt": 1781877600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0103",
+      "to": "ny-0142",
+      "type": "vouched_for",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1780369200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0142",
+    "name": "Nalani Harmere",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "woman",
+    "community": "nyc:family",
+    "workplace": {
+      "id": "wp-nyc-19",
+      "descriptor": "a 600-person public elementary school in Flushing"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        5
+      ],
+      "homeArea": "Flatiron",
+      "workArea": "Flushing"
+    },
+    "relationships": [
+      {
+        "to": "ny-0009",
+        "type": "coworker",
+        "closeness": 0.47
+      },
+      {
+        "to": "ny-0015",
+        "type": "coworker",
+        "closeness": 0.46
+      },
+      {
+        "to": "ny-0018",
+        "type": "coworker",
+        "closeness": 0.52
+      },
+      {
+        "to": "ny-0042",
+        "type": "friend",
+        "closeness": 0.76
+      },
+      {
+        "to": "ny-0059",
+        "type": "friend",
+        "closeness": 0.46
+      },
+      {
+        "to": "ny-0103",
+        "type": "friend",
+        "closeness": 0.84
+      },
+      {
+        "to": "ny-0160",
+        "type": "coworker",
+        "closeness": 0.62
+      },
+      {
+        "to": "ny-0201",
+        "type": "coworker",
+        "closeness": 0.52
+      },
+      {
+        "to": "sf-0123",
+        "type": "friend",
+        "closeness": 0.29
+      }
+    ],
+    "hidden": {
+      "trueAge": 27,
+      "interests": [
+        "cooking",
+        "chess",
+        "parenting"
+      ],
+      "skills": [
+        "chess_strong",
+        "hosting"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.87,
+          "lapsesAt": 1782833989918
+        },
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.98,
+          "lapsesAt": 1827377004029
+        }
+      ],
+      "boundaries": [
+        "prefers groups over one-on-one with strangers"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          19,
+          32
+        ]
+      },
+      "socialEnergy": 0.7533900402726622,
+      "preferredGroupSize": 3,
+      "capacity": 0.5972449498535096,
+      "responsiveness": {
+        "latencyMedianMin": 63,
+        "latencySigma": 1,
+        "ignoreProb": 0.10402833853194497
+      },
+      "verbosity": 0.45735551925843854,
+      "style": "chatty",
+      "flakiness": 0.048667309484761945,
+      "honesty": 0.910983070905786,
+      "openness": 0.4315071323259366,
+      "trips": [
+        {
+          "city": "sf",
+          "fromDay": 16,
+          "toDay": 22
+        }
+      ],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "cooking",
+        "chess",
+        "parenting"
+      ],
+      "statedSkills": [
+        "chess_strong",
+        "hosting"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1780974000000
+        },
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1781060400000
+        }
+      ],
+      "claimedAge": 27,
+      "bio": "Nalani, 27, splits weeks between Flatiron and San Francisco while working as a family liaison at a 600-student public elementary school in Flushing. She’s a rated chess player who likes turning her apartment into a casual dinner spot for parents and neighbors. When kids are in bed, she’s often near Houston Street Park or arranging quick group meetups.",
+      "voiceSample": "hey, can you find a small parent group near Flushing this month? i want low-pressure, maybe coffee or a playground walk, not a big event"
+    },
+    "personaTexture": {
+      "occupation": "Family liaison",
+      "routine": "She sleeps around 10 and wakes around 6, keeps workdays in Flushing, and saves evenings for cooking, chess, or parent-group plans. Monday and Friday nights are her most free windows, with a 7-day San Francisco trip roughly 16 days out.",
+      "availability": "weekday mornings after 6, weeknights after 7, especially Mon/Fri, before 10pm",
+      "voiceSamples": [
+        "hey, can you find a small parent group near Flushing this month? i want low-pressure, maybe coffee or a playground walk, not a big event",
+        "i need couch help before my SF trip in about 16 days. can you plan a small group move, like two or three people, before my 7-day trip?",
+        "what could i make for a small parent dinner near a park? i want something easy to prep, maybe a chess-themed board but not too complicated"
+      ],
+      "offers": [
+        "I can host a small parent dinner with a simple board-game setup",
+        "I can help plan a low-pressure group meetup near a park",
+        "I can share make-ahead dinner ideas for busy weeknights"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 39,
+        "interests": [
+          "parenting"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "personal_website",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1786661030565,
+          "lastSyncAt": 1786661030565,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0142",
+    "trueAge": 27,
+    "birth": {
+      "date": "1998-11-26",
+      "localTime": "17:36",
+      "timeZone": "America/New_York",
+      "city": "Newark, NJ",
+      "latitude": 40.74,
+      "longitude": -74.17,
+      "utc": "1998-11-26T22:36:00Z",
+      "sunSign": "Sagittarius",
+      "risingSign": "Gemini",
+      "sunLongitude": 244.471,
+      "ascendantLongitude": 82.8327
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0142/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 60365,
+      "sha256": "05d61322bd5ea0d6be1b0bf55287e7e6b3052f231ffdb6c4640ccc4dffc0835a"
+    }
+  ]
+}

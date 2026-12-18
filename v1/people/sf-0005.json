@@ -1,0 +1,813 @@
+{
+  "synthetic": true,
+  "id": "sf-0005",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0005",
+    "name": "Caetano Rosith",
+    "homeCity": "sf",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0212",
+    "joinedAt": 1782331200000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1784110198074,
+        "lastSyncAt": 1791749413205,
+        "observations": 1
+      },
+      {
+        "source": "instagram",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788580396239,
+        "lastSyncAt": 1791568865925,
+        "observations": 4
+      },
+      {
+        "source": "eventbrite",
+        "link": "oauth",
+        "status": "revoked",
+        "subject": "self",
+        "connectedAt": 1786960980179,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Lower Haight",
+      "occupation": "front office coordinator",
+      "bio": "i live in the lower haight. lately i've been trying to learn the names of the sails on the bay so i can explain them to a curious kid.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "parents group lower haight",
+          "beginner sailing ideas mon"
+        ]
+      },
+      "routine": "He wakes around 7, works at a small six-person office in the Western Addition, and usually sleeps by 10 after his kids are down. Monday is his rare free evening for short group plans, board games, or a nearby show.",
+      "availability": "Mon nights after 7, plus a short weekend morning",
+      "contact": {
+        "phone": "+1-415-555-0189",
+        "email": "member+sf-0005@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 29,
+      "birth": {
+        "date": "1996-12-03",
+        "localTime": "11:19",
+        "timeZone": "America/New_York",
+        "city": "Baltimore, MD",
+        "latitude": 39.29,
+        "longitude": -76.61,
+        "utc": "1996-12-03T16:19:00Z",
+        "sunSign": "Sagittarius",
+        "risingSign": "Aquarius",
+        "sunLongitude": 251.7907,
+        "ascendantLongitude": 314.4112
+      },
+      "detail": {
+        "background": "Caetano, 29, lives near Lower Haight. Works as front office coordinator. Into parenting, sailing.",
+        "personality": {
+          "motivation": "I like a plan that leaves room for a detour.",
+          "firstImpression": "I'll often come in with a slightly odd question I've been saving up."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i like doing a small task together while we talk.",
+            "facetId": "sf-0005:interview:01"
+          },
+          {
+            "question": "What part of sailing draws you in?",
+            "answer": "i keep coming back to reading the wind by watching the surface of the water.",
+            "facetId": "sf-0005:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Lower Haight",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94117"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0005:f00",
+      "memberId": "sf-0005",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.94,
+      "validFrom": 1782331200000,
+      "source": "chat",
+      "observedAt": 1782331200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0005:f01",
+      "memberId": "sf-0005",
+      "kind": "interest",
+      "value": "sailing",
+      "tags": [
+        "sailing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.85,
+      "validFrom": 1782331200000,
+      "source": "chat",
+      "observedAt": 1785843684000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0005:f02",
+      "memberId": "sf-0005",
+      "kind": "offer",
+      "value": "I can host a small board game night at my place",
+      "tags": [
+        "board_games",
+        "hosting",
+        "host"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782331200000,
+      "source": "chat",
+      "observedAt": 1789356168000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0005:f03",
+      "memberId": "sf-0005",
+      "kind": "boundary",
+      "value": "I don't want to talk about work.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782331200000,
+      "source": "chat",
+      "observedAt": 1783375451999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0005:f04",
+      "memberId": "sf-0005",
+      "kind": "fact",
+      "value": "lives near Lower Haight",
+      "tags": [
+        "neighborhood",
+        "lower_haight"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782331200000,
+      "source": "chat",
+      "observedAt": 1786887936000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0005:f05",
+      "memberId": "sf-0005",
+      "kind": "fact",
+      "value": "works as front office coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782331200000,
+      "source": "chat",
+      "observedAt": 1790400420000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0005:f06",
+      "memberId": "sf-0005",
+      "kind": "availability_pattern",
+      "value": "Mon nights after 7, plus a short weekend morning",
+      "tags": [
+        "evening:mon",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782331200000,
+      "source": "chat",
+      "observedAt": 1784419703999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0005:s07",
+      "memberId": "sf-0005",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 7am-7:30pm",
+      "tags": [
+        "routine",
+        "wake:7"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.57,
+      "validFrom": 1784963833950,
+      "source": "google_calendar",
+      "observedAt": 1784963833950,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0005:s08",
+      "memberId": "sf-0005",
+      "kind": "interest",
+      "value": "posts photos of sailing",
+      "tags": [
+        "sailing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.79,
+      "validFrom": 1791243524397,
+      "source": "instagram",
+      "observedAt": 1791243524397,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0005:s09",
+      "memberId": "sf-0005",
+      "kind": "interest",
+      "value": "posts photos of cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.61,
+      "validFrom": 1788680711720,
+      "source": "instagram",
+      "observedAt": 1788680711720,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0005:s10",
+      "memberId": "sf-0005",
+      "kind": "fact",
+      "value": "often posts from around Lower Haight",
+      "tags": [
+        "place",
+        "lower_haight"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1782434053273,
+      "source": "instagram",
+      "observedAt": 1782434053273,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0005:s11",
+      "memberId": "sf-0005",
+      "kind": "trait",
+      "value": "trail and landscape shots",
+      "tags": [
+        "aesthetic",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.78,
+      "validFrom": 1791431019261,
+      "source": "instagram",
+      "observedAt": 1791431019261,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0005:interview:01",
+      "memberId": "sf-0005",
+      "kind": "trait",
+      "value": "i like doing a small task together while we talk.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0005:interview:02",
+      "memberId": "sf-0005",
+      "kind": "interest",
+      "value": "i keep coming back to reading the wind by watching the surface of the water.",
+      "tags": [
+        "sailing",
+        "wind"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0005:i0",
+      "memberId": "sf-0005",
+      "objective": "learn to sail",
+      "category": "growth",
+      "details": "I want to try a beginner sailing lesson on the San Francisco Bay with a small group. (format: one_to_one; tags: sailing,sailing_instructor)",
+      "desiredPeople": "patient beginner sailors who like small group outings",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791489600000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0005:i1",
+      "memberId": "sf-0005",
+      "objective": "meet other parents nearby",
+      "category": "social",
+      "details": "I want to meet other parents near the Lower Haight for short Monday-evening group activities. (format: small_group; tags: parenting,parents)",
+      "desiredPeople": "busy Lower Haight parents who keep plans casual and group-based",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790625600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0005",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Lower Haight",
+        "Western Addition"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0005",
+      "to": "sf-0057",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791144000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0212",
+      "to": "sf-0005",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782331200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0005",
+      "to": "sf-0057",
+      "type": "knows",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1791144000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0005",
+      "to": "sf-0101",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1789628400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0005",
+      "to": "sf-0212",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1782331200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0005",
+      "to": "sf-0220",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1787061600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0005",
+      "to": "sf-0226",
+      "type": "knows",
+      "strength": 0.31,
+      "explicit": true,
+      "createdAt": 1790812800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0005",
+      "to": "sf-0243",
+      "type": "knows",
+      "strength": 0.25,
+      "explicit": true,
+      "createdAt": 1782331200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0005",
+      "to": "sf-0057",
+      "type": "vouched_for",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1791144000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0005",
+      "to": "sf-0212",
+      "type": "vouched_for",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782676800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0212",
+      "to": "sf-0005",
+      "type": "vouched_for",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1782331200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0005",
+    "name": "Caetano Rosith",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "man",
+    "community": "sf:family",
+    "workplace": {
+      "id": "wp-sf-20",
+      "descriptor": "a 6-person pediatric dental practice in Western Addition"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        1
+      ],
+      "homeArea": "Lower Haight",
+      "workArea": "Western Addition"
+    },
+    "relationships": [
+      {
+        "to": "sf-0057",
+        "type": "friend",
+        "closeness": 0.79
+      },
+      {
+        "to": "sf-0101",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "sf-0212",
+        "type": "friend",
+        "closeness": 0.71
+      },
+      {
+        "to": "sf-0220",
+        "type": "coworker",
+        "closeness": 0.49
+      },
+      {
+        "to": "sf-0226",
+        "type": "coworker",
+        "closeness": 0.31
+      },
+      {
+        "to": "sf-0243",
+        "type": "friend",
+        "closeness": 0.25
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "sailing",
+        "electronic_music",
+        "rock_music",
+        "parenting"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "learn_sailing",
+          "text": "learn to sail",
+          "category": "growth",
+          "strength": 0.91,
+          "lapsesAt": 1883087662120
+        },
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.7,
+          "lapsesAt": 1814048714746
+        }
+      ],
+      "boundaries": [
+        "prefers groups over one-on-one with strangers",
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          25,
+          33
+        ]
+      },
+      "socialEnergy": 0.43731831310394004,
+      "preferredGroupSize": 3,
+      "capacity": 0.2595982162370557,
+      "responsiveness": {
+        "latencyMedianMin": 235,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.16423792503117057
+      },
+      "verbosity": 0.17162808147156408,
+      "style": "lowercase-casual",
+      "flakiness": 0.14581380581048822,
+      "honesty": 0.7296166642219759,
+      "openness": 0.26732022461951493,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "rock_music",
+        "parenting",
+        "sailing",
+        "board_games",
+        "live_music"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "learn_sailing",
+          "text": "learn to sail",
+          "category": "growth",
+          "statedAt": 1783713600000
+        },
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1782849600000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Caetano Rosith is a 29-year-old he/him parent of young kids in the Lower Haight who works as a front office coordinator at a small six-person office in the Western Addition. He has little free time, so he prefers short group plans and wants to learn to sail.",
+      "voiceSample": "parents group lower haight"
+    },
+    "personaTexture": {
+      "occupation": "front office coordinator",
+      "routine": "He wakes around 7, works at a small six-person office in the Western Addition, and usually sleeps by 10 after his kids are down. Monday is his rare free evening for short group plans, board games, or a nearby show.",
+      "availability": "Mon nights after 7, plus a short weekend morning",
+      "voiceSamples": [
+        "parents group lower haight",
+        "beginner sailing ideas mon",
+        "rock show buena vista park"
+      ],
+      "offers": [
+        "I can host a small board game night at my place",
+        "I can share a short list of parent-friendly parks nearby",
+        "I can bring extra board games to a group meetup"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 29,
+        "interests": [
+          "parenting",
+          "sailing"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1784110198074,
+          "lastSyncAt": 1791749413205,
+          "observations": 1
+        },
+        {
+          "source": "instagram",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788580396239,
+          "lastSyncAt": 1791568865925,
+          "observations": 4
+        },
+        {
+          "source": "eventbrite",
+          "link": "oauth",
+          "status": "revoked",
+          "subject": "self",
+          "connectedAt": 1786960980179,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "sf-0005:s07": {
+          "truth": "correct"
+        },
+        "sf-0005:s08": {
+          "truth": "correct"
+        },
+        "sf-0005:s09": {
+          "truth": "wrong_inference",
+          "note": "a friend's hobby they appear in"
+        },
+        "sf-0005:s10": {
+          "truth": "correct"
+        },
+        "sf-0005:s11": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0005",
+    "trueAge": 29,
+    "birth": {
+      "date": "1996-12-03",
+      "localTime": "11:19",
+      "timeZone": "America/New_York",
+      "city": "Baltimore, MD",
+      "latitude": 39.29,
+      "longitude": -76.61,
+      "utc": "1996-12-03T16:19:00Z",
+      "sunSign": "Sagittarius",
+      "risingSign": "Aquarius",
+      "sunLongitude": 251.7907,
+      "ascendantLongitude": 314.4112
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0005/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 57644,
+      "sha256": "279f3105e48b8e8ff2129781b96f3f9134b82345afb576398b357d261d238892"
+    }
+  ]
+}

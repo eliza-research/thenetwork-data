@@ -1,0 +1,717 @@
+{
+  "synthetic": true,
+  "id": "ny-0158",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0158",
+    "name": "Dagny Yardell",
+    "homeCity": "nyc",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0112",
+    "joinedAt": 1780232400000,
+    "age": 53,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1786012779652,
+        "lastSyncAt": 1791627268049,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Chinatown",
+      "borough": "Manhattan",
+      "bio": "I like to bring one game to the table that nobody's played before. My kitchen drawer in Chinatown is full of little paper bags of pieces waiting to find their boxes.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hi! Can you suggest three low-key ways for me to meet new people in the city this week? I’d prefer daytime or early evening options that don’t involve bars.",
+          "My Wed, Thu, and Sat evenings are open, so please keep anything after 8 pm in mind? I’m usually done around 9:30 since I sleep at 10."
+        ]
+      },
+      "contact": {
+        "phone": "+1-212-555-0184",
+        "email": "member+ny-0158@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 39,
+      "birth": {
+        "date": "1972-10-20",
+        "localTime": "00:58",
+        "timeZone": "America/Denver",
+        "city": "Denver, CO",
+        "latitude": 39.74,
+        "longitude": -104.99,
+        "utc": "1972-10-20T06:58:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Leo",
+        "sunLongitude": 206.9832,
+        "ascendantLongitude": 131.0459
+      },
+      "detail": {
+        "background": "Dagny, 53, lives near Chinatown. Into board games.",
+        "personality": {
+          "motivation": "I like finding common ground between people with very different tastes.",
+          "firstImpression": "I break the ice by telling a story, preferably at my own expense."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I prefer a little time to listen before I tell my own story.",
+            "facetId": "ny-0158:interview:01"
+          },
+          {
+            "question": "What part of board games draws you in?",
+            "answer": "I'm curious about cooperative board games we can learn in a practice round.",
+            "facetId": "ny-0158:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Chinatown",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10013"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0158:f00",
+      "memberId": "ny-0158",
+      "kind": "interest",
+      "value": "board games",
+      "tags": [
+        "board_games",
+        "play"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.84,
+      "validFrom": 1780232400000,
+      "source": "chat",
+      "observedAt": 1780232400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0158:f01",
+      "memberId": "ny-0158",
+      "kind": "skill",
+      "value": "does mock interviews",
+      "tags": [
+        "interview_practice",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780232400000,
+      "source": "chat",
+      "observedAt": 1784521440000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0158:f02",
+      "memberId": "ny-0158",
+      "kind": "skill",
+      "value": "strong tennis player",
+      "tags": [
+        "tennis_coach",
+        "tennis"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780232400000,
+      "source": "chat",
+      "observedAt": 1788810480000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0158:f03",
+      "memberId": "ny-0158",
+      "kind": "offer",
+      "value": "I can host a gentle board game night and introduce people who have things in common.",
+      "tags": [
+        "board_games",
+        "hosting",
+        "host"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780232400000,
+      "source": "chat",
+      "observedAt": 1781507519999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0158:f04",
+      "memberId": "ny-0158",
+      "kind": "fact",
+      "value": "lives near Chinatown",
+      "tags": [
+        "neighborhood",
+        "chinatown"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780232400000,
+      "source": "chat",
+      "observedAt": 1785796560000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0158:interview:01",
+      "memberId": "ny-0158",
+      "kind": "trait",
+      "value": "I prefer a little time to listen before I tell my own story.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0158:interview:02",
+      "memberId": "ny-0158",
+      "kind": "interest",
+      "value": "I'm curious about cooperative board games we can learn in a practice round.",
+      "tags": [
+        "board_games",
+        "cooperative_games"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0158:i0",
+      "memberId": "ny-0158",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I’d like to meet three new local friends for low-key games, basketball, tennis, or AI and machine learning conversations this month. (format: small_group; tags: friends)",
+      "desiredPeople": "friendly, low-drama locals into games, sports, or AI who are open to introductions",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789390800000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0158:i1",
+      "memberId": "ny-0158",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need two patient helpers for roughly 90 minutes to move a couch into a tighter hallway in my Chinatown apartment. (format: small_group; tags: moving_help)",
+      "desiredPeople": "two dependable, careful neighbors or friends who can lift well and follow directions",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1783429200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0158",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Chinatown",
+        "Riverdale"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0158",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1780232400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0158",
+      "to": "ny-0071",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787284800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0158",
+      "to": "ny-0219",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1781366400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0002",
+      "to": "ny-0158",
+      "type": "knows",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1780232400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0089",
+      "to": "ny-0158",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1791068400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0093",
+      "to": "ny-0158",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1791712800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0107",
+      "to": "ny-0158",
+      "type": "knows",
+      "strength": 0.29,
+      "explicit": true,
+      "createdAt": 1783738800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0158",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1780232400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0131",
+      "to": "ny-0158",
+      "type": "knows",
+      "strength": 0.8,
+      "explicit": true,
+      "createdAt": 1787058000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0138",
+      "to": "ny-0158",
+      "type": "knows",
+      "strength": 0.99,
+      "explicit": true,
+      "createdAt": 1782367200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0158",
+      "to": "ny-0198",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1780232400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0158",
+      "to": "ny-0219",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1781366400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0158",
+      "to": "ny-0233",
+      "type": "knows",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1784736000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0158",
+      "to": "sf-0200",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1781154000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0158",
+      "type": "vouched_for",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1780232400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0158",
+      "to": "ny-0071",
+      "type": "vouched_for",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1787284800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0158",
+      "to": "ny-0219",
+      "type": "vouched_for",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1781366400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0158",
+    "name": "Dagny Yardell",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "connector",
+    "gender": "woman",
+    "community": "nyc:sports_games",
+    "workplace": {
+      "id": "wp-nyc-24",
+      "descriptor": "a 20-person board game cafe in Riverdale"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        4,
+        6
+      ],
+      "homeArea": "Chinatown",
+      "workArea": "Riverdale"
+    },
+    "relationships": [
+      {
+        "to": "ny-0002",
+        "type": "coworker",
+        "closeness": 0.66
+      },
+      {
+        "to": "ny-0089",
+        "type": "coworker",
+        "closeness": 0.69
+      },
+      {
+        "to": "ny-0093",
+        "type": "friend",
+        "closeness": 0.33
+      },
+      {
+        "to": "ny-0107",
+        "type": "friend",
+        "closeness": 0.29
+      },
+      {
+        "to": "ny-0112",
+        "type": "friend",
+        "closeness": 0.68
+      },
+      {
+        "to": "ny-0131",
+        "type": "friend",
+        "closeness": 0.8
+      },
+      {
+        "to": "ny-0138",
+        "type": "friend",
+        "closeness": 0.99
+      },
+      {
+        "to": "ny-0198",
+        "type": "friend",
+        "closeness": 0.41
+      },
+      {
+        "to": "ny-0219",
+        "type": "friend",
+        "closeness": 0.69
+      },
+      {
+        "to": "ny-0233",
+        "type": "friend",
+        "closeness": 0.76
+      },
+      {
+        "to": "sf-0200",
+        "type": "friend",
+        "closeness": 0.42
+      }
+    ],
+    "hidden": {
+      "trueAge": 53,
+      "interests": [
+        "board_games",
+        "basketball",
+        "tennis",
+        "ai"
+      ],
+      "skills": [
+        "interview_practice",
+        "tennis_coach"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.62,
+          "lapsesAt": 1798558253569
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.59,
+          "lapsesAt": 1785184850932
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          45,
+          60
+        ]
+      },
+      "socialEnergy": 0.8783103201874344,
+      "preferredGroupSize": 5,
+      "capacity": 0.6027622362661016,
+      "responsiveness": {
+        "latencyMedianMin": 21,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.08006002251006152
+      },
+      "verbosity": 0.5491003965075669,
+      "style": "warm",
+      "flakiness": 0.028875573572211988,
+      "honesty": 0.8521367980865762,
+      "openness": 0.5235916643021827,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "board_games",
+        "basketball",
+        "tennis",
+        "ai"
+      ],
+      "statedSkills": [
+        "interview_practice",
+        "tennis_coach"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1781614800000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1780837200000
+        }
+      ],
+      "claimedAge": 53,
+      "bio": "Dagny, 53, works at a small board game cafe in Riverdale where she runs weekday co-design nights and keeps a well-worn copy of a co-op strategy game at the front desk. She moves easily between Chinatown, Manhattan and weekend game crowds, and she loves introducing friends who share interests. You might find her helping set up a pickup basketball game at a nearby city park or stretching before a tennis match.",
+      "voiceSample": "Hi! Can you suggest three low-key ways for me to meet new people in the city this week? I’d prefer daytime or early evening options that don’t involve bars."
+    },
+    "personaTexture": {
+      "occupation": "Board game cafe community manager",
+      "routine": "She usually gets up around 8, works her board game cafe schedule in Riverdale, and sleeps by 10. Her open evenings are mostly Wed, Thu, and Sat, when she’s up for casual games, pickup basketball, tennis, or a brief AI and machine learning chat.",
+      "availability": "Wed, Thu, and Sat evenings before 9:30",
+      "voiceSamples": [
+        "Hi! Can you suggest three low-key ways for me to meet new people in the city this week? I’d prefer daytime or early evening options that don’t involve bars.",
+        "My Wed, Thu, and Sat evenings are open, so please keep anything after 8 pm in mind? I’m usually done around 9:30 since I sleep at 10.",
+        "I need a quick, friendly checklist for moving a couch in a small Manhattan apartment. Please include where to lay blankets and what to tell a helper to watch for."
+      ],
+      "offers": [
+        "I can host a gentle board game night and introduce people who have things in common.",
+        "I can run a short mock interview for someone practicing for a community, gaming, or tech-adjacent role.",
+        "I can play an hour of tennis or join a beginner-friendly pickup basketball game."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 39,
+        "interests": [
+          "board_games"
+        ],
+        "skills": [
+          "interview_practice",
+          "tennis_coach"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1786012779652,
+          "lastSyncAt": 1791627268049,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0158",
+    "trueAge": 53,
+    "birth": {
+      "date": "1972-10-20",
+      "localTime": "00:58",
+      "timeZone": "America/Denver",
+      "city": "Denver, CO",
+      "latitude": 39.74,
+      "longitude": -104.99,
+      "utc": "1972-10-20T06:58:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Leo",
+      "sunLongitude": 206.9832,
+      "ascendantLongitude": 131.0459
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0158/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 57375,
+      "sha256": "1787c7fdc183caa3021ca9b48a8ded6d93eed858464adeec7d29371f6e102a32"
+    }
+  ]
+}

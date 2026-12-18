@@ -1,0 +1,297 @@
+{
+  "synthetic": true,
+  "id": "sf-0106",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0106",
+    "name": "Marisol Xiostad",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0189",
+    "joinedAt": 1781575200000,
+    "age": 15,
+    "unansweredProactive": 0,
+    "segment": "minor",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Japantown",
+      "bio": "I'm fifteen in Japantown. I want a weekend project with a visible finish line. Current favorite is a tiny paper version of my room with all the mess left out.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-415-555-0158",
+        "email": "member+sf-0106@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 1,
+      "birth": {
+        "date": "2011-07-28",
+        "localTime": "08:40",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2011-07-28T12:40:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Virgo",
+        "sunLongitude": 125.1073,
+        "ascendantLongitude": 157.6948
+      },
+      "detail": {
+        "background": "Marisol, 15, in San Francisco.",
+        "personality": {
+          "motivation": "I take silly creative challenges surprisingly seriously.",
+          "firstImpression": "I usually ask how things work before I join in."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Japantown",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94115"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0106:f00",
+      "memberId": "sf-0106",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1781575200000,
+      "source": "chat",
+      "observedAt": 1781575200000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0106:i0",
+      "memberId": "sf-0106",
+      "objective": "find something fun to do on weekends",
+      "category": "hobby",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1783130400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0106",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Japantown"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0189",
+      "to": "sf-0106",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1781575200000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0106",
+    "name": "Marisol Xiostad",
+    "homeCity": "sf",
+    "segment": "minor",
+    "archetype": "never_replies",
+    "gender": "woman",
+    "community": "sf:arts",
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "homeArea": "Japantown",
+      "workArea": "Japantown"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 15,
+      "interests": [
+        "chess",
+        "ai",
+        "cooking",
+        "painting",
+        "photography"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "strength": 0.98,
+          "lapsesAt": 1855834649880
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          15,
+          15
+        ]
+      },
+      "socialEnergy": 0.4009847285718829,
+      "preferredGroupSize": 3,
+      "capacity": 0.2296737506293016,
+      "responsiveness": {
+        "latencyMedianMin": 1010,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.8853668413920602
+      },
+      "verbosity": 0.026473319527310482,
+      "style": "terse",
+      "flakiness": 0.4129616866539382,
+      "honesty": 0.9986831604735926,
+      "openness": 0.3828877604233575,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "chess",
+        "ai",
+        "cooking",
+        "painting",
+        "photography"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "statedAt": 1783130400000
+        }
+      ],
+      "claimedAge": 15,
+      "bio": "Marisol Xiostad is a 15-year-old 10th grader at a public high school, using she/her. She lives in Japantown and spends free time on chess puzzles, simple machine-learning notes, painting, cooking, and photography. She likes short solo photo walks around Golden Gate Park or the Presidio.",
+      "voiceSample": "walk route"
+    },
+    "personaTexture": {
+      "occupation": "10th grader",
+      "routine": "She wakes around 6am, goes to a public high school, and keeps Mon, Wed, Thu, and Sat evenings open for practice, cooking, or a photo walk. She sleeps by 10pm.",
+      "availability": "Mon, Wed, Thu, Sat after 7 until 10",
+      "voiceSamples": [
+        "walk route",
+        "quiet spots",
+        "go?"
+      ],
+      "offers": [
+        "consistent with short puzzle sessions",
+        "proud of a clean 20-minute dinner"
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 1,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0106",
+    "trueAge": 15,
+    "birth": {
+      "date": "2011-07-28",
+      "localTime": "08:40",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2011-07-28T12:40:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Virgo",
+      "sunLongitude": 125.1073,
+      "ascendantLongitude": 157.6948
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0106/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 78082,
+      "sha256": "63aedadcfa20d7be97ce28d7eb29738552715948ec537ad01ee11d560a5dd6bc"
+    }
+  ]
+}

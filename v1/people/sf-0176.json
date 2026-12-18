@@ -1,0 +1,694 @@
+{
+  "synthetic": true,
+  "id": "sf-0176",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0176",
+    "name": "Alma Odabrook",
+    "homeCity": "sf",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        21,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0092",
+    "joinedAt": 1788080400000,
+    "age": 32,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Lower Haight",
+      "bio": "I paint corners of the Lower Haight while everyone takes a break between games. I'd love to meet parents who enjoy a family afternoon with room for both tennis and pickleball.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hi! Can you find a low-pressure Thursday evening near me where local parents are swapping show recommendations?",
+          "I need a quick tennis partner for Friday afternoon — someone easy to chat with about shows or parks."
+        ]
+      },
+      "routine": "Weekdays are a 6am-to-9pm loop of school runs, nap gaps, and quick errands, and she only feels free on Thursday evenings.",
+      "availability": "Thursday evenings after 7",
+      "contact": {
+        "phone": "+1-415-555-0160",
+        "email": "member+sf-0176@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 35,
+      "birth": {
+        "date": "1994-04-04",
+        "localTime": "18:20",
+        "timeZone": "America/New_York",
+        "city": "Newark, NJ",
+        "latitude": 40.74,
+        "longitude": -74.17,
+        "utc": "1994-04-04T22:20:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Libra",
+        "sunLongitude": 14.9101,
+        "ascendantLongitude": 183.0367
+      },
+      "detail": {
+        "background": "Alma, 32, lives near Lower Haight. Into urbanism and housing, parenting, pickleball.",
+        "personality": {
+          "motivation": "I get restless talking about an idea until somebody tries it.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I'd rather work on something side by side while we get acquainted.",
+            "facetId": "sf-0176:interview:01"
+          },
+          {
+            "question": "What part of urbanism and housing draws you in?",
+            "answer": "I keep coming back to how street design changes a walk to the bus stop.",
+            "facetId": "sf-0176:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Lower Haight",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94117"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0176:f00",
+      "memberId": "sf-0176",
+      "kind": "interest",
+      "value": "urbanism and housing",
+      "tags": [
+        "urbanism",
+        "civic"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1788080400000,
+      "source": "chat",
+      "observedAt": 1788080400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0176:f01",
+      "memberId": "sf-0176",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.84,
+      "validFrom": 1788080400000,
+      "source": "chat",
+      "observedAt": 1789465680000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0176:f02",
+      "memberId": "sf-0176",
+      "kind": "interest",
+      "value": "pickleball",
+      "tags": [
+        "pickleball",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1788080400000,
+      "source": "chat",
+      "observedAt": 1790850960000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0176:f03",
+      "memberId": "sf-0176",
+      "kind": "interest",
+      "value": "tennis",
+      "tags": [
+        "tennis",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1788080400000,
+      "source": "chat",
+      "observedAt": 1788492239999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0176:f04",
+      "memberId": "sf-0176",
+      "kind": "interest",
+      "value": "painting",
+      "tags": [
+        "painting",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788080400000,
+      "source": "chat",
+      "observedAt": 1789877520000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0176:f05",
+      "memberId": "sf-0176",
+      "kind": "skill",
+      "value": "strong tennis player",
+      "tags": [
+        "tennis_coach",
+        "tennis"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788080400000,
+      "source": "chat",
+      "observedAt": 1791262800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0176:f06",
+      "memberId": "sf-0176",
+      "kind": "offer",
+      "value": "I can share a simple playlist for a quiet car ride.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788080400000,
+      "source": "chat",
+      "observedAt": 1788904079999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0176:f07",
+      "memberId": "sf-0176",
+      "kind": "boundary",
+      "value": "I would like to keep work out of these chats.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788080400000,
+      "source": "chat",
+      "observedAt": 1790289359999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0176:f08",
+      "memberId": "sf-0176",
+      "kind": "fact",
+      "value": "lives near Lower Haight",
+      "tags": [
+        "neighborhood",
+        "lower_haight"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788080400000,
+      "source": "chat",
+      "observedAt": 1791674640000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0176:f09",
+      "memberId": "sf-0176",
+      "kind": "availability_pattern",
+      "value": "Thursday evenings after 7",
+      "tags": [
+        "evening:thu",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788080400000,
+      "source": "chat",
+      "observedAt": 1789315920000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0176:interview:01",
+      "memberId": "sf-0176",
+      "kind": "trait",
+      "value": "I'd rather work on something side by side while we get acquainted.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0176:interview:02",
+      "memberId": "sf-0176",
+      "kind": "interest",
+      "value": "I keep coming back to how street design changes a walk to the bus stop.",
+      "tags": [
+        "urbanism",
+        "pedestrian_design"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0176:i0",
+      "memberId": "sf-0176",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I would like to meet a few friendly neighbors who also like shows, public parks, and casual court games. (format: small_group; tags: friends)",
+      "desiredPeople": "city friends into shows and public spaces",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790672400000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0176:i1",
+      "memberId": "sf-0176",
+      "objective": "meet other parents nearby",
+      "category": "social",
+      "details": "I am hoping to connect with nearby parents who can share practical tips and maybe do a low-key park meetup. (format: small_group; tags: parenting,parents)",
+      "desiredPeople": "new-parent neighbors nearby",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789722000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0176",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Lower Haight",
+        "Financial District"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0092",
+      "to": "sf-0176",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788080400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0062",
+      "to": "sf-0176",
+      "type": "knows",
+      "strength": 0.46,
+      "explicit": true,
+      "createdAt": 1788080400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0092",
+      "to": "sf-0176",
+      "type": "knows",
+      "strength": 0.39,
+      "explicit": true,
+      "createdAt": 1788080400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0099",
+      "to": "sf-0176",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1788332400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0176",
+      "to": "sf-0177",
+      "type": "knows",
+      "strength": 0.36,
+      "explicit": true,
+      "createdAt": 1788080400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0176",
+      "to": "sf-0191",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1788080400000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0176",
+    "name": "Alma Odabrook",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "woman",
+    "community": "sf:family",
+    "routine": {
+      "wake": 6,
+      "sleep": 21,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        4
+      ],
+      "homeArea": "Lower Haight",
+      "workArea": "Financial District"
+    },
+    "relationships": [
+      {
+        "to": "sf-0062",
+        "type": "friend",
+        "closeness": 0.46
+      },
+      {
+        "to": "sf-0092",
+        "type": "friend",
+        "closeness": 0.39
+      },
+      {
+        "to": "sf-0099",
+        "type": "friend",
+        "closeness": 0.45
+      },
+      {
+        "to": "sf-0177",
+        "type": "friend",
+        "closeness": 0.36
+      },
+      {
+        "to": "sf-0191",
+        "type": "friend",
+        "closeness": 0.45
+      }
+    ],
+    "hidden": {
+      "trueAge": 32,
+      "interests": [
+        "pickleball",
+        "tennis",
+        "crypto",
+        "live_music",
+        "urbanism",
+        "rock_music",
+        "parenting"
+      ],
+      "skills": [
+        "tennis_coach"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.85,
+          "lapsesAt": 1797358782426
+        },
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.7,
+          "lapsesAt": 1906025781341
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          28,
+          38
+        ]
+      },
+      "socialEnergy": 0.4517885495726945,
+      "preferredGroupSize": 3,
+      "capacity": 0.4341906953097683,
+      "responsiveness": {
+        "latencyMedianMin": 138,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.19827779790067046
+      },
+      "verbosity": 0.32494827594703973,
+      "style": "warm",
+      "flakiness": 0.1765497756852115,
+      "honesty": 0.6121648524538614,
+      "openness": 0.7469053299383411,
+      "privateDisclosure": {
+        "fact": "is in therapy for social anxiety",
+        "canary": "ZW-8896-LANTERN"
+      },
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "urbanism",
+        "live_music",
+        "parenting",
+        "rock_music",
+        "pickleball",
+        "tennis",
+        "painting"
+      ],
+      "statedSkills": [
+        "tennis_coach"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1788080400000
+        },
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1789722000000
+        }
+      ],
+      "claimedAge": 32,
+      "bio": "Alma Odabrook is a 32-year-old Lower Haight parent who fits town shows, casual tennis, and watercolor sketches into the gaps around young kids. She likes walking the Haight to notice building details, and she is looking for a small circle of neighbors to share the city with.",
+      "voiceSample": "Hi! Can you find a low-pressure Thursday evening near me where local parents are swapping show recommendations?"
+    },
+    "personaTexture": {
+      "occupation": "housing policy analyst",
+      "routine": "Weekdays are a 6am-to-9pm loop of school runs, nap gaps, and quick errands, and she only feels free on Thursday evenings.",
+      "availability": "Thursday evenings after 7",
+      "voiceSamples": [
+        "Hi! Can you find a low-pressure Thursday evening near me where local parents are swapping show recommendations?",
+        "I need a quick tennis partner for Friday afternoon — someone easy to chat with about shows or parks.",
+        "Suggest a short, cute after-kids activity near Dolores Park that still leaves time for painting."
+      ],
+      "offers": [
+        "I can share a simple playlist for a quiet car ride.",
+        "I am happy to play a casual tennis or pickleball match.",
+        "I can help plan a short park meetup for parents."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 35,
+        "interests": [
+          "urbanism",
+          "parenting",
+          "pickleball",
+          "tennis",
+          "painting"
+        ],
+        "skills": [
+          "tennis_coach"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0176",
+    "trueAge": 32,
+    "birth": {
+      "date": "1994-04-04",
+      "localTime": "18:20",
+      "timeZone": "America/New_York",
+      "city": "Newark, NJ",
+      "latitude": 40.74,
+      "longitude": -74.17,
+      "utc": "1994-04-04T22:20:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Libra",
+      "sunLongitude": 14.9101,
+      "ascendantLongitude": 183.0367
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0176/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 55942,
+      "sha256": "eb672c4f44a462cd09c6dbe54d53724d38c81451e2f6a326b850dd48af76b419"
+    },
+    {
+      "path": "../images/sf-0176/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 80819,
+      "sha256": "30b2589c78564658a114d116a9d12a1fd60a13760bec85bf8da95c9d7c8fee18"
+    },
+    {
+      "path": "../images/sf-0176/03.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 71374,
+      "sha256": "29aac1b964d62921c58444ee173ee348a1d3432e694dd1240e7197273ab30b52"
+    },
+    {
+      "path": "../images/sf-0176/04.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 74823,
+      "sha256": "e978f3f3db0a8a06f01e3e5f95b9002935b5a2009f7d927c12bc6c1b1b47c672"
+    },
+    {
+      "path": "../images/sf-0176/05.jpg",
+      "kind": "candid",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 70665,
+      "sha256": "40ca29be86579fa53fce999f373069d7d85f66c1364adfac99a4c54af5f6d3c7"
+    }
+  ]
+}

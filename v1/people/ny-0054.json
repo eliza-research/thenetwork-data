@@ -1,0 +1,696 @@
+{
+  "synthetic": true,
+  "id": "ny-0054",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0054",
+    "name": "Kiran Yukiward",
+    "homeCity": "nyc",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance",
+        "events"
+      ],
+      "quietHours": [
+        21,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0069",
+    "joinedAt": 1777705200000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "x",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1781723633327,
+        "lastSyncAt": 1781723633327,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "they/them",
+      "neighborhood": "Inwood",
+      "borough": "Manhattan",
+      "bio": "i used to think an all ages show meant teenagers in the front row. now i'm the person checking whether there's room for a stroller and somewhere quiet between sets.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey find a friday show near inwood before 9"
+        ]
+      },
+      "contact": {
+        "phone": "+1-212-555-0116",
+        "email": "member+ny-0054@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 11,
+      "birth": {
+        "date": "1997-04-10",
+        "localTime": "00:07",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1997-04-10T04:07:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Sagittarius",
+        "sunLongitude": 20.3327,
+        "ascendantLongitude": 256.2315
+      },
+      "detail": {
+        "background": "Kiran, 29, in New York City. Into going to shows, parenting.",
+        "personality": {
+          "motivation": "I find it easier to start things than to wait for the right moment.",
+          "firstImpression": "I start a lot of conversations by admitting I've never tried something."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i like staying with one question for a good long while.",
+            "facetId": "ny-0054:interview:01"
+          },
+          {
+            "question": "What part of going to shows draws you in?",
+            "answer": "i especially like catching the opening set when i go to a show.",
+            "facetId": "ny-0054:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Inwood",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10034"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0054:f00",
+      "memberId": "ny-0054",
+      "kind": "interest",
+      "value": "going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1777705200000,
+      "source": "chat",
+      "observedAt": 1777705200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0054:f01",
+      "memberId": "ny-0054",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1777705200000,
+      "source": "chat",
+      "observedAt": 1782929304000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0054:f02",
+      "memberId": "ny-0054",
+      "kind": "preference",
+      "value": "Open to dating; interested in men and nonbinary people and women, ages 25-33",
+      "tags": [
+        "romance:is:nonbinary",
+        "romance:seeks:man",
+        "romance:seeks:nonbinary",
+        "romance:seeks:woman",
+        "romance:age:25-33"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777705200000,
+      "source": "chat",
+      "observedAt": 1788153408000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0054:s03",
+      "memberId": "ny-0054",
+      "kind": "interest",
+      "value": "posts about writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.72,
+      "validFrom": 1774439241709,
+      "source": "x",
+      "observedAt": 1774439241709,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0054:interview:01",
+      "memberId": "ny-0054",
+      "kind": "trait",
+      "value": "i like staying with one question for a good long while.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0054:interview:02",
+      "memberId": "ny-0054",
+      "kind": "interest",
+      "value": "i especially like catching the opening set when i go to a show.",
+      "tags": [
+        "live_music",
+        "opening_acts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0054:i0",
+      "memberId": "ny-0054",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1791097200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0054",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Inwood",
+        "Chinatown"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0018",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784106000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0037",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789851600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0057",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789056000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0067",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786125600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0102",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791043200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0189",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784174400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0069",
+      "to": "ny-0054",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777705200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0035",
+      "to": "ny-0054",
+      "type": "knows",
+      "strength": 0.39,
+      "explicit": true,
+      "createdAt": 1787695200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0037",
+      "to": "ny-0054",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1789851600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0069",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1777705200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0087",
+      "type": "knows",
+      "strength": 0.36,
+      "explicit": true,
+      "createdAt": 1789704000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0100",
+      "type": "knows",
+      "strength": 0.31,
+      "explicit": true,
+      "createdAt": 1783393200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0103",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1777705200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0189",
+      "type": "knows",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1784174400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0190",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1784872800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0037",
+      "type": "vouched_for",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1789851600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0189",
+      "type": "vouched_for",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1784174400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0069",
+      "to": "ny-0054",
+      "type": "vouched_for",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1777705200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0054",
+    "name": "Kiran Yukiward",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "nonbinary",
+    "community": "nyc:family",
+    "workplace": {
+      "id": "wp-nyc-20",
+      "descriptor": "a 12-person pediatric dental practice in Chinatown"
+    },
+    "routine": {
+      "wake": 5,
+      "sleep": 21,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        6
+      ],
+      "homeArea": "Inwood",
+      "workArea": "Chinatown"
+    },
+    "relationships": [
+      {
+        "to": "ny-0035",
+        "type": "coworker",
+        "closeness": 0.39
+      },
+      {
+        "to": "ny-0037",
+        "type": "friend",
+        "closeness": 0.51
+      },
+      {
+        "to": "ny-0069",
+        "type": "friend",
+        "closeness": 0.45
+      },
+      {
+        "to": "ny-0087",
+        "type": "coworker",
+        "closeness": 0.36
+      },
+      {
+        "to": "ny-0100",
+        "type": "coworker",
+        "closeness": 0.31
+      },
+      {
+        "to": "ny-0103",
+        "type": "coworker",
+        "closeness": 0.47
+      },
+      {
+        "to": "ny-0189",
+        "type": "friend",
+        "closeness": 0.6
+      },
+      {
+        "to": "ny-0190",
+        "type": "friend",
+        "closeness": 0.91
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "live_music",
+        "gardening",
+        "cycling",
+        "yoga",
+        "writing",
+        "parenting"
+      ],
+      "skills": [
+        "writing_editor"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.42,
+          "lapsesAt": 1794190700009
+        }
+      ],
+      "boundaries": [
+        "no early mornings",
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man",
+          "nonbinary",
+          "woman"
+        ],
+        "ageRange": [
+          25,
+          33
+        ]
+      },
+      "socialEnergy": 0.4674563319282643,
+      "preferredGroupSize": 3,
+      "capacity": 0.15580154101089688,
+      "responsiveness": {
+        "latencyMedianMin": 232,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.1968158973884314
+      },
+      "verbosity": 0.14730254358920658,
+      "style": "lowercase-casual",
+      "flakiness": 0.19542317209149496,
+      "honesty": 0.867601033335086,
+      "openness": 0.4636380265802455,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "live_music",
+        "gardening",
+        "cycling",
+        "yoga",
+        "writing",
+        "parenting"
+      ],
+      "statedSkills": [
+        "writing_editor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1778137200000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Kiran is a 29-year-old parent in Inwood who keeps a windowsill herb garden and edits short drafts between calls. They work the front desk at a small pediatric dental practice in Chinatown and usually has one open evening a week on Saturday.",
+      "voiceSample": "hey find a friday show near inwood before 9"
+    },
+    "personaTexture": {
+      "occupation": "front desk coordinator",
+      "routine": "Mondays through Fridays start at 5am and end with bedtime by 9pm. Saturday evenings are the main free time for shows, cycling, or a little writing.",
+      "availability": "sat evenings, weeknights 5-9, sunday afternoons",
+      "voiceSamples": [
+        "hey find a friday show near inwood before 9",
+        "plan a quick sat garden + bike loop",
+        "tighten this short note about high bridge"
+      ],
+      "offers": [
+        "i can proof a short bio or post",
+        "i can answer quick show or bike route questions",
+        "i can share a simple windowsill garden plan"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 11,
+        "interests": [
+          "live_music",
+          "parenting"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "x",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1781723633327,
+          "lastSyncAt": 1781723633327,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "ny-0054:s03": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0054",
+    "trueAge": 29,
+    "birth": {
+      "date": "1997-04-10",
+      "localTime": "00:07",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1997-04-10T04:07:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Sagittarius",
+      "sunLongitude": 20.3327,
+      "ascendantLongitude": 256.2315
+    }
+  },
+  "dating": {
+    "memberId": "ny-0054",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:inwood",
+    "maxMiles": 25,
+    "goal": "unsure",
+    "free": [
+      "fri_eve",
+      "mon_eve",
+      "sat_day"
+    ],
+    "preferenceTags": [
+      "romance:is:nonbinary",
+      "romance:seeks:man",
+      "romance:seeks:nonbinary",
+      "romance:seeks:woman",
+      "romance:age:25-33"
+    ],
+    "interests": [
+      "live_music"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0054/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68191,
+      "sha256": "1f284e2a3d26a9a4a3b1b3806bd52995ee61896e0826007d247ee25583acd310"
+    }
+  ]
+}

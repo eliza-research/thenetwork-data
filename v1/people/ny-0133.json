@@ -1,0 +1,479 @@
+{
+  "synthetic": true,
+  "id": "ny-0133",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0133",
+    "name": "Thabo Ulvale",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0146",
+    "joinedAt": 1790643600000,
+    "age": 40,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Chelsea",
+      "borough": "Manhattan",
+      "bio": "I come home from hikes with little color notes on my phone. In Chelsea I spread everything out and try to paint the part of the trail that stayed with me.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "Can you help me find a low-key board game night this week?"
+        ]
+      },
+      "routine": "He’s usually up around 8am and turns in around 11pm. His evenings are generally free Tuesday, Wednesday, and Saturday, with weeknights winding down before 9.",
+      "availability": "Tuesday and Wednesday before 9pm; Saturday evening",
+      "contact": {
+        "phone": "+1-646-555-0142",
+        "email": "member+ny-0133@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 10,
+      "birth": {
+        "date": "1986-05-14",
+        "localTime": "02:11",
+        "timeZone": "America/New_York",
+        "city": "Miami, FL",
+        "latitude": 25.76,
+        "longitude": -80.19,
+        "utc": "1986-05-14T06:11:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Aquarius",
+        "sunLongitude": 53.1649,
+        "ascendantLongitude": 325.6062
+      },
+      "detail": {
+        "background": "Thabo, 40, in New York City. Into yoga, hiking, painting.",
+        "personality": {
+          "motivation": "I'd rather get really good at one thing than collect a dozen hobbies.",
+          "firstImpression": "My first contribution is usually an idea for doing things a little differently."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I warm up slowly and usually say more the second time.",
+            "facetId": "ny-0133:interview:01"
+          },
+          {
+            "question": "What part of hiking draws you in?",
+            "answer": "I keep coming back to short day hikes where there's time to stop and identify trees.",
+            "facetId": "ny-0133:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Chelsea",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10011"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0133:f00",
+      "memberId": "ny-0133",
+      "kind": "interest",
+      "value": "yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1790643600000,
+      "source": "chat",
+      "observedAt": 1790643600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0133:f01",
+      "memberId": "ny-0133",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.77,
+      "validFrom": 1790643600000,
+      "source": "chat",
+      "observedAt": 1791080496000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0133:f02",
+      "memberId": "ny-0133",
+      "kind": "interest",
+      "value": "painting",
+      "tags": [
+        "painting",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1790643600000,
+      "source": "chat",
+      "observedAt": 1791517392000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0133:f03",
+      "memberId": "ny-0133",
+      "kind": "skill",
+      "value": "ML engineer",
+      "tags": [
+        "ml_engineering",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790643600000,
+      "source": "chat",
+      "observedAt": 1790773487999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0133:f04",
+      "memberId": "ny-0133",
+      "kind": "availability_pattern",
+      "value": "Tuesday and Wednesday before 9pm; Saturday evening",
+      "tags": [
+        "evening:tue",
+        "evening:wed",
+        "evening:sat",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790643600000,
+      "source": "chat",
+      "observedAt": 1791210384000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0133:interview:01",
+      "memberId": "ny-0133",
+      "kind": "trait",
+      "value": "I warm up slowly and usually say more the second time.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0133:interview:02",
+      "memberId": "ny-0133",
+      "kind": "interest",
+      "value": "I keep coming back to short day hikes where there's time to stop and identify trees.",
+      "tags": [
+        "hiking",
+        "day_hikes"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0133:i0",
+      "memberId": "ny-0133",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791594000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0133",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Chelsea"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0146",
+      "to": "ny-0133",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790643600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0133",
+      "to": "ny-0162",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1791212400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0133",
+      "to": "ny-0169",
+      "type": "knows",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1790643600000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0133",
+    "name": "Thabo Ulvale",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "nyc:outdoors",
+    "routine": {
+      "wake": 8,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        3,
+        6
+      ],
+      "homeArea": "Chelsea",
+      "workArea": "Chelsea"
+    },
+    "relationships": [
+      {
+        "to": "ny-0162",
+        "type": "friend",
+        "closeness": 0.32
+      },
+      {
+        "to": "ny-0169",
+        "type": "friend",
+        "closeness": 0.78
+      }
+    ],
+    "hidden": {
+      "trueAge": 40,
+      "interests": [
+        "yoga",
+        "climate_tech",
+        "cycling",
+        "hiking",
+        "running"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1820194868221
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          34,
+          47
+        ]
+      },
+      "socialEnergy": 0.42797853853212403,
+      "preferredGroupSize": 4,
+      "capacity": 0.8399142402789712,
+      "responsiveness": {
+        "latencyMedianMin": 37,
+        "latencySigma": 0.9,
+        "ignoreProb": 0
+      },
+      "verbosity": 0.18677130445208334,
+      "style": "chatty",
+      "flakiness": 0.13662399561430646,
+      "honesty": 0.7879652650328354,
+      "openness": 0.29982612336523584,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "yoga",
+        "climate_tech",
+        "hiking",
+        "cycling",
+        "board_games",
+        "painting"
+      ],
+      "statedSkills": [
+        "ml_engineering"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791594000000
+        }
+      ],
+      "claimedAge": 40,
+      "bio": "Thabo Ulvale is a 40-year-old ML engineer who recently moved to Chelsea and is still learning his way around the city. He likes sketching after yoga and plotting weekend rides along the Hudson River Greenway.",
+      "voiceSample": "Can you help me find a low-key board game night this week?"
+    },
+    "personaTexture": {
+      "occupation": "Climate-tech ML engineer",
+      "routine": "He’s usually up around 8am and turns in around 11pm. His evenings are generally free Tuesday, Wednesday, and Saturday, with weeknights winding down before 9.",
+      "availability": "Tuesday and Wednesday before 9pm; Saturday evening",
+      "voiceSamples": [
+        "Can you help me find a low-key board game night this week?",
+        "I’m thinking of a Saturday ride—any scenic route ideas?",
+        "Remind me to bring my little paint set when I head to the park."
+      ],
+      "offers": [
+        "I’d happily teach someone the basics of a board game.",
+        "I can share an easy cycling route through Manhattan.",
+        "I’d be up for a relaxed yoga class together."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 10,
+        "interests": [
+          "yoga",
+          "hiking",
+          "painting"
+        ],
+        "skills": [
+          "ml_engineering"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0133",
+    "trueAge": 40,
+    "birth": {
+      "date": "1986-05-14",
+      "localTime": "02:11",
+      "timeZone": "America/New_York",
+      "city": "Miami, FL",
+      "latitude": 25.76,
+      "longitude": -80.19,
+      "utc": "1986-05-14T06:11:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Aquarius",
+      "sunLongitude": 53.1649,
+      "ascendantLongitude": 325.6062
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0133/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 63730,
+      "sha256": "f768ad0d4999504a67adea8dd6504a50acda1fff0acd96f7fa221d11581fd31c"
+    }
+  ]
+}

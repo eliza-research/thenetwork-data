@@ -1,0 +1,378 @@
+{
+  "synthetic": true,
+  "id": "ny-0247",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0247",
+    "name": "Wei Ostamba",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0224",
+    "joinedAt": 1790956800000,
+    "age": 26,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Jackson Heights",
+      "borough": "Queens",
+      "bio": "I like walking through Jackson Heights when the shop lights start to come on. I have been teaching myself how to draw letters by copying bits of the signs from memory.",
+      "bioSource": "member",
+      "voice": {
+        "style": "non-native English",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-917-555-0137",
+        "email": "member+ny-0247@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 3,
+      "birth": {
+        "date": "2000-02-27",
+        "localTime": "10:16",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2000-02-27T15:16:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Gemini",
+        "sunLongitude": 338.3403,
+        "ascendantLongitude": 62.8183
+      },
+      "detail": {
+        "background": "Wei, 26, in New York City. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "A certain sound can bring a whole day back to me.",
+          "firstImpression": "I'll happily follow a conversation through three changes of subject."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Queens",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Jackson Heights",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11370"
+  },
+  "facets": [],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0247",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Jackson Heights",
+        "Bay Ridge"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0224",
+      "to": "ny-0247",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790956800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0137",
+      "to": "ny-0247",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1790956800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0150",
+      "to": "ny-0247",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1791313200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0176",
+      "to": "ny-0247",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1790956800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0221",
+      "to": "ny-0247",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1790956800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0247",
+      "to": "sf-0180",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1790956800000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0247",
+    "name": "Wei Ostamba",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "nyc:food",
+    "workplace": {
+      "id": "wp-nyc-10",
+      "descriptor": "a 120-person restaurant group in Bay Ridge"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        5,
+        6
+      ],
+      "homeArea": "Jackson Heights",
+      "workArea": "Bay Ridge"
+    },
+    "relationships": [
+      {
+        "to": "ny-0137",
+        "type": "coworker",
+        "closeness": 0.45
+      },
+      {
+        "to": "ny-0150",
+        "type": "coworker",
+        "closeness": 0.53
+      },
+      {
+        "to": "ny-0176",
+        "type": "friend",
+        "closeness": 0.45
+      },
+      {
+        "to": "ny-0221",
+        "type": "friend",
+        "closeness": 0.32
+      },
+      {
+        "to": "sf-0180",
+        "type": "friend",
+        "closeness": 0.64
+      }
+    ],
+    "hidden": {
+      "trueAge": 26,
+      "interests": [
+        "parenting",
+        "rock_music",
+        "cooking"
+      ],
+      "skills": [
+        "guitar",
+        "bass"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.59,
+          "lapsesAt": 1827652453009
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights",
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          20,
+          35
+        ]
+      },
+      "socialEnergy": 0.5153053154975864,
+      "preferredGroupSize": 3,
+      "capacity": 0.4808891826914978,
+      "responsiveness": {
+        "latencyMedianMin": 28,
+        "latencySigma": 1,
+        "ignoreProb": 0.09675319766295068
+      },
+      "verbosity": 0.20509348840036487,
+      "style": "non-native English",
+      "flakiness": 0.0899834248031514,
+      "honesty": 0.966891634115018,
+      "openness": 0.24658014114863747,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "parenting",
+        "rock_music",
+        "cooking"
+      ],
+      "statedSkills": [
+        "guitar",
+        "bass"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 26,
+      "bio": "Wei works nights and day shifts for a large Bay Ridge restaurant group and keeps a settled schedule. His free evenings are usually spent cooking, practicing bass, and listening to rock records. St. Thomas Park is his usual Sunday walk spot.",
+      "voiceSample": "Make note for Friday dinner, need simple recipe."
+    },
+    "personaTexture": {
+      "occupation": "line cook",
+      "routine": "He wakes around 7am and goes to sleep around 11pm. Sun, Mon, Fri, and Sat evenings are his free time for cooking, guitar, and short walks.",
+      "availability": "Sun, Mon, Fri, Sat evenings; weeknights stop by 9",
+      "voiceSamples": [
+        "Make note for Friday dinner, need simple recipe.",
+        "What rock song has good bass line for practice tonight?",
+        "Remind me, no weeknight message after 9."
+      ],
+      "offers": [
+        "I can share simple home recipes.",
+        "I can send a short rock listening list.",
+        "I can talk through guitar or bass practice for a bit."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 3,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0247",
+    "trueAge": 26,
+    "birth": {
+      "date": "2000-02-27",
+      "localTime": "10:16",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2000-02-27T15:16:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Gemini",
+      "sunLongitude": 338.3403,
+      "ascendantLongitude": 62.8183
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0247/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 51353,
+      "sha256": "d7cf9b3f72f8ed68ddc94ab5d3c4bd7c620f47baf8525b9ffc0709abde8bc2a3"
+    },
+    {
+      "path": "../images/ny-0247/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68485,
+      "sha256": "7442818dc18ac658df0a6f6970d1843d952c0371a83bb8655efd13ec58bd047d"
+    },
+    {
+      "path": "../images/ny-0247/03.jpg",
+      "kind": "candid",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 79875,
+      "sha256": "230f7f2a5e09ad1325339389238019abf970a6cb39372b3daae980a582c09bef"
+    }
+  ]
+}

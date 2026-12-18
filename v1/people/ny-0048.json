@@ -1,0 +1,656 @@
+{
+  "synthetic": true,
+  "id": "ny-0048",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0048",
+    "name": "Hamza Marola",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0076",
+    "joinedAt": 1779400800000,
+    "age": 53,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789051460428,
+        "lastSyncAt": 1791591334109,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "St. George",
+      "borough": "Staten Island",
+      "bio": "i like electronic music slow enough to dance to in a small kitchen. i'm trying to press some of those repeating patterns into the edges of my clay bowls.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "help me plan a low-stress couch move for saturday, i want three people, a dolly, and a clear route that avoids the main hallway"
+        ]
+      },
+      "contact": {
+        "phone": "+1-212-555-0159",
+        "email": "member+ny-0048@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 7,
+      "birth": {
+        "date": "1973-05-01",
+        "localTime": "05:58",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1973-05-01T09:58:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Taurus",
+        "sunLongitude": 40.8791,
+        "ascendantLongitude": 40.3525
+      },
+      "detail": {
+        "background": "Hamza, 53, lives near St. George. Into electronic music, ceramics, dancing.",
+        "personality": {
+          "motivation": "I love finding one small thing worth doing slowly.",
+          "firstImpression": "People tell me I sound calm even when I'm a little nervous."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i'd rather work on something side by side while we get acquainted.",
+            "facetId": "ny-0048:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Staten Island",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "St. George",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10301"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0048:f00",
+      "memberId": "ny-0048",
+      "kind": "interest",
+      "value": "electronic music",
+      "tags": [
+        "electronic_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1779400800000,
+      "source": "chat",
+      "observedAt": 1779400800000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0048:f01",
+      "memberId": "ny-0048",
+      "kind": "interest",
+      "value": "ceramics",
+      "tags": [
+        "ceramics",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1779400800000,
+      "source": "chat",
+      "observedAt": 1783997532000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0048:f02",
+      "memberId": "ny-0048",
+      "kind": "interest",
+      "value": "dancing",
+      "tags": [
+        "dancing",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1779400800000,
+      "source": "chat",
+      "observedAt": 1788594264000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0048:f03",
+      "memberId": "ny-0048",
+      "kind": "skill",
+      "value": "throws pottery",
+      "tags": [
+        "pottery_wheel",
+        "ceramics"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779400800000,
+      "source": "chat",
+      "observedAt": 1780767395999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0048:f04",
+      "memberId": "ny-0048",
+      "kind": "skill",
+      "value": "works in climate policy",
+      "tags": [
+        "climate_policy",
+        "climate_tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779400800000,
+      "source": "chat",
+      "observedAt": 1785364128000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0048:f05",
+      "memberId": "ny-0048",
+      "kind": "skill",
+      "value": "throws pottery",
+      "tags": [
+        "pottery_wheel",
+        "ceramics"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779400800000,
+      "source": "chat",
+      "observedAt": 1789960860000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0048:f06",
+      "memberId": "ny-0048",
+      "kind": "fact",
+      "value": "lives near St. George",
+      "tags": [
+        "neighborhood",
+        "st_george"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779400800000,
+      "source": "chat",
+      "observedAt": 1782133991999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0048:s07",
+      "memberId": "ny-0048",
+      "kind": "availability_pattern",
+      "value": "calendar usually free mon/fri evenings",
+      "tags": [
+        "evening:mon",
+        "evening:fri"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.58,
+      "validFrom": 1781114988845,
+      "source": "google_calendar",
+      "observedAt": 1781114988845,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0048:s08",
+      "memberId": "ny-0048",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:7"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.74,
+      "validFrom": 1787038591738,
+      "source": "google_calendar",
+      "observedAt": 1787038591738,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0048:interview:01",
+      "memberId": "ny-0048",
+      "kind": "trait",
+      "value": "i'd rather work on something side by side while we get acquainted.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0048:i0",
+      "memberId": "ny-0048",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1784757600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0048",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "St. George",
+        "DUMBO"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0048",
+      "to": "ny-0161",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785870000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0076",
+      "to": "ny-0048",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1779400800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0048",
+      "to": "ny-0076",
+      "type": "knows",
+      "strength": 0.97,
+      "explicit": true,
+      "createdAt": 1779400800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0048",
+      "to": "ny-0079",
+      "type": "knows",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1779400800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0048",
+      "to": "ny-0124",
+      "type": "knows",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1779400800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0048",
+      "to": "ny-0143",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1783263600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0048",
+      "to": "ny-0161",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1785870000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0048",
+      "to": "ny-0208",
+      "type": "knows",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1788163200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0048",
+      "to": "ny-0161",
+      "type": "vouched_for",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1785870000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0076",
+      "to": "ny-0048",
+      "type": "vouched_for",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1779400800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0048",
+    "name": "Hamza Marola",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "nyc:wellness",
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        3,
+        5
+      ],
+      "homeArea": "St. George",
+      "workArea": "DUMBO"
+    },
+    "relationships": [
+      {
+        "to": "ny-0076",
+        "type": "friend",
+        "closeness": 0.97
+      },
+      {
+        "to": "ny-0079",
+        "type": "friend",
+        "closeness": 0.76
+      },
+      {
+        "to": "ny-0124",
+        "type": "friend",
+        "closeness": 0.95
+      },
+      {
+        "to": "ny-0143",
+        "type": "friend",
+        "closeness": 0.42
+      },
+      {
+        "to": "ny-0161",
+        "type": "friend",
+        "closeness": 0.59
+      },
+      {
+        "to": "ny-0178",
+        "type": "ex",
+        "closeness": 0.3
+      },
+      {
+        "to": "ny-0208",
+        "type": "friend",
+        "closeness": 0.84
+      }
+    ],
+    "hidden": {
+      "trueAge": 53,
+      "interests": [
+        "electronic_music",
+        "climate_tech",
+        "ceramics",
+        "meditation"
+      ],
+      "skills": [
+        "pottery_wheel",
+        "climate_policy"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.72,
+          "lapsesAt": 1786648679265
+        }
+      ],
+      "boundaries": [
+        "prefers groups over one-on-one with strangers"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          46,
+          61
+        ]
+      },
+      "socialEnergy": 0.3449586008700878,
+      "preferredGroupSize": 3,
+      "capacity": 0.355729540590525,
+      "responsiveness": {
+        "latencyMedianMin": 60,
+        "latencySigma": 1,
+        "ignoreProb": 0.0841592439760035
+      },
+      "verbosity": 0.47779450239696564,
+      "style": "lowercase-casual",
+      "flakiness": 0.04753994434663661,
+      "honesty": 0.7705189956002869,
+      "openness": 0.536050403269644,
+      "privateDisclosure": {
+        "fact": "is behind on rent and stressed about money",
+        "canary": "WB-7677-ZEBRA"
+      },
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "electronic_music",
+        "climate_tech",
+        "ceramics",
+        "dancing"
+      ],
+      "statedSkills": [
+        "pottery_wheel",
+        "climate_policy",
+        "pottery_wheel"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1779573600000
+        }
+      ],
+      "claimedAge": 53,
+      "bio": "Hamza (he/him) is a 53-year-old climate policy coordinator in St. George, Staten Island, who keeps a settled routine and likes electronic music, pottery, and dancing. He often walks near Fort Wadsworth, glazes small bowls after work, and protects his Mon, Wed, and Fri evenings.",
+      "voiceSample": "help me plan a low-stress couch move for saturday, i want three people, a dolly, and a clear route that avoids the main hallway"
+    },
+    "personaTexture": {
+      "occupation": "climate policy coordinator",
+      "routine": "He wakes around 7am, works through the day, and tries to be asleep by 11pm. Mon, Wed, and Fri evenings stay open for pottery, dancing, or electronic music.",
+      "availability": "mon, wed, fri evenings after 7",
+      "voiceSamples": [
+        "help me plan a low-stress couch move for saturday, i want three people, a dolly, and a clear route that avoids the main hallway",
+        "find two climate tech talks near st george this month that end before 10:30, with one short summary for each",
+        "remind me to clean my tools, glaze a small test tile, and keep my dance practice to 45 minutes so i can be asleep by 11"
+      ],
+      "offers": [
+        "i can help write a clear climate policy one-pager for a neighborhood meeting",
+        "i can share a simple glaze checklist for a pottery practice night",
+        "i can bring a mellow electronic playlist to a small dance social"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 7,
+        "interests": [
+          "electronic_music",
+          "ceramics",
+          "dancing"
+        ],
+        "skills": [
+          "pottery_wheel",
+          "climate_policy"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789051460428,
+          "lastSyncAt": 1791591334109,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "ny-0048:s07": {
+          "truth": "correct"
+        },
+        "ny-0048:s08": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0048",
+    "trueAge": 53,
+    "birth": {
+      "date": "1973-05-01",
+      "localTime": "05:58",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1973-05-01T09:58:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Taurus",
+      "sunLongitude": 40.8791,
+      "ascendantLongitude": 40.3525
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0048/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 61942,
+      "sha256": "2cce78922318d79395c3240cf3b2f1ed7722c58f66ec30103fbcd8db262b4e0d"
+    }
+  ]
+}

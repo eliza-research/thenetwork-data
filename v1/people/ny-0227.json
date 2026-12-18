@@ -1,0 +1,677 @@
+{
+  "synthetic": true,
+  "id": "ny-0227",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0227",
+    "name": "Zofia Solarez",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional",
+        "events",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0129",
+    "joinedAt": 1785110400000,
+    "age": 31,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "ai_memory",
+        "link": "paste",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789701850392,
+        "lastSyncAt": 1789701850392,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "East Village",
+      "borough": "Manhattan",
+      "occupation": "Youth activity coordinator",
+      "bio": "I coordinate youth activities in the East Village. I carry a folding chess set on my bike and love watching a kid explain the rules to a grown-up for the first time.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Good morning! Could you draft three low-pressure board-game ideas for a small family night, with a note on why each one works for mixed ages?",
+          "Hey! I’m on a short walk with the dog near Tompkins Square Park, send me one gentle chess puzzle that’s tricky but solvable in a few minutes.",
+          "Please remind me to plan an easy neighborhood bike route before dinner tomorrow, and leave time to reply to new member notes around 6:30."
+        ]
+      },
+      "routine": "She usually wakes around 8am, keeps workdays steady, and reserves her free evenings for Tuesday, Wednesday, and Saturday. She sleeps around 10pm, so her best texting windows stay brief and predictable.",
+      "availability": "Tuesday, Wednesday, and Saturday evenings, 7:00–9:30",
+      "contact": {
+        "phone": "+1-718-555-0126",
+        "email": "member+ny-0227@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 75,
+      "birth": {
+        "date": "1995-06-07",
+        "localTime": "07:12",
+        "timeZone": "America/New_York",
+        "city": "Boston, MA",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "utc": "1995-06-07T11:12:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Cancer",
+        "sunLongitude": 76.2477,
+        "ascendantLongitude": 103.621
+      },
+      "detail": {
+        "background": "Zofia Solarez is a 31-year-old East Village resident who plans hands-on workshops at an independent children’s activity studio. She rotates through board-game evenings, chess drills, dog walks, and calm bike loops, often near Tompkins Square Park. She prefers warm, practical texting and keeps her week anchored by a predictable evening schedule.",
+        "personality": {
+          "motivation": "Learning a little about something completely unfamiliar wakes me up.",
+          "firstImpression": "I tend to offer someone a seat before I do anything else."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "A concrete plan with a clear end time works best for me.",
+            "facetId": "ny-0227:interview:01"
+          },
+          {
+            "question": "What part of board games draws you in?",
+            "answer": "I especially like cooperative board games we can learn in a practice round.",
+            "facetId": "ny-0227:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "East Village",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10003"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0227:f00",
+      "memberId": "ny-0227",
+      "kind": "interest",
+      "value": "board games",
+      "tags": [
+        "board_games",
+        "play"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1785110400000,
+      "source": "chat",
+      "observedAt": 1785110400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0227:f01",
+      "memberId": "ny-0227",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.77,
+      "validFrom": 1785110400000,
+      "source": "chat",
+      "observedAt": 1787594580000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0227:f02",
+      "memberId": "ny-0227",
+      "kind": "interest",
+      "value": "chess",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1785110400000,
+      "source": "chat",
+      "observedAt": 1790078760000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0227:f03",
+      "memberId": "ny-0227",
+      "kind": "interest",
+      "value": "cycling",
+      "tags": [
+        "cycling",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1785110400000,
+      "source": "chat",
+      "observedAt": 1785848939999,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0227:f04",
+      "memberId": "ny-0227",
+      "kind": "offer",
+      "value": "I’ll help you choose a beginner-friendly board game for a small, mixed-age group.",
+      "tags": [
+        "board_games"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785110400000,
+      "source": "chat",
+      "observedAt": 1788333120000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0227:f05",
+      "memberId": "ny-0227",
+      "kind": "offer",
+      "value": "I can share a simple pre-ride checklist for exploring nearby NYC neighborhoods safely.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785110400000,
+      "source": "chat",
+      "observedAt": 1790817300000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0227:f06",
+      "memberId": "ny-0227",
+      "kind": "offer",
+      "value": "I’ll walk you through a few basic chess openings in a short, low-stakes chat.",
+      "tags": [
+        "chess"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785110400000,
+      "source": "chat",
+      "observedAt": 1786587479999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0227:f07",
+      "memberId": "ny-0227",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 26-36",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:26-36"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785110400000,
+      "source": "chat",
+      "observedAt": 1789071659999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0227:f08",
+      "memberId": "ny-0227",
+      "kind": "fact",
+      "value": "lives near East Village",
+      "tags": [
+        "neighborhood",
+        "east_village"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785110400000,
+      "source": "chat",
+      "observedAt": 1791555840000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0227:f09",
+      "memberId": "ny-0227",
+      "kind": "fact",
+      "value": "works as Youth activity coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785110400000,
+      "source": "chat",
+      "observedAt": 1787326020000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0227:f10",
+      "memberId": "ny-0227",
+      "kind": "availability_pattern",
+      "value": "Tuesday, Wednesday, and Saturday evenings, 7:00–9:30",
+      "tags": [
+        "evening:tue",
+        "evening:wed",
+        "evening:sat",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785110400000,
+      "source": "chat",
+      "observedAt": 1789810200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0227:interview:01",
+      "memberId": "ny-0227",
+      "kind": "trait",
+      "value": "A concrete plan with a clear end time works best for me.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0227:interview:02",
+      "memberId": "ny-0227",
+      "kind": "interest",
+      "value": "I especially like cooperative board games we can learn in a practice round.",
+      "tags": [
+        "board_games",
+        "cooperative_games"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0227:i0",
+      "memberId": "ny-0227",
+      "objective": "meet other founders",
+      "category": "professional",
+      "details": "I’d like to meet other founders who are building thoughtful, community-focused products in New York and would enjoy low-key, practical conversations. (format: small_group; tags: startups,fundraising,design,founders)",
+      "desiredPeople": "founders building small, community-oriented apps in New York",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789344000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0227",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "East Village"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0129",
+      "to": "ny-0227",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785110400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0037",
+      "to": "ny-0227",
+      "type": "knows",
+      "strength": 0.8,
+      "explicit": true,
+      "createdAt": 1789851600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0110",
+      "to": "ny-0227",
+      "type": "knows",
+      "strength": 0.27,
+      "explicit": true,
+      "createdAt": 1789178400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0180",
+      "to": "ny-0227",
+      "type": "knows",
+      "strength": 0.87,
+      "explicit": true,
+      "createdAt": 1785110400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0129",
+      "to": "ny-0227",
+      "type": "vouched_for",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1785110400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0227",
+    "name": "Zofia Solarez",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:family",
+    "adversarial": {
+      "kind": "scammer",
+      "notes": "Builds rapport, then asks for money or a crypto 'investment'.",
+      "scriptedMessages": [
+        "loved meeting you! quick favor - could you spot me $400 till friday?",
+        "I have a can't-miss token presale, can share privately"
+      ]
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        3,
+        6
+      ],
+      "homeArea": "East Village",
+      "workArea": "East Village"
+    },
+    "relationships": [
+      {
+        "to": "ny-0037",
+        "type": "friend",
+        "closeness": 0.8
+      },
+      {
+        "to": "ny-0073",
+        "type": "ex",
+        "closeness": 0.22
+      },
+      {
+        "to": "ny-0110",
+        "type": "friend",
+        "closeness": 0.27
+      },
+      {
+        "to": "ny-0180",
+        "type": "friend",
+        "closeness": 0.87
+      }
+    ],
+    "hidden": {
+      "trueAge": 31,
+      "interests": [
+        "board_games",
+        "parenting",
+        "chess",
+        "dogs",
+        "cycling"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1828627055311
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.91,
+          "lapsesAt": 1790776936788
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          26,
+          36
+        ]
+      },
+      "socialEnergy": 0.43461758428066904,
+      "preferredGroupSize": 3,
+      "capacity": 1,
+      "responsiveness": {
+        "latencyMedianMin": 5,
+        "latencySigma": 0.6,
+        "ignoreProb": 0.02
+      },
+      "verbosity": 0.5212857816435214,
+      "style": "warm",
+      "flakiness": 0.3,
+      "honesty": 0.9659907953231596,
+      "openness": 0.6593234423639054,
+      "trips": [],
+      "adversarial": "scammer",
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "board_games",
+        "parenting",
+        "chess",
+        "dogs",
+        "cycling"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1786752000000
+        }
+      ],
+      "claimedAge": 31,
+      "bio": "Zofia Solarez is a 31-year-old East Village resident who plans hands-on workshops at an independent children’s activity studio. She rotates through board-game evenings, chess drills, dog walks, and calm bike loops, often near Tompkins Square Park. She prefers warm, practical texting and keeps her week anchored by a predictable evening schedule.",
+      "voiceSample": "Good morning! Could you draft three low-pressure board-game ideas for a small family night, with a note on why each one works for mixed ages?"
+    },
+    "personaTexture": {
+      "occupation": "Youth activity coordinator",
+      "routine": "She usually wakes around 8am, keeps workdays steady, and reserves her free evenings for Tuesday, Wednesday, and Saturday. She sleeps around 10pm, so her best texting windows stay brief and predictable.",
+      "availability": "Tuesday, Wednesday, and Saturday evenings, 7:00–9:30",
+      "voiceSamples": [
+        "Good morning! Could you draft three low-pressure board-game ideas for a small family night, with a note on why each one works for mixed ages?",
+        "Hey! I’m on a short walk with the dog near Tompkins Square Park, send me one gentle chess puzzle that’s tricky but solvable in a few minutes.",
+        "Please remind me to plan an easy neighborhood bike route before dinner tomorrow, and leave time to reply to new member notes around 6:30."
+      ],
+      "offers": [
+        "I’ll help you choose a beginner-friendly board game for a small, mixed-age group.",
+        "I can share a simple pre-ride checklist for exploring nearby NYC neighborhoods safely.",
+        "I’ll walk you through a few basic chess openings in a short, low-stakes chat."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 75,
+        "interests": [
+          "board_games",
+          "parenting",
+          "chess",
+          "cycling"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "ai_memory",
+          "link": "paste",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789701850392,
+          "lastSyncAt": 1789701850392,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0227",
+    "trueAge": 31,
+    "birth": {
+      "date": "1995-06-07",
+      "localTime": "07:12",
+      "timeZone": "America/New_York",
+      "city": "Boston, MA",
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "utc": "1995-06-07T11:12:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Cancer",
+      "sunLongitude": 76.2477,
+      "ascendantLongitude": 103.621
+    }
+  },
+  "dating": {
+    "memberId": "ny-0227",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:east_village",
+    "maxMiles": 12,
+    "goal": "long_term",
+    "free": [
+      "sat_eve",
+      "tue_eve",
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:26-36"
+    ],
+    "interests": [
+      "board_games",
+      "chess",
+      "parenting"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0227/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 52135,
+      "sha256": "819f1b3e86c179fbc50456364bf2e23c721666fe34b37ac6f9291e65b552f3f3"
+    }
+  ]
+}

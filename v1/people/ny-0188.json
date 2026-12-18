@@ -1,0 +1,330 @@
+{
+  "synthetic": true,
+  "id": "ny-0188",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0188",
+    "name": "Sefa Kazequist",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0134",
+    "joinedAt": 1788858000000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Sunnyside",
+      "borough": "Queens",
+      "bio": "I keep weekends fairly open in Sunnyside. I would like to learn something I can finish in an afternoon and take home, ideally with a little evidence of how I made it.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-347-555-0170",
+        "email": "member+ny-0188@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 3,
+      "birth": {
+        "date": "1997-09-26",
+        "localTime": "19:39",
+        "timeZone": "America/Los_Angeles",
+        "city": "Portland, OR",
+        "latitude": 45.52,
+        "longitude": -122.68,
+        "utc": "1997-09-27T02:39:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Aries",
+        "sunLongitude": 184.0342,
+        "ascendantLongitude": 24.7112
+      },
+      "detail": {
+        "background": "Sefa, 29, in New York City.",
+        "personality": {
+          "motivation": "I keep changing my mind because I can see both sides.",
+          "firstImpression": "I'll usually get things started with a suggestion."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Queens",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Sunnyside",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11104"
+  },
+  "facets": [],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0188:i0",
+      "memberId": "ny-0188",
+      "objective": "find something fun to do on weekends",
+      "category": "hobby",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790413200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0188",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Sunnyside",
+        "Financial District"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0134",
+      "to": "ny-0188",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788858000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0134",
+      "to": "ny-0188",
+      "type": "knows",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1788858000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0141",
+      "to": "ny-0188",
+      "type": "knows",
+      "strength": 0.94,
+      "explicit": true,
+      "createdAt": 1791655200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0134",
+      "to": "ny-0188",
+      "type": "vouched_for",
+      "strength": 0.9,
+      "explicit": true,
+      "createdAt": 1788858000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0188",
+    "name": "Sefa Kazequist",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "man",
+    "community": "nyc:music",
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        4,
+        6
+      ],
+      "homeArea": "Sunnyside",
+      "workArea": "Financial District"
+    },
+    "relationships": [
+      {
+        "to": "ny-0134",
+        "type": "friend",
+        "closeness": 0.84
+      },
+      {
+        "to": "ny-0141",
+        "type": "friend",
+        "closeness": 0.94
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "basketball",
+        "coffee",
+        "running",
+        "meditation",
+        "electronic_music",
+        "jazz"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "strength": 0.79,
+          "lapsesAt": 1810235412872
+        }
+      ],
+      "boundaries": [
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          23,
+          38
+        ]
+      },
+      "socialEnergy": 0.2812108760810512,
+      "preferredGroupSize": 2,
+      "capacity": 0.43760893328975325,
+      "responsiveness": {
+        "latencyMedianMin": 165,
+        "latencySigma": 1,
+        "ignoreProb": 0.13198609174293016
+      },
+      "verbosity": 0.21842399301588317,
+      "style": "formal",
+      "flakiness": 0.08879336522212024,
+      "honesty": 0.8756307690986432,
+      "openness": 0.5700624931117709,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "basketball",
+        "coffee",
+        "running",
+        "meditation",
+        "electronic_music",
+        "jazz"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "statedAt": 1790413200000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Sefa is a 29-year-old recreation programming assistant in Sunnyside, Queens, who favors calm settings and one-on-one or tiny-group interaction. He often runs near Green-Wood Cemetery before work and keeps Thursday evenings for specialty coffee, electronic music, or a short walk. He is seeking a steady, low-key running group that can meet without a large crowd.",
+      "voiceSample": "Please locate quiet running partners near Sunnyside."
+    },
+    "personaTexture": {
+      "occupation": "recreation programming assistant",
+      "routine": "He wakes near 7 a.m., briefly meditates, sleeps around 11 p.m., and keeps most weekday evenings quiet. Thursday and Saturday are his available evenings for running, pickup basketball, or listening to electronic music and jazz.",
+      "availability": "Thursday and Saturday evenings after 5 p.m.",
+      "voiceSamples": [
+        "Please locate quiet running partners near Sunnyside.",
+        "Please suggest two low-key evening routes near Roosevelt Island.",
+        "Please prepare a short invitation for a Thursday evening run."
+      ],
+      "offers": [
+        "I can join a small morning run near a public park.",
+        "I can host a low-key pickup basketball session for a few people.",
+        "I can share a short, low-pressure listening session at a public park."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 3,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0188",
+    "trueAge": 29,
+    "birth": {
+      "date": "1997-09-26",
+      "localTime": "19:39",
+      "timeZone": "America/Los_Angeles",
+      "city": "Portland, OR",
+      "latitude": 45.52,
+      "longitude": -122.68,
+      "utc": "1997-09-27T02:39:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Aries",
+      "sunLongitude": 184.0342,
+      "ascendantLongitude": 24.7112
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0188/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 63204,
+      "sha256": "93646a6a042adcda4dde83b6b5941b16dcb1ff3e61e97f41fb4fedcd51a0a25b"
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "synthetic": true,
+  "id": "ny-0096",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0096",
+    "name": "Hana Xioero",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0196",
+    "joinedAt": 1790974800000,
+    "age": 16,
+    "unansweredProactive": 0,
+    "segment": "minor",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Mott Haven",
+      "borough": "Bronx",
+      "bio": "I want to learn to fold a paper crane without checking the instructions 🐦 My desk in Mott Haven has turned into a collection of birds with increasingly convincing wings.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-718-555-0100",
+        "email": "member+ny-0096@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 1,
+      "birth": {
+        "date": "2010-02-25",
+        "localTime": "07:29",
+        "timeZone": "America/Los_Angeles",
+        "city": "Seattle, WA",
+        "latitude": 47.61,
+        "longitude": -122.33,
+        "utc": "2010-02-25T15:29:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Pisces",
+        "sunLongitude": 336.9166,
+        "ascendantLongitude": 350.2946
+      },
+      "detail": {
+        "background": "Hana, 16, in New York City.",
+        "personality": {
+          "motivation": "I make up stories to go with things I see from the window.",
+          "firstImpression": "I'm a bit of a daydreamer until someone starts telling a story."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Bronx",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Mott Haven",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10454"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0096:f00",
+      "memberId": "ny-0096",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1790974800000,
+      "source": "chat",
+      "observedAt": 1790974800000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0096:i0",
+      "memberId": "ny-0096",
+      "objective": "learn something new",
+      "category": "growth",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791147600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0096",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Mott Haven"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0196",
+      "to": "ny-0096",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790974800000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0096",
+    "name": "Hana Xioero",
+    "homeCity": "nyc",
+    "segment": "minor",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "nyc:arts",
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        3
+      ],
+      "homeArea": "Mott Haven",
+      "workArea": "Mott Haven"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 16,
+      "interests": [
+        "meditation",
+        "theater",
+        "books",
+        "sailing"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "learn_sailing",
+          "text": "learn to sail",
+          "category": "growth",
+          "strength": 0.54,
+          "lapsesAt": 1797402226904
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          16,
+          16
+        ]
+      },
+      "socialEnergy": 0.47538466573410826,
+      "preferredGroupSize": 4,
+      "capacity": 0.6879198985035198,
+      "responsiveness": {
+        "latencyMedianMin": 28,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.055230458658757385
+      },
+      "verbosity": 0.6312457687897658,
+      "style": "emoji-heavy",
+      "flakiness": 0.03896877224986907,
+      "honesty": 0.85,
+      "openness": 0.9003029707621593,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "meditation",
+        "theater",
+        "books",
+        "sailing"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "learn_sailing",
+          "text": "learn to sail",
+          "category": "growth",
+          "statedAt": 1791147600000
+        }
+      ],
+      "claimedAge": 16,
+      "bio": "Hana Xioero is a 16-year-old 11th grader at a public high school in Mott Haven, Bronx, who likes winding down with meditation and fiction. She practices bits of theater in a notebook and is trying to get comfortable with sailing theory, knots, and wind basics on her own. She often texts after school when she has a quiet evening, especially Monday and Wednesday.",
+      "voiceSample": "hey!! can u turn basic sailing stuff into a tiny one-week practice plan for me?? 🛳️🌬️ i want to do it alone at my desk with flashcards 📝💙"
+    },
+    "personaTexture": {
+      "occupation": "11th grader",
+      "routine": "She wakes around 7am, goes to a public high school, spends afternoons with theater practice or reading, and keeps her best free texting time on Monday and Wednesday evenings before bed at 11.",
+      "availability": "Mon/Wed evenings, weekday mornings after 7, Sunday mornings",
+      "voiceSamples": [
+        "hey!! can u turn basic sailing stuff into a tiny one-week practice plan for me?? 🛳️🌬️ i want to do it alone at my desk with flashcards 📝💙",
+        "idk how to remember the sailing terms 🥲 can u make goofy mnemonics + a mini quiz for Mon/Wed nights?? 🧠✨ no real boats needed just my brain 🙃",
+        "can u also help me break the knots into 10 min practice chunks?? 🪢🛶 i have a lot of theater stuff but i still wanna learn by myself 🌊📓"
+      ],
+      "offers": [
+        "keeping a steady 10-minute meditation routine",
+        "tracking theater lines and reading notes in a phone journal"
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 1,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0096",
+    "trueAge": 16,
+    "birth": {
+      "date": "2010-02-25",
+      "localTime": "07:29",
+      "timeZone": "America/Los_Angeles",
+      "city": "Seattle, WA",
+      "latitude": 47.61,
+      "longitude": -122.33,
+      "utc": "2010-02-25T15:29:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Pisces",
+      "sunLongitude": 336.9166,
+      "ascendantLongitude": 350.2946
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0096/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 73059,
+      "sha256": "b67f8d7db92143fde4490b1bc29073d852e4ea9327f44950c216184903157e11"
+    }
+  ]
+}

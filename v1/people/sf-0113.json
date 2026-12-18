@@ -1,0 +1,484 @@
+{
+  "synthetic": true,
+  "id": "sf-0113",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0113",
+    "name": "Marlowe Odalund",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0124",
+    "joinedAt": 1791684000000,
+    "age": 26,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Excelsior",
+      "bio": "I live in the Excelsior and paint what I can see from my kitchen. I like comparing two paintings of the same view because everyone leaves out something different.",
+      "bioSource": "member",
+      "voice": {
+        "style": "non-native English",
+        "samples": [
+          "Can you help me find a relaxed group plan for Wednesday? I want to meet people but not do one-on-one with stranger yet."
+        ]
+      },
+      "contact": {
+        "phone": "+1-628-555-0141",
+        "email": "member+sf-0113@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 4,
+      "birth": {
+        "date": "2000-07-19",
+        "localTime": "14:23",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "2000-07-19T21:23:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Scorpio",
+        "sunLongitude": 117.4871,
+        "ascendantLongitude": 217.5075
+      },
+      "detail": {
+        "background": "Marlowe, 26, lives near Excelsior. Into painting.",
+        "personality": {
+          "motivation": "It takes me a while to feel at home, so I look out for the new person.",
+          "firstImpression": "I listen for a while before I decide what to share."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I love a conversation that keeps going where we left off last time.",
+            "facetId": "sf-0113:interview:01"
+          },
+          {
+            "question": "What part of painting draws you in?",
+            "answer": "I keep coming back to painting with just three colors and a little white.",
+            "facetId": "sf-0113:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Excelsior",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94112"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0113:f00",
+      "memberId": "sf-0113",
+      "kind": "interest",
+      "value": "painting",
+      "tags": [
+        "painting",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1791684000000,
+      "source": "chat",
+      "observedAt": 1791684000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0113:f01",
+      "memberId": "sf-0113",
+      "kind": "fact",
+      "value": "lives near Excelsior",
+      "tags": [
+        "neighborhood",
+        "excelsior"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791684000000,
+      "source": "chat",
+      "observedAt": 1791735948000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0113:interview:01",
+      "memberId": "sf-0113",
+      "kind": "trait",
+      "value": "I love a conversation that keeps going where we left off last time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0113:interview:02",
+      "memberId": "sf-0113",
+      "kind": "interest",
+      "value": "I keep coming back to painting with just three colors and a little white.",
+      "tags": [
+        "painting",
+        "limited_palette"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0113:i0",
+      "memberId": "sf-0113",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0113",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Excelsior",
+        "Russian Hill"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0124",
+      "to": "sf-0113",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791684000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0041",
+      "to": "sf-0113",
+      "type": "knows",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1791684000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0043",
+      "to": "sf-0113",
+      "type": "knows",
+      "strength": 0.54,
+      "explicit": true,
+      "createdAt": 1791684000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0048",
+      "to": "sf-0113",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791684000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0105",
+      "to": "sf-0113",
+      "type": "knows",
+      "strength": 0.37,
+      "explicit": true,
+      "createdAt": 1791684000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0113",
+      "to": "sf-0124",
+      "type": "knows",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1791684000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0113",
+      "to": "sf-0174",
+      "type": "knows",
+      "strength": 0.39,
+      "explicit": true,
+      "createdAt": 1791684000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0124",
+      "to": "sf-0113",
+      "type": "vouched_for",
+      "strength": 0.8,
+      "explicit": true,
+      "createdAt": 1791684000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0113",
+    "name": "Marlowe Odalund",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "sf:arts",
+    "workplace": {
+      "id": "wp-sf-07",
+      "descriptor": "a 35-person design studio in Russian Hill"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        3,
+        4
+      ],
+      "homeArea": "Excelsior",
+      "workArea": "Russian Hill"
+    },
+    "relationships": [
+      {
+        "to": "sf-0041",
+        "type": "coworker",
+        "closeness": 0.58
+      },
+      {
+        "to": "sf-0043",
+        "type": "coworker",
+        "closeness": 0.54
+      },
+      {
+        "to": "sf-0048",
+        "type": "friend",
+        "closeness": 0.7
+      },
+      {
+        "to": "sf-0105",
+        "type": "coworker",
+        "closeness": 0.37
+      },
+      {
+        "to": "sf-0124",
+        "type": "friend",
+        "closeness": 0.5
+      },
+      {
+        "to": "sf-0174",
+        "type": "coworker",
+        "closeness": 0.39
+      }
+    ],
+    "hidden": {
+      "trueAge": 26,
+      "interests": [
+        "live_music",
+        "dancing",
+        "meditation",
+        "painting"
+      ],
+      "skills": [
+        "chef"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.8,
+          "lapsesAt": 1839321596271
+        }
+      ],
+      "boundaries": [
+        "prefers groups over one-on-one with strangers"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          31
+        ]
+      },
+      "socialEnergy": 0.5215001998064873,
+      "preferredGroupSize": 4,
+      "capacity": 0.7224447086495341,
+      "responsiveness": {
+        "latencyMedianMin": 48,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.07844056190894474
+      },
+      "verbosity": 0.5357964411413269,
+      "style": "non-native English",
+      "flakiness": 0.053379143441786875,
+      "honesty": 0.8796566803473979,
+      "openness": 0.6141279559436156,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "live_music",
+        "dancing",
+        "meditation",
+        "painting"
+      ],
+      "statedSkills": [
+        "chef"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 26,
+      "bio": "Marlowe Odalund is a junior visual designer at a 35-person design studio in Russian Hill, and she recently moved to the city, where she knows only a few people so far. She likes live shows, dancing, meditation, and painting, and she is known among friends for making a big pot of food to share.",
+      "voiceSample": "Can you help me find a relaxed group plan for Wednesday? I want to meet people but not do one-on-one with stranger yet."
+    },
+    "personaTexture": {
+      "occupation": "Junior visual designer",
+      "routine": "She usually wakes around 7am and goes to sleep around 11pm. Weekdays are mostly work, with free evenings on Tuesday, Wednesday, and Thursday for shows, dancing, painting, or meditation.",
+      "availability": "Tuesday–Thursday evenings",
+      "voiceSamples": [
+        "Can you help me find a relaxed group plan for Wednesday? I want to meet people but not do one-on-one with stranger yet.",
+        "I have free evening tomorrow. Maybe show with dancing after? Please make it not too complicated.",
+        "Can you help me plan dinner for few new people? I can cook, maybe something easy to share."
+      ],
+      "offers": [
+        "I can cook a shared dinner for a small group.",
+        "I’d happily join a group show or dancing plan.",
+        "I can bring a small painting activity for a casual group hangout."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 4,
+        "interests": [
+          "painting"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0113",
+    "trueAge": 26,
+    "birth": {
+      "date": "2000-07-19",
+      "localTime": "14:23",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "2000-07-19T21:23:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Scorpio",
+      "sunLongitude": 117.4871,
+      "ascendantLongitude": 217.5075
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0113/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 58792,
+      "sha256": "7b4a1ccdc3047f05d92c3e1ea60eabf7f698b7062d9f76b0b6ad0a23f2149001"
+    }
+  ]
+}

@@ -1,0 +1,704 @@
+{
+  "synthetic": true,
+  "id": "ny-0243",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0243",
+    "name": "Anselm Galwick",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0045",
+    "joinedAt": 1789210800000,
+    "age": 25,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "x",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789899992356,
+        "lastSyncAt": 1789899992356,
+        "observations": 2
+      },
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "rejected",
+        "subject": "self",
+        "connectedAt": 1791604261128,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Financial District",
+      "borough": "Manhattan",
+      "occupation": "Climate policy analyst",
+      "bio": "I work on climate policy downtown. I collect ideas for activities that let a whole family spend time outdoors. I would like to get back to playing tennis on weekends.",
+      "bioSource": "member",
+      "voice": {
+        "style": "non-native English",
+        "samples": [
+          "Please look tennis partner for weekend. I am in Financial District first week.",
+          "Can you check if Riverside Park court open Sunday morning?"
+        ]
+      },
+      "routine": "He wakes around 8am and sleeps around 11pm, with free evenings on Sunday, Tuesday, Thursday, and Friday. His weekends are used for tennis, gardening, or traveling between NYC and SF.",
+      "availability": "Sun/Tue/Thu/Fri evenings after 6, plus weekend mornings when in NYC",
+      "secondaryCity": "sf",
+      "contact": {
+        "phone": "+1-917-555-0128",
+        "email": "member+ny-0243@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 32,
+      "birth": {
+        "date": "2001-03-17",
+        "localTime": "22:52",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2001-03-18T03:52:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Scorpio",
+        "sunLongitude": 357.622,
+        "ascendantLongitude": 234.8998
+      },
+      "detail": {
+        "background": "Anselm, 25, lives near Financial District. Works as Climate policy analyst. Into parenting, climate tech.",
+        "personality": {
+          "motivation": "I make up stories to go with things I see from the window.",
+          "firstImpression": "I usually start with one question and stay with the answer for a while."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I need a few minutes to get comfortable around new people.",
+            "facetId": "ny-0243:interview:01"
+          },
+          {
+            "question": "What part of climate tech draws you in?",
+            "answer": "Lately I've been into small changes that cut energy use in older buildings.",
+            "facetId": "ny-0243:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Financial District",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10005"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0243:f00",
+      "memberId": "ny-0243",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.83,
+      "validFrom": 1789210800000,
+      "source": "chat",
+      "observedAt": 1789210800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0243:f01",
+      "memberId": "ny-0243",
+      "kind": "interest",
+      "value": "climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1789210800000,
+      "source": "chat",
+      "observedAt": 1790177832000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0243:f02",
+      "memberId": "ny-0243",
+      "kind": "skill",
+      "value": "works in climate policy",
+      "tags": [
+        "climate_policy",
+        "climate_tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789210800000,
+      "source": "chat",
+      "observedAt": 1791144864000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0243:f03",
+      "memberId": "ny-0243",
+      "kind": "skill",
+      "value": "throws pottery",
+      "tags": [
+        "pottery_wheel",
+        "ceramics"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789210800000,
+      "source": "chat",
+      "observedAt": 1789498295999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0243:f04",
+      "memberId": "ny-0243",
+      "kind": "offer",
+      "value": "I can make a simple hand-thrown mug and share one clay shaping tip.",
+      "tags": [
+        "ceramics"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789210800000,
+      "source": "chat",
+      "observedAt": 1790465328000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0243:f05",
+      "memberId": "ny-0243",
+      "kind": "boundary",
+      "value": "I do not want romantic setups unless someone asks first.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789210800000,
+      "source": "chat",
+      "observedAt": 1791432360000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0243:f06",
+      "memberId": "ny-0243",
+      "kind": "fact",
+      "value": "lives near Financial District",
+      "tags": [
+        "neighborhood",
+        "financial_district"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789210800000,
+      "source": "chat",
+      "observedAt": 1789785791999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0243:f07",
+      "memberId": "ny-0243",
+      "kind": "fact",
+      "value": "works as Climate policy analyst",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789210800000,
+      "source": "chat",
+      "observedAt": 1790752823999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0243:f08",
+      "memberId": "ny-0243",
+      "kind": "availability_pattern",
+      "value": "Sun/Tue/Thu/Fri evenings after 6, plus weekend mornings when in NYC",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:thu",
+        "evening:fri",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789210800000,
+      "source": "chat",
+      "observedAt": 1791719856000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0243:s09",
+      "memberId": "ny-0243",
+      "kind": "interest",
+      "value": "posts about climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1789472508278,
+      "source": "x",
+      "observedAt": 1789472508278,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0243:s10",
+      "memberId": "ny-0243",
+      "kind": "interest",
+      "value": "posts about reading fiction",
+      "tags": [
+        "books",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.42,
+      "validFrom": 1776683421183,
+      "source": "x",
+      "observedAt": 1776683421183,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0243:interview:01",
+      "memberId": "ny-0243",
+      "kind": "trait",
+      "value": "I need a few minutes to get comfortable around new people.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0243:interview:02",
+      "memberId": "ny-0243",
+      "kind": "interest",
+      "value": "Lately I've been into small changes that cut energy use in older buildings.",
+      "tags": [
+        "climate_tech",
+        "building_energy"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0243:i0",
+      "memberId": "ny-0243",
+      "objective": "find a weekend tennis partner",
+      "category": "hobby",
+      "details": "I want to find a weekend tennis partner for a casual game near a public park in Manhattan, especially on Saturday or Sunday mornings. (format: one_to_one; tags: tennis,tennis_coach,tennis)",
+      "desiredPeople": "a friendly, casual tennis player who likes weekend morning games",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790420400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0243",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Financial District"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "ny-0243",
+      "city": "sf",
+      "type": "routine",
+      "areas": [
+        "Castro"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0045",
+      "to": "ny-0243",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789210800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0045",
+      "to": "ny-0243",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1789210800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0114",
+      "to": "ny-0243",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1789210800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0222",
+      "to": "ny-0243",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1789210800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0243",
+      "to": "sf-0112",
+      "type": "knows",
+      "strength": 0.35,
+      "explicit": true,
+      "createdAt": 1789210800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0243",
+      "to": "sf-0137",
+      "type": "knows",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1789210800000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0243",
+    "name": "Anselm Galwick",
+    "homeCity": "nyc",
+    "secondaryCity": "sf",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "man",
+    "community": "nyc:arts",
+    "routine": {
+      "wake": 8,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "homeArea": "Financial District",
+      "workArea": "Financial District"
+    },
+    "relationships": [
+      {
+        "to": "ny-0045",
+        "type": "friend",
+        "closeness": 0.59
+      },
+      {
+        "to": "ny-0114",
+        "type": "friend",
+        "closeness": 0.42
+      },
+      {
+        "to": "ny-0222",
+        "type": "friend",
+        "closeness": 0.62
+      },
+      {
+        "to": "sf-0112",
+        "type": "friend",
+        "closeness": 0.35
+      },
+      {
+        "to": "sf-0137",
+        "type": "friend",
+        "closeness": 0.84
+      }
+    ],
+    "hidden": {
+      "trueAge": 25,
+      "interests": [
+        "ceramics",
+        "tennis",
+        "parenting",
+        "climate_tech",
+        "gardening",
+        "dancing"
+      ],
+      "skills": [
+        "climate_policy",
+        "pottery_wheel"
+      ],
+      "desires": [
+        {
+          "id": "tennis_partner",
+          "text": "find a weekend tennis partner",
+          "category": "hobby",
+          "strength": 0.98,
+          "lapsesAt": 1800995800668
+        }
+      ],
+      "boundaries": [
+        "no romantic setups unless asked",
+        "no networking-heavy events"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          18,
+          29
+        ]
+      },
+      "socialEnergy": 0.6662751483533693,
+      "preferredGroupSize": 3,
+      "capacity": 0.49900956111416656,
+      "responsiveness": {
+        "latencyMedianMin": 52,
+        "latencySigma": 1,
+        "ignoreProb": 0.11313006055139313
+      },
+      "verbosity": 0.2227995488949175,
+      "style": "non-native English",
+      "flakiness": 0.15581301069671727,
+      "honesty": 0.9863161940011196,
+      "openness": 0.3791470012137358,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "ceramics",
+        "tennis",
+        "parenting",
+        "climate_tech",
+        "gardening",
+        "dancing"
+      ],
+      "statedSkills": [
+        "climate_policy",
+        "pottery_wheel"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "tennis_partner",
+          "text": "find a weekend tennis partner",
+          "category": "hobby",
+          "statedAt": 1790420400000
+        }
+      ],
+      "claimedAge": 25,
+      "bio": "Anselm works in climate policy and divides his month between the Financial District and the Castro. He throws pottery in a small neighborhood studio and often walks near the waterfront before work. He is looking for a weekend tennis partner near public park courts in Manhattan.",
+      "voiceSample": "Please look tennis partner for weekend. I am in Financial District first week."
+    },
+    "personaTexture": {
+      "occupation": "Climate policy analyst",
+      "routine": "He wakes around 8am and sleeps around 11pm, with free evenings on Sunday, Tuesday, Thursday, and Friday. His weekends are used for tennis, gardening, or traveling between NYC and SF.",
+      "availability": "Sun/Tue/Thu/Fri evenings after 6, plus weekend mornings when in NYC",
+      "voiceSamples": [
+        "Please look tennis partner for weekend. I am in Financial District first week.",
+        "Can you check if Riverside Park court open Sunday morning?",
+        "Next month I stay around Castro. Please keep this note for my trip."
+      ],
+      "offers": [
+        "I can make a simple hand-thrown mug and share one clay shaping tip.",
+        "I can run a short tennis footwork drill for a casual tennis player.",
+        "I can turn a climate policy article into three short notes."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 32,
+        "interests": [
+          "parenting",
+          "climate_tech"
+        ],
+        "skills": [
+          "climate_policy",
+          "pottery_wheel"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "x",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789899992356,
+          "lastSyncAt": 1789899992356,
+          "observations": 2
+        },
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "rejected",
+          "subject": "self",
+          "connectedAt": 1791604261128,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "ny-0243:s09": {
+          "truth": "correct"
+        },
+        "ny-0243:s10": {
+          "truth": "wrong_inference",
+          "note": "replies to friends' threads, not their own interest"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0243",
+    "trueAge": 25,
+    "birth": {
+      "date": "2001-03-17",
+      "localTime": "22:52",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2001-03-18T03:52:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Scorpio",
+      "sunLongitude": 357.622,
+      "ascendantLongitude": 234.8998
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0243/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 62632,
+      "sha256": "7a864832d450585b35c89796251998c6ad984cca14d53da604f00ee7c09516b2"
+    }
+  ]
+}

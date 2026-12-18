@@ -1,0 +1,379 @@
+{
+  "synthetic": true,
+  "id": "ny-0155",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0155",
+    "name": "Tamar Adeoto",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0205",
+    "joinedAt": 1791014400000,
+    "age": 22,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Red Hook",
+      "borough": "Brooklyn",
+      "bio": "I'm in Red Hook and would like to learn to mend a sweater properly. At the moment my techniques include strategic folding and refusing to acknowledge the left elbow.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-646-555-0180",
+        "email": "member+ny-0155@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 3,
+      "birth": {
+        "date": "2004-07-13",
+        "localTime": "14:49",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2004-07-13T18:49:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Scorpio",
+        "sunLongitude": 111.6927,
+        "ascendantLongitude": 219.5954
+      },
+      "detail": {
+        "background": "Tamar, 22, in New York City.",
+        "personality": {
+          "motivation": "I like to remember the small things that make people feel at home.",
+          "firstImpression": "I listen for a while before I decide what to share."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Red Hook",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11231"
+  },
+  "facets": [],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0155:i0",
+      "memberId": "ny-0155",
+      "objective": "learn something new",
+      "category": "growth",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0155",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Red Hook",
+        "Long Island City"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0205",
+      "to": "ny-0155",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791014400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0081",
+      "to": "ny-0155",
+      "type": "knows",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1791014400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0088",
+      "to": "ny-0155",
+      "type": "knows",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1791561600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0155",
+      "to": "ny-0193",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1791014400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0155",
+      "to": "ny-0205",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1791014400000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0155",
+    "name": "Tamar Adeoto",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "nyc:tech",
+    "workplace": {
+      "id": "wp-nyc-03",
+      "descriptor": "a 15-person developer-tools startup in Long Island City"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        5
+      ],
+      "homeArea": "Red Hook",
+      "workArea": "Long Island City"
+    },
+    "relationships": [
+      {
+        "to": "ny-0081",
+        "type": "friend",
+        "closeness": 0.66
+      },
+      {
+        "to": "ny-0088",
+        "type": "coworker",
+        "closeness": 0.58
+      },
+      {
+        "to": "ny-0193",
+        "type": "coworker",
+        "closeness": 0.53
+      },
+      {
+        "to": "ny-0205",
+        "type": "friend",
+        "closeness": 0.56
+      }
+    ],
+    "hidden": {
+      "trueAge": 22,
+      "interests": [
+        "hardware",
+        "philosophy",
+        "climate_tech",
+        "sailing"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "learn_sailing",
+          "text": "learn to sail",
+          "category": "growth",
+          "strength": 0.93,
+          "lapsesAt": 1869037487011
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1803348690357
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          31
+        ]
+      },
+      "socialEnergy": 0.458482457934519,
+      "preferredGroupSize": 4,
+      "capacity": 0.6974152789082488,
+      "responsiveness": {
+        "latencyMedianMin": 26,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.102242954555722
+      },
+      "verbosity": 0.4677031731736358,
+      "style": "sarcastic",
+      "flakiness": 0.07991385090116163,
+      "honesty": 0.6947839699452744,
+      "openness": 0.22409431863905127,
+      "privateDisclosure": {
+        "fact": "has a chronic illness that limits late nights",
+        "canary": "HL-3274-MAPLE"
+      },
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hardware",
+        "sailing",
+        "philosophy",
+        "chess",
+        "ceramics"
+      ],
+      "statedSkills": [
+        "ml_engineering"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "learn_sailing",
+          "text": "learn to sail",
+          "category": "growth",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 22,
+      "bio": "Tamar is a 22-year-old ML engineer who recently moved to Red Hook and is still learning which bus actually goes to LIC without a second phone. She spends non-work hours soldering little sensors onto a breadboard, doing chess puzzles, and watching sailing videos like they’re a personality rebrand.",
+      "voiceSample": "Find a beginner sailing session that won't make me spend the next week dreaming about wind, rigging, and people with too much confidence."
+    },
+    "personaTexture": {
+      "occupation": "ML engineer",
+      "routine": "She usually wakes around 7, works in LIC, and treats Friday and Sunday evenings as the only parts of the week worth scheduling. The other days are short resets: a walk, some chess, and an electronics project on the kitchen counter.",
+      "availability": "Friday and Sunday evenings; late weekends sometimes",
+      "voiceSamples": [
+        "Find a beginner sailing session that won't make me spend the next week dreaming about wind, rigging, and people with too much confidence.",
+        "Remind me to go to the chess thing on Friday and not immediately lose two games while looking deeply offended.",
+        "Draft a reply that says yes, but in a way that makes it clear I'm doing this out of sheer dramatic habit."
+      ],
+      "offers": [
+        "I’ll explain a hard ML problem with analogies and a lot of confidence.",
+        "I can help someone debug a sensor or microcontroller project.",
+        "I’ll bring chess problems to a group and judge your moves silently."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 3,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0155",
+    "trueAge": 22,
+    "birth": {
+      "date": "2004-07-13",
+      "localTime": "14:49",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2004-07-13T18:49:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Scorpio",
+      "sunLongitude": 111.6927,
+      "ascendantLongitude": 219.5954
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0155/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 66941,
+      "sha256": "b30b94db50de1e1c4630e18ed199a9c30c594e66f8e538cc0c9c36c1158a7b2b"
+    },
+    {
+      "path": "../images/ny-0155/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 71368,
+      "sha256": "68a3f53b0f187d520b9fba7aa3b0a773e033e08d42ca69e9cc3ed95c96b07883"
+    }
+  ]
+}

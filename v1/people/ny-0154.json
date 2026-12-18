@@ -1,0 +1,651 @@
+{
+  "synthetic": true,
+  "id": "ny-0154",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0154",
+    "name": "Anika Lioski",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0242",
+    "joinedAt": 1786438800000,
+    "age": 23,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "instagram",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790079520746,
+        "lastSyncAt": 1791581144618,
+        "observations": 2
+      },
+      {
+        "source": "x",
+        "link": "found_profile",
+        "status": "rejected",
+        "subject": "self",
+        "connectedAt": 1788484654860,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Tribeca",
+      "borough": "Manhattan",
+      "bio": "I love hearing a rock song through an open doorway in Tribeca. A few steps back on the sidewalk is just about the perfect volume for me.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "hey! can you help me plan a quiet night before I fly out?",
+          "please make a simple reminder to water my windowsill herbs"
+        ]
+      },
+      "secondaryCity": "sf",
+      "contact": {
+        "phone": "+1-212-555-0123",
+        "email": "member+ny-0154@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 18,
+      "birth": {
+        "date": "2003-07-25",
+        "localTime": "04:09",
+        "timeZone": "America/Los_Angeles",
+        "city": "Portland, OR",
+        "latitude": 45.52,
+        "longitude": -122.68,
+        "utc": "2003-07-25T11:09:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Cancer",
+        "sunLongitude": 122.1166,
+        "ascendantLongitude": 101.7935
+      },
+      "detail": {
+        "background": "Anika, 23, lives near Tribeca. Into rock music, going to shows.",
+        "personality": {
+          "motivation": "I take silly creative challenges surprisingly seriously.",
+          "firstImpression": "I usually check that everyone has what they need before I settle in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "A concrete plan with a clear end time works best for me.",
+            "facetId": "ny-0154:interview:01"
+          },
+          {
+            "question": "What part of rock music draws you in?",
+            "answer": "Lately I've been into comparing live rock recordings with the original studio takes.",
+            "facetId": "ny-0154:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Tribeca",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10013"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0154:f00",
+      "memberId": "ny-0154",
+      "kind": "interest",
+      "value": "rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1786438800000,
+      "source": "chat",
+      "observedAt": 1786438800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0154:f01",
+      "memberId": "ny-0154",
+      "kind": "interest",
+      "value": "going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1786438800000,
+      "source": "chat",
+      "observedAt": 1788431472000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0154:f02",
+      "memberId": "ny-0154",
+      "kind": "offer",
+      "value": "I can help you sketch a calm first-date plan.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786438800000,
+      "source": "chat",
+      "observedAt": 1790424144000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0154:f03",
+      "memberId": "ny-0154",
+      "kind": "boundary",
+      "value": "I skip loud venues.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786438800000,
+      "source": "chat",
+      "observedAt": 1787031215999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0154:f04",
+      "memberId": "ny-0154",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 18-30",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:18-30"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786438800000,
+      "source": "chat",
+      "observedAt": 1789023888000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0154:f05",
+      "memberId": "ny-0154",
+      "kind": "fact",
+      "value": "lives near Tribeca",
+      "tags": [
+        "neighborhood",
+        "tribeca"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786438800000,
+      "source": "chat",
+      "observedAt": 1791016560000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0154:s06",
+      "memberId": "ny-0154",
+      "kind": "interest",
+      "value": "posts photos of gardening",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.7,
+      "validFrom": 1782236914204,
+      "source": "instagram",
+      "observedAt": 1782236914204,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0154:s07",
+      "memberId": "ny-0154",
+      "kind": "fact",
+      "value": "often posts from around Tribeca",
+      "tags": [
+        "place",
+        "tribeca"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.78,
+      "validFrom": 1779974769274,
+      "source": "instagram",
+      "observedAt": 1779974769274,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0154:interview:01",
+      "memberId": "ny-0154",
+      "kind": "trait",
+      "value": "A concrete plan with a clear end time works best for me.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0154:interview:02",
+      "memberId": "ny-0154",
+      "kind": "interest",
+      "value": "Lately I've been into comparing live rock recordings with the original studio takes.",
+      "tags": [
+        "rock_music",
+        "live_recordings"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0154:i0",
+      "memberId": "ny-0154",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I want to meet someone to date and see if we feel compatible during a low-key first outing, like a waterfront walk or a small acoustic set. (format: one_to_one; tags: romance)",
+      "desiredPeople": "someone kind, curious, and into low-key creative dates",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1789808400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0154",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Tribeca",
+        "Flatiron"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "ny-0154",
+      "city": "sf",
+      "type": "routine",
+      "areas": [
+        "Bayview"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0242",
+      "to": "ny-0154",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786438800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0154",
+      "to": "ny-0157",
+      "type": "knows",
+      "strength": 0.36,
+      "explicit": true,
+      "createdAt": 1786438800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0154",
+      "to": "ny-0242",
+      "type": "knows",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1786438800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0154",
+      "to": "sf-0108",
+      "type": "knows",
+      "strength": 0.8,
+      "explicit": true,
+      "createdAt": 1786438800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0154",
+      "to": "sf-0237",
+      "type": "knows",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1789131600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0242",
+      "to": "ny-0154",
+      "type": "vouched_for",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1786438800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0154",
+    "name": "Anika Lioski",
+    "homeCity": "nyc",
+    "secondaryCity": "sf",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "woman",
+    "community": "nyc:music",
+    "routine": {
+      "wake": 8,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        4,
+        5
+      ],
+      "homeArea": "Tribeca",
+      "workArea": "Flatiron"
+    },
+    "relationships": [
+      {
+        "to": "ny-0157",
+        "type": "friend",
+        "closeness": 0.36
+      },
+      {
+        "to": "ny-0242",
+        "type": "friend",
+        "closeness": 0.66
+      },
+      {
+        "to": "sf-0108",
+        "type": "friend",
+        "closeness": 0.8
+      },
+      {
+        "to": "sf-0237",
+        "type": "friend",
+        "closeness": 0.5
+      }
+    ],
+    "hidden": {
+      "trueAge": 23,
+      "interests": [
+        "rock_music",
+        "live_music",
+        "gardening",
+        "crypto",
+        "writing",
+        "pickleball"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.91,
+          "lapsesAt": 1791247997194
+        }
+      ],
+      "boundaries": [
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          30
+        ]
+      },
+      "socialEnergy": 0.4617574064295614,
+      "preferredGroupSize": 3,
+      "capacity": 0.5440304368964508,
+      "responsiveness": {
+        "latencyMedianMin": 60,
+        "latencySigma": 1,
+        "ignoreProb": 0.13871393208937788
+      },
+      "verbosity": 0.3693218109577144,
+      "style": "warm",
+      "flakiness": 0.1451768249064922,
+      "honesty": 0.9064074164722115,
+      "openness": 0.615718463831277,
+      "trips": [
+        {
+          "city": "sf",
+          "fromDay": 17,
+          "toDay": 21
+        }
+      ],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "rock_music",
+        "live_music",
+        "gardening",
+        "crypto",
+        "writing",
+        "pickleball"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1787216400000
+        }
+      ],
+      "claimedAge": 23,
+      "bio": "Anika is a 23-year-old remote content assistant who moves between Tribeca and Bayview most months. She tends a small windowsill herb garden and writes short pieces about local rock shows. She often looks for calm, talk-friendly evenings that fit around her travel.",
+      "voiceSample": "hey! can you help me plan a quiet night before I fly out?"
+    },
+    "personaTexture": {
+      "occupation": "remote content assistant",
+      "routine": "She wakes around 8 and starts work from a Tribeca or Bayview base, then keeps Mon, Thu, and Fri evenings free for shows, pickleball, or writing. She sleeps around 12 and uses weekend mornings for plants and slow planning.",
+      "availability": "Mon/Thu/Fri evenings after 7, weekend mornings when she's in NYC",
+      "voiceSamples": [
+        "hey! can you help me plan a quiet night before I fly out?",
+        "please make a simple reminder to water my windowsill herbs",
+        "any low-key music spots that won't steal my voice?"
+      ],
+      "offers": [
+        "I can help you sketch a calm first-date plan.",
+        "I'll share my simple local-show scouting checklist.",
+        "I can suggest a few easy pickleball games for casual players."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 18,
+        "interests": [
+          "rock_music",
+          "live_music"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "instagram",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790079520746,
+          "lastSyncAt": 1791581144618,
+          "observations": 2
+        },
+        {
+          "source": "x",
+          "link": "found_profile",
+          "status": "rejected",
+          "subject": "self",
+          "connectedAt": 1788484654860,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "ny-0154:s06": {
+          "truth": "correct"
+        },
+        "ny-0154:s07": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0154",
+    "trueAge": 23,
+    "birth": {
+      "date": "2003-07-25",
+      "localTime": "04:09",
+      "timeZone": "America/Los_Angeles",
+      "city": "Portland, OR",
+      "latitude": 45.52,
+      "longitude": -122.68,
+      "utc": "2003-07-25T11:09:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Cancer",
+      "sunLongitude": 122.1166,
+      "ascendantLongitude": 101.7935
+    }
+  },
+  "dating": {
+    "memberId": "ny-0154",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:tribeca",
+    "maxMiles": 12,
+    "goal": "long_term",
+    "free": [
+      "fri_eve",
+      "tue_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:18-30"
+    ],
+    "interests": [
+      "live_music",
+      "rock_music"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0154/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67199,
+      "sha256": "9b9db46d1e6eaf5c78aa88c9f28c90d10649346cd87c493ec4e8272e67e68228"
+    }
+  ]
+}

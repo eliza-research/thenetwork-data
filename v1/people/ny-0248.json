@@ -1,0 +1,608 @@
+{
+  "synthetic": true,
+  "id": "ny-0248",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0248",
+    "name": "Odessa Ashero",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0197",
+    "joinedAt": 1779588000000,
+    "age": 27,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790419580319,
+        "lastSyncAt": 1791675967575,
+        "observations": 4
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Riverdale",
+      "borough": "Bronx",
+      "bio": "I play chess in Riverdale. I like a quick game and a slow look back at the moves. The best part is finding the opening we both missed.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "find a small over-the-board chess group near pelham bay park sat"
+        ]
+      },
+      "contact": {
+        "phone": "+1-718-555-0176",
+        "email": "member+ny-0248@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 8,
+      "birth": {
+        "date": "1999-10-11",
+        "localTime": "04:50",
+        "timeZone": "America/New_York",
+        "city": "Newark, NJ",
+        "latitude": 40.74,
+        "longitude": -74.17,
+        "utc": "1999-10-11T08:50:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Virgo",
+        "sunLongitude": 197.5989,
+        "ascendantLongitude": 170.3534
+      },
+      "detail": {
+        "background": "Odessa, 27, lives near Riverdale. Into chess.",
+        "personality": {
+          "motivation": "I like finding common ground between people with very different tastes.",
+          "firstImpression": "I'm the person who double-checks the directions on the way in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I love a conversation that keeps going where we left off last time.",
+            "facetId": "ny-0248:interview:01"
+          },
+          {
+            "question": "What part of chess draws you in?",
+            "answer": "Lately I've been into chess endgames with surprisingly few pieces left.",
+            "facetId": "ny-0248:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Bronx",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Riverdale",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10471"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0248:f00",
+      "memberId": "ny-0248",
+      "kind": "interest",
+      "value": "chess",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.83,
+      "validFrom": 1779588000000,
+      "source": "chat",
+      "observedAt": 1779588000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0248:f01",
+      "memberId": "ny-0248",
+      "kind": "fact",
+      "value": "lives near Riverdale",
+      "tags": [
+        "neighborhood",
+        "riverdale"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779588000000,
+      "source": "chat",
+      "observedAt": 1784115468000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0248:s02",
+      "memberId": "ny-0248",
+      "kind": "interest",
+      "value": "receipts suggest a chess habit",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.67,
+      "validFrom": 1789722176793,
+      "source": "gmail",
+      "observedAt": 1789722176793,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0248:s03",
+      "memberId": "ny-0248",
+      "kind": "interest",
+      "value": "receipts suggest a gardening habit",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.41,
+      "validFrom": 1778867750716,
+      "source": "gmail",
+      "observedAt": 1778867750716,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0248:s04",
+      "memberId": "ny-0248",
+      "kind": "interest",
+      "value": "buys tickets for electronic music",
+      "tags": [
+        "electronic_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.51,
+      "validFrom": 1790790888648,
+      "source": "gmail",
+      "observedAt": 1790790888648,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0248:s05",
+      "memberId": "ny-0248",
+      "kind": "fact",
+      "value": "work email domain suggests a small business",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.67,
+      "validFrom": 1783951260761,
+      "source": "gmail",
+      "observedAt": 1783951260761,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0248:interview:01",
+      "memberId": "ny-0248",
+      "kind": "trait",
+      "value": "I love a conversation that keeps going where we left off last time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0248:interview:02",
+      "memberId": "ny-0248",
+      "kind": "interest",
+      "value": "Lately I've been into chess endgames with surprisingly few pieces left.",
+      "tags": [
+        "chess",
+        "endgames"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0248:i0",
+      "memberId": "ny-0248",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791684000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0248",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Riverdale",
+        "SoHo"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0197",
+      "to": "ny-0248",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1779588000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0248",
+      "to": "ny-0030",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783922400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0248",
+      "to": "ny-0153",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784505600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0030",
+      "to": "ny-0248",
+      "type": "knows",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1783922400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0166",
+      "to": "ny-0248",
+      "type": "knows",
+      "strength": 0.36,
+      "explicit": true,
+      "createdAt": 1786669200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0202",
+      "to": "ny-0248",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1784721600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0197",
+      "to": "ny-0248",
+      "type": "vouched_for",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1779588000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0248",
+      "to": "ny-0030",
+      "type": "vouched_for",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1783922400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0248",
+      "to": "ny-0153",
+      "type": "vouched_for",
+      "strength": 0.9,
+      "explicit": true,
+      "createdAt": 1784505600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0248",
+    "name": "Odessa Ashero",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "nyc:sports_games",
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        5,
+        6
+      ],
+      "homeArea": "Riverdale",
+      "workArea": "SoHo"
+    },
+    "relationships": [
+      {
+        "to": "ny-0030",
+        "type": "friend",
+        "closeness": 0.77
+      },
+      {
+        "to": "ny-0166",
+        "type": "friend",
+        "closeness": 0.36
+      },
+      {
+        "to": "ny-0202",
+        "type": "friend",
+        "closeness": 0.44
+      }
+    ],
+    "hidden": {
+      "trueAge": 27,
+      "interests": [
+        "chess",
+        "photography",
+        "sailing"
+      ],
+      "skills": [
+        "sailing_instructor"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.94,
+          "lapsesAt": 1801772913509
+        },
+        {
+          "id": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "strength": 0.97,
+          "lapsesAt": 1791354636671
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          22,
+          31
+        ]
+      },
+      "socialEnergy": 0.28957270634057314,
+      "preferredGroupSize": 2,
+      "capacity": 0.42142053722620276,
+      "responsiveness": {
+        "latencyMedianMin": 95,
+        "latencySigma": 1,
+        "ignoreProb": 0.11582830431851682
+      },
+      "verbosity": 0.34698598321251295,
+      "style": "terse",
+      "flakiness": 0.11590558960978317,
+      "honesty": 0.5688195674214512,
+      "openness": 0.34902762922334185,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "chess",
+        "photography",
+        "crypto"
+      ],
+      "statedSkills": [
+        "sailing_instructor",
+        "pottery_wheel"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1781316000000
+        },
+        {
+          "desireId": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "statedAt": 1780192800000
+        }
+      ],
+      "claimedAge": 27,
+      "bio": "Odessa Ashero, 27, is a Riverdale-based sailing instructor who photographs quiet piers, keeps a low-key crypto notes list, and looks for small over-the-board chess meetups. She prefers one-on-one plans and tiny groups, and she texts in short, practical bursts.",
+      "voiceSample": "find a small over-the-board chess group near pelham bay park sat"
+    },
+    "personaTexture": {
+      "occupation": "Sailing instructor",
+      "routine": "She wakes around 6 and sleeps around 10, keeping Sun, Tue, Fri, and Sat evenings open for short social meets. Weekday mornings often fit pottery, sailing prep, or quiet photo walks.",
+      "availability": "Sun/Tue/Fri/Sat evenings",
+      "voiceSamples": [
+        "find a small over-the-board chess group near pelham bay park sat",
+        "add pottery prep notes for tue before 7",
+        "pick 3 low-key new-friend options near riverdale this week"
+      ],
+      "offers": [
+        "I can help set up a quiet over-the-board chess game for a small group.",
+        "I can walk a simple sailing safety checklist with a tiny group.",
+        "I can suggest a low-key photo route near the waterfront."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 8,
+        "interests": [
+          "chess"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790419580319,
+          "lastSyncAt": 1791675967575,
+          "observations": 4
+        }
+      ],
+      "observationTruth": {
+        "ny-0248:s02": {
+          "truth": "correct"
+        },
+        "ny-0248:s03": {
+          "truth": "wrong_inference",
+          "note": "gift purchase read as their own hobby"
+        },
+        "ny-0248:s04": {
+          "truth": "wrong_inference",
+          "note": "tickets bought for someone else"
+        },
+        "ny-0248:s05": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0248",
+    "trueAge": 27,
+    "birth": {
+      "date": "1999-10-11",
+      "localTime": "04:50",
+      "timeZone": "America/New_York",
+      "city": "Newark, NJ",
+      "latitude": 40.74,
+      "longitude": -74.17,
+      "utc": "1999-10-11T08:50:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Virgo",
+      "sunLongitude": 197.5989,
+      "ascendantLongitude": 170.3534
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0248/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 63932,
+      "sha256": "6e8b3dd5d7a81b9665e1827a0bee08991f6cb9363ce18ee1c64cb1cb3bb71604"
+    },
+    {
+      "path": "../images/ny-0248/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 70525,
+      "sha256": "448629facce3619969ee6f887d69c60fd02d7f348ce85f5319d46948c3edfea5"
+    }
+  ]
+}

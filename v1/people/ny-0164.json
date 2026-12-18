@@ -1,0 +1,918 @@
+{
+  "synthetic": true,
+  "id": "ny-0164",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0164",
+    "name": "Paloma Hokucroft",
+    "homeCity": "nyc",
+    "state": "paused",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0241",
+    "joinedAt": 1779868800000,
+    "age": 31,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "ai_memory",
+        "link": "paste",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1785573279222,
+        "lastSyncAt": 1785573279222,
+        "observations": 4
+      },
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789256878898,
+        "lastSyncAt": 1791691750185,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Gramercy",
+      "borough": "Manhattan",
+      "occupation": "audio designer",
+      "bio": "I keep a recorder by my window in Gramercy. I recently recorded the sound of watering my plants and am trying to turn the uneven drops into a rhythm for an electronic piece.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Please draft a courteous request for help moving a couch.",
+          "Identify one quiet, one-on-one activity near Gramercy for Saturday evening.",
+          "Confirm that Sunday, Tuesday, and Thursday evenings remain open."
+        ]
+      },
+      "routine": "She rises near seven, keeps a structured workday, and guards Sunday, Tuesday, Thursday, and Saturday evenings for brief, one-on-one outings, retiring near ten.",
+      "availability": "Sunday, Tuesday, Thursday, and Saturday evenings, before 10 p.m.",
+      "contact": {
+        "phone": "+1-347-555-0108",
+        "email": "member+ny-0164@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 107,
+      "birth": {
+        "date": "1995-04-07",
+        "localTime": "22:35",
+        "timeZone": "America/Chicago",
+        "city": "Chicago, IL",
+        "latitude": 41.88,
+        "longitude": -87.63,
+        "utc": "1995-04-08T03:35:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Scorpio",
+        "sunLongitude": 17.8391,
+        "ascendantLongitude": 236.0943
+      },
+      "detail": {
+        "background": "Paloma Hokucroft, a 31-year-old audio designer, lives in Gramercy and tends a windowsill garden of basil and thyme. She plays guitar, follows independent electronic music, and enjoys calm conversations about crypto in small, trusted circles.",
+        "personality": {
+          "motivation": "I find it easier to start things than to wait for the right moment.",
+          "firstImpression": "I listen for a while before I decide what to share."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I find it easier to talk when my hands have something to do.",
+            "facetId": "ny-0164:interview:01"
+          },
+          {
+            "question": "What part of gardening draws you in?",
+            "answer": "I keep coming back to growing herbs in small containers.",
+            "facetId": "ny-0164:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Gramercy",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10010"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0164:f00",
+      "memberId": "ny-0164",
+      "kind": "interest",
+      "value": "electronic music",
+      "tags": [
+        "electronic_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.85,
+      "validFrom": 1779868800000,
+      "source": "chat",
+      "observedAt": 1779868800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0164:f01",
+      "memberId": "ny-0164",
+      "kind": "interest",
+      "value": "gardening",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.74,
+      "validFrom": 1779868800000,
+      "source": "chat",
+      "observedAt": 1784292372000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0164:f02",
+      "memberId": "ny-0164",
+      "kind": "interest",
+      "value": "crypto",
+      "tags": [
+        "crypto",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.71,
+      "validFrom": 1779868800000,
+      "source": "chat",
+      "observedAt": 1788715944000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0164:f03",
+      "memberId": "ny-0164",
+      "kind": "skill",
+      "value": "plays guitar",
+      "tags": [
+        "guitar",
+        "rock_music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779868800000,
+      "source": "chat",
+      "observedAt": 1781183915999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0164:f04",
+      "memberId": "ny-0164",
+      "kind": "offer",
+      "value": "I can help plan a low-key first meetup near a public park.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779868800000,
+      "source": "chat",
+      "observedAt": 1785607488000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0164:f05",
+      "memberId": "ny-0164",
+      "kind": "offer",
+      "value": "I can share a short electronic music playlist for a quiet evening.",
+      "tags": [
+        "electronic_music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779868800000,
+      "source": "chat",
+      "observedAt": 1790031060000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0164:f06",
+      "memberId": "ny-0164",
+      "kind": "offer",
+      "value": "I can offer a brief, one-on-one listening session if you would like feedback on a song.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779868800000,
+      "source": "chat",
+      "observedAt": 1782499031999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0164:f07",
+      "memberId": "ny-0164",
+      "kind": "boundary",
+      "value": "I would prefer not to discuss work details.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779868800000,
+      "source": "chat",
+      "observedAt": 1786922603999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0164:f08",
+      "memberId": "ny-0164",
+      "kind": "boundary",
+      "value": "I would like to avoid networking-heavy events.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779868800000,
+      "source": "chat",
+      "observedAt": 1791346176000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0164:f09",
+      "memberId": "ny-0164",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 27-36",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:27-36"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779868800000,
+      "source": "chat",
+      "observedAt": 1783814148000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0164:f10",
+      "memberId": "ny-0164",
+      "kind": "fact",
+      "value": "lives near Gramercy",
+      "tags": [
+        "neighborhood",
+        "gramercy"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779868800000,
+      "source": "chat",
+      "observedAt": 1788237720000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0164:f11",
+      "memberId": "ny-0164",
+      "kind": "fact",
+      "value": "works as audio designer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779868800000,
+      "source": "chat",
+      "observedAt": 1780705692000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0164:f12",
+      "memberId": "ny-0164",
+      "kind": "availability_pattern",
+      "value": "Sunday, Tuesday, Thursday, and Saturday evenings, before 10 p.m.",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:thu",
+        "evening:sat",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779868800000,
+      "source": "chat",
+      "observedAt": 1785129263999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0164:s13",
+      "memberId": "ny-0164",
+      "kind": "interest",
+      "value": "assistant memory mentions electronic music",
+      "tags": [
+        "electronic_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.61,
+      "validFrom": 1774599655452,
+      "source": "ai_memory",
+      "observedAt": 1774599655452,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0164:s14",
+      "memberId": "ny-0164",
+      "kind": "interest",
+      "value": "assistant memory mentions gardening",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1773085007695,
+      "source": "ai_memory",
+      "observedAt": 1773085007695,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0164:s15",
+      "memberId": "ny-0164",
+      "kind": "interest",
+      "value": "assistant memory mentions specialty coffee",
+      "tags": [
+        "coffee",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.83,
+      "validFrom": 1780120778602,
+      "source": "ai_memory",
+      "observedAt": 1780120778602,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0164:s16",
+      "memberId": "ny-0164",
+      "kind": "goal",
+      "value": "wants to get help moving a couch",
+      "tags": [
+        "moving_help"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.57,
+      "validFrom": 1783688082853,
+      "source": "ai_memory",
+      "observedAt": 1783688082853,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0164:s17",
+      "memberId": "ny-0164",
+      "kind": "availability_pattern",
+      "value": "calendar usually free sun/sat evenings",
+      "tags": [
+        "evening:sun",
+        "evening:sat"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1789308708700,
+      "source": "google_calendar",
+      "observedAt": 1789308708700,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0164:s18",
+      "memberId": "ny-0164",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:7"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.58,
+      "validFrom": 1791531777056,
+      "source": "google_calendar",
+      "observedAt": 1791531777056,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0164:interview:01",
+      "memberId": "ny-0164",
+      "kind": "trait",
+      "value": "I find it easier to talk when my hands have something to do.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0164:interview:02",
+      "memberId": "ny-0164",
+      "kind": "interest",
+      "value": "I keep coming back to growing herbs in small containers.",
+      "tags": [
+        "gardening",
+        "container_gardening"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0164:i0",
+      "memberId": "ny-0164",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need one or two people nearby to help lift a couch into a second-floor walk-up in Gramercy. (format: small_group; tags: moving_help)",
+      "desiredPeople": "A dependable neighbor or nearby member for a short moving task",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1781596800000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0164:i1",
+      "memberId": "ny-0164",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I am looking to meet someone for a relaxed one-on-one date, such as a walk around Gramercy Park and a brief conversation afterward. (format: one_to_one; tags: romance)",
+      "desiredPeople": "A thoughtful, music-inclined person comfortable with one-on-one conversation",
+      "horizonDays": 90,
+      "status": "closed",
+      "createdAt": 1783411200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0164",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Gramercy",
+        "Midtown"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0164",
+      "to": "ny-0027",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788955200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0164",
+      "to": "ny-0070",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784505600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0164",
+      "to": "ny-0203",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791255600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0241",
+      "to": "ny-0164",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1779868800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0070",
+      "to": "ny-0164",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1784505600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0164",
+      "to": "ny-0241",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1779868800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0164",
+      "to": "ny-0070",
+      "type": "vouched_for",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1784505600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0164",
+      "to": "ny-0203",
+      "type": "vouched_for",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1791255600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0241",
+      "to": "ny-0164",
+      "type": "vouched_for",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1779868800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0164",
+    "name": "Paloma Hokucroft",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "nyc:outdoors",
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "homeArea": "Gramercy",
+      "workArea": "Midtown"
+    },
+    "relationships": [
+      {
+        "to": "ny-0070",
+        "type": "friend",
+        "closeness": 0.82
+      },
+      {
+        "to": "ny-0241",
+        "type": "friend",
+        "closeness": 0.42
+      }
+    ],
+    "hidden": {
+      "trueAge": 31,
+      "interests": [
+        "electronic_music",
+        "gardening",
+        "coffee"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.63,
+          "lapsesAt": 1782086757293
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.75,
+          "lapsesAt": 1784798623308
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work",
+        "no networking-heavy events"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          27,
+          36
+        ]
+      },
+      "socialEnergy": 0.20021560830252028,
+      "preferredGroupSize": 2,
+      "capacity": 0.3754576331321191,
+      "responsiveness": {
+        "latencyMedianMin": 142,
+        "latencySigma": 1,
+        "ignoreProb": 0.18894355346850583
+      },
+      "verbosity": 0.34077593545729773,
+      "style": "formal",
+      "flakiness": 0.06776690982169327,
+      "honesty": 0.5859783317893743,
+      "openness": 0.2381484890987829,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "electronic_music",
+        "gardening",
+        "crypto"
+      ],
+      "statedSkills": [
+        "guitar"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1781596800000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1780819200000
+        }
+      ],
+      "claimedAge": 31,
+      "bio": "Paloma Hokucroft, a 31-year-old audio designer, lives in Gramercy and tends a windowsill garden of basil and thyme. She plays guitar, follows independent electronic music, and enjoys calm conversations about crypto in small, trusted circles.",
+      "voiceSample": "Please draft a courteous request for help moving a couch."
+    },
+    "personaTexture": {
+      "occupation": "audio designer",
+      "routine": "She rises near seven, keeps a structured workday, and guards Sunday, Tuesday, Thursday, and Saturday evenings for brief, one-on-one outings, retiring near ten.",
+      "availability": "Sunday, Tuesday, Thursday, and Saturday evenings, before 10 p.m.",
+      "voiceSamples": [
+        "Please draft a courteous request for help moving a couch.",
+        "Identify one quiet, one-on-one activity near Gramercy for Saturday evening.",
+        "Confirm that Sunday, Tuesday, and Thursday evenings remain open."
+      ],
+      "offers": [
+        "I can help plan a low-key first meetup near a public park.",
+        "I can share a short electronic music playlist for a quiet evening.",
+        "I can offer a brief, one-on-one listening session if you would like feedback on a song."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 107,
+        "interests": [
+          "electronic_music",
+          "gardening",
+          "crypto"
+        ],
+        "skills": [
+          "guitar"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "ai_memory",
+          "link": "paste",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1785573279222,
+          "lastSyncAt": 1785573279222,
+          "observations": 4
+        },
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789256878898,
+          "lastSyncAt": 1791691750185,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "ny-0164:s13": {
+          "truth": "correct"
+        },
+        "ny-0164:s14": {
+          "truth": "correct"
+        },
+        "ny-0164:s15": {
+          "truth": "correct"
+        },
+        "ny-0164:s16": {
+          "truth": "correct"
+        },
+        "ny-0164:s17": {
+          "truth": "correct"
+        },
+        "ny-0164:s18": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0164",
+    "trueAge": 31,
+    "birth": {
+      "date": "1995-04-07",
+      "localTime": "22:35",
+      "timeZone": "America/Chicago",
+      "city": "Chicago, IL",
+      "latitude": 41.88,
+      "longitude": -87.63,
+      "utc": "1995-04-08T03:35:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Scorpio",
+      "sunLongitude": 17.8391,
+      "ascendantLongitude": 236.0943
+    }
+  },
+  "dating": {
+    "memberId": "ny-0164",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:gramercy",
+    "maxMiles": 5,
+    "goal": "casual",
+    "free": [
+      "sat_eve",
+      "sun_eve",
+      "thu_eve",
+      "tue_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:27-36"
+    ],
+    "interests": [
+      "crypto",
+      "electronic_music",
+      "gardening"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0164/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 41289,
+      "sha256": "88f5b91ffff5a23172d73c60331c7fc7f4592fa55e0a6c3e6b3fc28a9f96693c"
+    },
+    {
+      "path": "../images/ny-0164/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 83816,
+      "sha256": "c25cb01cc62d84ad91e72078b5f0674e12233d89ec2b086452b7e659b06ed805"
+    }
+  ]
+}

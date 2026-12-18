@@ -1,0 +1,386 @@
+{
+  "synthetic": true,
+  "id": "sf-0147",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0147",
+    "name": "Kiran Dalith",
+    "homeCity": "sf",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0092",
+    "joinedAt": 1791691200000,
+    "age": 51,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "they/them",
+      "neighborhood": "Financial District",
+      "bio": "I live downtown. I like fixing the small things everyone else has stopped noticing. This month I got a drawer to close properly for the first time in years.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-510-555-0141",
+        "email": "member+sf-0147@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 3,
+      "birth": {
+        "date": "1975-08-03",
+        "localTime": "07:40",
+        "timeZone": "America/New_York",
+        "city": "Boston, MA",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "utc": "1975-08-03T11:40:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Virgo",
+        "sunLongitude": 130.5187,
+        "ascendantLongitude": 153.0488
+      },
+      "detail": {
+        "background": "Kiran, 51, in San Francisco. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "I take silly creative challenges surprisingly seriously.",
+          "firstImpression": "I'm the person who double-checks the directions on the way in."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Financial District",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "10005"
+  },
+  "facets": [],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0147",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Financial District",
+        "Marina"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0092",
+      "to": "sf-0147",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791691200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0014",
+      "to": "sf-0147",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1791691200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0016",
+      "to": "sf-0147",
+      "type": "knows",
+      "strength": 0.54,
+      "explicit": true,
+      "createdAt": 1791691200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0062",
+      "to": "sf-0147",
+      "type": "knows",
+      "strength": 0.26,
+      "explicit": true,
+      "createdAt": 1791691200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0092",
+      "to": "sf-0147",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1791691200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0147",
+      "to": "sf-0191",
+      "type": "knows",
+      "strength": 0.4,
+      "explicit": true,
+      "createdAt": 1791691200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0092",
+      "to": "sf-0147",
+      "type": "vouched_for",
+      "strength": 0.87,
+      "explicit": true,
+      "createdAt": 1791691200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0147",
+    "name": "Kiran Dalith",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "nonbinary",
+    "community": "sf:family",
+    "workplace": {
+      "id": "wp-sf-19",
+      "descriptor": "a 15-person public elementary school in Marina"
+    },
+    "routine": {
+      "wake": 5,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        0
+      ],
+      "homeArea": "Financial District",
+      "workArea": "Marina"
+    },
+    "relationships": [
+      {
+        "to": "sf-0014",
+        "type": "coworker",
+        "closeness": 0.32
+      },
+      {
+        "to": "sf-0016",
+        "type": "friend",
+        "closeness": 0.54
+      },
+      {
+        "to": "sf-0062",
+        "type": "friend",
+        "closeness": 0.26
+      },
+      {
+        "to": "sf-0092",
+        "type": "friend",
+        "closeness": 0.55
+      },
+      {
+        "to": "sf-0191",
+        "type": "coworker",
+        "closeness": 0.4
+      }
+    ],
+    "hidden": {
+      "trueAge": 51,
+      "interests": [
+        "jazz",
+        "parenting",
+        "crypto",
+        "board_games",
+        "wine",
+        "books"
+      ],
+      "skills": [
+        "piano",
+        "hardware_eng"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.48,
+          "lapsesAt": 1801909373018
+        },
+        {
+          "id": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "strength": 0.42,
+          "lapsesAt": 1799661613217
+        }
+      ],
+      "boundaries": [
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          43,
+          58
+        ]
+      },
+      "socialEnergy": 0.6044020266212751,
+      "preferredGroupSize": 3,
+      "capacity": 0.37331889692346554,
+      "responsiveness": {
+        "latencyMedianMin": 170,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.21170683164483997
+      },
+      "verbosity": 0.2178035111524721,
+      "style": "terse",
+      "flakiness": 0.12257956285280491,
+      "honesty": 0.9750792558072134,
+      "openness": 0.22898285719427242,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "jazz",
+        "parenting",
+        "crypto",
+        "board_games",
+        "wine",
+        "books"
+      ],
+      "statedSkills": [
+        "piano",
+        "hardware_eng"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 51,
+      "bio": "Kiran, 51, uses they/them and teaches at a 15-student public K-3 school near Marina Green. They live in Financial District, keep a small piano in the hallway, and read fiction between school calls. Sunday dinners are when they finally unwind with board games and natural wine.",
+      "voiceSample": "Find couch helpers, Sun 4."
+    },
+    "personaTexture": {
+      "occupation": "K-3 teacher",
+      "routine": "Weeks start at 5, fill with teaching, drop-offs, and a 10pm lights-out. Sundays are the only real off-evening, usually after dinner.",
+      "availability": "Sunday evenings after 7",
+      "voiceSamples": [
+        "Find couch helpers, Sun 4.",
+        "Suggest board game, 5 players.",
+        "Find quiet jazz, new releases."
+      ],
+      "offers": [
+        "I can help with a small move.",
+        "I can bring board games to a group.",
+        "I can answer basic home-wiring questions."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 3,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0147",
+    "trueAge": 51,
+    "birth": {
+      "date": "1975-08-03",
+      "localTime": "07:40",
+      "timeZone": "America/New_York",
+      "city": "Boston, MA",
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "utc": "1975-08-03T11:40:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Virgo",
+      "sunLongitude": 130.5187,
+      "ascendantLongitude": 153.0488
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0147/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68181,
+      "sha256": "740aca0d92e56e8c55d6304d140fb687970a4eb90dbee2e8b80a2c48ca828592"
+    }
+  ]
+}

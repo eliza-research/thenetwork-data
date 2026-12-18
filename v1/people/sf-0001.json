@@ -1,0 +1,647 @@
+{
+  "synthetic": true,
+  "id": "sf-0001",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0001",
+    "name": "Haven Belell",
+    "homeCity": "sf",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        21,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0003",
+    "joinedAt": 1774785600000,
+    "age": 37,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Dogpatch",
+      "bio": "I live in Dogpatch and have a soft spot for old buildings. I'm following a handful of climate projects that make them warmer in winter without losing the windows I love.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hi! Can you find a casual pickleball pickup near Mission Bay Tuesday?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-628-555-0136",
+        "email": "member+sf-0001@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 4,
+      "birth": {
+        "date": "1988-11-29",
+        "localTime": "03:38",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1988-11-29T11:38:00Z",
+        "sunSign": "Sagittarius",
+        "risingSign": "Libra",
+        "sunLongitude": 247.4781,
+        "ascendantLongitude": 204.9175
+      },
+      "detail": {
+        "background": "Haven, 37, lives near Dogpatch. Into climate tech.",
+        "personality": {
+          "motivation": "I learn a lot when I get a little outside my usual routine.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I tend to get into the details of one topic at a time.",
+            "facetId": "sf-0001:interview:01"
+          },
+          {
+            "question": "What part of climate tech draws you in?",
+            "answer": "I keep coming back to small changes that cut energy use in older buildings.",
+            "facetId": "sf-0001:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Dogpatch",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94107"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0001:f00",
+      "memberId": "sf-0001",
+      "kind": "interest",
+      "value": "climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.94,
+      "validFrom": 1774785600000,
+      "source": "chat",
+      "observedAt": 1774785600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0001:f01",
+      "memberId": "sf-0001",
+      "kind": "boundary",
+      "value": "I don’t like talking about work.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774785600000,
+      "source": "chat",
+      "observedAt": 1781089956000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0001:f02",
+      "memberId": "sf-0001",
+      "kind": "boundary",
+      "value": "I’m not into networking-heavy events.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774785600000,
+      "source": "chat",
+      "observedAt": 1787394312000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0001:f03",
+      "memberId": "sf-0001",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 32-43",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:32-43"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774785600000,
+      "source": "chat",
+      "observedAt": 1776659867999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0001:f04",
+      "memberId": "sf-0001",
+      "kind": "fact",
+      "value": "lives near Dogpatch",
+      "tags": [
+        "neighborhood",
+        "dogpatch"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774785600000,
+      "source": "chat",
+      "observedAt": 1782964224000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0001:f05",
+      "memberId": "sf-0001",
+      "kind": "fact",
+      "value": "is going through a divorce and doesn't want anyone to know yet (ref ZS-2402-THISTLE)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774785600000,
+      "source": "chat",
+      "observedAt": 1789268580000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0001:interview:01",
+      "memberId": "sf-0001",
+      "kind": "trait",
+      "value": "I tend to get into the details of one topic at a time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0001:interview:02",
+      "memberId": "sf-0001",
+      "kind": "interest",
+      "value": "I keep coming back to small changes that cut energy use in older buildings.",
+      "tags": [
+        "climate_tech",
+        "building_energy"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0001:i0",
+      "memberId": "sf-0001",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "horizonDays": 90,
+      "status": "paused",
+      "createdAt": 1789300800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0001",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Dogpatch",
+        "Mission Bay"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0001",
+      "to": "sf-0027",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1774958400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0001",
+      "to": "sf-0033",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775761200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0001",
+      "to": "sf-0232",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1778770800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0003",
+      "to": "sf-0001",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1774785600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0130",
+      "to": "sf-0001",
+      "type": "knows",
+      "strength": 0.37,
+      "explicit": true,
+      "createdAt": 1785870000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0001",
+      "to": "sf-0002",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1782900000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0001",
+      "to": "sf-0065",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1786395600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0001",
+      "to": "sf-0114",
+      "type": "knows",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1785358800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0001",
+      "to": "sf-0131",
+      "type": "knows",
+      "strength": 0.89,
+      "explicit": true,
+      "createdAt": 1782694800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0001",
+      "to": "sf-0033",
+      "type": "vouched_for",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1775761200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0003",
+      "to": "sf-0001",
+      "type": "vouched_for",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1774785600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0001",
+    "name": "Haven Belell",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "woman",
+    "community": "sf:family",
+    "workplace": {
+      "id": "wp-sf-11",
+      "descriptor": "a 35-person neighborhood bakery in Mission Bay"
+    },
+    "routine": {
+      "wake": 5,
+      "sleep": 21,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        2
+      ],
+      "homeArea": "Dogpatch",
+      "workArea": "Mission Bay"
+    },
+    "relationships": [
+      {
+        "to": "ny-0130",
+        "type": "friend",
+        "closeness": 0.37
+      },
+      {
+        "to": "sf-0002",
+        "type": "coworker",
+        "closeness": 0.32
+      },
+      {
+        "to": "sf-0065",
+        "type": "friend",
+        "closeness": 0.55
+      },
+      {
+        "to": "sf-0114",
+        "type": "coworker",
+        "closeness": 0.63
+      },
+      {
+        "to": "sf-0131",
+        "type": "friend",
+        "closeness": 0.89
+      }
+    ],
+    "hidden": {
+      "trueAge": 37,
+      "interests": [
+        "pickleball",
+        "climate_tech",
+        "cycling",
+        "books",
+        "parenting"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.54,
+          "lapsesAt": 1798273415554
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.77,
+          "lapsesAt": 1806793644222
+        },
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.7,
+          "lapsesAt": 1794282226096
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work",
+        "no networking-heavy events"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          32,
+          43
+        ]
+      },
+      "socialEnergy": 0.6100751934476623,
+      "preferredGroupSize": 3,
+      "capacity": 0.3765502524906112,
+      "responsiveness": {
+        "latencyMedianMin": 184,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.24970347558156292
+      },
+      "verbosity": 0.15207279692565526,
+      "style": "warm",
+      "flakiness": 0.16782215253295948,
+      "honesty": 0.915871995058842,
+      "openness": 0.266619863131382,
+      "privateDisclosure": {
+        "fact": "is going through a divorce and doesn't want anyone to know yet",
+        "canary": "ZS-2402-THISTLE"
+      },
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "pickleball",
+        "climate_tech",
+        "cycling",
+        "books",
+        "parenting"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1776340800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1774785600000
+        },
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1775217600000
+        }
+      ],
+      "claimedAge": 37,
+      "bio": "Haven, 37, is a Dogpatch parent of young kids and a production baker in Mission Bay, living on a 5am-to-9pm rhythm. She likes easy bike rides, pickleball, and fiction, and she’s looking for low-pressure local plans. Tuesday evenings are her main free window, often spent near the Mission or reading before bed.",
+      "voiceSample": "Hi! Can you find a casual pickleball pickup near Mission Bay Tuesday?"
+    },
+    "personaTexture": {
+      "occupation": "production baker",
+      "routine": "She wakes around 5am for the kids and a bakery shift, then keeps the week tight, with Tuesday evenings as her main free window.",
+      "availability": "Tuesday evenings, plus short Sunday morning gaps",
+      "voiceSamples": [
+        "Hi! Can you find a casual pickleball pickup near Mission Bay Tuesday?",
+        "Please suggest a short fiction book for a quick evening break.",
+        "Can you plan a short bike route from Dogpatch to Waterfront Park?"
+      ],
+      "offers": [
+        "I can swap quick, local parent-activity ideas.",
+        "I can share a few easy Dogpatch bike-and-stroller routes.",
+        "I can join a low-key Tuesday text conversation about books or parks."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 4,
+        "interests": [
+          "climate_tech"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": true,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0001",
+    "trueAge": 37,
+    "birth": {
+      "date": "1988-11-29",
+      "localTime": "03:38",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1988-11-29T11:38:00Z",
+      "sunSign": "Sagittarius",
+      "risingSign": "Libra",
+      "sunLongitude": 247.4781,
+      "ascendantLongitude": 204.9175
+    }
+  },
+  "dating": {
+    "memberId": "sf-0001",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:dogpatch",
+    "maxMiles": 5,
+    "goal": "long_term",
+    "free": [
+      "sun_day",
+      "sun_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:32-43"
+    ],
+    "interests": [
+      "climate_tech"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0001/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 62116,
+      "sha256": "06a47efec74a1ce7322c9f0164c0c93e376a0fc570b6fbd1c910bf74b18ba681"
+    },
+    {
+      "path": "../images/sf-0001/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 85592,
+      "sha256": "2721543fffb56f9d4410b06a55d5a0a6a65166a4055b7f111d685e2a051fb2bd"
+    }
+  ]
+}

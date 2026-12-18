@@ -1,0 +1,673 @@
+{
+  "synthetic": true,
+  "id": "sf-0168",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0168",
+    "name": "Imani Savola",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance",
+        "hobby"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0165",
+    "joinedAt": 1775188800000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "North Beach",
+      "occupation": "Design technician",
+      "bio": "Design technician in North Beach. I hike with a camera. My rule is one picture on the way out and one of the same thing on the way back.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "Plan a 6:30 photo walk, Fort Mason, 40 min.",
+          "Suggest two stoic philosophers, short quotes."
+        ]
+      },
+      "routine": "She wakes ~7am, works a regular FD schedule, and sleeps ~10pm. Sun/Thu evenings stay free; weeknights end by 9.",
+      "availability": "Sun/Thu evenings, weeknights before 9",
+      "contact": {
+        "phone": "+1-628-555-0193",
+        "email": "member+sf-0168@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 22,
+      "birth": {
+        "date": "1996-12-16",
+        "localTime": "03:48",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1996-12-16T11:48:00Z",
+        "sunSign": "Sagittarius",
+        "risingSign": "Scorpio",
+        "sunLongitude": 264.8099,
+        "ascendantLongitude": 220.4498
+      },
+      "detail": {
+        "background": "Imani, 29, lives near North Beach. Works as Design technician. Into hiking, photography, philosophy.",
+        "personality": {
+          "motivation": "I learn a lot when I get a little outside my usual routine.",
+          "firstImpression": "I usually start with one question and stay with the answer for a while."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I prefer a little time to listen before I tell my own story.",
+            "facetId": "sf-0168:interview:01"
+          },
+          {
+            "question": "What part of hiking draws you in?",
+            "answer": "I especially like short day hikes where there's time to stop and identify trees.",
+            "facetId": "sf-0168:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "North Beach",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94133"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0168:f00",
+      "memberId": "sf-0168",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.77,
+      "validFrom": 1775188800000,
+      "source": "chat",
+      "observedAt": 1775188800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0168:f01",
+      "memberId": "sf-0168",
+      "kind": "interest",
+      "value": "photography",
+      "tags": [
+        "photography",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1775188800000,
+      "source": "chat",
+      "observedAt": 1781343972000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0168:f02",
+      "memberId": "sf-0168",
+      "kind": "interest",
+      "value": "philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.83,
+      "validFrom": 1775188800000,
+      "source": "chat",
+      "observedAt": 1787499144000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0168:f03",
+      "memberId": "sf-0168",
+      "kind": "skill",
+      "value": "shoots portraits",
+      "tags": [
+        "photography_pro",
+        "photography"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775188800000,
+      "source": "chat",
+      "observedAt": 1777018715999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0168:f04",
+      "memberId": "sf-0168",
+      "kind": "offer",
+      "value": "I can shoot quick portraits in a park.",
+      "tags": [
+        "photography"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775188800000,
+      "source": "chat",
+      "observedAt": 1783173888000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0168:f05",
+      "memberId": "sf-0168",
+      "kind": "boundary",
+      "value": "I skip bars and heavy drinking.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775188800000,
+      "source": "chat",
+      "observedAt": 1789329060000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0168:f06",
+      "memberId": "sf-0168",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 22-37",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:22-37"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775188800000,
+      "source": "chat",
+      "observedAt": 1778848631999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0168:f07",
+      "memberId": "sf-0168",
+      "kind": "fact",
+      "value": "lives near North Beach",
+      "tags": [
+        "neighborhood",
+        "north_beach"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775188800000,
+      "source": "chat",
+      "observedAt": 1785003803999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0168:f08",
+      "memberId": "sf-0168",
+      "kind": "fact",
+      "value": "works as Design technician",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775188800000,
+      "source": "chat",
+      "observedAt": 1791158976000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0168:f09",
+      "memberId": "sf-0168",
+      "kind": "availability_pattern",
+      "value": "Sun/Thu evenings, weeknights before 9",
+      "tags": [
+        "evening:sun",
+        "evening:thu",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775188800000,
+      "source": "chat",
+      "observedAt": 1780678548000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0168:interview:01",
+      "memberId": "sf-0168",
+      "kind": "trait",
+      "value": "I prefer a little time to listen before I tell my own story.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0168:interview:02",
+      "memberId": "sf-0168",
+      "kind": "interest",
+      "value": "I especially like short day hikes where there's time to stop and identify trees.",
+      "tags": [
+        "hiking",
+        "day_hikes"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0168:i0",
+      "memberId": "sf-0168",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I want to meet someone for a 30-minute coffee chat in North Beach and see if we click. (format: one_to_one; tags: romance)",
+      "desiredPeople": "easygoing, curious, and calm for dates",
+      "horizonDays": 90,
+      "status": "closed",
+      "createdAt": 1785816000000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0168:i1",
+      "memberId": "sf-0168",
+      "objective": "go on photo walks",
+      "category": "hobby",
+      "details": "I want to take a 45-minute photo walk from North Beach to Jefferson Square with someone. (format: small_group; tags: photography,photography_pro,photo)",
+      "desiredPeople": "camera-curious hiker for photo walks",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789617600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0168",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "North Beach",
+        "Financial District"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0165",
+      "to": "sf-0168",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775188800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0056",
+      "to": "sf-0168",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1791061200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0068",
+      "to": "sf-0168",
+      "type": "knows",
+      "strength": 0.39,
+      "explicit": true,
+      "createdAt": 1790762400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0087",
+      "to": "sf-0168",
+      "type": "knows",
+      "strength": 0.83,
+      "explicit": true,
+      "createdAt": 1791482400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0165",
+      "to": "sf-0168",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1775188800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0165",
+      "to": "sf-0168",
+      "type": "vouched_for",
+      "strength": 0.8,
+      "explicit": true,
+      "createdAt": 1775188800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0168",
+    "name": "Imani Savola",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:ideas_civic",
+    "workplace": {
+      "id": "wp-sf-09",
+      "descriptor": "a 120-person architecture firm in Financial District"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        4
+      ],
+      "homeArea": "North Beach",
+      "workArea": "Financial District"
+    },
+    "relationships": [
+      {
+        "to": "sf-0056",
+        "type": "coworker",
+        "closeness": 0.49
+      },
+      {
+        "to": "sf-0068",
+        "type": "coworker",
+        "closeness": 0.39
+      },
+      {
+        "to": "sf-0087",
+        "type": "friend",
+        "closeness": 0.83
+      },
+      {
+        "to": "sf-0165",
+        "type": "friend",
+        "closeness": 0.53
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "hiking",
+        "photography",
+        "philosophy"
+      ],
+      "skills": [
+        "photography_pro"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.55,
+          "lapsesAt": 1787022554788
+        },
+        {
+          "id": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "strength": 0.63,
+          "lapsesAt": 1825795790748
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights",
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          22,
+          37
+        ]
+      },
+      "socialEnergy": 0.4163993094311649,
+      "preferredGroupSize": 3,
+      "capacity": 0.5255695444390958,
+      "responsiveness": {
+        "latencyMedianMin": 50,
+        "latencySigma": 1,
+        "ignoreProb": 0.10856472556011251
+      },
+      "verbosity": 0.37478043624055574,
+      "style": "terse",
+      "flakiness": 0.07676227181509372,
+      "honesty": 0.9469829454552382,
+      "openness": 0.5083361472682967,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hiking",
+        "photography",
+        "philosophy"
+      ],
+      "statedSkills": [
+        "photography_pro"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1775448000000
+        },
+        {
+          "desireId": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "statedAt": 1776657600000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Imani drafts tenant improvements for a 120-person FD architecture firm. She walks with her camera around North Beach and often maps photo spots near Jefferson Square. On free evenings she plans hikes and reads philosophy.",
+      "voiceSample": "Plan a 6:30 photo walk, Fort Mason, 40 min."
+    },
+    "personaTexture": {
+      "occupation": "Design technician",
+      "routine": "She wakes ~7am, works a regular FD schedule, and sleeps ~10pm. Sun/Thu evenings stay free; weeknights end by 9.",
+      "availability": "Sun/Thu evenings, weeknights before 9",
+      "voiceSamples": [
+        "Plan a 6:30 photo walk, Fort Mason, 40 min.",
+        "Suggest two stoic philosophers, short quotes.",
+        "Check Alamo Square for portrait light, Thursday."
+      ],
+      "offers": [
+        "I can shoot quick portraits in a park.",
+        "I can plan a 45-minute Golden Gate photo walk.",
+        "I can share a short reading list on stoicism."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 22,
+        "interests": [
+          "hiking",
+          "photography",
+          "philosophy"
+        ],
+        "skills": [
+          "photography_pro"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0168",
+    "trueAge": 29,
+    "birth": {
+      "date": "1996-12-16",
+      "localTime": "03:48",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1996-12-16T11:48:00Z",
+      "sunSign": "Sagittarius",
+      "risingSign": "Scorpio",
+      "sunLongitude": 264.8099,
+      "ascendantLongitude": 220.4498
+    }
+  },
+  "dating": {
+    "memberId": "sf-0168",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:north_beach",
+    "maxMiles": 12,
+    "goal": "long_term",
+    "free": [
+      "sun_eve",
+      "thu_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:22-37"
+    ],
+    "interests": [
+      "hiking",
+      "philosophy"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0168/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67312,
+      "sha256": "3dc4687d85a805ebf8406bc2f4dfdc7600e3aa45c2f24008b69a414291a131bc"
+    },
+    {
+      "path": "../images/sf-0168/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 88279,
+      "sha256": "31485beb483ad5b6d1e36c38904c93d84c0ccb509d4c78bce42ccb1fb69b2fa8"
+    }
+  ]
+}

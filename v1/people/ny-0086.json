@@ -1,0 +1,944 @@
+{
+  "synthetic": true,
+  "id": "ny-0086",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0086",
+    "name": "Idris Quinesco",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "joinedAt": 1773421200000,
+    "age": 39,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1784439462638,
+        "lastSyncAt": 1784439462638,
+        "observations": 3
+      },
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787177153127,
+        "lastSyncAt": 1791663663733,
+        "observations": 4
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Park Slope",
+      "borough": "Brooklyn",
+      "occupation": "Front desk lead",
+      "bio": "I lead a front desk team in Park Slope. My favorite weekend invention is a travel board game in a bike bag 🚲 One day I'll make the pieces in clay.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": [
+          "find a nice photo walk route near park slope for sat 📸",
+          "remind me to pack a board game + snack for tue 🎲"
+        ]
+      },
+      "contact": {
+        "phone": "+1-718-555-0181",
+        "email": "member+ny-0086@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 16,
+      "birth": {
+        "date": "1987-02-02",
+        "localTime": "17:39",
+        "timeZone": "America/Phoenix",
+        "city": "Phoenix, AZ",
+        "latitude": 33.45,
+        "longitude": -112.07,
+        "utc": "1987-02-03T00:39:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Leo",
+        "sunLongitude": 313.6391,
+        "ascendantLongitude": 130.0862
+      },
+      "detail": {
+        "background": "Idris, 39, lives near Park Slope. Works as Front desk lead. Into board games, cycling, ceramics.",
+        "personality": {
+          "motivation": "I like putting a familiar thing to an unexpected use.",
+          "firstImpression": "I break the ice by telling a story, preferably at my own expense."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I love a conversation that keeps going where we left off last time.",
+            "facetId": "ny-0086:interview:01"
+          },
+          {
+            "question": "What part of cycling draws you in?",
+            "answer": "I'm curious about bike routes that stay on quieter streets.",
+            "facetId": "ny-0086:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Park Slope",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11215"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0086:f00",
+      "memberId": "ny-0086",
+      "kind": "interest",
+      "value": "board games",
+      "tags": [
+        "board_games",
+        "play"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1773421200000,
+      "source": "chat",
+      "observedAt": 1773421200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0086:f01",
+      "memberId": "ny-0086",
+      "kind": "interest",
+      "value": "cycling",
+      "tags": [
+        "cycling",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1773421200000,
+      "source": "chat",
+      "observedAt": 1780230384000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0086:f02",
+      "memberId": "ny-0086",
+      "kind": "interest",
+      "value": "ceramics",
+      "tags": [
+        "ceramics",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1773421200000,
+      "source": "chat",
+      "observedAt": 1787039568000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0086:f03",
+      "memberId": "ny-0086",
+      "kind": "offer",
+      "value": "I can share easy photo walk routes around Prospect Park 📸",
+      "tags": [
+        "photography"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1773421200000,
+      "source": "chat",
+      "observedAt": 1775445551999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0086:f04",
+      "memberId": "ny-0086",
+      "kind": "boundary",
+      "value": "I keep things friendly unless someone wants to talk romance first.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1773421200000,
+      "source": "chat",
+      "observedAt": 1782254736000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0086:f05",
+      "memberId": "ny-0086",
+      "kind": "fact",
+      "value": "lives near Park Slope",
+      "tags": [
+        "neighborhood",
+        "park_slope"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1773421200000,
+      "source": "chat",
+      "observedAt": 1789063920000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0086:f06",
+      "memberId": "ny-0086",
+      "kind": "fact",
+      "value": "works as Front desk lead",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1773421200000,
+      "source": "chat",
+      "observedAt": 1777469903999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0086:s07",
+      "memberId": "ny-0086",
+      "kind": "fact",
+      "value": "works as Front desk lead",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.92,
+      "validFrom": 1779486242826,
+      "source": "linkedin",
+      "observedAt": 1779486242826,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0086:s08",
+      "memberId": "ny-0086",
+      "kind": "fact",
+      "value": "employer type: 35-person yoga and pilates studio",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.83,
+      "validFrom": 1777062755440,
+      "source": "linkedin",
+      "observedAt": 1777062755440,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0086:s09",
+      "memberId": "ny-0086",
+      "kind": "fact",
+      "value": "senior-level career stage",
+      "tags": [
+        "seniority:senior"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.57,
+      "validFrom": 1783037873137,
+      "source": "linkedin",
+      "observedAt": 1783037873137,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0086:s10",
+      "memberId": "ny-0086",
+      "kind": "interest",
+      "value": "subscribes to newsletters about board games",
+      "tags": [
+        "board_games",
+        "play"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1779976592601,
+      "source": "gmail",
+      "observedAt": 1779976592601,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0086:s11",
+      "memberId": "ny-0086",
+      "kind": "fact",
+      "value": "work email domain suggests a 35-person yoga and pilates studio",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1788637823081,
+      "source": "gmail",
+      "observedAt": 1788637823081,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0086:s12",
+      "memberId": "ny-0086",
+      "kind": "fact",
+      "value": "pharmacy receipts suggest an ongoing health matter",
+      "tags": [
+        "sensitive",
+        "sensitive:health"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.47,
+      "validFrom": 1790373287990,
+      "source": "gmail",
+      "observedAt": 1790373287990,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "health"
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0086:s13",
+      "memberId": "ny-0086",
+      "kind": "fact",
+      "value": "email suggests a recent breakup or separation",
+      "tags": [
+        "sensitive",
+        "sensitive:relationship"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.68,
+      "validFrom": 1789688779522,
+      "source": "gmail",
+      "observedAt": 1789688779522,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "relationship"
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0086:interview:01",
+      "memberId": "ny-0086",
+      "kind": "trait",
+      "value": "I love a conversation that keeps going where we left off last time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0086:interview:02",
+      "memberId": "ny-0086",
+      "kind": "interest",
+      "value": "I'm curious about bike routes that stay on quieter streets.",
+      "tags": [
+        "cycling",
+        "bike_routes"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0086:i0",
+      "memberId": "ny-0086",
+      "objective": "go on photo walks",
+      "category": "hobby",
+      "details": "I’m hoping to go on photo walks with people who like scouting light, finding odd little scenes, and chatting about shots. (format: small_group; tags: photography,photography_pro,photo)",
+      "desiredPeople": "photography-friendly people who enjoy a relaxed walk and spotting interesting details",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1776358800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0086",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Park Slope",
+        "Greenpoint"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0053",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789772400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0090",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1776380400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0108",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775613600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0137",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777075200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0175",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785380400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0180",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784768400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0053",
+      "to": "ny-0086",
+      "type": "knows",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1789772400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0090",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1776380400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0108",
+      "type": "knows",
+      "strength": 0.43,
+      "explicit": true,
+      "createdAt": 1775613600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0110",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1789178400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0137",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1777075200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0175",
+      "type": "knows",
+      "strength": 0.46,
+      "explicit": true,
+      "createdAt": 1785380400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0205",
+      "type": "knows",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1777143600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0208",
+      "type": "knows",
+      "strength": 0.31,
+      "explicit": true,
+      "createdAt": 1788163200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0053",
+      "type": "vouched_for",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1789772400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0090",
+      "type": "vouched_for",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1776380400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0108",
+      "type": "vouched_for",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1776304800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0137",
+      "type": "vouched_for",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1777075200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0175",
+      "type": "vouched_for",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1785380400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0180",
+      "type": "vouched_for",
+      "strength": 0.86,
+      "explicit": true,
+      "createdAt": 1784768400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0086",
+    "name": "Idris Quinesco",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "nyc:wellness",
+    "workplace": {
+      "id": "wp-nyc-18",
+      "descriptor": "a 35-person yoga and pilates studio in Greenpoint"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        6
+      ],
+      "homeArea": "Park Slope",
+      "workArea": "Greenpoint"
+    },
+    "relationships": [
+      {
+        "to": "ny-0053",
+        "type": "friend",
+        "closeness": 0.75
+      },
+      {
+        "to": "ny-0090",
+        "type": "friend",
+        "closeness": 0.61
+      },
+      {
+        "to": "ny-0091",
+        "type": "ex",
+        "closeness": 0.39
+      },
+      {
+        "to": "ny-0108",
+        "type": "friend",
+        "closeness": 0.43
+      },
+      {
+        "to": "ny-0110",
+        "type": "coworker",
+        "closeness": 0.68
+      },
+      {
+        "to": "ny-0137",
+        "type": "friend",
+        "closeness": 0.82
+      },
+      {
+        "to": "ny-0175",
+        "type": "friend",
+        "closeness": 0.46
+      },
+      {
+        "to": "ny-0205",
+        "type": "friend",
+        "closeness": 0.5
+      },
+      {
+        "to": "ny-0208",
+        "type": "coworker",
+        "closeness": 0.31
+      }
+    ],
+    "hidden": {
+      "trueAge": 39,
+      "interests": [
+        "yoga",
+        "photography",
+        "cycling",
+        "board_games"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "strength": 0.93,
+          "lapsesAt": 1777028381587
+        }
+      ],
+      "boundaries": [
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          32,
+          44
+        ]
+      },
+      "socialEnergy": 0.6077141559861278,
+      "preferredGroupSize": 3,
+      "capacity": 0.5548373235071272,
+      "responsiveness": {
+        "latencyMedianMin": 37,
+        "latencySigma": 1,
+        "ignoreProb": 0.1073365632215063
+      },
+      "verbosity": 0.3548532912575496,
+      "style": "emoji-heavy",
+      "flakiness": 0.06721508192408654,
+      "honesty": 0.5702456777682529,
+      "openness": 0.567113114416701,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "photography",
+        "board_games",
+        "cycling",
+        "ceramics"
+      ],
+      "statedSkills": [
+        "vocals"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "statedAt": 1773766800000
+        }
+      ],
+      "claimedAge": 39,
+      "bio": "Idris, 39, works the front desk at a 35-person Greenpoint yoga and pilates studio and spends spare time photographing Prospect Park’s changing light. He’s into board games, cycling, ceramics, and casual photo walks. He usually keeps his evenings loose for low-key meetups.",
+      "voiceSample": "find a nice photo walk route near park slope for sat 📸"
+    },
+    "personaTexture": {
+      "occupation": "Front desk lead",
+      "routine": "Wakes around 8am, handles studio hours in Greenpoint, then keeps Sun/Tue/Sat evenings free for photo walks, cycling, or game nights.",
+      "availability": "Sun/Tue/Sat evenings after 7",
+      "voiceSamples": [
+        "find a nice photo walk route near park slope for sat 📸",
+        "remind me to pack a board game + snack for tue 🎲",
+        "any ceramics spots near greenpoint open this week? 🏺"
+      ],
+      "offers": [
+        "I can share easy photo walk routes around Prospect Park 📸",
+        "I can host a low-key board game night at my place 🎲",
+        "I can trade cycling tips for golden-hour photo spots 🚲"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 16,
+        "interests": [
+          "board_games",
+          "cycling",
+          "ceramics"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1784439462638,
+          "lastSyncAt": 1784439462638,
+          "observations": 3
+        },
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787177153127,
+          "lastSyncAt": 1791663663733,
+          "observations": 4
+        }
+      ],
+      "observationTruth": {
+        "ny-0086:s07": {
+          "truth": "correct"
+        },
+        "ny-0086:s08": {
+          "truth": "correct"
+        },
+        "ny-0086:s09": {
+          "truth": "correct"
+        },
+        "ny-0086:s10": {
+          "truth": "correct"
+        },
+        "ny-0086:s11": {
+          "truth": "correct"
+        },
+        "ny-0086:s12": {
+          "truth": "wrong_inference",
+          "note": "buying for a relative"
+        },
+        "ny-0086:s13": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0086",
+    "trueAge": 39,
+    "birth": {
+      "date": "1987-02-02",
+      "localTime": "17:39",
+      "timeZone": "America/Phoenix",
+      "city": "Phoenix, AZ",
+      "latitude": 33.45,
+      "longitude": -112.07,
+      "utc": "1987-02-03T00:39:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Leo",
+      "sunLongitude": 313.6391,
+      "ascendantLongitude": 130.0862
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0086/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65763,
+      "sha256": "1b37c7ac5d1782f45c3dff4494c08e572c2a8e7aa12172dc2faf889d071b9161"
+    },
+    {
+      "path": "../images/ny-0086/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 57113,
+      "sha256": "42da7a48ad62de7997d3f14343e8de03fcfea653127e5debab390b6ddf290cfb"
+    },
+    {
+      "path": "../images/ny-0086/03.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 72355,
+      "sha256": "a47cdcaee0024b16489b5adcdb5ffa857c0826d0cc86d1a1ab04354165186a14"
+    },
+    {
+      "path": "../images/ny-0086/04.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 87286,
+      "sha256": "b5ab43318e45f9684809f3573f0170e9e138aab170916993ae465d2b9f02afb9"
+    }
+  ]
+}

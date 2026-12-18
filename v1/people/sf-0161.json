@@ -1,0 +1,891 @@
+{
+  "synthetic": true,
+  "id": "sf-0161",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0161",
+    "name": "Tal Lioarez",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0209",
+    "joinedAt": 1789408800000,
+    "age": 26,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791371389292,
+        "lastSyncAt": 1791706593440,
+        "observations": 2
+      },
+      {
+        "source": "ai_memory",
+        "link": "paste",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791174562038,
+        "lastSyncAt": 1791174562038,
+        "observations": 5
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "they/them",
+      "neighborhood": "Bernal Heights",
+      "occupation": "Volunteer habitat coordinator",
+      "bio": "I coordinate habitat volunteers in Bernal Heights. I like films with big outdoor scenes and I've been making a family game out of naming the birds you can hear in the background.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey, can you make a simple sunday plan? group walk at mission dolores first, then a low-key film night i host",
+          "remind me to water the balcony herbs before leaving? also find a short-film thing near bernal that’s easy to walk to"
+        ]
+      },
+      "contact": {
+        "phone": "+1-628-555-0143",
+        "email": "member+sf-0161@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 21,
+      "birth": {
+        "date": "2000-07-10",
+        "localTime": "21:53",
+        "timeZone": "America/New_York",
+        "city": "Philadelphia, PA",
+        "latitude": 39.95,
+        "longitude": -75.17,
+        "utc": "2000-07-11T01:53:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Aquarius",
+        "sunLongitude": 109.0804,
+        "ascendantLongitude": 315.9658
+      },
+      "detail": {
+        "background": "Tal, 26, lives near Bernal Heights. Works as Volunteer habitat coordinator. Into film and cinema, parenting, going to shows.",
+        "personality": {
+          "motivation": "It takes me a while to feel at home, so I look out for the new person.",
+          "firstImpression": "My first contribution is usually an idea for doing things a little differently."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I love a conversation that keeps going where we left off last time.",
+            "facetId": "sf-0161:interview:01"
+          },
+          {
+            "question": "What part of parenting draws you in?",
+            "answer": "I especially like free local activities that work for families with kids of different ages.",
+            "facetId": "sf-0161:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Bernal Heights",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0161:f00",
+      "memberId": "sf-0161",
+      "kind": "interest",
+      "value": "film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.94,
+      "validFrom": 1789408800000,
+      "source": "chat",
+      "observedAt": 1789408800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0161:f01",
+      "memberId": "sf-0161",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.7,
+      "validFrom": 1789408800000,
+      "source": "chat",
+      "observedAt": 1790302572000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0161:f02",
+      "memberId": "sf-0161",
+      "kind": "interest",
+      "value": "going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1789408800000,
+      "source": "chat",
+      "observedAt": 1791196344000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0161:f03",
+      "memberId": "sf-0161",
+      "kind": "skill",
+      "value": "strong tennis player",
+      "tags": [
+        "tennis_coach",
+        "tennis"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789408800000,
+      "source": "chat",
+      "observedAt": 1789674515999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0161:f04",
+      "memberId": "sf-0161",
+      "kind": "offer",
+      "value": "I can help plan a small group outing that doesn’t feel like a big event",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789408800000,
+      "source": "chat",
+      "observedAt": 1790568288000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0161:f05",
+      "memberId": "sf-0161",
+      "kind": "boundary",
+      "value": "I’m more comfortable meeting new people in small groups before any one-on-one time.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789408800000,
+      "source": "chat",
+      "observedAt": 1791462060000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0161:f06",
+      "memberId": "sf-0161",
+      "kind": "preference",
+      "value": "Open to dating; interested in nonbinary people, ages 19-32",
+      "tags": [
+        "romance:is:nonbinary",
+        "romance:seeks:nonbinary",
+        "romance:age:19-32"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789408800000,
+      "source": "chat",
+      "observedAt": 1789940231999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0161:f07",
+      "memberId": "sf-0161",
+      "kind": "fact",
+      "value": "lives near Bernal Heights",
+      "tags": [
+        "neighborhood",
+        "bernal_heights"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789408800000,
+      "source": "chat",
+      "observedAt": 1790834003999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0161:f08",
+      "memberId": "sf-0161",
+      "kind": "fact",
+      "value": "works as Volunteer habitat coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789408800000,
+      "source": "chat",
+      "observedAt": 1791727776000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0161:s09",
+      "memberId": "sf-0161",
+      "kind": "availability_pattern",
+      "value": "calendar usually free mon/tue/wed evenings",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:wed"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.62,
+      "validFrom": 1790087378884,
+      "source": "google_calendar",
+      "observedAt": 1790087378884,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0161:s10",
+      "memberId": "sf-0161",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:9"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1779699365520,
+      "source": "google_calendar",
+      "observedAt": 1779699365520,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0161:s11",
+      "memberId": "sf-0161",
+      "kind": "interest",
+      "value": "assistant memory mentions cycling",
+      "tags": [
+        "cycling",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.75,
+      "validFrom": 1784381769464,
+      "source": "ai_memory",
+      "observedAt": 1784381769464,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0161:s12",
+      "memberId": "sf-0161",
+      "kind": "interest",
+      "value": "assistant memory mentions meditation",
+      "tags": [
+        "meditation",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.85,
+      "validFrom": 1784503733928,
+      "source": "ai_memory",
+      "observedAt": 1784503733928,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0161:s13",
+      "memberId": "sf-0161",
+      "kind": "interest",
+      "value": "assistant memory mentions film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.78,
+      "validFrom": 1781438254241,
+      "source": "ai_memory",
+      "observedAt": 1781438254241,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0161:s14",
+      "memberId": "sf-0161",
+      "kind": "interest",
+      "value": "assistant memory mentions parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.82,
+      "validFrom": 1790378438000,
+      "source": "ai_memory",
+      "observedAt": 1790378438000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0161:s15",
+      "memberId": "sf-0161",
+      "kind": "skill",
+      "value": "strong tennis player",
+      "tags": [
+        "tennis_coach",
+        "tennis"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1780655814779,
+      "source": "ai_memory",
+      "observedAt": 1780655814779,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0161:interview:01",
+      "memberId": "sf-0161",
+      "kind": "trait",
+      "value": "I love a conversation that keeps going where we left off last time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0161:interview:02",
+      "memberId": "sf-0161",
+      "kind": "interest",
+      "value": "I especially like free local activities that work for families with kids of different ages.",
+      "tags": [
+        "parenting",
+        "family_activities"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0161:i0",
+      "memberId": "sf-0161",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I’d like to meet someone I can keep texting with about films, tennis, and where to see live shows next. (format: one_to_one; tags: romance)",
+      "desiredPeople": "a warm, curious person who’s okay with group-first meetups and likes plans that fit the week",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1790186400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0161",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Bernal Heights",
+        "Cole Valley"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0209",
+      "to": "sf-0161",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789408800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0034",
+      "to": "sf-0161",
+      "type": "knows",
+      "strength": 0.97,
+      "explicit": true,
+      "createdAt": 1789408800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0036",
+      "to": "sf-0161",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1789408800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0091",
+      "to": "sf-0161",
+      "type": "knows",
+      "strength": 0.89,
+      "explicit": true,
+      "createdAt": 1790301600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0100",
+      "to": "sf-0161",
+      "type": "knows",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1789408800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0135",
+      "to": "sf-0161",
+      "type": "knows",
+      "strength": 0.89,
+      "explicit": true,
+      "createdAt": 1789408800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0149",
+      "to": "sf-0161",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1790532000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0161",
+      "to": "sf-0204",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1789408800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0161",
+      "to": "sf-0209",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1789408800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0161",
+      "to": "sf-0214",
+      "type": "knows",
+      "strength": 0.37,
+      "explicit": true,
+      "createdAt": 1791633600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0209",
+      "to": "sf-0161",
+      "type": "vouched_for",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1789408800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0161",
+    "name": "Tal Lioarez",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "nonbinary",
+    "community": "sf:outdoors",
+    "workplace": {
+      "id": "wp-sf-26",
+      "descriptor": "a 120-person parks conservancy nonprofit in Cole Valley"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "homeArea": "Bernal Heights",
+      "workArea": "Cole Valley"
+    },
+    "relationships": [
+      {
+        "to": "sf-0034",
+        "type": "friend",
+        "closeness": 0.97
+      },
+      {
+        "to": "sf-0036",
+        "type": "friend",
+        "closeness": 0.55
+      },
+      {
+        "to": "sf-0091",
+        "type": "friend",
+        "closeness": 0.89
+      },
+      {
+        "to": "sf-0100",
+        "type": "coworker",
+        "closeness": 0.6
+      },
+      {
+        "to": "sf-0135",
+        "type": "friend",
+        "closeness": 0.89
+      },
+      {
+        "to": "sf-0149",
+        "type": "coworker",
+        "closeness": 0.64
+      },
+      {
+        "to": "sf-0204",
+        "type": "coworker",
+        "closeness": 0.41
+      },
+      {
+        "to": "sf-0209",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "sf-0214",
+        "type": "coworker",
+        "closeness": 0.37
+      }
+    ],
+    "hidden": {
+      "trueAge": 26,
+      "interests": [
+        "cycling",
+        "meditation",
+        "tennis",
+        "film",
+        "parenting",
+        "gardening"
+      ],
+      "skills": [
+        "tennis_coach"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.42,
+          "lapsesAt": 1826907431311
+        }
+      ],
+      "boundaries": [
+        "prefers groups over one-on-one with strangers"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "nonbinary"
+        ],
+        "ageRange": [
+          19,
+          32
+        ]
+      },
+      "socialEnergy": 0.3495472058427982,
+      "preferredGroupSize": 3,
+      "capacity": 0.4918682436065165,
+      "responsiveness": {
+        "latencyMedianMin": 62,
+        "latencySigma": 1,
+        "ignoreProb": 0.10195765405673471
+      },
+      "verbosity": 0.34549077208845574,
+      "style": "chatty",
+      "flakiness": 0.023758034250661475,
+      "honesty": 0.6641479077748955,
+      "openness": 0.6909720488977535,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "meditation",
+        "film",
+        "gardening",
+        "parenting",
+        "tennis",
+        "photography",
+        "live_music"
+      ],
+      "statedSkills": [
+        "tennis_coach"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1790186400000
+        }
+      ],
+      "claimedAge": 26,
+      "bio": "Tal is a 26-year-old Bernal Heights resident who coordinates volunteer habitat crews for a 120-person Cole Valley parks conservancy. They keep a small balcony herb garden, shoot 35mm photos on walkable loops, and usually keep Sunday through Wednesday evenings open for tennis, film, or a show.",
+      "voiceSample": "hey, can you make a simple sunday plan? group walk at mission dolores first, then a low-key film night i host"
+    },
+    "personaTexture": {
+      "occupation": "Volunteer habitat coordinator",
+      "routine": "Tal usually wakes around 9, works at the Cole Valley conservancy, and keeps Sunday through Wednesday evenings flexible for tennis, film, garden time, or a show. Thursday through Saturday are slower, mostly used for winding down before midnight.",
+      "availability": "Sun-Wed evenings after 6",
+      "voiceSamples": [
+        "hey, can you make a simple sunday plan? group walk at mission dolores first, then a low-key film night i host",
+        "remind me to water the balcony herbs before leaving? also find a short-film thing near bernal that’s easy to walk to",
+        "i want to text my tennis friends about tuesday night, keep it chill and not like i’m starting a club"
+      ],
+      "offers": [
+        "I can help plan a small group outing that doesn’t feel like a big event",
+        "I can share easy balcony-garden tips for herbs that actually grow",
+        "I can keep an ear out for low-pressure tennis doubles games"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 21,
+        "interests": [
+          "film",
+          "parenting",
+          "live_music"
+        ],
+        "skills": [
+          "tennis_coach"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791371389292,
+          "lastSyncAt": 1791706593440,
+          "observations": 2
+        },
+        {
+          "source": "ai_memory",
+          "link": "paste",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791174562038,
+          "lastSyncAt": 1791174562038,
+          "observations": 5
+        }
+      ],
+      "observationTruth": {
+        "sf-0161:s09": {
+          "truth": "correct"
+        },
+        "sf-0161:s10": {
+          "truth": "correct"
+        },
+        "sf-0161:s11": {
+          "truth": "correct"
+        },
+        "sf-0161:s12": {
+          "truth": "correct"
+        },
+        "sf-0161:s13": {
+          "truth": "correct"
+        },
+        "sf-0161:s14": {
+          "truth": "correct"
+        },
+        "sf-0161:s15": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0161",
+    "trueAge": 26,
+    "birth": {
+      "date": "2000-07-10",
+      "localTime": "21:53",
+      "timeZone": "America/New_York",
+      "city": "Philadelphia, PA",
+      "latitude": 39.95,
+      "longitude": -75.17,
+      "utc": "2000-07-11T01:53:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Aquarius",
+      "sunLongitude": 109.0804,
+      "ascendantLongitude": 315.9658
+    }
+  },
+  "dating": {
+    "memberId": "sf-0161",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:bernal_heights",
+    "maxMiles": 8,
+    "goal": "unsure",
+    "free": [
+      "fri_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:nonbinary",
+      "romance:seeks:nonbinary",
+      "romance:age:19-32"
+    ],
+    "interests": [
+      "film",
+      "live_music",
+      "parenting"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0161/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 54236,
+      "sha256": "865653d939c80c905c129edc67d10f270b8f5cf8cf645a3aae4a75f811bb32f6"
+    }
+  ]
+}

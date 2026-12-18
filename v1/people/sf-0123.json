@@ -1,0 +1,705 @@
+{
+  "synthetic": true,
+  "id": "sf-0123",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0123",
+    "name": "Noor Novbrook",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance",
+        "professional"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0051",
+    "joinedAt": 1781877600000,
+    "age": 28,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Russian Hill",
+      "occupation": "ML technical recruiter",
+      "bio": "I recruit for machine learning teams and live on Russian Hill. I'd love to hear a senior engineer explain the signs of a good first project. Pickleball is my after-work reset.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hi, can you help me plan a quiet Saturday morning in Russian Hill?",
+          "Can you make this text warmer but still short?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-415-555-0157",
+        "email": "member+sf-0123@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 18,
+      "birth": {
+        "date": "1998-03-29",
+        "localTime": "03:47",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1998-03-29T11:47:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Aquarius",
+        "sunLongitude": 8.5869,
+        "ascendantLongitude": 315.5657
+      },
+      "detail": {
+        "background": "Noor, 28, lives near Russian Hill. Works as ML technical recruiter. Into crypto, pickleball.",
+        "personality": {
+          "motivation": "I like being the first to try something, even if I look silly.",
+          "firstImpression": "My first contribution is usually an idea for doing things a little differently."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "Coming back to the same place each week helps me settle in.",
+            "facetId": "sf-0123:interview:01"
+          },
+          {
+            "question": "What part of pickleball draws you in?",
+            "answer": "Lately I've been into casual doubles pickleball where teams rotate.",
+            "facetId": "sf-0123:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Russian Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0123:f00",
+      "memberId": "sf-0123",
+      "kind": "interest",
+      "value": "crypto",
+      "tags": [
+        "crypto",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.84,
+      "validFrom": 1781877600000,
+      "source": "chat",
+      "observedAt": 1781877600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0123:f01",
+      "memberId": "sf-0123",
+      "kind": "interest",
+      "value": "pickleball",
+      "tags": [
+        "pickleball",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1781877600000,
+      "source": "chat",
+      "observedAt": 1785557916000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0123:f02",
+      "memberId": "sf-0123",
+      "kind": "skill",
+      "value": "does mock interviews",
+      "tags": [
+        "interview_practice",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781877600000,
+      "source": "chat",
+      "observedAt": 1789238232000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0123:f03",
+      "memberId": "sf-0123",
+      "kind": "offer",
+      "value": "I can do a 20-minute mock interview for AI or ops roles.",
+      "tags": [
+        "ai",
+        "interview_practice"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781877600000,
+      "source": "chat",
+      "observedAt": 1782971747999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0123:f04",
+      "memberId": "sf-0123",
+      "kind": "boundary",
+      "value": "I’d prefer to skip loud venues.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781877600000,
+      "source": "chat",
+      "observedAt": 1786652064000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0123:f05",
+      "memberId": "sf-0123",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 20-32",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:20-32"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781877600000,
+      "source": "chat",
+      "observedAt": 1790332380000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0123:f06",
+      "memberId": "sf-0123",
+      "kind": "fact",
+      "value": "lives near Russian Hill",
+      "tags": [
+        "neighborhood",
+        "russian_hill"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781877600000,
+      "source": "chat",
+      "observedAt": 1784065895999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0123:f07",
+      "memberId": "sf-0123",
+      "kind": "fact",
+      "value": "works as ML technical recruiter",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781877600000,
+      "source": "chat",
+      "observedAt": 1787746211999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0123:interview:01",
+      "memberId": "sf-0123",
+      "kind": "trait",
+      "value": "Coming back to the same place each week helps me settle in.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0123:interview:02",
+      "memberId": "sf-0123",
+      "kind": "interest",
+      "value": "Lately I've been into casual doubles pickleball where teams rotate.",
+      "tags": [
+        "pickleball",
+        "doubles"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0123:i0",
+      "memberId": "sf-0123",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to make a few new local friends for coffee, walks, or casual games. (format: small_group; tags: friends)",
+      "desiredPeople": "friendly neighborhood friends with steady routines",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791122400000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0123:i1",
+      "memberId": "sf-0123",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I’d like to meet someone to date who matches my easygoing pace. (format: one_to_one; tags: romance)",
+      "desiredPeople": "a kind, curious person open to slow dating",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1790604000000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0123:i2",
+      "memberId": "sf-0123",
+      "objective": "get advice from someone senior in AI",
+      "category": "professional",
+      "details": "I want to get advice from someone senior in AI about my next move. (format: one_to_one; tags: ai,ml_engineering,interview_practice)",
+      "desiredPeople": "a senior AI practitioner who enjoys mentoring",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791036000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0123",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Russian Hill",
+        "Mission Bay"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0123",
+      "to": "sf-0231",
+      "type": "blocked",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1791478800000,
+      "relation": "block"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0051",
+      "to": "sf-0123",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1781877600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0123",
+      "to": "sf-0224",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790694000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0123",
+      "to": "sf-0233",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785967200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0142",
+      "to": "sf-0123",
+      "type": "knows",
+      "strength": 0.29,
+      "explicit": true,
+      "createdAt": 1781877600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0012",
+      "to": "sf-0123",
+      "type": "knows",
+      "strength": 0.89,
+      "explicit": true,
+      "createdAt": 1788966000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0063",
+      "to": "sf-0123",
+      "type": "knows",
+      "strength": 0.37,
+      "explicit": true,
+      "createdAt": 1789682400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0123",
+      "to": "sf-0138",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1782126000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0123",
+      "to": "sf-0224",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1790694000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0123",
+      "to": "sf-0234",
+      "type": "knows",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1784325600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0123",
+      "to": "sf-0138",
+      "type": "vouched_for",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1782558000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0123",
+    "name": "Noor Novbrook",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:tech",
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "homeArea": "Russian Hill",
+      "workArea": "Mission Bay"
+    },
+    "relationships": [
+      {
+        "to": "ny-0142",
+        "type": "friend",
+        "closeness": 0.29
+      },
+      {
+        "to": "sf-0012",
+        "type": "friend",
+        "closeness": 0.89
+      },
+      {
+        "to": "sf-0063",
+        "type": "friend",
+        "closeness": 0.37
+      },
+      {
+        "to": "sf-0138",
+        "type": "friend",
+        "closeness": 0.64
+      },
+      {
+        "to": "sf-0224",
+        "type": "friend",
+        "closeness": 0.49
+      },
+      {
+        "to": "sf-0234",
+        "type": "friend",
+        "closeness": 0.95
+      }
+    ],
+    "hidden": {
+      "trueAge": 28,
+      "interests": [
+        "crypto",
+        "pickleball",
+        "ai"
+      ],
+      "skills": [
+        "interview_practice"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.76,
+          "lapsesAt": 1792202722116
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.93,
+          "lapsesAt": 1821099815546
+        },
+        {
+          "id": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "strength": 0.89,
+          "lapsesAt": 1811701925608
+        }
+      ],
+      "boundaries": [
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          20,
+          32
+        ]
+      },
+      "socialEnergy": 0.6587783946050918,
+      "preferredGroupSize": 3,
+      "capacity": 0.38232512236128285,
+      "responsiveness": {
+        "latencyMedianMin": 54,
+        "latencySigma": 1,
+        "ignoreProb": 0.13825085030880668
+      },
+      "verbosity": 0.20622766244918603,
+      "style": "warm",
+      "flakiness": 0.0649111746715291,
+      "honesty": 0.8816379377618432,
+      "openness": 0.52384875006949,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "crypto",
+        "pickleball",
+        "ai"
+      ],
+      "statedSkills": [
+        "interview_practice"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1783346400000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1782828000000
+        },
+        {
+          "desireId": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "statedAt": 1783260000000
+        }
+      ],
+      "claimedAge": 28,
+      "bio": "Noor is a 28-year-old ML technical recruiter who works from Russian Hill and keeps a steady, low-key routine. She reads public crypto research, schedules mock interviews, and fits in a casual pickleball game near Washington Square Park when the light is good.",
+      "voiceSample": "Hi, can you help me plan a quiet Saturday morning in Russian Hill?"
+    },
+    "personaTexture": {
+      "occupation": "ML technical recruiter",
+      "routine": "She wakes around 8, works through the early evening, and sleeps around 10. She keeps Tue/Thu/Fri/Sat evenings open for local meetups, pickleball, or a short walk.",
+      "availability": "Tue/Thu/Fri/Sat after 7:30, plus Saturday mornings before 2",
+      "voiceSamples": [
+        "Hi, can you help me plan a quiet Saturday morning in Russian Hill?",
+        "Can you make this text warmer but still short?",
+        "Please give me 3 quick ways to prep for a mock interview."
+      ],
+      "offers": [
+        "I can do a 20-minute mock interview for AI or ops roles.",
+        "I can suggest calm, low-key SF date or hangout ideas.",
+        "I can share notes from public AI talks and papers."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 18,
+        "interests": [
+          "crypto",
+          "pickleball"
+        ],
+        "skills": [
+          "interview_practice"
+        ],
+        "intents": [
+          0,
+          1,
+          2
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0123",
+    "trueAge": 28,
+    "birth": {
+      "date": "1998-03-29",
+      "localTime": "03:47",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1998-03-29T11:47:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Aquarius",
+      "sunLongitude": 8.5869,
+      "ascendantLongitude": 315.5657
+    }
+  },
+  "dating": {
+    "memberId": "sf-0123",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "zip:94109",
+    "maxMiles": 5,
+    "goal": "casual",
+    "free": [
+      "mon_eve",
+      "sun_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:20-32"
+    ],
+    "interests": [
+      "crypto",
+      "pickleball"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0123/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 73594,
+      "sha256": "29d2bd50d70581bb30b1f7a41fbeaaf8ce93a6bdda7d2e327c71c3d3d23468c4"
+    }
+  ]
+}

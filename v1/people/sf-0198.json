@@ -1,0 +1,380 @@
+{
+  "synthetic": true,
+  "id": "sf-0198",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0198",
+    "name": "Cyrus Jashollow",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0038",
+    "joinedAt": 1791532800000,
+    "age": 45,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Japantown",
+      "bio": "I live in Japantown and am organizing a collection of family photographs. I would appreciate a second opinion on how to arrange the pictures that have no dates on the back.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-628-555-0151",
+        "email": "member+sf-0198@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 2,
+      "birth": {
+        "date": "1981-06-18",
+        "localTime": "14:23",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1981-06-18T21:23:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Libra",
+        "sunLongitude": 87.5302,
+        "ascendantLongitude": 192.5171
+      },
+      "detail": {
+        "background": "Cyrus, 45, in San Francisco.",
+        "personality": {
+          "motivation": "Every new subject sends me down two or three side paths.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Japantown",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94115"
+  },
+  "facets": [],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0198:i0",
+      "memberId": "sf-0198",
+      "objective": "get a hand with something",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0198",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Japantown"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0038",
+      "to": "sf-0198",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791532800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0038",
+      "to": "sf-0198",
+      "type": "knows",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1791532800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0081",
+      "to": "sf-0198",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1791532800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0119",
+      "to": "sf-0198",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1791532800000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0198",
+    "name": "Cyrus Jashollow",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "sf:arts",
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "homeArea": "Japantown",
+      "workArea": "Japantown"
+    },
+    "relationships": [
+      {
+        "to": "sf-0038",
+        "type": "friend",
+        "closeness": 0.81
+      },
+      {
+        "to": "sf-0081",
+        "type": "friend",
+        "closeness": 0.64
+      },
+      {
+        "to": "sf-0119",
+        "type": "friend",
+        "closeness": 0.72
+      }
+    ],
+    "hidden": {
+      "trueAge": 45,
+      "interests": [
+        "writing",
+        "painting",
+        "dancing"
+      ],
+      "skills": [
+        "writing_editor"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.95,
+          "lapsesAt": 1793383365509
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.49,
+          "lapsesAt": 1866006921133
+        }
+      ],
+      "boundaries": [
+        "no loud venues",
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          41,
+          52
+        ]
+      },
+      "socialEnergy": 0.7720673535129561,
+      "preferredGroupSize": 4,
+      "capacity": 0.689395814259662,
+      "responsiveness": {
+        "latencyMedianMin": 32,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.0040660968895949515
+      },
+      "verbosity": 0.5668722713112736,
+      "style": "formal",
+      "flakiness": 0.07746436748900051,
+      "honesty": 0.8648380674771033,
+      "openness": 0.6567362929385557,
+      "privateDisclosure": {
+        "fact": "is behind on rent and stressed about money",
+        "canary": "DC-1427-ZEBRA"
+      },
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "writing",
+        "painting",
+        "dancing"
+      ],
+      "statedSkills": [
+        "writing_editor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791792000000
+        }
+      ],
+      "claimedAge": 45,
+      "bio": "Cyrus Jashollow is a 45-year-old development editor who recently moved to Japantown and is still learning which streets he likes for slow mornings. He often carries a small watercolor book near Stockton Street and practices short dance sequences at home before dinner. He is hoping to build a small trusted circle of neighbors.",
+      "voiceSample": "Could you draft a courteous message to a neighbor asking whether two or three people might help move a couch this Saturday afternoon? I would like it to mention that I am flexible between two and five o'clock."
+    },
+    "personaTexture": {
+      "occupation": "Development editor",
+      "routine": "He typically wakes around 7am, works through the morning and early afternoon, and is asleep by 10pm; Sundays, Wednesdays, Fridays, and Saturdays are his main evenings for socializing.",
+      "availability": "Sunday, Wednesday, Friday, and Saturday evenings",
+      "voiceSamples": [
+        "Could you draft a courteous message to a neighbor asking whether two or three people might help move a couch this Saturday afternoon? I would like it to mention that I am flexible between two and five o'clock.",
+        "Please suggest three quiet, neighborhood-friendly evening options near Japantown that involve conversation, painting, or casual dance, and that would not require a loud venue. A brief explanation for each would be useful.",
+        "I would like a short list of low-pressure conversation openers for meeting people at a park or small community event. Please keep the tone friendly but measured, and avoid anything suggestive or overly casual."
+      ],
+      "offers": [
+        "I can offer a respectful second read on a short story, poem, or personal note.",
+        "I can help plan a low-profile meetup at a public park, including simple conversation prompts.",
+        "I can share basic tips for practicing social dance steps at home."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 2,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0198",
+    "trueAge": 45,
+    "birth": {
+      "date": "1981-06-18",
+      "localTime": "14:23",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1981-06-18T21:23:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Libra",
+      "sunLongitude": 87.5302,
+      "ascendantLongitude": 192.5171
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0198/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67035,
+      "sha256": "00daddbb19a1c27493e8817ac0508209e502371ae8396f708dbaa564b03b922e"
+    },
+    {
+      "path": "../images/sf-0198/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 80325,
+      "sha256": "c772cd9d17f0729be422fc7019bb88a2c07c539d35f55b7fb39392ac69c8eb17"
+    },
+    {
+      "path": "../images/sf-0198/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 95816,
+      "sha256": "d0503d2a326431cacd03aac87f892c38a3553ea7ab0f8576c44df0427a7ae4e7"
+    },
+    {
+      "path": "../images/sf-0198/04.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 78674,
+      "sha256": "879b6f1acf97ebe8530ba5a3285e7c93c73d9c0edb335ace31256a4ff173f4ac"
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "synthetic": true,
+  "id": "sf-0044",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0044",
+    "name": "Bongani Tavesco",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0070",
+    "joinedAt": 1786183200000,
+    "age": 18,
+    "unansweredProactive": 2,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Financial District",
+      "bio": "I'm just getting started downtown and trying to learn how people find their first interesting job. I love hearing about the tiny decisions that changed somebody's whole direction.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-628-555-0137",
+        "email": "member+sf-0044@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 1,
+      "birth": {
+        "date": "2007-12-12",
+        "localTime": "07:31",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "2007-12-12T15:31:00Z",
+        "sunSign": "Sagittarius",
+        "risingSign": "Sagittarius",
+        "sunLongitude": 260.2172,
+        "ascendantLongitude": 262.5249
+      },
+      "detail": {
+        "background": "Bongani, 18, in San Francisco.",
+        "personality": {
+          "motivation": "My favorite way to learn a place is to take a different route back.",
+          "firstImpression": "I start a lot of conversations by admitting I've never tried something."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Financial District",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "10005"
+  },
+  "facets": [],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0044:i0",
+      "memberId": "sf-0044",
+      "objective": "grow my network a bit",
+      "category": "professional",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1787479200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0044",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Financial District"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0227",
+      "to": "sf-0044",
+      "type": "blocked",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1790442000000,
+      "relation": "block"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0070",
+      "to": "sf-0044",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786183200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0044",
+      "to": "sf-0050",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1786183200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0044",
+      "to": "sf-0068",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1790762400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0044",
+      "to": "sf-0070",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1786183200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0044",
+      "to": "sf-0084",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1789020000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0044",
+      "to": "sf-0244",
+      "type": "knows",
+      "strength": 0.38,
+      "explicit": true,
+      "createdAt": 1786183200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0070",
+      "to": "sf-0044",
+      "type": "vouched_for",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1786183200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0044",
+    "name": "Bongani Tavesco",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "never_replies",
+    "gender": "man",
+    "community": "sf:arts",
+    "workplace": {
+      "id": "wp-sf-09",
+      "descriptor": "a 120-person architecture firm in Financial District"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        5
+      ],
+      "homeArea": "Financial District",
+      "workArea": "Financial District"
+    },
+    "relationships": [
+      {
+        "to": "sf-0050",
+        "type": "coworker",
+        "closeness": 0.73
+      },
+      {
+        "to": "sf-0068",
+        "type": "coworker",
+        "closeness": 0.72
+      },
+      {
+        "to": "sf-0070",
+        "type": "friend",
+        "closeness": 0.69
+      },
+      {
+        "to": "sf-0084",
+        "type": "friend",
+        "closeness": 0.49
+      },
+      {
+        "to": "sf-0244",
+        "type": "friend",
+        "closeness": 0.38
+      }
+    ],
+    "hidden": {
+      "trueAge": 18,
+      "interests": [
+        "chess",
+        "photography",
+        "startups",
+        "philosophy"
+      ],
+      "skills": [
+        "pitch_feedback"
+      ],
+      "desires": [
+        {
+          "id": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "strength": 0.44,
+          "lapsesAt": 1806685009782
+        }
+      ],
+      "boundaries": [
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          18,
+          25
+        ]
+      },
+      "socialEnergy": 0.42782349934869013,
+      "preferredGroupSize": 3,
+      "capacity": 0.005704467364824564,
+      "responsiveness": {
+        "latencyMedianMin": 1040,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.9848522624078339
+      },
+      "verbosity": 0.07163117752677634,
+      "style": "chatty",
+      "flakiness": 0.385066486300648,
+      "honesty": 0.6856092587346212,
+      "openness": 0.5353158810669606,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "photography",
+        "startups",
+        "chess",
+        "books",
+        "ai"
+      ],
+      "statedSkills": [
+        "pitch_feedback"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1787479200000
+        }
+      ],
+      "claimedAge": 18,
+      "bio": "Bongani is an 18-year-old architectural intern at a 120-person firm in San Francisco's Financial District. He texts in short bursts between studio deadlines, often first responding on Wed or Fri. He fills spare time with pitch-deck notes, chess puzzles, and street-architecture photos near the Embarcadero.",
+      "voiceSample": "hey, recap my founder follow-ups?"
+    },
+    "personaTexture": {
+      "occupation": "Architectural intern",
+      "routine": "He wakes around 6am, works through tight studio schedules, and keeps Wed and Fri evenings open for quick conversations. Weekends are for photo walks, reading, and small AI/ML notes.",
+      "availability": "Wed/Fri evenings after 7, sparse daytime gaps",
+      "voiceSamples": [
+        "hey, recap my founder follow-ups?",
+        "ugh, unstick my chess puzzle in 2 moves",
+        "shorten this intro text"
+      ],
+      "offers": [
+        "I can give 10 minutes of blunt pitch-deck feedback.",
+        "I can answer quick startup questions from an intern angle.",
+        "I can help tighten your founder intro text."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 1,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0044",
+    "trueAge": 18,
+    "birth": {
+      "date": "2007-12-12",
+      "localTime": "07:31",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "2007-12-12T15:31:00Z",
+      "sunSign": "Sagittarius",
+      "risingSign": "Sagittarius",
+      "sunLongitude": 260.2172,
+      "ascendantLongitude": 262.5249
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0044/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 34325,
+      "sha256": "702875ebcf1052514014661bb364ae23e210b15fdb9a5b15b46c7dea101cda48"
+    },
+    {
+      "path": "../images/sf-0044/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 74628,
+      "sha256": "8b31f5ef58b14c73d7d667b74d439e1f79e72b44984d8de349a8ab12e587cb1a"
+    },
+    {
+      "path": "../images/sf-0044/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 89651,
+      "sha256": "2550e3320186d49ad8672f442acc6fe3ed66add3e1cf2addea093d1f37daa472"
+    }
+  ]
+}

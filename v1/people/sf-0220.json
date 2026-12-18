@@ -1,0 +1,602 @@
+{
+  "synthetic": true,
+  "id": "sf-0220",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0220",
+    "name": "Bao Uzosen",
+    "homeCity": "sf",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        21,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0047",
+    "joinedAt": 1787061600000,
+    "age": 36,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "github",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1789341300218,
+        "lastSyncAt": 1789341300218,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Bernal Heights",
+      "bio": "I volunteer in Bernal Heights and have a soft spot for people starting things from scratch. I like the early stage when somebody still has to find the folding chairs.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "hey! can you make my deck notes short + kind, please?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-510-555-0172",
+        "email": "member+sf-0220@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 8,
+      "birth": {
+        "date": "1990-01-09",
+        "localTime": "16:43",
+        "timeZone": "America/New_York",
+        "city": "Baltimore, MD",
+        "latitude": 39.29,
+        "longitude": -76.61,
+        "utc": "1990-01-09T21:43:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Cancer",
+        "sunLongitude": 289.377,
+        "ascendantLongitude": 106.615
+      },
+      "detail": {
+        "background": "Bao, 36, lives near Bernal Heights. Into volunteering, startups.",
+        "personality": {
+          "motivation": "I'm happiest working toward something I won't finish for a while.",
+          "firstImpression": "I usually check that everyone has what they need before I settle in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I find it easier to talk when my hands have something to do.",
+            "facetId": "sf-0220:interview:01"
+          },
+          {
+            "question": "What part of startups draws you in?",
+            "answer": "Lately I've been into how small teams decide what to build after their first customer interviews.",
+            "facetId": "sf-0220:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Bernal Heights",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0220:f00",
+      "memberId": "sf-0220",
+      "kind": "interest",
+      "value": "volunteering",
+      "tags": [
+        "volunteering",
+        "civic"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.71,
+      "validFrom": 1787061600000,
+      "source": "chat",
+      "observedAt": 1787061600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0220:f01",
+      "memberId": "sf-0220",
+      "kind": "interest",
+      "value": "startups",
+      "tags": [
+        "startups",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.85,
+      "validFrom": 1787061600000,
+      "source": "chat",
+      "observedAt": 1788823836000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0220:f02",
+      "memberId": "sf-0220",
+      "kind": "preference",
+      "value": "Open to dating; interested in women and men and nonbinary people, ages 30-42",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:woman",
+        "romance:seeks:man",
+        "romance:seeks:nonbinary",
+        "romance:age:30-42"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787061600000,
+      "source": "chat",
+      "observedAt": 1790586072000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0220:f03",
+      "memberId": "sf-0220",
+      "kind": "fact",
+      "value": "lives near Bernal Heights",
+      "tags": [
+        "neighborhood",
+        "bernal_heights"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787061600000,
+      "source": "chat",
+      "observedAt": 1787585507999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0220:s04",
+      "memberId": "sf-0220",
+      "kind": "interest",
+      "value": "repos and stars around startups",
+      "tags": [
+        "startups",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.76,
+      "validFrom": 1775930721580,
+      "source": "github",
+      "observedAt": 1775930721580,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0220:interview:01",
+      "memberId": "sf-0220",
+      "kind": "trait",
+      "value": "I find it easier to talk when my hands have something to do.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0220:interview:02",
+      "memberId": "sf-0220",
+      "kind": "interest",
+      "value": "Lately I've been into how small teams decide what to build after their first customer interviews.",
+      "tags": [
+        "startups",
+        "product_research"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0220:i0",
+      "memberId": "sf-0220",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1787925600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0220",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Bernal Heights",
+        "Western Addition"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0047",
+      "to": "sf-0220",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787061600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0005",
+      "to": "sf-0220",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1787061600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0047",
+      "to": "sf-0220",
+      "type": "knows",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1787061600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0066",
+      "to": "sf-0220",
+      "type": "knows",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1789786800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0101",
+      "to": "sf-0220",
+      "type": "knows",
+      "strength": 0.4,
+      "explicit": true,
+      "createdAt": 1789628400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0133",
+      "to": "sf-0220",
+      "type": "knows",
+      "strength": 0.87,
+      "explicit": true,
+      "createdAt": 1787061600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0220",
+      "to": "sf-0226",
+      "type": "knows",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1790812800000,
+      "relation": "coworker"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0220",
+    "name": "Bao Uzosen",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "woman",
+    "community": "sf:family",
+    "workplace": {
+      "id": "wp-sf-20",
+      "descriptor": "a 6-person pediatric dental practice in Western Addition"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 21,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        0
+      ],
+      "homeArea": "Bernal Heights",
+      "workArea": "Western Addition"
+    },
+    "relationships": [
+      {
+        "to": "sf-0005",
+        "type": "coworker",
+        "closeness": 0.49
+      },
+      {
+        "to": "sf-0047",
+        "type": "friend",
+        "closeness": 0.78
+      },
+      {
+        "to": "sf-0066",
+        "type": "friend",
+        "closeness": 0.5
+      },
+      {
+        "to": "sf-0101",
+        "type": "coworker",
+        "closeness": 0.4
+      },
+      {
+        "to": "sf-0133",
+        "type": "friend",
+        "closeness": 0.87
+      },
+      {
+        "to": "sf-0226",
+        "type": "coworker",
+        "closeness": 0.63
+      }
+    ],
+    "hidden": {
+      "trueAge": 36,
+      "interests": [
+        "volunteering",
+        "startups",
+        "theater",
+        "parenting"
+      ],
+      "skills": [
+        "fundraising"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.65,
+          "lapsesAt": 1808732456021
+        },
+        {
+          "id": "pitch_feedback",
+          "text": "get feedback on a pitch deck",
+          "category": "help",
+          "strength": 0.93,
+          "lapsesAt": 1792430432624
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights",
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          30,
+          42
+        ]
+      },
+      "socialEnergy": 0.4430641421950842,
+      "preferredGroupSize": 3,
+      "capacity": 0.3638187676822351,
+      "responsiveness": {
+        "latencyMedianMin": 121,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.23871470428762998
+      },
+      "verbosity": 0.1832855468412214,
+      "style": "warm",
+      "flakiness": 0.09740430390111235,
+      "honesty": 0.8813071450451389,
+      "openness": 0.7509829201349827,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "volunteering",
+        "startups",
+        "theater",
+        "parenting"
+      ],
+      "statedSkills": [
+        "fundraising"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1787925600000
+        },
+        {
+          "desireId": "pitch_feedback",
+          "text": "get feedback on a pitch deck",
+          "category": "help",
+          "statedAt": 1788357600000
+        }
+      ],
+      "claimedAge": 36,
+      "bio": "Bao lives in Bernal Heights and runs front-of-office operations for a six-person pediatric dental office in the Western Addition. She balances two young kids, volunteer shifts, and quick theater escapes, with Sunday evenings as her main free time. She is warm, practical, and interested in dating plus startup feedback.",
+      "voiceSample": "hey! can you make my deck notes short + kind, please?"
+    },
+    "personaTexture": {
+      "occupation": "Practice manager",
+      "routine": "She wakes around 7, handles family and practice tasks, and usually sleeps by 9. Sunday is her rare free evening for real conversations.",
+      "availability": "Weeknights before 9, Sunday early evening",
+      "voiceSamples": [
+        "hey! can you make my deck notes short + kind, please?",
+        "need one warm opener for a sunday coffee chat. light only",
+        "remind me sunday 3: deck review, then family time"
+      ],
+      "offers": [
+        "I can give one clear, warm note on a deck page.",
+        "I can suggest a short, low-key date near Dolores Park.",
+        "I can share simple volunteering or neighborhood event ideas."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 8,
+        "interests": [
+          "volunteering",
+          "startups"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "github",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1789341300218,
+          "lastSyncAt": 1789341300218,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "sf-0220:s04": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0220",
+    "trueAge": 36,
+    "birth": {
+      "date": "1990-01-09",
+      "localTime": "16:43",
+      "timeZone": "America/New_York",
+      "city": "Baltimore, MD",
+      "latitude": 39.29,
+      "longitude": -76.61,
+      "utc": "1990-01-09T21:43:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Cancer",
+      "sunLongitude": 289.377,
+      "ascendantLongitude": 106.615
+    }
+  },
+  "dating": {
+    "memberId": "sf-0220",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:bernal_heights",
+    "maxMiles": 25,
+    "goal": "casual",
+    "free": [
+      "fri_eve",
+      "mon_eve",
+      "sun_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:woman",
+      "romance:seeks:man",
+      "romance:seeks:nonbinary",
+      "romance:age:30-42"
+    ],
+    "interests": [
+      "startups",
+      "volunteering"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0220/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 51456,
+      "sha256": "927fa5ac9973e33ce9534f3f1053ebd04d7eadbeb98953a5b8c963dc5e4172de"
+    }
+  ]
+}

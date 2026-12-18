@@ -1,0 +1,570 @@
+{
+  "synthetic": true,
+  "id": "ny-0072",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0072",
+    "name": "Nikhil Wensen",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0041",
+    "joinedAt": 1775811600000,
+    "age": 16,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1778409831964,
+        "lastSyncAt": 1791803815549,
+        "observations": 2
+      },
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1786713073394,
+        "lastSyncAt": 1791641045401,
+        "observations": 0
+      }
+    ],
+    "segment": "minor",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Murray Hill",
+      "borough": "Manhattan",
+      "occupation": "11th grader",
+      "bio": "Junior in Murray Hill. I'm growing beans for a school project. They climb better than I do. Turns out a fire escape casts a very complicated shadow.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "plan a solo bouldering routine for tue and wed",
+          "short housing reading list, urbanism angle",
+          "theater rehearsal plan, 6 to 11"
+        ]
+      },
+      "routine": "He wakes around 6, sleeps around 11, and keeps school, bass, and climbing drills in a tight week. His free blocks are Tue, Wed, and Sat evenings.",
+      "availability": "Tue/Wed/Sat evenings",
+      "contact": {
+        "phone": "+1-718-555-0160",
+        "email": "member+ny-0072@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 97,
+      "birth": {
+        "date": "2010-01-09",
+        "localTime": "10:55",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2010-01-09T15:55:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Aries",
+        "sunLongitude": 289.2782,
+        "ascendantLongitude": 6.6234
+      },
+      "detail": {
+        "background": "Nikhil is a 16-year-old 11th grader in Murray Hill who plays bass and likes sketching small garden plans for public park corners. He follows urbanism and housing, works on theater, and keeps bouldering on a simple personal routine.",
+        "personality": {
+          "motivation": "I'm happiest working toward something I won't finish for a while.",
+          "firstImpression": "I say what I think pretty quickly, then catch up on the introductions."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Murray Hill",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10016"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0072:f00",
+      "memberId": "ny-0072",
+      "kind": "interest",
+      "value": "gardening",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.84,
+      "validFrom": 1775811600000,
+      "source": "chat",
+      "observedAt": 1775811600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0072:f01",
+      "memberId": "ny-0072",
+      "kind": "interest",
+      "value": "urbanism and housing",
+      "tags": [
+        "urbanism",
+        "civic"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.76,
+      "validFrom": 1775811600000,
+      "source": "chat",
+      "observedAt": 1781736336000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0072:f02",
+      "memberId": "ny-0072",
+      "kind": "interest",
+      "value": "bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1775811600000,
+      "source": "chat",
+      "observedAt": 1787661072000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0072:f03",
+      "memberId": "ny-0072",
+      "kind": "skill",
+      "value": "plays bass",
+      "tags": [
+        "bass",
+        "rock_music"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775811600000,
+      "source": "chat",
+      "observedAt": 1777573007999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0072:f04",
+      "memberId": "ny-0072",
+      "kind": "offer",
+      "value": "steady bass lines for theater pit",
+      "tags": [
+        "theater",
+        "bass"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775811600000,
+      "source": "chat",
+      "observedAt": 1783497744000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0072:f05",
+      "memberId": "ny-0072",
+      "kind": "offer",
+      "value": "small-scale urban garden plans",
+      "tags": [
+        "gardening"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775811600000,
+      "source": "chat",
+      "observedAt": 1789422480000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0072:f06",
+      "memberId": "ny-0072",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1775811600000,
+      "source": "chat",
+      "observedAt": 1779334415999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0072:f07",
+      "memberId": "ny-0072",
+      "kind": "fact",
+      "value": "lives near Murray Hill",
+      "tags": [
+        "neighborhood",
+        "murray_hill"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775811600000,
+      "source": "chat",
+      "observedAt": 1785259151999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0072:f08",
+      "memberId": "ny-0072",
+      "kind": "fact",
+      "value": "11th grader",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775811600000,
+      "source": "chat",
+      "observedAt": 1791183888000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0072:f09",
+      "memberId": "ny-0072",
+      "kind": "availability_pattern",
+      "value": "Tue/Wed/Sat evenings",
+      "tags": [
+        "evening:tue",
+        "evening:wed",
+        "evening:sat",
+        "wake:6"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775811600000,
+      "source": "chat",
+      "observedAt": 1781095824000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0072:s10",
+      "memberId": "ny-0072",
+      "kind": "availability_pattern",
+      "value": "calendar usually free tue/sat evenings",
+      "tags": [
+        "evening:tue",
+        "evening:sat"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1783448796631,
+      "source": "google_calendar",
+      "observedAt": 1783448796631,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0072:s11",
+      "memberId": "ny-0072",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 7:30am-3:30pm",
+      "tags": [
+        "routine",
+        "wake:6"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1790175842297,
+      "source": "google_calendar",
+      "observedAt": 1790175842297,
+      "inferred": true,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0072:i0",
+      "memberId": "ny-0072",
+      "objective": "find a regular climbing partner",
+      "category": "hobby",
+      "details": "I want help creating a recurring solo bouldering plan with drills and session notes, so the training stays regular on my own. (format: solo; tags: climbing,climbing_belay,climb)",
+      "desiredPeople": "a recurring solo bouldering plan with drills and public option ideas near Murray Hill",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1790154000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0072",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Murray Hill"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0041",
+      "to": "ny-0072",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775811600000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0072",
+    "name": "Nikhil Wensen",
+    "homeCity": "nyc",
+    "segment": "minor",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "nyc:outdoors",
+    "routine": {
+      "wake": 6,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        3,
+        6
+      ],
+      "homeArea": "Murray Hill",
+      "workArea": "Murray Hill"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 16,
+      "interests": [
+        "gardening",
+        "urbanism",
+        "theater",
+        "climbing"
+      ],
+      "skills": [
+        "bass"
+      ],
+      "desires": [
+        {
+          "id": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "strength": 0.88,
+          "lapsesAt": 1813782133123
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          16,
+          16
+        ]
+      },
+      "socialEnergy": 0.5427144978322113,
+      "preferredGroupSize": 3,
+      "capacity": 0.47976046623932544,
+      "responsiveness": {
+        "latencyMedianMin": 32,
+        "latencySigma": 1,
+        "ignoreProb": 0.12919736319278857
+      },
+      "verbosity": 0.46653238914598855,
+      "style": "terse",
+      "flakiness": 0.10101093718852296,
+      "honesty": 0.9089162668795325,
+      "openness": 0.6066164764908105,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "gardening",
+        "urbanism",
+        "theater",
+        "climbing"
+      ],
+      "statedSkills": [
+        "bass"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "statedAt": 1777194000000
+        }
+      ],
+      "claimedAge": 16,
+      "bio": "Nikhil is a 16-year-old 11th grader in Murray Hill who plays bass and likes sketching small garden plans for public park corners. He follows urbanism and housing, works on theater, and keeps bouldering on a simple personal routine.",
+      "voiceSample": "plan a solo bouldering routine for tue and wed"
+    },
+    "personaTexture": {
+      "occupation": "11th grader",
+      "routine": "He wakes around 6, sleeps around 11, and keeps school, bass, and climbing drills in a tight week. His free blocks are Tue, Wed, and Sat evenings.",
+      "availability": "Tue/Wed/Sat evenings",
+      "voiceSamples": [
+        "plan a solo bouldering routine for tue and wed",
+        "short housing reading list, urbanism angle",
+        "theater rehearsal plan, 6 to 11"
+      ],
+      "offers": [
+        "steady bass lines for theater pit",
+        "small-scale urban garden plans"
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 97,
+        "interests": [
+          "gardening",
+          "urbanism",
+          "climbing"
+        ],
+        "skills": [
+          "bass"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1778409831964,
+          "lastSyncAt": 1791803815549,
+          "observations": 2
+        },
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1786713073394,
+          "lastSyncAt": 1791641045401,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "ny-0072:s10": {
+          "truth": "correct"
+        },
+        "ny-0072:s11": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0072",
+    "trueAge": 16,
+    "birth": {
+      "date": "2010-01-09",
+      "localTime": "10:55",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2010-01-09T15:55:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Aries",
+      "sunLongitude": 289.2782,
+      "ascendantLongitude": 6.6234
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0072/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 71214,
+      "sha256": "32114d372d27dd7ce241fda28e39b08c6dae18c6f9777e9df0855d855e1f3ff3"
+    }
+  ]
+}

@@ -1,0 +1,742 @@
+{
+  "synthetic": true,
+  "id": "sf-0189",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0189",
+    "name": "Lior Madathorne",
+    "homeCity": "sf",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0039",
+    "joinedAt": 1781182800000,
+    "age": 49,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1783022761064,
+        "lastSyncAt": 1791695616055,
+        "observations": 0
+      },
+      {
+        "source": "ai_memory",
+        "link": "paste",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788896955487,
+        "lastSyncAt": 1788896955487,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Portola",
+      "occupation": "board-game event coordinator",
+      "bio": "I coordinate board game events in Portola. Off duty I take long bike rides and love hearing the story of a small vineyard from somebody who has actually been there.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hi, sweet! Can you help me figure out the best way to ask around for help moving a couch? I’m in Portola, it’s a fairly big two-seat couch, and I’d love someone who’s comfortable with tight stairways and good company. If you can draft a friendly request for this week, that would be wonderful.",
+          "I’m trying to make a few new friends in the city without it feeling like a big production. Could you suggest some low-key board-game, chess, or cycling conversations that might fit my rhythm? I’m free on Sunday, Tuesday, and Friday evenings, and I’d like the energy to feel warm but easy to leave."
+        ]
+      },
+      "contact": {
+        "phone": "+1-415-555-0179",
+        "email": "member+sf-0189@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 32,
+      "birth": {
+        "date": "1977-01-04",
+        "localTime": "12:57",
+        "timeZone": "America/Denver",
+        "city": "Denver, CO",
+        "latitude": 39.74,
+        "longitude": -104.99,
+        "utc": "1977-01-04T19:57:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Taurus",
+        "sunLongitude": 284.365,
+        "ascendantLongitude": 45.189
+      },
+      "detail": {
+        "background": "Lior, 49, lives near Portola. Works as board-game event coordinator. Into cycling, natural wine.",
+        "personality": {
+          "motivation": "A promise on the calendar works much better for me than a burst of inspiration.",
+          "firstImpression": "People tell me I sound calm even when I'm a little nervous."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I love a conversation that keeps going where we left off last time.",
+            "facetId": "sf-0189:interview:01"
+          },
+          {
+            "question": "What part of natural wine draws you in?",
+            "answer": "I keep coming back to how natural winemakers work with different harvests.",
+            "facetId": "sf-0189:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Portola",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94134"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0189:f00",
+      "memberId": "sf-0189",
+      "kind": "interest",
+      "value": "cycling",
+      "tags": [
+        "cycling",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.77,
+      "validFrom": 1781182800000,
+      "source": "chat",
+      "observedAt": 1781182800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0189:f01",
+      "memberId": "sf-0189",
+      "kind": "interest",
+      "value": "natural wine",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1781182800000,
+      "source": "chat",
+      "observedAt": 1785120192000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0189:f02",
+      "memberId": "sf-0189",
+      "kind": "skill",
+      "value": "rated chess player",
+      "tags": [
+        "chess_strong",
+        "chess"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781182800000,
+      "source": "chat",
+      "observedAt": 1789057584000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0189:f03",
+      "memberId": "sf-0189",
+      "kind": "skill",
+      "value": "plays bass",
+      "tags": [
+        "bass",
+        "rock_music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781182800000,
+      "source": "chat",
+      "observedAt": 1782353375999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0189:f04",
+      "memberId": "sf-0189",
+      "kind": "offer",
+      "value": "I can help plan a small board-game night and keep the rules explanation friendly.",
+      "tags": [
+        "board_games"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781182800000,
+      "source": "chat",
+      "observedAt": 1786290768000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0189:f05",
+      "memberId": "sf-0189",
+      "kind": "boundary",
+      "value": "I don’t go to loud venues.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781182800000,
+      "source": "chat",
+      "observedAt": 1790228160000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0189:f06",
+      "memberId": "sf-0189",
+      "kind": "fact",
+      "value": "lives near Portola",
+      "tags": [
+        "neighborhood",
+        "portola"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781182800000,
+      "source": "chat",
+      "observedAt": 1783523951999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0189:f07",
+      "memberId": "sf-0189",
+      "kind": "fact",
+      "value": "works as board-game event coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781182800000,
+      "source": "chat",
+      "observedAt": 1787461343999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0189:s08",
+      "memberId": "sf-0189",
+      "kind": "interest",
+      "value": "assistant memory mentions board games",
+      "tags": [
+        "board_games",
+        "play"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.56,
+      "validFrom": 1783954620629,
+      "source": "ai_memory",
+      "observedAt": 1783954620629,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0189:s09",
+      "memberId": "sf-0189",
+      "kind": "goal",
+      "value": "wants to make a few new friends in the city",
+      "tags": [
+        "friends"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.81,
+      "validFrom": 1779805152055,
+      "source": "ai_memory",
+      "observedAt": 1779805152055,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0189:interview:01",
+      "memberId": "sf-0189",
+      "kind": "trait",
+      "value": "I love a conversation that keeps going where we left off last time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0189:interview:02",
+      "memberId": "sf-0189",
+      "kind": "interest",
+      "value": "I keep coming back to how natural winemakers work with different harvests.",
+      "tags": [
+        "wine",
+        "natural_wine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0189:i0",
+      "memberId": "sf-0189",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I’d like help moving a couch in Portola within the next few days, ideally with someone steady enough for a narrow staircase. (format: small_group; tags: moving_help)",
+      "desiredPeople": "someone steady and friendly for a couch move",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1783861200000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0189:i1",
+      "memberId": "sf-0189",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to meet a few new friends in the city through board games, chess, cycling, or natural-wine conversations on Sunday, Tuesday, or Friday evenings. (format: small_group; tags: friends)",
+      "desiredPeople": "easygoing game lovers who like quiet conversation",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1786453200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0189",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Portola",
+        "Dogpatch"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0039",
+      "to": "sf-0189",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1781182800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0189",
+      "to": "sf-0106",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1781575200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "sf-0189",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1781182800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0002",
+      "to": "sf-0189",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1782900000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0020",
+      "to": "sf-0189",
+      "type": "knows",
+      "strength": 0.54,
+      "explicit": true,
+      "createdAt": 1791252000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0058",
+      "to": "sf-0189",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1787684400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0170",
+      "to": "sf-0189",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1791097200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0189",
+      "to": "sf-0197",
+      "type": "knows",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1781182800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0189",
+      "to": "sf-0218",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1789045200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0039",
+      "to": "sf-0189",
+      "type": "vouched_for",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1781182800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0189",
+    "name": "Lior Madathorne",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "very_active",
+    "gender": "woman",
+    "community": "sf:sports_games",
+    "routine": {
+      "wake": 6,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        5
+      ],
+      "homeArea": "Portola",
+      "workArea": "Dogpatch"
+    },
+    "relationships": [
+      {
+        "to": "ny-0033",
+        "type": "friend",
+        "closeness": 0.56
+      },
+      {
+        "to": "sf-0002",
+        "type": "friend",
+        "closeness": 0.55
+      },
+      {
+        "to": "sf-0020",
+        "type": "friend",
+        "closeness": 0.54
+      },
+      {
+        "to": "sf-0058",
+        "type": "friend",
+        "closeness": 0.69
+      },
+      {
+        "to": "sf-0129",
+        "type": "ex",
+        "closeness": 0.26
+      },
+      {
+        "to": "sf-0170",
+        "type": "friend",
+        "closeness": 0.68
+      },
+      {
+        "to": "sf-0197",
+        "type": "friend",
+        "closeness": 0.85
+      },
+      {
+        "to": "sf-0218",
+        "type": "friend",
+        "closeness": 0.44
+      }
+    ],
+    "hidden": {
+      "trueAge": 49,
+      "interests": [
+        "cycling",
+        "board_games",
+        "chess"
+      ],
+      "skills": [
+        "chess_strong"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.45,
+          "lapsesAt": 1785390620894
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.87,
+          "lapsesAt": 1786549335752
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights",
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          45,
+          57
+        ]
+      },
+      "socialEnergy": 0.9479203325450922,
+      "preferredGroupSize": 4,
+      "capacity": 0.9809295896689991,
+      "responsiveness": {
+        "latencyMedianMin": 15,
+        "latencySigma": 0.8,
+        "ignoreProb": 0
+      },
+      "verbosity": 0.8317509179627122,
+      "style": "warm",
+      "flakiness": 0.03670685064600064,
+      "honesty": 0.7707430219976232,
+      "openness": 0.8405236051426235,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "cycling",
+        "board_games",
+        "wine"
+      ],
+      "statedSkills": [
+        "chess_strong",
+        "bass"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1781269200000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1781269200000
+        }
+      ],
+      "claimedAge": 49,
+      "bio": "Lior is a board-game event coordinator in Portola who plans evenings around cycling, chess, and natural wine. She is a rated chess player and bassist who often turns a small game night into a lively, human moment. She says yes quickly when the plan feels low-pressure.",
+      "voiceSample": "Hi, sweet! Can you help me figure out the best way to ask around for help moving a couch? I’m in Portola, it’s a fairly big two-seat couch, and I’d love someone who’s comfortable with tight stairways and good company. If you can draft a friendly request for this week, that would be wonderful."
+    },
+    "personaTexture": {
+      "occupation": "board-game event coordinator",
+      "routine": "Her typical week starts around 6 with an early spin through Portola, then shifts depending on what she said yes to. She keeps Sunday, Tuesday, and Friday evenings open for people, and she aims to be asleep by 1.",
+      "availability": "Sun/Tue/Fri evenings; Tue/Fri before 9",
+      "voiceSamples": [
+        "Hi, sweet! Can you help me figure out the best way to ask around for help moving a couch? I’m in Portola, it’s a fairly big two-seat couch, and I’d love someone who’s comfortable with tight stairways and good company. If you can draft a friendly request for this week, that would be wonderful.",
+        "I’m trying to make a few new friends in the city without it feeling like a big production. Could you suggest some low-key board-game, chess, or cycling conversations that might fit my rhythm? I’m free on Sunday, Tuesday, and Friday evenings, and I’d like the energy to feel warm but easy to leave.",
+        "When you’re making suggestions, please keep my weeknights soft: nothing after 9, and no loud venues because I genuinely enjoy quiet moments. I’d rather meet over a natural wine, a board game, or a short ride than a noisy room. Thank you for being so thoughtful!"
+      ],
+      "offers": [
+        "I can help plan a small board-game night and keep the rules explanation friendly.",
+        "I can join a casual bike ride and keep the plan simple.",
+        "I can play a quick chess game or teach an opening without making it serious."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 32,
+        "interests": [
+          "cycling",
+          "wine"
+        ],
+        "skills": [
+          "chess_strong",
+          "bass"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1783022761064,
+          "lastSyncAt": 1791695616055,
+          "observations": 0
+        },
+        {
+          "source": "ai_memory",
+          "link": "paste",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788896955487,
+          "lastSyncAt": 1788896955487,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "sf-0189:s08": {
+          "truth": "correct"
+        },
+        "sf-0189:s09": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0189",
+    "trueAge": 49,
+    "birth": {
+      "date": "1977-01-04",
+      "localTime": "12:57",
+      "timeZone": "America/Denver",
+      "city": "Denver, CO",
+      "latitude": 39.74,
+      "longitude": -104.99,
+      "utc": "1977-01-04T19:57:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Taurus",
+      "sunLongitude": 284.365,
+      "ascendantLongitude": 45.189
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0189/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 70472,
+      "sha256": "865941665b10373c9116964adbb21c41edd39fab37193b9e2e36eb6998edf27a"
+    }
+  ]
+}

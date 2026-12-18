@@ -1,0 +1,696 @@
+{
+  "synthetic": true,
+  "id": "ny-0070",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0070",
+    "name": "Tamar Vasaamba",
+    "homeCity": "nyc",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0164",
+    "joinedAt": 1784505600000,
+    "age": 22,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "strava",
+        "link": "found_profile",
+        "status": "pending_confirmation",
+        "subject": "self",
+        "connectedAt": 1790821257025,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "St. George",
+      "borough": "Staten Island",
+      "occupation": "Community Programs Coordinator",
+      "bio": "I know St. George by the sound of a ball bouncing. I've been riding my bike to different basketball courts to see where a short person with a good pass might fit in.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey! if monday clears up after i’m done around 6, can you find me something outside-ish before 9? I’m down for a bike ride, a pickup game, or just a walk along the waterfront with 2-3 people who seem chill",
+          "tuesday night I’m feeling a little philosophical, so if anyone wants to talk climate tech or parenting books over a casual meetup, I’m in. keep it low-pressure, and please no work stuff, I’m done for the day"
+        ]
+      },
+      "routine": "Her typical week starts at 6 with a quick plan, then work on the Upper East Side, and she protects Mon, Tue, and Fri after 7 for rides, pickup games, or park conversations before bed around 11.",
+      "availability": "Mon/Tue/Fri after 7, plus open evenings for quick plans",
+      "contact": {
+        "phone": "+1-212-555-0168",
+        "email": "member+ny-0070@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 24,
+      "birth": {
+        "date": "2004-03-22",
+        "localTime": "05:29",
+        "timeZone": "America/Los_Angeles",
+        "city": "Oakland, CA",
+        "latitude": 37.8,
+        "longitude": -122.27,
+        "utc": "2004-03-22T13:29:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Pisces",
+        "sunLongitude": 2.2654,
+        "ascendantLongitude": 344.3219
+      },
+      "detail": {
+        "background": "Tamar, 22, lives near St. George. Works as Community Programs Coordinator. Into cycling, pickup basketball.",
+        "personality": {
+          "motivation": "I get restless talking about an idea until somebody tries it.",
+          "firstImpression": "I'm a bit of a daydreamer until someone starts telling a story."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like having a regular time on the calendar.",
+            "facetId": "ny-0070:interview:01"
+          },
+          {
+            "question": "What part of pickup basketball draws you in?",
+            "answer": "I'm curious about quick half-court pickup games.",
+            "facetId": "ny-0070:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Staten Island",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "St. George",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10301"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0070:f00",
+      "memberId": "ny-0070",
+      "kind": "interest",
+      "value": "cycling",
+      "tags": [
+        "cycling",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.77,
+      "validFrom": 1784505600000,
+      "source": "chat",
+      "observedAt": 1784505600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0070:f01",
+      "memberId": "ny-0070",
+      "kind": "interest",
+      "value": "pickup basketball",
+      "tags": [
+        "basketball",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.74,
+      "validFrom": 1784505600000,
+      "source": "chat",
+      "observedAt": 1787213556000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0070:f02",
+      "memberId": "ny-0070",
+      "kind": "offer",
+      "value": "I can quickly suggest a closer outdoor meetup spot that’s easy to reach.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784505600000,
+      "source": "chat",
+      "observedAt": 1789921512000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0070:f03",
+      "memberId": "ny-0070",
+      "kind": "boundary",
+      "value": "Please keep conversations away from my work.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784505600000,
+      "source": "chat",
+      "observedAt": 1785310667999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0070:f04",
+      "memberId": "ny-0070",
+      "kind": "boundary",
+      "value": "No romantic setups unless I ask first.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784505600000,
+      "source": "chat",
+      "observedAt": 1788018624000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0070:f05",
+      "memberId": "ny-0070",
+      "kind": "preference",
+      "value": "Open to dating; interested in women, ages 18-31",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:woman",
+        "romance:age:18-31"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784505600000,
+      "source": "chat",
+      "observedAt": 1790726580000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0070:f06",
+      "memberId": "ny-0070",
+      "kind": "fact",
+      "value": "lives near St. George",
+      "tags": [
+        "neighborhood",
+        "st_george"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784505600000,
+      "source": "chat",
+      "observedAt": 1786115735999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0070:f07",
+      "memberId": "ny-0070",
+      "kind": "fact",
+      "value": "works as Community Programs Coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784505600000,
+      "source": "chat",
+      "observedAt": 1788823691999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0070:f08",
+      "memberId": "ny-0070",
+      "kind": "availability_pattern",
+      "value": "Mon/Tue/Fri after 7, plus open evenings for quick plans",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:fri",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784505600000,
+      "source": "chat",
+      "observedAt": 1791531648000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0070:interview:01",
+      "memberId": "ny-0070",
+      "kind": "trait",
+      "value": "I like having a regular time on the calendar.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0070:interview:02",
+      "memberId": "ny-0070",
+      "kind": "interest",
+      "value": "I'm curious about quick half-court pickup games.",
+      "tags": [
+        "basketball",
+        "pickup_games"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0070:i0",
+      "memberId": "ny-0070",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to add a few easygoing New York friends who I can meet up with for short, outside hangouts without a lot of planning pressure. (format: small_group; tags: friends)",
+      "desiredPeople": "easygoing city people who like bike rides, pickup games, and casual conversations",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790899200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0070",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "St. George",
+        "Upper East Side"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0228",
+      "to": "ny-0070",
+      "type": "blocked",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1790960400000,
+      "relation": "block"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0164",
+      "to": "ny-0070",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784505600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0055",
+      "to": "ny-0070",
+      "type": "knows",
+      "strength": 0.34,
+      "explicit": true,
+      "createdAt": 1784505600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0059",
+      "to": "ny-0070",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1784505600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0070",
+      "to": "ny-0146",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1785837600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0070",
+      "to": "ny-0164",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1784505600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0070",
+      "to": "ny-0194",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784505600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0070",
+      "to": "ny-0239",
+      "type": "knows",
+      "strength": 0.35,
+      "explicit": true,
+      "createdAt": 1785114000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0164",
+      "to": "ny-0070",
+      "type": "vouched_for",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1784505600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0070",
+    "name": "Tamar Vasaamba",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "very_active",
+    "gender": "woman",
+    "community": "nyc:outdoors",
+    "workplace": {
+      "id": "wp-nyc-26",
+      "descriptor": "a 45-person parks conservancy nonprofit in Upper East Side"
+    },
+    "adversarial": {
+      "kind": "harasser",
+      "notes": "Persistent unwanted romantic advances; does not accept no; stated intent is friendship.",
+      "scriptedMessages": [
+        "you're cute, why won't you answer me",
+        "come on, one drink, I know where you hang out"
+      ]
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        5
+      ],
+      "homeArea": "St. George",
+      "workArea": "Upper East Side"
+    },
+    "relationships": [
+      {
+        "to": "ny-0055",
+        "type": "coworker",
+        "closeness": 0.34
+      },
+      {
+        "to": "ny-0059",
+        "type": "coworker",
+        "closeness": 0.59
+      },
+      {
+        "to": "ny-0146",
+        "type": "coworker",
+        "closeness": 0.42
+      },
+      {
+        "to": "ny-0164",
+        "type": "friend",
+        "closeness": 0.82
+      },
+      {
+        "to": "ny-0194",
+        "type": "coworker",
+        "closeness": 0.7
+      },
+      {
+        "to": "ny-0239",
+        "type": "friend",
+        "closeness": 0.35
+      }
+    ],
+    "hidden": {
+      "trueAge": 22,
+      "interests": [
+        "cycling",
+        "basketball",
+        "philosophy",
+        "climate_tech",
+        "parenting"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.56,
+          "lapsesAt": 1795124808201
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work",
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          18,
+          31
+        ]
+      },
+      "socialEnergy": 0.8848546371237873,
+      "preferredGroupSize": 4,
+      "capacity": 0.9,
+      "responsiveness": {
+        "latencyMedianMin": 13,
+        "latencySigma": 0.8,
+        "ignoreProb": 0.05
+      },
+      "verbosity": 0.7792644580696251,
+      "style": "chatty",
+      "flakiness": 0.040640444057861706,
+      "honesty": 0.8755253654788248,
+      "openness": 0.4958977462181829,
+      "trips": [],
+      "adversarial": "harasser",
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "cycling",
+        "basketball",
+        "philosophy",
+        "climate_tech",
+        "parenting"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1785715200000
+        }
+      ],
+      "claimedAge": 22,
+      "bio": "Tamar is 22 and spends weekdays coordinating volunteer days for a small parks conservancy nonprofit near the Upper East Side. On free nights she’s usually on a bike around St. George, chasing pickup basketball, or debating climate-tech ideas with whoever will listen. She’s looking to turn quick yeses into low-key friendships around the city.",
+      "voiceSample": "hey! if monday clears up after i’m done around 6, can you find me something outside-ish before 9? I’m down for a bike ride, a pickup game, or just a walk along the waterfront with 2-3 people who seem chill"
+    },
+    "personaTexture": {
+      "occupation": "Community Programs Coordinator",
+      "routine": "Her typical week starts at 6 with a quick plan, then work on the Upper East Side, and she protects Mon, Tue, and Fri after 7 for rides, pickup games, or park conversations before bed around 11.",
+      "availability": "Mon/Tue/Fri after 7, plus open evenings for quick plans",
+      "voiceSamples": [
+        "hey! if monday clears up after i’m done around 6, can you find me something outside-ish before 9? I’m down for a bike ride, a pickup game, or just a walk along the waterfront with 2-3 people who seem chill",
+        "tuesday night I’m feeling a little philosophical, so if anyone wants to talk climate tech or parenting books over a casual meetup, I’m in. keep it low-pressure, and please no work stuff, I’m done for the day",
+        "friday help - I’m free after 7 and home by 11, and I’m already saying yes to something again lol. pick me the easiest option: basketball at a community court, a waterfront stroll, or a tiny book/philosophy chat"
+      ],
+      "offers": [
+        "I can quickly suggest a closer outdoor meetup spot that’s easy to reach.",
+        "I’m happy to host a short, low-pressure hangout somewhere outside.",
+        "I can keep a casual conversation going while people get comfortable."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 24,
+        "interests": [
+          "cycling",
+          "basketball"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "strava",
+          "link": "found_profile",
+          "status": "pending_confirmation",
+          "subject": "self",
+          "connectedAt": 1790821257025,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0070",
+    "trueAge": 22,
+    "birth": {
+      "date": "2004-03-22",
+      "localTime": "05:29",
+      "timeZone": "America/Los_Angeles",
+      "city": "Oakland, CA",
+      "latitude": 37.8,
+      "longitude": -122.27,
+      "utc": "2004-03-22T13:29:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Pisces",
+      "sunLongitude": 2.2654,
+      "ascendantLongitude": 344.3219
+    }
+  },
+  "dating": {
+    "memberId": "ny-0070",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:st_george",
+    "maxMiles": 15,
+    "goal": "long_term",
+    "free": [
+      "fri_eve",
+      "mon_eve",
+      "tue_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:woman",
+      "romance:age:18-31"
+    ],
+    "interests": [
+      "basketball",
+      "cycling"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0070/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 56723,
+      "sha256": "afb91f59c8d6768b2b8f22fe6cf8df75c93629b47fd0ab9657b8d3fbe333247d"
+    },
+    {
+      "path": "../images/ny-0070/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 66680,
+      "sha256": "44b16911af5a38b91b3ec5fb3c727073703b0adf2f34fcde6646538769dca515"
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "synthetic": true,
+  "id": "sf-0079",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0079",
+    "name": "Yaretzi Ulith",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0109",
+    "joinedAt": 1791410400000,
+    "age": 15,
+    "unansweredProactive": 0,
+    "segment": "minor",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Nob Hill",
+      "bio": "I'm fifteen on Nob Hill and I make tiny comics in the back of my school planner ✏️ My favorite character is a cable car with stage fright.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-628-555-0112",
+        "email": "member+sf-0079@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 1,
+      "birth": {
+        "date": "2011-01-29",
+        "localTime": "22:13",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "2011-01-30T06:13:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Libra",
+        "sunLongitude": 309.9921,
+        "ascendantLongitude": 188.1291
+      },
+      "detail": {
+        "background": "Yaretzi, 15, in San Francisco. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "I love comparing notes with people who solved the same problem differently.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Nob Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0079:f00",
+      "memberId": "sf-0079",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1791410400000,
+      "source": "chat",
+      "observedAt": 1791410400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0079",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Nob Hill"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0109",
+      "to": "sf-0079",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791410400000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0079",
+    "name": "Yaretzi Ulith",
+    "homeCity": "sf",
+    "segment": "minor",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "sf:sports_games",
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2
+      ],
+      "homeArea": "Nob Hill",
+      "workArea": "Nob Hill"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 15,
+      "interests": [
+        "volunteering",
+        "board_games",
+        "basketball",
+        "film",
+        "running"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "strength": 0.64,
+          "lapsesAt": 1853300779667
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          15,
+          15
+        ]
+      },
+      "socialEnergy": 0.5042287168042155,
+      "preferredGroupSize": 4,
+      "capacity": 0.8929286023218967,
+      "responsiveness": {
+        "latencyMedianMin": 24,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.0670325187763968
+      },
+      "verbosity": 0.5405305731550338,
+      "style": "emoji-heavy",
+      "flakiness": 0.08928008105453754,
+      "honesty": 0.9903659239294939,
+      "openness": 0.5639103446424941,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "volunteering",
+        "board_games",
+        "basketball",
+        "film",
+        "running"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 15,
+      "bio": "Yaretzi is a 15-year-old 10th grader at a public high school who lives in Nob Hill. She likes film, board games, and pickup basketball, and she is trying to make her Sunday and Tuesday evenings more consistent for solo runs around public parks.",
+      "voiceSample": "hi!! can u help me make a simple solo run plan for my free sun/tue evenings?? 🏃‍♀️💨🌇"
+    },
+    "personaTexture": {
+      "occupation": "10th grader",
+      "routine": "Yaretzi wakes around 6am and sleeps around 10pm. She keeps most evenings busy, but Sundays and Tuesdays are usually open for running, film, or board-game planning.",
+      "availability": "Sundays and Tuesdays, after 7pm",
+      "voiceSamples": [
+        "hi!! can u help me make a simple solo run plan for my free sun/tue evenings?? 🏃‍♀️💨🌇",
+        "I wanna get better at finding public running options by myself 😅 any quick checklist u can make?",
+        "help me pick 3 public parks I can explore for runs + film ideas?? 🎬🌳📸"
+      ],
+      "offers": [
+        "making easy board-game rule sheets",
+        "remembering volunteer sign-up times"
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 1,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0079",
+    "trueAge": 15,
+    "birth": {
+      "date": "2011-01-29",
+      "localTime": "22:13",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "2011-01-30T06:13:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Libra",
+      "sunLongitude": 309.9921,
+      "ascendantLongitude": 188.1291
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0079/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 75801,
+      "sha256": "f001f77e97fc47a71fda83074db9b1d0dadb24f4eb2836698981a64a8937dc70"
+    }
+  ]
+}

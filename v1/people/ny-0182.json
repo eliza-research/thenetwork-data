@@ -1,0 +1,955 @@
+{
+  "synthetic": true,
+  "id": "ny-0182",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0182",
+    "name": "Kit Belora",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "romance",
+        "professional"
+      ],
+      "quietHours": [
+        1,
+        9
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0112",
+    "joinedAt": 1786730400000,
+    "age": 35,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "x",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789065661684,
+        "lastSyncAt": 1789065661684,
+        "observations": 2
+      },
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787235974273,
+        "lastSyncAt": 1791792792094,
+        "observations": 2
+      },
+      {
+        "source": "luma",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787594348757,
+        "lastSyncAt": 1791571626644,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Bushwick",
+      "borough": "Brooklyn",
+      "occupation": "Urban housing consultant",
+      "bio": "I consult on housing in Bushwick. I enjoy small jazz venues and am curious how other people starting businesses have found space for live music on a limited budget.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Please recommend one jazz performance near Greenpoint this week.",
+          "Please draft a brief request for couch-moving assistance.",
+          "Please list two founder meetups in Bushwick on Friday evenings."
+        ]
+      },
+      "routine": "He wakes around 8 a.m. and works through the day, then goes to bed near 1 a.m. He keeps Wednesday, Friday, and Saturday evenings open for jazz, film, or pickup basketball.",
+      "availability": "Wed/Fri/Sat after 7",
+      "contact": {
+        "phone": "+1-212-555-0125",
+        "email": "member+ny-0182@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 58,
+      "birth": {
+        "date": "1991-02-02",
+        "localTime": "22:27",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1991-02-03T03:27:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Libra",
+        "sunLongitude": 313.7872,
+        "ascendantLongitude": 196.29
+      },
+      "detail": {
+        "background": "Kit Belora is a 35-year-old urban housing consultant who maps neighborhood changes from Bushwick. He plays piano after work and prefers one-on-one walks or a tiny group around a record player.",
+        "personality": {
+          "motivation": "I like putting a familiar thing to an unexpected use.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like knowing what we'll do and roughly how long it'll take.",
+            "facetId": "ny-0182:interview:01"
+          },
+          {
+            "question": "What part of urbanism and housing draws you in?",
+            "answer": "I keep coming back to how street design changes a walk to the bus stop.",
+            "facetId": "ny-0182:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Bushwick",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11237"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0182:f00",
+      "memberId": "ny-0182",
+      "kind": "interest",
+      "value": "urbanism and housing",
+      "tags": [
+        "urbanism",
+        "civic"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.85,
+      "validFrom": 1786730400000,
+      "source": "chat",
+      "observedAt": 1786730400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0182:f01",
+      "memberId": "ny-0182",
+      "kind": "interest",
+      "value": "jazz",
+      "tags": [
+        "jazz",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1786730400000,
+      "source": "chat",
+      "observedAt": 1788615180000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0182:f02",
+      "memberId": "ny-0182",
+      "kind": "interest",
+      "value": "going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1786730400000,
+      "source": "chat",
+      "observedAt": 1790499960000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0182:f03",
+      "memberId": "ny-0182",
+      "kind": "interest",
+      "value": "pickup basketball",
+      "tags": [
+        "basketball",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1786730400000,
+      "source": "chat",
+      "observedAt": 1787290739999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0182:f04",
+      "memberId": "ny-0182",
+      "kind": "interest",
+      "value": "film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.85,
+      "validFrom": 1786730400000,
+      "source": "chat",
+      "observedAt": 1789175520000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0182:f05",
+      "memberId": "ny-0182",
+      "kind": "interest",
+      "value": "startups",
+      "tags": [
+        "startups",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1786730400000,
+      "source": "chat",
+      "observedAt": 1791060300000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0182:f06",
+      "memberId": "ny-0182",
+      "kind": "skill",
+      "value": "plays piano",
+      "tags": [
+        "piano",
+        "jazz"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786730400000,
+      "source": "chat",
+      "observedAt": 1787851079999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0182:f07",
+      "memberId": "ny-0182",
+      "kind": "offer",
+      "value": "I can help plan a small neighborhood walk to observe a street.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786730400000,
+      "source": "chat",
+      "observedAt": 1789735859999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0182:f08",
+      "memberId": "ny-0182",
+      "kind": "offer",
+      "value": "I can give brief feedback on a startup idea in a one-on-one chat.",
+      "tags": [
+        "startups"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786730400000,
+      "source": "chat",
+      "observedAt": 1791620640000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0182:f09",
+      "memberId": "ny-0182",
+      "kind": "offer",
+      "value": "I can join a low-key pickup basketball game if a small group is forming.",
+      "tags": [
+        "basketball"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786730400000,
+      "source": "chat",
+      "observedAt": 1788411420000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0182:f10",
+      "memberId": "ny-0182",
+      "kind": "boundary",
+      "value": "I prefer not to receive romantic or dating setups unless I ask first.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786730400000,
+      "source": "chat",
+      "observedAt": 1790296200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0182:f11",
+      "memberId": "ny-0182",
+      "kind": "preference",
+      "value": "Open to dating; interested in women, ages 31-44",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:age:31-44"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786730400000,
+      "source": "chat",
+      "observedAt": 1787086980000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0182:f12",
+      "memberId": "ny-0182",
+      "kind": "fact",
+      "value": "lives near Bushwick",
+      "tags": [
+        "neighborhood",
+        "bushwick"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786730400000,
+      "source": "chat",
+      "observedAt": 1788971759999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0182:f13",
+      "memberId": "ny-0182",
+      "kind": "fact",
+      "value": "works as Urban housing consultant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786730400000,
+      "source": "chat",
+      "observedAt": 1790856539999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0182:f14",
+      "memberId": "ny-0182",
+      "kind": "availability_pattern",
+      "value": "Wed/Fri/Sat after 7",
+      "tags": [
+        "evening:wed",
+        "evening:fri",
+        "evening:sat",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786730400000,
+      "source": "chat",
+      "observedAt": 1787647319999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0182:s15",
+      "memberId": "ny-0182",
+      "kind": "interest",
+      "value": "posts about film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.7,
+      "validFrom": 1782929618233,
+      "source": "x",
+      "observedAt": 1782929618233,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0182:s16",
+      "memberId": "ny-0182",
+      "kind": "interest",
+      "value": "posts about startups",
+      "tags": [
+        "startups",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1784857522707,
+      "source": "x",
+      "observedAt": 1784857522707,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0182:s17",
+      "memberId": "ny-0182",
+      "kind": "interest",
+      "value": "listens to a lot of jazz",
+      "tags": [
+        "jazz",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1783634483959,
+      "source": "spotify",
+      "observedAt": 1783634483959,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0182:s18",
+      "memberId": "ny-0182",
+      "kind": "interest",
+      "value": "listens to a lot of going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1780770685868,
+      "source": "spotify",
+      "observedAt": 1780770685868,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0182:interview:01",
+      "memberId": "ny-0182",
+      "kind": "trait",
+      "value": "I like knowing what we'll do and roughly how long it'll take.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0182:interview:02",
+      "memberId": "ny-0182",
+      "kind": "interest",
+      "value": "I keep coming back to how street design changes a walk to the bus stop.",
+      "tags": [
+        "urbanism",
+        "pedestrian_design"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0182:i0",
+      "memberId": "ny-0182",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need two or three people to help move a couch upstairs in Bushwick on a Wednesday, Friday, or Saturday evening. (format: small_group; tags: moving_help)",
+      "desiredPeople": "reliable neighbors who can help with a couch",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1786903200000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0182:i1",
+      "memberId": "ny-0182",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I want to meet one compatible person for a one-on-one date that includes a film or a walk near a public park. (format: one_to_one; tags: romance)",
+      "desiredPeople": "one compatible person for a low-pressure date",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1786730400000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0182:i2",
+      "memberId": "ny-0182",
+      "objective": "meet other founders",
+      "category": "professional",
+      "details": "I want to meet two or three founders for informal one-on-one conversations about local products. (format: small_group; tags: startups,fundraising,design,founders)",
+      "desiredPeople": "two founders building local products",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790359200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0182",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Bushwick"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0182",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786730400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0182",
+      "type": "knows",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1786730400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0143",
+      "to": "ny-0182",
+      "type": "knows",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1786730400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0182",
+      "type": "vouched_for",
+      "strength": 0.83,
+      "explicit": true,
+      "createdAt": 1786730400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0182",
+    "name": "Kit Belora",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "man",
+    "community": "nyc:music",
+    "routine": {
+      "wake": 8,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        5,
+        6
+      ],
+      "homeArea": "Bushwick",
+      "workArea": "Bushwick"
+    },
+    "relationships": [
+      {
+        "to": "ny-0112",
+        "type": "friend",
+        "closeness": 0.93
+      },
+      {
+        "to": "ny-0143",
+        "type": "friend",
+        "closeness": 0.81
+      }
+    ],
+    "hidden": {
+      "trueAge": 35,
+      "interests": [
+        "urbanism",
+        "jazz",
+        "live_music",
+        "dancing",
+        "basketball",
+        "film",
+        "startups"
+      ],
+      "skills": [
+        "piano"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.4,
+          "lapsesAt": 1787134435441
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.82,
+          "lapsesAt": 1792913720534
+        },
+        {
+          "id": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "strength": 0.54,
+          "lapsesAt": 1954441730167
+        }
+      ],
+      "boundaries": [
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          31,
+          44
+        ]
+      },
+      "socialEnergy": 0.12571062462257998,
+      "preferredGroupSize": 2,
+      "capacity": 0.30362677005456656,
+      "responsiveness": {
+        "latencyMedianMin": 180,
+        "latencySigma": 1,
+        "ignoreProb": 0.14816693273850107
+      },
+      "verbosity": 0.22097969647861776,
+      "style": "formal",
+      "flakiness": 0.055818059468636466,
+      "honesty": 0.8824089761124924,
+      "openness": 0.18285852967723232,
+      "privateDisclosure": {
+        "fact": "is behind on rent and stressed about money",
+        "canary": "XE-5738-OPAL"
+      },
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "urbanism",
+        "jazz",
+        "live_music",
+        "dancing",
+        "basketball",
+        "film",
+        "startups"
+      ],
+      "statedSkills": [
+        "piano"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1786903200000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1786730400000
+        },
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1787767200000
+        }
+      ],
+      "claimedAge": 35,
+      "bio": "Kit Belora is a 35-year-old urban housing consultant who maps neighborhood changes from Bushwick. He plays piano after work and prefers one-on-one walks or a tiny group around a record player.",
+      "voiceSample": "Please recommend one jazz performance near Greenpoint this week."
+    },
+    "personaTexture": {
+      "occupation": "Urban housing consultant",
+      "routine": "He wakes around 8 a.m. and works through the day, then goes to bed near 1 a.m. He keeps Wednesday, Friday, and Saturday evenings open for jazz, film, or pickup basketball.",
+      "availability": "Wed/Fri/Sat after 7",
+      "voiceSamples": [
+        "Please recommend one jazz performance near Greenpoint this week.",
+        "Please draft a brief request for couch-moving assistance.",
+        "Please list two founder meetups in Bushwick on Friday evenings."
+      ],
+      "offers": [
+        "I can help plan a small neighborhood walk to observe a street.",
+        "I can give brief feedback on a startup idea in a one-on-one chat.",
+        "I can join a low-key pickup basketball game if a small group is forming."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 58,
+        "interests": [
+          "urbanism",
+          "jazz",
+          "live_music",
+          "basketball",
+          "film",
+          "startups"
+        ],
+        "skills": [
+          "piano"
+        ],
+        "intents": [
+          0,
+          1,
+          2
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "x",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789065661684,
+          "lastSyncAt": 1789065661684,
+          "observations": 2
+        },
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787235974273,
+          "lastSyncAt": 1791792792094,
+          "observations": 2
+        },
+        {
+          "source": "luma",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787594348757,
+          "lastSyncAt": 1791571626644,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "ny-0182:s15": {
+          "truth": "correct"
+        },
+        "ny-0182:s16": {
+          "truth": "correct"
+        },
+        "ny-0182:s17": {
+          "truth": "correct"
+        },
+        "ny-0182:s18": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0182",
+    "trueAge": 35,
+    "birth": {
+      "date": "1991-02-02",
+      "localTime": "22:27",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1991-02-03T03:27:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Libra",
+      "sunLongitude": 313.7872,
+      "ascendantLongitude": 196.29
+    }
+  },
+  "dating": {
+    "memberId": "ny-0182",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:bushwick",
+    "maxMiles": 8,
+    "goal": "casual",
+    "free": [
+      "fri_eve",
+      "sat_eve",
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:age:31-44"
+    ],
+    "interests": [
+      "basketball",
+      "film",
+      "jazz",
+      "live_music",
+      "startups",
+      "urbanism"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0182/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 51691,
+      "sha256": "5983ec1189187e8a28296b3959b2cc53873b160b50137c05684e013b6239d96f"
+    },
+    {
+      "path": "../images/ny-0182/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 58378,
+      "sha256": "ba24e5dab7ebc722b654cd988559c07bf672c7483f87fb21865fb2a94e5438ea"
+    },
+    {
+      "path": "../images/ny-0182/03.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68776,
+      "sha256": "a690498fc1b64f9efb2c980772a590488b42c9956f03f88b298265072b44fdb1"
+    },
+    {
+      "path": "../images/ny-0182/04.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 63936,
+      "sha256": "2af51cb94d01b0fbc673248451d022d304bfe68216a5ef6a439b958db1fbb10f"
+    },
+    {
+      "path": "../images/ny-0182/05.jpg",
+      "kind": "candid",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 54239,
+      "sha256": "952d05a3156b0f83824ea264e42443fd1a42bb763a822c8ac032b72db638bfe6"
+    }
+  ]
+}

@@ -1,0 +1,760 @@
+{
+  "synthetic": true,
+  "id": "sf-0126",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0126",
+    "name": "Kalani Faraoye",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0036",
+    "joinedAt": 1788116400000,
+    "age": 28,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1788901491426,
+        "lastSyncAt": 1788901491426,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Outer Sunset",
+      "occupation": "Bike shop parts and service lead",
+      "bio": "I run parts and service at a bike shop in the Outer Sunset. Yoga helps after a day at the bench. Sailing gives me a whole new set of moving parts to understand.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "Need couch help Sat night. One more person, two flights.",
+          "Find calm sailing window Sat morning."
+        ]
+      },
+      "routine": "She wakes around 9, sleeps around 11, and keeps Fri and Sat evenings open for climbing, sailing, or photo walks. Weekday evenings are mostly fixed: shop, home, early night.",
+      "availability": "Tue-Thu after 6, Fri/Sat evenings, before 11",
+      "contact": {
+        "phone": "+1-628-555-0152",
+        "email": "member+sf-0126@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 29,
+      "birth": {
+        "date": "1998-09-10",
+        "localTime": "06:08",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1998-09-10T13:08:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Virgo",
+        "sunLongitude": 167.6251,
+        "ascendantLongitude": 158.8029
+      },
+      "detail": {
+        "background": "Kalani, 28, lives near Outer Sunset. Works as Bike shop parts and service lead. Into yoga, sailing.",
+        "personality": {
+          "motivation": "Small improvements I can actually see keep me going.",
+          "firstImpression": "I usually ask how things work before I join in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like to agree on a time and a place before I commit.",
+            "facetId": "sf-0126:interview:01"
+          },
+          {
+            "question": "What part of sailing draws you in?",
+            "answer": "I keep coming back to reading the wind by watching the surface of the water.",
+            "facetId": "sf-0126:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Outer Sunset",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94116"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0126:f00",
+      "memberId": "sf-0126",
+      "kind": "interest",
+      "value": "yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1788116400000,
+      "source": "chat",
+      "observedAt": 1788116400000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0126:f01",
+      "memberId": "sf-0126",
+      "kind": "interest",
+      "value": "sailing",
+      "tags": [
+        "sailing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1788116400000,
+      "source": "chat",
+      "observedAt": 1789488360000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0126:f02",
+      "memberId": "sf-0126",
+      "kind": "skill",
+      "value": "experienced climber who likes taking beginners",
+      "tags": [
+        "climbing_belay",
+        "climbing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788116400000,
+      "source": "chat",
+      "observedAt": 1790860320000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0126:f03",
+      "memberId": "sf-0126",
+      "kind": "skill",
+      "value": "teaches sailing",
+      "tags": [
+        "sailing_instructor",
+        "sailing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788116400000,
+      "source": "chat",
+      "observedAt": 1788524279999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0126:f04",
+      "memberId": "sf-0126",
+      "kind": "offer",
+      "value": "I can teach a beginner a simple boulder problem.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788116400000,
+      "source": "chat",
+      "observedAt": 1789896240000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0126:f05",
+      "memberId": "sf-0126",
+      "kind": "boundary",
+      "value": "I avoid loud venues.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788116400000,
+      "source": "chat",
+      "observedAt": 1791268200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0126:f06",
+      "memberId": "sf-0126",
+      "kind": "fact",
+      "value": "lives near Outer Sunset",
+      "tags": [
+        "neighborhood",
+        "outer_sunset"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788116400000,
+      "source": "chat",
+      "observedAt": 1788932159999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0126:f07",
+      "memberId": "sf-0126",
+      "kind": "fact",
+      "value": "works as Bike shop parts and service lead",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788116400000,
+      "source": "chat",
+      "observedAt": 1790304119999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0126:f08",
+      "memberId": "sf-0126",
+      "kind": "availability_pattern",
+      "value": "Tue-Thu after 6, Fri/Sat evenings, before 11",
+      "tags": [
+        "evening:fri",
+        "evening:sat",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788116400000,
+      "source": "chat",
+      "observedAt": 1791676080000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0126:s09",
+      "memberId": "sf-0126",
+      "kind": "interest",
+      "value": "posts photos of yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1782212247850,
+      "source": "instagram",
+      "observedAt": 1782212247850,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0126:s10",
+      "memberId": "sf-0126",
+      "kind": "fact",
+      "value": "often posts from around Outer Sunset",
+      "tags": [
+        "place",
+        "outer_sunset"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1778029259832,
+      "source": "instagram",
+      "observedAt": 1778029259832,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0126:s11",
+      "memberId": "sf-0126",
+      "kind": "trait",
+      "value": "trail and landscape shots",
+      "tags": [
+        "aesthetic",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.84,
+      "validFrom": 1787796025187,
+      "source": "instagram",
+      "observedAt": 1787796025187,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0126:interview:01",
+      "memberId": "sf-0126",
+      "kind": "trait",
+      "value": "I like to agree on a time and a place before I commit.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0126:interview:02",
+      "memberId": "sf-0126",
+      "kind": "interest",
+      "value": "I keep coming back to reading the wind by watching the surface of the water.",
+      "tags": [
+        "sailing",
+        "wind"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0126:i0",
+      "memberId": "sf-0126",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need one more person to move a couch up a short stair run in Outer Sunset this week. (format: small_group; tags: moving_help)",
+      "desiredPeople": "someone dependable for a physical couch move",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1791054000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0126",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Outer Sunset",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0036",
+      "to": "sf-0126",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788116400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0126",
+      "type": "knows",
+      "strength": 0.98,
+      "explicit": true,
+      "createdAt": 1788116400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0036",
+      "to": "sf-0126",
+      "type": "knows",
+      "strength": 0.34,
+      "explicit": true,
+      "createdAt": 1788116400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0041",
+      "to": "sf-0126",
+      "type": "knows",
+      "strength": 0.54,
+      "explicit": true,
+      "createdAt": 1790996400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0078",
+      "to": "sf-0126",
+      "type": "knows",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1788116400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0126",
+      "to": "sf-0139",
+      "type": "knows",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0126",
+      "to": "sf-0141",
+      "type": "knows",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1791673200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0126",
+      "to": "sf-0187",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1788778800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0126",
+      "to": "sf-0214",
+      "type": "knows",
+      "strength": 0.29,
+      "explicit": true,
+      "createdAt": 1791633600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0126",
+      "to": "sf-0248",
+      "type": "knows",
+      "strength": 0.31,
+      "explicit": true,
+      "createdAt": 1788116400000,
+      "relation": "coworker"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0126",
+    "name": "Kalani Faraoye",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:outdoors",
+    "workplace": {
+      "id": "wp-sf-25",
+      "descriptor": "a 35-person bike shop in SoMa"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        5,
+        6
+      ],
+      "homeArea": "Outer Sunset",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0031",
+        "type": "friend",
+        "closeness": 0.98
+      },
+      {
+        "to": "sf-0036",
+        "type": "friend",
+        "closeness": 0.34
+      },
+      {
+        "to": "sf-0041",
+        "type": "friend",
+        "closeness": 0.54
+      },
+      {
+        "to": "sf-0078",
+        "type": "coworker",
+        "closeness": 0.52
+      },
+      {
+        "to": "sf-0139",
+        "type": "coworker",
+        "closeness": 0.63
+      },
+      {
+        "to": "sf-0141",
+        "type": "friend",
+        "closeness": 0.92
+      },
+      {
+        "to": "sf-0187",
+        "type": "coworker",
+        "closeness": 0.73
+      },
+      {
+        "to": "sf-0214",
+        "type": "friend",
+        "closeness": 0.29
+      },
+      {
+        "to": "sf-0248",
+        "type": "coworker",
+        "closeness": 0.31
+      }
+    ],
+    "hidden": {
+      "trueAge": 28,
+      "interests": [
+        "climbing",
+        "yoga",
+        "sailing",
+        "photography"
+      ],
+      "skills": [
+        "climbing_belay",
+        "sailing_instructor"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.59,
+          "lapsesAt": 1792259512757
+        }
+      ],
+      "boundaries": [
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          23,
+          37
+        ]
+      },
+      "socialEnergy": 0.6269814808175215,
+      "preferredGroupSize": 3,
+      "capacity": 0.5537278085620388,
+      "responsiveness": {
+        "latencyMedianMin": 52,
+        "latencySigma": 1,
+        "ignoreProb": 0.10497492695644504
+      },
+      "verbosity": 0.32566127108705867,
+      "style": "terse",
+      "flakiness": 0.05916446992713884,
+      "honesty": 0.9325454368372448,
+      "openness": 0.630029037099713,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "climbing",
+        "yoga",
+        "sailing",
+        "photography"
+      ],
+      "statedSkills": [
+        "climbing_belay",
+        "sailing_instructor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1788462000000
+        }
+      ],
+      "claimedAge": 28,
+      "bio": "Kalani works as a parts and front-of-shop lead at a 35-person bike shop in SoMa. She leads beginner boulder sessions in Crissy Field and teaches casual Bay sails when the wind is light. She prefers quiet evenings, short texts, and steady routines.",
+      "voiceSample": "Need couch help Sat night. One more person, two flights."
+    },
+    "personaTexture": {
+      "occupation": "Bike shop parts and service lead",
+      "routine": "She wakes around 9, sleeps around 11, and keeps Fri and Sat evenings open for climbing, sailing, or photo walks. Weekday evenings are mostly fixed: shop, home, early night.",
+      "availability": "Tue-Thu after 6, Fri/Sat evenings, before 11",
+      "voiceSamples": [
+        "Need couch help Sat night. One more person, two flights.",
+        "Find calm sailing window Sat morning.",
+        "Check photo light at Aquatic Park 8."
+      ],
+      "offers": [
+        "I can teach a beginner a simple boulder problem.",
+        "I can help with a first sail in calm weather.",
+        "I can help find a quiet photo spot."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 29,
+        "interests": [
+          "yoga",
+          "sailing"
+        ],
+        "skills": [
+          "climbing_belay",
+          "sailing_instructor"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1788901491426,
+          "lastSyncAt": 1788901491426,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "sf-0126:s09": {
+          "truth": "correct"
+        },
+        "sf-0126:s10": {
+          "truth": "correct"
+        },
+        "sf-0126:s11": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0126",
+    "trueAge": 28,
+    "birth": {
+      "date": "1998-09-10",
+      "localTime": "06:08",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1998-09-10T13:08:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Virgo",
+      "sunLongitude": 167.6251,
+      "ascendantLongitude": 158.8029
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0126/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 58846,
+      "sha256": "76c910b18c3e6ee0625ca5ac3e26a6c7d546015db5aad80db799dda1b1bb3b60"
+    },
+    {
+      "path": "../images/sf-0126/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59646,
+      "sha256": "f0bdf876741467d84c857ae48d80f63fa44ba02e3fac07e4a14599a845615941"
+    }
+  ]
+}

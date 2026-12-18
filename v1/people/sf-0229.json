@@ -1,0 +1,608 @@
+{
+  "synthetic": true,
+  "id": "sf-0229",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0229",
+    "name": "Idris Ulesco",
+    "homeCity": "sf",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        21,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0134",
+    "joinedAt": 1777626000000,
+    "age": 56,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790542987976,
+        "lastSyncAt": 1791800243527,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Duboce Triangle",
+      "occupation": "children’s section lead",
+      "bio": "i run a children's section in duboce triangle. the first cup of coffee is usually when i think of a better way to put the most requested things within easy reach.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "can u list low-key parent meetups near duboce?",
+          "draft a couch help text, short"
+        ]
+      },
+      "contact": {
+        "phone": "+1-510-555-0125",
+        "email": "member+sf-0229@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 25,
+      "birth": {
+        "date": "1970-02-27",
+        "localTime": "09:49",
+        "timeZone": "America/Los_Angeles",
+        "city": "Portland, OR",
+        "latitude": 45.52,
+        "longitude": -122.68,
+        "utc": "1970-02-27T17:49:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Taurus",
+        "sunLongitude": 338.7239,
+        "ascendantLongitude": 54.4716
+      },
+      "detail": {
+        "background": "Idris, 56, lives near Duboce Triangle. Works as children’s section lead. Into specialty coffee.",
+        "personality": {
+          "motivation": "I make up stories to go with things I see from the window.",
+          "firstImpression": "People tell me I sound calm even when I'm a little nervous."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i need a few minutes to get comfortable around new people.",
+            "facetId": "sf-0229:interview:01"
+          },
+          {
+            "question": "What part of specialty coffee draws you in?",
+            "answer": "lately i've been into how the same coffee tastes at different roast levels.",
+            "facetId": "sf-0229:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Duboce Triangle",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94114"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0229:f00",
+      "memberId": "sf-0229",
+      "kind": "interest",
+      "value": "specialty coffee",
+      "tags": [
+        "coffee",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1777626000000,
+      "source": "chat",
+      "observedAt": 1777626000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0229:f01",
+      "memberId": "sf-0229",
+      "kind": "offer",
+      "value": "i can do a 20-min mock interview for ml or data roles",
+      "tags": [
+        "interview_practice"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777626000000,
+      "source": "chat",
+      "observedAt": 1782879408000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0229:f02",
+      "memberId": "sf-0229",
+      "kind": "boundary",
+      "value": "i’m not looking for romantic setups unless someone asks first",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777626000000,
+      "source": "chat",
+      "observedAt": 1788132816000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0229:f03",
+      "memberId": "sf-0229",
+      "kind": "fact",
+      "value": "lives near Duboce Triangle",
+      "tags": [
+        "neighborhood",
+        "duboce_triangle"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777626000000,
+      "source": "chat",
+      "observedAt": 1779187823999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0229:f04",
+      "memberId": "sf-0229",
+      "kind": "fact",
+      "value": "works as children’s section lead",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777626000000,
+      "source": "chat",
+      "observedAt": 1784441232000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0229:interview:01",
+      "memberId": "sf-0229",
+      "kind": "trait",
+      "value": "i need a few minutes to get comfortable around new people.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0229:interview:02",
+      "memberId": "sf-0229",
+      "kind": "interest",
+      "value": "lately i've been into how the same coffee tastes at different roast levels.",
+      "tags": [
+        "coffee",
+        "coffee_roasting"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0229:i0",
+      "memberId": "sf-0229",
+      "objective": "meet other parents nearby",
+      "category": "social",
+      "details": "i want to meet other parents near duboce for short coffee or dog-walk meetups (format: small_group; tags: parenting,parents)",
+      "desiredPeople": "parents in duboce with young kids and dogs",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1788858000000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0229:i1",
+      "memberId": "sf-0229",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "i need help moving a couch through a narrow stairwell this month (format: small_group; tags: moving_help)",
+      "desiredPeople": "a neighbor or two with moving muscle",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1781773200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0229",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Duboce Triangle",
+        "Bernal Heights"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0229",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777626000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0229",
+      "to": "sf-0145",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784646000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0229",
+      "to": "sf-0215",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783620000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0229",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1777626000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0212",
+      "to": "sf-0229",
+      "type": "knows",
+      "strength": 0.34,
+      "explicit": true,
+      "createdAt": 1777626000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0215",
+      "to": "sf-0229",
+      "type": "knows",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1783620000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0229",
+      "to": "sf-0247",
+      "type": "knows",
+      "strength": 0.96,
+      "explicit": true,
+      "createdAt": 1777626000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0134",
+      "to": "sf-0229",
+      "type": "vouched_for",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1777626000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0229",
+    "name": "Idris Ulesco",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "man",
+    "community": "sf:family",
+    "workplace": {
+      "id": "wp-sf-16",
+      "descriptor": "a 35-person independent bookstore in Bernal Heights"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 21,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        2
+      ],
+      "homeArea": "Duboce Triangle",
+      "workArea": "Bernal Heights"
+    },
+    "relationships": [
+      {
+        "to": "sf-0134",
+        "type": "friend",
+        "closeness": 0.74
+      },
+      {
+        "to": "sf-0212",
+        "type": "coworker",
+        "closeness": 0.34
+      },
+      {
+        "to": "sf-0215",
+        "type": "friend",
+        "closeness": 0.92
+      },
+      {
+        "to": "sf-0247",
+        "type": "friend",
+        "closeness": 0.96
+      }
+    ],
+    "hidden": {
+      "trueAge": 56,
+      "interests": [
+        "dogs",
+        "parenting",
+        "painting",
+        "ai",
+        "coffee"
+      ],
+      "skills": [
+        "interview_practice",
+        "ml_engineering"
+      ],
+      "desires": [
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.69,
+          "lapsesAt": 1791153144467
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.43,
+          "lapsesAt": 1786049203878
+        }
+      ],
+      "boundaries": [
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          52,
+          61
+        ]
+      },
+      "socialEnergy": 0.3259821261443746,
+      "preferredGroupSize": 3,
+      "capacity": 0.23720398154555072,
+      "responsiveness": {
+        "latencyMedianMin": 167,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.2116417938291501
+      },
+      "verbosity": 0.2717353687009781,
+      "style": "lowercase-casual",
+      "flakiness": 0.16393984963934308,
+      "honesty": 0.9125030255643651,
+      "openness": 0.451911432853927,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "dogs",
+        "parenting",
+        "painting",
+        "ai",
+        "coffee"
+      ],
+      "statedSkills": [
+        "interview_practice",
+        "ml_engineering"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1778490000000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1779181200000
+        }
+      ],
+      "claimedAge": 56,
+      "bio": "idris (he/him) is a 56-year-old children’s section lead at a small bernal heights bookstore, juggling young kids, dogs, and tuesday painting blocks. he likes specialty coffee, ml tinkering, and low-pressure parent hangouts near duboce.",
+      "voiceSample": "can u list low-key parent meetups near duboce?"
+    },
+    "personaTexture": {
+      "occupation": "children’s section lead",
+      "routine": "he wakes around 6, works bookstore shifts, drops the kids, and tries to paint or meet someone on tuesday evenings before 9.",
+      "availability": "tuesday evenings after 6:30, plus short weekday mornings",
+      "voiceSamples": [
+        "can u list low-key parent meetups near duboce?",
+        "draft a couch help text, short",
+        "what’s open for coffee after 6 tues?"
+      ],
+      "offers": [
+        "i can do a 20-min mock interview for ml or data roles",
+        "i can swap quick parenting and dog-walking tips",
+        "i can practice short ml concepts with someone learning"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 25,
+        "interests": [
+          "coffee"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790542987976,
+          "lastSyncAt": 1791800243527,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0229",
+    "trueAge": 56,
+    "birth": {
+      "date": "1970-02-27",
+      "localTime": "09:49",
+      "timeZone": "America/Los_Angeles",
+      "city": "Portland, OR",
+      "latitude": 45.52,
+      "longitude": -122.68,
+      "utc": "1970-02-27T17:49:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Taurus",
+      "sunLongitude": 338.7239,
+      "ascendantLongitude": 54.4716
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0229/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 56394,
+      "sha256": "b5e0fcf6bfa11ab81b10282c9f584b51c4c933dc7c02e697acca6c5336e7004b"
+    },
+    {
+      "path": "../images/sf-0229/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67497,
+      "sha256": "6337d3f4bc72121dda1039113c4e5f4699f5a546b0b11ccb1113f98f48c58d70"
+    },
+    {
+      "path": "../images/sf-0229/03.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 74959,
+      "sha256": "8d09143eeb717e612604a186a39a4ba33627d9de39b1474a1a56f5d61af9cc24"
+    }
+  ]
+}

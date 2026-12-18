@@ -1,0 +1,483 @@
+{
+  "synthetic": true,
+  "id": "sf-0146",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0146",
+    "name": "Anahi Xiolund",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0124",
+    "joinedAt": 1788836400000,
+    "age": 16,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789228198716,
+        "lastSyncAt": 1791595083613,
+        "observations": 1
+      }
+    ],
+    "segment": "minor",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Chinatown",
+      "occupation": "11th grader",
+      "bio": "I am a junior in Chinatown. I paint, write and enjoy chess. I am working on a short essay about whether it is possible to make a generous move in a competitive game.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Please help me create a solo over-the-board chess practice plan.",
+          "Please advise on a daily method for reviewing positions on a physical chessboard."
+        ]
+      },
+      "contact": {
+        "phone": "+1-510-555-0124",
+        "email": "member+sf-0146@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 40,
+      "birth": {
+        "date": "2010-05-06",
+        "localTime": "23:55",
+        "timeZone": "America/New_York",
+        "city": "Philadelphia, PA",
+        "latitude": 39.95,
+        "longitude": -75.17,
+        "utc": "2010-05-07T03:55:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Capricorn",
+        "sunLongitude": 46.4984,
+        "ascendantLongitude": 276.7605
+      },
+      "detail": {
+        "background": "Anahi, 16, lives near Chinatown. A 11th grader.",
+        "personality": {
+          "motivation": "I love finding one small thing worth doing slowly.",
+          "firstImpression": "I can sound quite serious at first, especially when I'm sorting out the details."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Chinatown",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "10013"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0146:f00",
+      "memberId": "sf-0146",
+      "kind": "interest",
+      "value": "philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1788836400000,
+      "source": "chat",
+      "observedAt": 1788836400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0146:f01",
+      "memberId": "sf-0146",
+      "kind": "interest",
+      "value": "chess",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1788836400000,
+      "source": "chat",
+      "observedAt": 1789941960000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0146:f02",
+      "memberId": "sf-0146",
+      "kind": "interest",
+      "value": "writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.7,
+      "validFrom": 1788836400000,
+      "source": "chat",
+      "observedAt": 1791047520000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0146:f03",
+      "memberId": "sf-0146",
+      "kind": "interest",
+      "value": "painting",
+      "tags": [
+        "painting",
+        "arts"
+      ],
+      "scope": "agent_private",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1788836400000,
+      "source": "chat",
+      "observedAt": 1789165079999,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0146:f04",
+      "memberId": "sf-0146",
+      "kind": "offer",
+      "value": "Rated chess player",
+      "tags": [
+        "chess"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788836400000,
+      "source": "chat",
+      "observedAt": 1790270640000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0146:f05",
+      "memberId": "sf-0146",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1788836400000,
+      "source": "chat",
+      "observedAt": 1791376200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0146:f06",
+      "memberId": "sf-0146",
+      "kind": "fact",
+      "value": "lives near Chinatown",
+      "tags": [
+        "neighborhood",
+        "chinatown"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788836400000,
+      "source": "chat",
+      "observedAt": 1789493759999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0146:f07",
+      "memberId": "sf-0146",
+      "kind": "fact",
+      "value": "11th grader",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788836400000,
+      "source": "chat",
+      "observedAt": 1790599319999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0146:s08",
+      "memberId": "sf-0146",
+      "kind": "availability_pattern",
+      "value": "calendar usually free sun/fri evenings",
+      "tags": [
+        "evening:sun",
+        "evening:fri"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.64,
+      "validFrom": 1778932332250,
+      "source": "google_calendar",
+      "observedAt": 1778932332250,
+      "inferred": true,
+      "confirmedByMember": false
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0146:i0",
+      "memberId": "sf-0146",
+      "objective": "play chess over the board",
+      "category": "hobby",
+      "details": "I would like help creating a self-guided over-the-board chess practice plan using a physical board and printed puzzles. (format: solo; tags: chess,chess_strong,chess)",
+      "desiredPeople": "a structured solo over-the-board chess practice plan",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790305200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0146",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Chinatown"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0124",
+      "to": "sf-0146",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788836400000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0146",
+    "name": "Anahi Xiolund",
+    "homeCity": "sf",
+    "segment": "minor",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "sf:ideas_civic",
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        5
+      ],
+      "homeArea": "Chinatown",
+      "workArea": "Chinatown"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 16,
+      "interests": [
+        "philosophy",
+        "chess",
+        "writing",
+        "painting"
+      ],
+      "skills": [
+        "chess_strong"
+      ],
+      "desires": [
+        {
+          "id": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "strength": 0.74,
+          "lapsesAt": 1808803336447
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          16,
+          16
+        ]
+      },
+      "socialEnergy": 0.05661309161475034,
+      "preferredGroupSize": 2,
+      "capacity": 0.4803447547373323,
+      "responsiveness": {
+        "latencyMedianMin": 187,
+        "latencySigma": 1,
+        "ignoreProb": 0.10851509615431981
+      },
+      "verbosity": 0.33356547526723956,
+      "style": "formal",
+      "flakiness": 0.09094098959060033,
+      "honesty": 0.9089999218005687,
+      "openness": 0.5697180751370261,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "philosophy",
+        "chess",
+        "writing",
+        "painting"
+      ],
+      "statedSkills": [
+        "chess_strong"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "statedAt": 1790305200000
+        }
+      ],
+      "claimedAge": 16,
+      "bio": "Anahi Xiolund, who uses she/her, is a 16-year-old 11th grader at a public high school, living in Chinatown. She studies chess openings near a public park and paints small canvases inspired by evening light on old storefronts.",
+      "voiceSample": "Please help me create a solo over-the-board chess practice plan."
+    },
+    "personaTexture": {
+      "occupation": "11th grader",
+      "routine": "She wakes around 6 a.m., attends a public high school, and usually sleeps by 10 p.m. Her main free evenings are Friday and Sunday, when she reviews openings, writes, or paints.",
+      "availability": "Friday and Sunday evenings",
+      "voiceSamples": [
+        "Please help me create a solo over-the-board chess practice plan.",
+        "Please advise on a daily method for reviewing positions on a physical chessboard.",
+        "Please suggest brief chess puzzles I can analyze alone after school."
+      ],
+      "offers": [
+        "Rated chess player",
+        "Painting small still-life studies"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 40,
+        "interests": [
+          "philosophy",
+          "chess",
+          "writing",
+          "painting"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789228198716,
+          "lastSyncAt": 1791595083613,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "sf-0146:s08": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0146",
+    "trueAge": 16,
+    "birth": {
+      "date": "2010-05-06",
+      "localTime": "23:55",
+      "timeZone": "America/New_York",
+      "city": "Philadelphia, PA",
+      "latitude": 39.95,
+      "longitude": -75.17,
+      "utc": "2010-05-07T03:55:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Capricorn",
+      "sunLongitude": 46.4984,
+      "ascendantLongitude": 276.7605
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0146/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 74108,
+      "sha256": "4b4ba9e467397f1654a61c736ba18263c737dc1cd06979251342311f5b64da89"
+    }
+  ]
+}

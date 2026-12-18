@@ -1,0 +1,699 @@
+{
+  "synthetic": true,
+  "id": "ny-0163",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0163",
+    "name": "Bongani Zeluki",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "professional",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0056",
+    "joinedAt": 1780761600000,
+    "age": 23,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "eventbrite",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788276156004,
+        "lastSyncAt": 1791575793209,
+        "observations": 1
+      },
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1782693515414,
+        "lastSyncAt": 1791705035764,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Inwood",
+      "borough": "Manhattan",
+      "occupation": "Climate policy analyst",
+      "bio": "I work on climate policy in Inwood. I grow herbs in old coffee tins and would love to see more films about how ordinary households adapt to a changing city.",
+      "bioSource": "member",
+      "voice": {
+        "style": "non-native English",
+        "samples": [
+          "please make short list of climate policy people in New York who open for coffee chat. I want friendly conversation, not interview. I will ask about city projects and what work feel useful.",
+          "can you check best day for couch moving? I need two people, one strong person and one calm person. My apartment is in Inwood and elevator is little small, so I will be nervous."
+        ]
+      },
+      "routine": "He usually wakes at 8, works through the day with a short walk near Inwood Hill Park, and sleeps around 10. Monday and Thursday evenings are his main free time for dinners, board games, or pickup basketball at a neighborhood court.",
+      "availability": "Monday and Thursday evenings after 7",
+      "contact": {
+        "phone": "+1-718-555-0135",
+        "email": "member+ny-0163@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 29,
+      "birth": {
+        "date": "2002-11-08",
+        "localTime": "15:18",
+        "timeZone": "America/Los_Angeles",
+        "city": "Seattle, WA",
+        "latitude": 47.61,
+        "longitude": -122.33,
+        "utc": "2002-11-08T23:18:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Aries",
+        "sunLongitude": 226.3799,
+        "ascendantLongitude": 10.6133
+      },
+      "detail": {
+        "background": "Bongani, 23, lives near Inwood. Works as Climate policy analyst. Into film and cinema, gardening, specialty coffee.",
+        "personality": {
+          "motivation": "I keep coming back to the same puzzle until I understand why it works.",
+          "firstImpression": "I say what I think pretty quickly, then catch up on the introductions."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like doing a small task together while we talk.",
+            "facetId": "ny-0163:interview:01"
+          },
+          {
+            "question": "What part of film and cinema draws you in?",
+            "answer": "I'm curious about films that tell a whole second story through their sound design.",
+            "facetId": "ny-0163:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Inwood",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10034"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0163:f00",
+      "memberId": "ny-0163",
+      "kind": "interest",
+      "value": "film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1780761600000,
+      "source": "chat",
+      "observedAt": 1780761600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0163:f01",
+      "memberId": "ny-0163",
+      "kind": "interest",
+      "value": "gardening",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1780761600000,
+      "source": "chat",
+      "observedAt": 1784854836000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0163:f02",
+      "memberId": "ny-0163",
+      "kind": "interest",
+      "value": "specialty coffee",
+      "tags": [
+        "coffee",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1780761600000,
+      "source": "chat",
+      "observedAt": 1788948072000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0163:f03",
+      "memberId": "ny-0163",
+      "kind": "skill",
+      "value": "works in climate policy",
+      "tags": [
+        "climate_policy",
+        "climate_tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780761600000,
+      "source": "chat",
+      "observedAt": 1781978507999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0163:f04",
+      "memberId": "ny-0163",
+      "kind": "offer",
+      "value": "I can host a board-game dinner and bring good coffee.",
+      "tags": [
+        "coffee",
+        "board_games",
+        "hosting",
+        "host"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780761600000,
+      "source": "chat",
+      "observedAt": 1786071744000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0163:f05",
+      "memberId": "ny-0163",
+      "kind": "fact",
+      "value": "lives near Inwood",
+      "tags": [
+        "neighborhood",
+        "inwood"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780761600000,
+      "source": "chat",
+      "observedAt": 1790164980000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0163:f06",
+      "memberId": "ny-0163",
+      "kind": "fact",
+      "value": "works as Climate policy analyst",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780761600000,
+      "source": "chat",
+      "observedAt": 1783195415999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0163:f07",
+      "memberId": "ny-0163",
+      "kind": "availability_pattern",
+      "value": "Monday and Thursday evenings after 7",
+      "tags": [
+        "evening:mon",
+        "evening:thu",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780761600000,
+      "source": "chat",
+      "observedAt": 1787288651999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0163:s08",
+      "memberId": "ny-0163",
+      "kind": "interest",
+      "value": "went to 6 film and cinema events via Eventbrite this year",
+      "tags": [
+        "film",
+        "arts",
+        "events"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.81,
+      "validFrom": 1787956135637,
+      "source": "eventbrite",
+      "observedAt": 1787956135637,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0163:s09",
+      "memberId": "ny-0163",
+      "kind": "availability_pattern",
+      "value": "calendar usually free mon evenings",
+      "tags": [
+        "evening:mon"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.57,
+      "validFrom": 1791220279288,
+      "source": "google_calendar",
+      "observedAt": 1791220279288,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0163:s10",
+      "memberId": "ny-0163",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:8"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1788004475519,
+      "source": "google_calendar",
+      "observedAt": 1788004475519,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0163:interview:01",
+      "memberId": "ny-0163",
+      "kind": "trait",
+      "value": "I like doing a small task together while we talk.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0163:interview:02",
+      "memberId": "ny-0163",
+      "kind": "interest",
+      "value": "I'm curious about films that tell a whole second story through their sound design.",
+      "tags": [
+        "film",
+        "film_sound"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0163:i0",
+      "memberId": "ny-0163",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need two or three people to help move a three-seat couch from my Inwood apartment one weekend afternoon because the hallway is tight and the elevator is small. (format: small_group; tags: moving_help)",
+      "desiredPeople": "reliable neighbors or friends of friends who can help carry furniture",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1781798400000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0163:i1",
+      "memberId": "ny-0163",
+      "objective": "meet people working in climate",
+      "category": "professional",
+      "details": "I want to meet two or three people working in climate policy or climate tech for a 30-minute coffee chat where we can talk practical city projects, not just general opinions. (format: small_group; tags: climate_tech,climate_policy,climate)",
+      "desiredPeople": "climate policy, city planning, or climate tech people who like concrete questions over coffee",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790179200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0163",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Inwood"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0056",
+      "to": "ny-0163",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1780761600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0056",
+      "to": "ny-0163",
+      "type": "knows",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1780761600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0091",
+      "to": "ny-0163",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1790636400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0163",
+      "to": "ny-0219",
+      "type": "knows",
+      "strength": 0.36,
+      "explicit": true,
+      "createdAt": 1781366400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0056",
+      "to": "ny-0163",
+      "type": "vouched_for",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1780761600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0163",
+    "name": "Bongani Zeluki",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "nyc:sports_games",
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        4
+      ],
+      "homeArea": "Inwood",
+      "workArea": "Inwood"
+    },
+    "relationships": [
+      {
+        "to": "ny-0056",
+        "type": "friend",
+        "closeness": 0.6
+      },
+      {
+        "to": "ny-0091",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "ny-0219",
+        "type": "friend",
+        "closeness": 0.36
+      }
+    ],
+    "hidden": {
+      "trueAge": 23,
+      "interests": [
+        "film",
+        "board_games",
+        "gardening",
+        "coffee",
+        "basketball",
+        "climate_tech"
+      ],
+      "skills": [
+        "climate_policy",
+        "hosting"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.46,
+          "lapsesAt": 1783684574411
+        },
+        {
+          "id": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "strength": 0.76,
+          "lapsesAt": 1824221510499
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          18,
+          30
+        ]
+      },
+      "socialEnergy": 0.46156698229508175,
+      "preferredGroupSize": 3,
+      "capacity": 0.4668712751613733,
+      "responsiveness": {
+        "latencyMedianMin": 47,
+        "latencySigma": 1,
+        "ignoreProb": 0.09753051387568169
+      },
+      "verbosity": 0.6672329853207398,
+      "style": "non-native English",
+      "flakiness": 0.05998503045946527,
+      "honesty": 0.8513413384673185,
+      "openness": 0.3865213104953114,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "film",
+        "board_games",
+        "gardening",
+        "coffee",
+        "basketball",
+        "climate_tech"
+      ],
+      "statedSkills": [
+        "climate_policy",
+        "hosting"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1781798400000
+        },
+        {
+          "desireId": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "statedAt": 1782403200000
+        }
+      ],
+      "claimedAge": 23,
+      "bio": "Bongani is a 23-year-old climate policy analyst in Inwood who plans his week around morning coffee, work notes, and a late-night film. He hosts small dinners with board games and tends a balcony garden of tomatoes and basil near Inwood Hill Park.",
+      "voiceSample": "please make short list of climate policy people in New York who open for coffee chat. I want friendly conversation, not interview. I will ask about city projects and what work feel useful."
+    },
+    "personaTexture": {
+      "occupation": "Climate policy analyst",
+      "routine": "He usually wakes at 8, works through the day with a short walk near Inwood Hill Park, and sleeps around 10. Monday and Thursday evenings are his main free time for dinners, board games, or pickup basketball at a neighborhood court.",
+      "availability": "Monday and Thursday evenings after 7",
+      "voiceSamples": [
+        "please make short list of climate policy people in New York who open for coffee chat. I want friendly conversation, not interview. I will ask about city projects and what work feel useful.",
+        "can you check best day for couch moving? I need two people, one strong person and one calm person. My apartment is in Inwood and elevator is little small, so I will be nervous.",
+        "make easy dinner plan for Monday night. It should not be too hot, good with beans, and I can serve while people play board games. I will make specialty coffee too."
+      ],
+      "offers": [
+        "I can host a board-game dinner and bring good coffee.",
+        "I can introduce you to people in my climate policy network for a short conversation.",
+        "I can give small-space gardening tips for tomatoes and herbs in a New York apartment."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 29,
+        "interests": [
+          "film",
+          "gardening",
+          "coffee"
+        ],
+        "skills": [
+          "climate_policy"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "eventbrite",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788276156004,
+          "lastSyncAt": 1791575793209,
+          "observations": 1
+        },
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1782693515414,
+          "lastSyncAt": 1791705035764,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "ny-0163:s08": {
+          "truth": "correct"
+        },
+        "ny-0163:s09": {
+          "truth": "correct"
+        },
+        "ny-0163:s10": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0163",
+    "trueAge": 23,
+    "birth": {
+      "date": "2002-11-08",
+      "localTime": "15:18",
+      "timeZone": "America/Los_Angeles",
+      "city": "Seattle, WA",
+      "latitude": 47.61,
+      "longitude": -122.33,
+      "utc": "2002-11-08T23:18:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Aries",
+      "sunLongitude": 226.3799,
+      "ascendantLongitude": 10.6133
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0163/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 57412,
+      "sha256": "a89c2b8304f48a528835b5e18c784bb64dc115e0f02296e1f87b41cc2726864d"
+    }
+  ]
+}

@@ -1,0 +1,931 @@
+{
+  "synthetic": true,
+  "id": "sf-0075",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0075",
+    "name": "Avery Uzoola",
+    "homeCity": "sf",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0246",
+    "joinedAt": 1790168400000,
+    "age": 36,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791063358507,
+        "lastSyncAt": 1791585665081,
+        "observations": 4
+      },
+      {
+        "source": "luma",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791551547206,
+        "lastSyncAt": 1791616311786,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "NoPa",
+      "occupation": "Theater-tech product operations lead",
+      "bio": "I work on technology for theaters in NoPa. I love the first rehearsal when a lighting cue finally lands on the right beat and the whole cast starts moving together.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hey! Can you keep an eye on my Mon/Thu evening openings and nudge me if a couch-moving call comes in? I’m hoping to free up after dinner.",
+          "Can you draft a short intro for someone who wants to meet our stage manager and the ML person at the same time? Keep it playful, not corporate.",
+          "I need a quick sanity check on my pitch-deck note: am I being too fuzzy about the rehearsal-scheduling feature, or does it sound clear enough?"
+        ]
+      },
+      "routine": "Avery wakes around 7am, takes a short walk near the top of Fillmore before work, and sleeps around 10pm. Mornings are usually production meetings, but Mon and Thu evenings are her buffer for bands, rehearsals, or helping friends move things.",
+      "availability": "Mon/Thu evenings, plus weekday mornings if it’s quick",
+      "contact": {
+        "phone": "+1-628-555-0122",
+        "email": "member+sf-0075@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 62,
+      "birth": {
+        "date": "1990-07-29",
+        "localTime": "03:58",
+        "timeZone": "America/Los_Angeles",
+        "city": "Seattle, WA",
+        "latitude": 47.61,
+        "longitude": -122.33,
+        "utc": "1990-07-29T10:58:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Cancer",
+        "sunLongitude": 126.0667,
+        "ascendantLongitude": 104.8783
+      },
+      "detail": {
+        "background": "Avery (she/her) is a 36-year-old NoPa resident who works in theater tech, helping small creative teams move from rehearsal-room concepts to clean product demos. She knows folks across rock bands, dance collectives, and startup cafés, and she’s the person who’ll introduce you to the bassist, the stage manager, and the data engineer before you’ve even asked. Her voice is warm and quick, often bouncing from a script edit to a bass riff to a couch-moving emergency.",
+        "personality": {
+          "motivation": "I love the moment when something I've made gets a laugh.",
+          "firstImpression": "I usually check that everyone has what they need before I settle in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like to agree on a time and a place before I commit.",
+            "facetId": "sf-0075:interview:01"
+          },
+          {
+            "question": "What part of rock music draws you in?",
+            "answer": "Lately I've been into comparing live rock recordings with the original studio takes.",
+            "facetId": "sf-0075:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "NoPa",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94115"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0075:f00",
+      "memberId": "sf-0075",
+      "kind": "interest",
+      "value": "theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.83,
+      "validFrom": 1790168400000,
+      "source": "chat",
+      "observedAt": 1790168400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0075:f01",
+      "memberId": "sf-0075",
+      "kind": "interest",
+      "value": "rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1790168400000,
+      "source": "chat",
+      "observedAt": 1790781120000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0075:f02",
+      "memberId": "sf-0075",
+      "kind": "interest",
+      "value": "startups",
+      "tags": [
+        "startups",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1790168400000,
+      "source": "chat",
+      "observedAt": 1791393840000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0075:f03",
+      "memberId": "sf-0075",
+      "kind": "interest",
+      "value": "dancing",
+      "tags": [
+        "dancing",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1790168400000,
+      "source": "chat",
+      "observedAt": 1790350559999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0075:f04",
+      "memberId": "sf-0075",
+      "kind": "interest",
+      "value": "AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1790168400000,
+      "source": "chat",
+      "observedAt": 1790963280000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0075:f05",
+      "memberId": "sf-0075",
+      "kind": "skill",
+      "value": "plays bass",
+      "tags": [
+        "bass",
+        "rock_music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790168400000,
+      "source": "chat",
+      "observedAt": 1791576000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0075:f06",
+      "memberId": "sf-0075",
+      "kind": "offer",
+      "value": "I can give you a blunt, friendly read on your pitch deck.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790168400000,
+      "source": "chat",
+      "observedAt": 1790532719999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0075:f07",
+      "memberId": "sf-0075",
+      "kind": "offer",
+      "value": "I can help connect you with a reliable bassist or stage manager.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790168400000,
+      "source": "chat",
+      "observedAt": 1791145439999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0075:f08",
+      "memberId": "sf-0075",
+      "kind": "offer",
+      "value": "I can make warm introductions across theater, dance, and product groups.",
+      "tags": [
+        "theater",
+        "dancing"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790168400000,
+      "source": "chat",
+      "observedAt": 1791758160000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0075:f09",
+      "memberId": "sf-0075",
+      "kind": "fact",
+      "value": "lives near NoPa",
+      "tags": [
+        "neighborhood",
+        "nopa"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790168400000,
+      "source": "chat",
+      "observedAt": 1790714880000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0075:f10",
+      "memberId": "sf-0075",
+      "kind": "fact",
+      "value": "works as Theater-tech product operations lead",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790168400000,
+      "source": "chat",
+      "observedAt": 1791327600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0075:f11",
+      "memberId": "sf-0075",
+      "kind": "availability_pattern",
+      "value": "Mon/Thu evenings, plus weekday mornings if it’s quick",
+      "tags": [
+        "evening:mon",
+        "evening:thu",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790168400000,
+      "source": "chat",
+      "observedAt": 1790284320000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0075:f12",
+      "memberId": "sf-0075",
+      "kind": "fact",
+      "value": "is recovering from a burnout leave from work (ref HV-1882-MAPLE)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790168400000,
+      "source": "chat",
+      "observedAt": 1790897039999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0075:s13",
+      "memberId": "sf-0075",
+      "kind": "interest",
+      "value": "subscribes to newsletters about theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.64,
+      "validFrom": 1787521596067,
+      "source": "gmail",
+      "observedAt": 1787521596067,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0075:s14",
+      "memberId": "sf-0075",
+      "kind": "interest",
+      "value": "receipts suggest a specialty coffee habit",
+      "tags": [
+        "coffee",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.5,
+      "validFrom": 1788430373511,
+      "source": "gmail",
+      "observedAt": 1788430373511,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0075:s15",
+      "memberId": "sf-0075",
+      "kind": "interest",
+      "value": "buys tickets for dancing",
+      "tags": [
+        "dancing",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1784027133337,
+      "source": "gmail",
+      "observedAt": 1784027133337,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0075:s16",
+      "memberId": "sf-0075",
+      "kind": "availability_pattern",
+      "value": "calendar invites cluster on mon/thu evenings",
+      "tags": [
+        "evening:mon",
+        "evening:thu"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1785548492694,
+      "source": "gmail",
+      "observedAt": 1785548492694,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0075:s17",
+      "memberId": "sf-0075",
+      "kind": "interest",
+      "value": "went to 8 AI and machine learning events via Luma this year",
+      "tags": [
+        "ai",
+        "tech",
+        "events"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1783961966816,
+      "source": "luma",
+      "observedAt": 1783961966816,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0075:interview:01",
+      "memberId": "sf-0075",
+      "kind": "trait",
+      "value": "I like to agree on a time and a place before I commit.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0075:interview:02",
+      "memberId": "sf-0075",
+      "kind": "interest",
+      "value": "Lately I've been into comparing live rock recordings with the original studio takes.",
+      "tags": [
+        "rock_music",
+        "live_recordings"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0075:i0",
+      "memberId": "sf-0075",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need an extra pair of hands to move a couch around a narrow NoPa hallway this week, ideally before my Thursday rehearsal. (format: small_group; tags: moving_help)",
+      "desiredPeople": "strong, no-drama friends who can help move furniture",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1791723600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0075",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "NoPa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0246",
+      "to": "sf-0075",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790168400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0169",
+      "to": "sf-0075",
+      "type": "knows",
+      "strength": 0.28,
+      "explicit": true,
+      "createdAt": 1790168400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0195",
+      "to": "sf-0075",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1790168400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0010",
+      "to": "sf-0075",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1791352800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0019",
+      "to": "sf-0075",
+      "type": "knows",
+      "strength": 0.4,
+      "explicit": true,
+      "createdAt": 1790168400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0035",
+      "to": "sf-0075",
+      "type": "knows",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1790168400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0046",
+      "to": "sf-0075",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790168400000,
+      "relation": "roommate"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0075",
+      "to": "sf-0138",
+      "type": "knows",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1790168400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0075",
+      "to": "sf-0158",
+      "type": "knows",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1790168400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0075",
+      "to": "sf-0167",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1791518400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0075",
+      "to": "sf-0234",
+      "type": "knows",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1790168400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0158",
+      "to": "sf-0075",
+      "type": "vouched_for",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1791032400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0246",
+      "to": "sf-0075",
+      "type": "vouched_for",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1790168400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0075",
+    "name": "Avery Uzoola",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "connector",
+    "gender": "woman",
+    "community": "sf:tech",
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        4
+      ],
+      "homeArea": "NoPa",
+      "workArea": "NoPa"
+    },
+    "relationships": [
+      {
+        "to": "ny-0169",
+        "type": "friend",
+        "closeness": 0.28
+      },
+      {
+        "to": "ny-0195",
+        "type": "friend",
+        "closeness": 0.53
+      },
+      {
+        "to": "sf-0010",
+        "type": "friend",
+        "closeness": 0.71
+      },
+      {
+        "to": "sf-0019",
+        "type": "friend",
+        "closeness": 0.4
+      },
+      {
+        "to": "sf-0035",
+        "type": "friend",
+        "closeness": 0.77
+      },
+      {
+        "to": "sf-0046",
+        "type": "roommate",
+        "closeness": 0.7
+      },
+      {
+        "to": "sf-0138",
+        "type": "friend",
+        "closeness": 0.65
+      },
+      {
+        "to": "sf-0158",
+        "type": "friend",
+        "closeness": 0.85
+      },
+      {
+        "to": "sf-0167",
+        "type": "friend",
+        "closeness": 0.82
+      },
+      {
+        "to": "sf-0234",
+        "type": "friend",
+        "closeness": 0.84
+      }
+    ],
+    "hidden": {
+      "trueAge": 36,
+      "interests": [
+        "theater",
+        "rock_music",
+        "startups",
+        "dancing",
+        "ai"
+      ],
+      "skills": [
+        "bass",
+        "pitch_feedback"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.98,
+          "lapsesAt": 1806358879215
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          28,
+          40
+        ]
+      },
+      "socialEnergy": 0.7577199973315921,
+      "preferredGroupSize": 5,
+      "capacity": 0.5137020250023641,
+      "responsiveness": {
+        "latencyMedianMin": 19,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.06875740576792899
+      },
+      "verbosity": 0.5875441572367945,
+      "style": "warm",
+      "flakiness": 0.03935923091764152,
+      "honesty": 0.9919032070203684,
+      "openness": 0.5242705235199493,
+      "privateDisclosure": {
+        "fact": "is recovering from a burnout leave from work",
+        "canary": "HV-1882-MAPLE"
+      },
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "theater",
+        "rock_music",
+        "startups",
+        "dancing",
+        "ai"
+      ],
+      "statedSkills": [
+        "bass",
+        "pitch_feedback"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791723600000
+        }
+      ],
+      "claimedAge": 36,
+      "bio": "Avery (she/her) is a 36-year-old NoPa resident who works in theater tech, helping small creative teams move from rehearsal-room concepts to clean product demos. She knows folks across rock bands, dance collectives, and startup cafés, and she’s the person who’ll introduce you to the bassist, the stage manager, and the data engineer before you’ve even asked. Her voice is warm and quick, often bouncing from a script edit to a bass riff to a couch-moving emergency.",
+      "voiceSample": "Hey! Can you keep an eye on my Mon/Thu evening openings and nudge me if a couch-moving call comes in? I’m hoping to free up after dinner."
+    },
+    "personaTexture": {
+      "occupation": "Theater-tech product operations lead",
+      "routine": "Avery wakes around 7am, takes a short walk near the top of Fillmore before work, and sleeps around 10pm. Mornings are usually production meetings, but Mon and Thu evenings are her buffer for bands, rehearsals, or helping friends move things.",
+      "availability": "Mon/Thu evenings, plus weekday mornings if it’s quick",
+      "voiceSamples": [
+        "Hey! Can you keep an eye on my Mon/Thu evening openings and nudge me if a couch-moving call comes in? I’m hoping to free up after dinner.",
+        "Can you draft a short intro for someone who wants to meet our stage manager and the ML person at the same time? Keep it playful, not corporate.",
+        "I need a quick sanity check on my pitch-deck note: am I being too fuzzy about the rehearsal-scheduling feature, or does it sound clear enough?"
+      ],
+      "offers": [
+        "I can give you a blunt, friendly read on your pitch deck.",
+        "I can help connect you with a reliable bassist or stage manager.",
+        "I can make warm introductions across theater, dance, and product groups."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 62,
+        "interests": [
+          "theater",
+          "rock_music",
+          "startups",
+          "dancing",
+          "ai"
+        ],
+        "skills": [
+          "bass"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": true,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791063358507,
+          "lastSyncAt": 1791585665081,
+          "observations": 4
+        },
+        {
+          "source": "luma",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791551547206,
+          "lastSyncAt": 1791616311786,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "sf-0075:s13": {
+          "truth": "correct"
+        },
+        "sf-0075:s14": {
+          "truth": "wrong_inference",
+          "note": "gift purchase read as their own hobby"
+        },
+        "sf-0075:s15": {
+          "truth": "correct"
+        },
+        "sf-0075:s16": {
+          "truth": "correct"
+        },
+        "sf-0075:s17": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0075",
+    "trueAge": 36,
+    "birth": {
+      "date": "1990-07-29",
+      "localTime": "03:58",
+      "timeZone": "America/Los_Angeles",
+      "city": "Seattle, WA",
+      "latitude": 47.61,
+      "longitude": -122.33,
+      "utc": "1990-07-29T10:58:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Cancer",
+      "sunLongitude": 126.0667,
+      "ascendantLongitude": 104.8783
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0075/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 70335,
+      "sha256": "95fa0dab34a023e4cba6e4ea800411ccb27e71d70099e83c21639344a1747155"
+    },
+    {
+      "path": "../images/sf-0075/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 74947,
+      "sha256": "8ad75ef9d1368d26d63216d8309d4b6f8f3143cd9aff8abe27d4dc36f0444de9"
+    }
+  ]
+}

@@ -1,0 +1,807 @@
+{
+  "synthetic": true,
+  "id": "ny-0169",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0169",
+    "name": "Kiran Rinemi",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0185",
+    "joinedAt": 1780617600000,
+    "age": 28,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "ai_memory",
+        "link": "paste",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1784230924919,
+        "lastSyncAt": 1784230924919,
+        "observations": 6
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Murray Hill",
+      "borough": "Manhattan",
+      "occupation": "industrial designer",
+      "bio": "I'm an industrial designer in Murray Hill. Climbing has taught me a great deal about handles, most of it while hanging from one I would like to redesign immediately.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": [
+          "Okay, plan Saturday: bouldering, pottery, pickup. Do not let it turn into a main character arc.",
+          "I leave for SF in a day; make a packing list that somehow includes climbing shoes and zero chaos."
+        ]
+      },
+      "routine": "Wakes around 8, sleeps around 10, and keeps Sun/Sat evenings open for climbing, pottery, or pickup. She’s off for a six-day SF trip in about a day.",
+      "availability": "Sun/Sat evenings; away in SF for six days",
+      "contact": {
+        "phone": "+1-347-555-0122",
+        "email": "member+ny-0169@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 19,
+      "birth": {
+        "date": "1998-07-10",
+        "localTime": "16:18",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1998-07-10T20:18:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Scorpio",
+        "sunLongitude": 108.3658,
+        "ascendantLongitude": 234.3244
+      },
+      "detail": {
+        "background": "Kiran, 28, lives near Murray Hill. Works as industrial designer. Into bouldering and climbing, natural wine, pickup basketball.",
+        "personality": {
+          "motivation": "It takes me a while to feel at home, so I look out for the new person.",
+          "firstImpression": "I usually start with one question and stay with the answer for a while."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like knowing what we'll do and roughly how long it'll take.",
+            "facetId": "ny-0169:interview:01"
+          },
+          {
+            "question": "What part of pickup basketball draws you in?",
+            "answer": "I especially like quick half-court pickup games.",
+            "facetId": "ny-0169:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Murray Hill",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10016"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0169:f00",
+      "memberId": "ny-0169",
+      "kind": "interest",
+      "value": "bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1780617600000,
+      "source": "chat",
+      "observedAt": 1780617600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0169:f01",
+      "memberId": "ny-0169",
+      "kind": "interest",
+      "value": "natural wine",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.71,
+      "validFrom": 1780617600000,
+      "source": "chat",
+      "observedAt": 1784764116000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0169:f02",
+      "memberId": "ny-0169",
+      "kind": "interest",
+      "value": "pickup basketball",
+      "tags": [
+        "basketball",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.71,
+      "validFrom": 1780617600000,
+      "source": "chat",
+      "observedAt": 1788910632000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0169:f03",
+      "memberId": "ny-0169",
+      "kind": "offer",
+      "value": "I can take a beginner through their first bouldering session.",
+      "tags": [
+        "climbing"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780617600000,
+      "source": "chat",
+      "observedAt": 1781850347999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0169:f04",
+      "memberId": "ny-0169",
+      "kind": "fact",
+      "value": "lives near Murray Hill",
+      "tags": [
+        "neighborhood",
+        "murray_hill"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780617600000,
+      "source": "chat",
+      "observedAt": 1785996864000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0169:f05",
+      "memberId": "ny-0169",
+      "kind": "fact",
+      "value": "works as industrial designer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780617600000,
+      "source": "chat",
+      "observedAt": 1790143380000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0169:f06",
+      "memberId": "ny-0169",
+      "kind": "availability_pattern",
+      "value": "Sun/Sat evenings; away in SF for six days",
+      "tags": [
+        "evening:sun",
+        "evening:sat",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780617600000,
+      "source": "chat",
+      "observedAt": 1783083095999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0169:f07",
+      "memberId": "ny-0169",
+      "kind": "fact",
+      "value": "is grieving a parent who died this spring (ref YC-1677-ORCHID)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1780617600000,
+      "source": "chat",
+      "observedAt": 1787229611999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0169:s08",
+      "memberId": "ny-0169",
+      "kind": "interest",
+      "value": "assistant memory mentions ceramics",
+      "tags": [
+        "ceramics",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.76,
+      "validFrom": 1774940454977,
+      "source": "ai_memory",
+      "observedAt": 1774940454977,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0169:s09",
+      "memberId": "ny-0169",
+      "kind": "interest",
+      "value": "assistant memory mentions pickup basketball",
+      "tags": [
+        "basketball",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.66,
+      "validFrom": 1779905262805,
+      "source": "ai_memory",
+      "observedAt": 1779905262805,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0169:s10",
+      "memberId": "ny-0169",
+      "kind": "interest",
+      "value": "assistant memory mentions gardening",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.67,
+      "validFrom": 1778973185004,
+      "source": "ai_memory",
+      "observedAt": 1778973185004,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0169:s11",
+      "memberId": "ny-0169",
+      "kind": "interest",
+      "value": "assistant memory mentions startups",
+      "tags": [
+        "startups",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.6,
+      "validFrom": 1778654715120,
+      "source": "ai_memory",
+      "observedAt": 1778654715120,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0169:s12",
+      "memberId": "ny-0169",
+      "kind": "skill",
+      "value": "throws pottery",
+      "tags": [
+        "pottery_wheel",
+        "ceramics"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.82,
+      "validFrom": 1782346135162,
+      "source": "ai_memory",
+      "observedAt": 1782346135162,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0169:s13",
+      "memberId": "ny-0169",
+      "kind": "goal",
+      "value": "wants to make a few new friends in the city",
+      "tags": [
+        "friends"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.64,
+      "validFrom": 1776341401158,
+      "source": "ai_memory",
+      "observedAt": 1776341401158,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0169:interview:01",
+      "memberId": "ny-0169",
+      "kind": "trait",
+      "value": "I like knowing what we'll do and roughly how long it'll take.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0169:interview:02",
+      "memberId": "ny-0169",
+      "kind": "interest",
+      "value": "I especially like quick half-court pickup games.",
+      "tags": [
+        "basketball",
+        "pickup_games"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0169:i0",
+      "memberId": "ny-0169",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to make a few new friends in the city who are down for low-stakes hangouts. (format: small_group; tags: friends)",
+      "desiredPeople": "NYC locals into climbing, pottery, or natural wine",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789603200000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0169:i1",
+      "memberId": "ny-0169",
+      "objective": "meet other founders",
+      "category": "professional",
+      "details": "I want to meet other founders who are building something real, not just slides. (format: small_group; tags: startups,fundraising,design,founders)",
+      "desiredPeople": "founders who like product tinkering and community",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1784592000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0169",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Murray Hill"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "ny-0169",
+      "city": "sf",
+      "type": "temporary",
+      "areas": [],
+      "from": 1791874800000,
+      "to": 1792393200000
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0169",
+      "to": "sf-0045",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784044800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0169",
+      "to": "sf-0244",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785499200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0185",
+      "to": "ny-0169",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1780617600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0133",
+      "to": "ny-0169",
+      "type": "knows",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1790643600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0140",
+      "to": "ny-0169",
+      "type": "knows",
+      "strength": 0.83,
+      "explicit": true,
+      "createdAt": 1780617600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0169",
+      "to": "sf-0045",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1784044800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0169",
+      "to": "sf-0075",
+      "type": "knows",
+      "strength": 0.28,
+      "explicit": true,
+      "createdAt": 1790168400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0169",
+      "to": "sf-0138",
+      "type": "knows",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1782126000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0185",
+      "to": "ny-0169",
+      "type": "vouched_for",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1780617600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0169",
+    "name": "Kiran Rinemi",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "woman",
+    "community": "nyc:outdoors",
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        6
+      ],
+      "homeArea": "Murray Hill",
+      "workArea": "Murray Hill"
+    },
+    "relationships": [
+      {
+        "to": "ny-0133",
+        "type": "friend",
+        "closeness": 0.78
+      },
+      {
+        "to": "ny-0140",
+        "type": "friend",
+        "closeness": 0.83
+      },
+      {
+        "to": "sf-0045",
+        "type": "friend",
+        "closeness": 0.73
+      },
+      {
+        "to": "sf-0075",
+        "type": "friend",
+        "closeness": 0.28
+      },
+      {
+        "to": "sf-0138",
+        "type": "friend",
+        "closeness": 0.63
+      }
+    ],
+    "hidden": {
+      "trueAge": 28,
+      "interests": [
+        "ceramics",
+        "climbing",
+        "wine",
+        "basketball",
+        "gardening",
+        "startups"
+      ],
+      "skills": [
+        "climbing_belay",
+        "pottery_wheel"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.91,
+          "lapsesAt": 1890370620315
+        },
+        {
+          "id": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "strength": 0.64,
+          "lapsesAt": 1786157253200
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          21,
+          32
+        ]
+      },
+      "socialEnergy": 0.7024841848927647,
+      "preferredGroupSize": 3,
+      "capacity": 0.5403692472185763,
+      "responsiveness": {
+        "latencyMedianMin": 66,
+        "latencySigma": 1,
+        "ignoreProb": 0.05024024422295349
+      },
+      "verbosity": 0.3551989652319709,
+      "style": "sarcastic",
+      "flakiness": 0.13218326528283356,
+      "honesty": 0.9607521498808638,
+      "openness": 0.654434746048657,
+      "privateDisclosure": {
+        "fact": "is grieving a parent who died this spring",
+        "canary": "YC-1677-ORCHID"
+      },
+      "trips": [
+        {
+          "city": "sf",
+          "fromDay": 1,
+          "toDay": 6
+        }
+      ],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "ceramics",
+        "climbing",
+        "wine",
+        "basketball",
+        "gardening",
+        "startups"
+      ],
+      "statedSkills": [
+        "climbing_belay",
+        "pottery_wheel"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1781827200000
+        },
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1782000000000
+        }
+      ],
+      "claimedAge": 28,
+      "bio": "Kiran is a 28-year-old industrial designer in Murray Hill who splits time between NYC and SF. She boulders, throws pottery, and treats natural wine as a scheduling priority. She’s making friends and founder connections before a six-day SF trip.",
+      "voiceSample": "Okay, plan Saturday: bouldering, pottery, pickup. Do not let it turn into a main character arc."
+    },
+    "personaTexture": {
+      "occupation": "industrial designer",
+      "routine": "Wakes around 8, sleeps around 10, and keeps Sun/Sat evenings open for climbing, pottery, or pickup. She’s off for a six-day SF trip in about a day.",
+      "availability": "Sun/Sat evenings; away in SF for six days",
+      "voiceSamples": [
+        "Okay, plan Saturday: bouldering, pottery, pickup. Do not let it turn into a main character arc.",
+        "I leave for SF in a day; make a packing list that somehow includes climbing shoes and zero chaos.",
+        "Find founder intros that don’t sound like a pitch deck, please."
+      ],
+      "offers": [
+        "I can take a beginner through their first bouldering session.",
+        "I’ll host a small pottery session and welcome weird experimental pieces.",
+        "I can organize pickup basketball at a public court."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 19,
+        "interests": [
+          "climbing",
+          "wine",
+          "basketball"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": true,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "ai_memory",
+          "link": "paste",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1784230924919,
+          "lastSyncAt": 1784230924919,
+          "observations": 6
+        }
+      ],
+      "observationTruth": {
+        "ny-0169:s08": {
+          "truth": "correct"
+        },
+        "ny-0169:s09": {
+          "truth": "correct"
+        },
+        "ny-0169:s10": {
+          "truth": "correct"
+        },
+        "ny-0169:s11": {
+          "truth": "correct"
+        },
+        "ny-0169:s12": {
+          "truth": "correct"
+        },
+        "ny-0169:s13": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0169",
+    "trueAge": 28,
+    "birth": {
+      "date": "1998-07-10",
+      "localTime": "16:18",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1998-07-10T20:18:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Scorpio",
+      "sunLongitude": 108.3658,
+      "ascendantLongitude": 234.3244
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0169/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 61066,
+      "sha256": "330bae5d2ce234b41fb0fd5d689448d805eb30de95193aa563ee8cb72507b85c"
+    }
+  ]
+}

@@ -1,0 +1,704 @@
+{
+  "synthetic": true,
+  "id": "sf-0192",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0192",
+    "name": "Gustavo Ekoell",
+    "homeCity": "sf",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0003",
+    "joinedAt": 1778382000000,
+    "age": 42,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1790742057498,
+        "lastSyncAt": 1790742057498,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Lower Haight",
+      "occupation": "AI product manager",
+      "bio": "I manage AI products and volunteer in the Lower Haight. I like family projects with useful jobs for every age. Somebody has to count the crayons and somebody has to carry the boxes.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "find 2 quiet parent meetups near lower haight, wed after 8"
+        ]
+      },
+      "contact": {
+        "phone": "+1-415-555-0195",
+        "email": "member+sf-0192@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 11,
+      "birth": {
+        "date": "1984-10-08",
+        "localTime": "09:06",
+        "timeZone": "America/New_York",
+        "city": "Boston, MA",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "utc": "1984-10-08T13:06:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Scorpio",
+        "sunLongitude": 195.436,
+        "ascendantLongitude": 220.9568
+      },
+      "detail": {
+        "background": "Gustavo, 42, lives near Lower Haight. Works as AI product manager. Into volunteering, parenting.",
+        "personality": {
+          "motivation": "I keep changing my mind because I can see both sides.",
+          "firstImpression": "I listen for a while before I decide what to share."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I prefer a little time to listen before I tell my own story.",
+            "facetId": "sf-0192:interview:01"
+          },
+          {
+            "question": "What part of parenting draws you in?",
+            "answer": "I especially like free local activities that work for families with kids of different ages.",
+            "facetId": "sf-0192:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Lower Haight",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94117"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0192:f00",
+      "memberId": "sf-0192",
+      "kind": "interest",
+      "value": "volunteering",
+      "tags": [
+        "volunteering",
+        "civic"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1778382000000,
+      "source": "chat",
+      "observedAt": 1778382000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0192:f01",
+      "memberId": "sf-0192",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.7,
+      "validFrom": 1778382000000,
+      "source": "chat",
+      "observedAt": 1783355688000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0192:f02",
+      "memberId": "sf-0192",
+      "kind": "boundary",
+      "value": "I prefer quiet spots over loud venues.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778382000000,
+      "source": "chat",
+      "observedAt": 1788329376000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0192:f03",
+      "memberId": "sf-0192",
+      "kind": "preference",
+      "value": "Open to dating; interested in women, ages 38-46",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:age:38-46"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778382000000,
+      "source": "chat",
+      "observedAt": 1779860663999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0192:f04",
+      "memberId": "sf-0192",
+      "kind": "fact",
+      "value": "lives near Lower Haight",
+      "tags": [
+        "neighborhood",
+        "lower_haight"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778382000000,
+      "source": "chat",
+      "observedAt": 1784834352000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0192:f05",
+      "memberId": "sf-0192",
+      "kind": "fact",
+      "value": "works as AI product manager",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778382000000,
+      "source": "chat",
+      "observedAt": 1789808040000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0192:s06",
+      "memberId": "sf-0192",
+      "kind": "fact",
+      "value": "works as AI product manager",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.88,
+      "validFrom": 1786335897672,
+      "source": "linkedin",
+      "observedAt": 1786335897672,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0192:s07",
+      "memberId": "sf-0192",
+      "kind": "fact",
+      "value": "employer type: sports club",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1789444227306,
+      "source": "linkedin",
+      "observedAt": 1789444227306,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0192:s08",
+      "memberId": "sf-0192",
+      "kind": "fact",
+      "value": "lead-level career stage",
+      "tags": [
+        "seniority:lead"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1788704892953,
+      "source": "linkedin",
+      "observedAt": 1788704892953,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0192:interview:01",
+      "memberId": "sf-0192",
+      "kind": "trait",
+      "value": "I prefer a little time to listen before I tell my own story.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0192:interview:02",
+      "memberId": "sf-0192",
+      "kind": "interest",
+      "value": "I especially like free local activities that work for families with kids of different ages.",
+      "tags": [
+        "parenting",
+        "family_activities"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0192:i0",
+      "memberId": "sf-0192",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1784084400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0192",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Lower Haight",
+        "Hayes Valley"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0003",
+      "to": "sf-0192",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1778382000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0192",
+      "to": "sf-0032",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790589600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0192",
+      "to": "sf-0127",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786705200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0003",
+      "to": "sf-0192",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1778382000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0023",
+      "to": "sf-0192",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1786914000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0127",
+      "to": "sf-0192",
+      "type": "knows",
+      "strength": 0.48,
+      "explicit": true,
+      "createdAt": 1786705200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0192",
+      "to": "sf-0202",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1786114800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0192",
+      "to": "sf-0127",
+      "type": "vouched_for",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1786705200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0192",
+    "name": "Gustavo Ekoell",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "man",
+    "community": "sf:family",
+    "routine": {
+      "wake": 5,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        3
+      ],
+      "homeArea": "Lower Haight",
+      "workArea": "Hayes Valley"
+    },
+    "relationships": [
+      {
+        "to": "sf-0003",
+        "type": "friend",
+        "closeness": 0.73
+      },
+      {
+        "to": "sf-0023",
+        "type": "friend",
+        "closeness": 0.91
+      },
+      {
+        "to": "sf-0127",
+        "type": "friend",
+        "closeness": 0.48
+      },
+      {
+        "to": "sf-0202",
+        "type": "friend",
+        "closeness": 0.44
+      }
+    ],
+    "hidden": {
+      "trueAge": 42,
+      "interests": [
+        "tennis",
+        "volunteering",
+        "ai",
+        "parenting"
+      ],
+      "skills": [
+        "tennis_coach",
+        "interview_practice"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.44,
+          "lapsesAt": 1810948387787
+        },
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.43,
+          "lapsesAt": 1798229786268
+        }
+      ],
+      "boundaries": [
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          38,
+          46
+        ]
+      },
+      "socialEnergy": 0.4550463118460088,
+      "preferredGroupSize": 3,
+      "capacity": 0.28618336694908564,
+      "responsiveness": {
+        "latencyMedianMin": 152,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.24129040515667374
+      },
+      "verbosity": 0.37362587050545354,
+      "style": "terse",
+      "flakiness": 0.17002832949640698,
+      "honesty": 0.9085117443930357,
+      "openness": 0.5571508897818651,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "tennis",
+        "volunteering",
+        "ai",
+        "parenting"
+      ],
+      "statedSkills": [
+        "tennis_coach",
+        "interview_practice"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1778900400000
+        },
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1779764400000
+        }
+      ],
+      "claimedAge": 42,
+      "bio": "Gustavo Ekoell is a 42-year-old AI product manager in Lower Haight. He spends workdays shaping machine-learning features and coaching mock interviews for junior engineers. With young kids at home, he protects Wednesday evenings for tennis at Westpark, volunteering prep, and brief calls.",
+      "voiceSample": "find 2 quiet parent meetups near lower haight, wed after 8"
+    },
+    "personaTexture": {
+      "occupation": "AI product manager",
+      "routine": "Wakes around 5, handles kid mornings, works, sleeps around 10. Wednesday evenings are his one open block, usually split between Westpark tennis, volunteer notes, and short messages.",
+      "availability": "Wednesday evenings after 8:30",
+      "voiceSamples": [
+        "find 2 quiet parent meetups near lower haight, wed after 8",
+        "draft short date intro, tennis + ai, keep it dry",
+        "remind me 10 pm lights out, check wed 8:30 open"
+      ],
+      "offers": [
+        "I can do a 15-minute mock interview.",
+        "I can share 3 simple AI prompts for busy parents.",
+        "I can meet for a quiet tennis chat in Lower Haight."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 11,
+        "interests": [
+          "volunteering",
+          "parenting"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1790742057498,
+          "lastSyncAt": 1790742057498,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "sf-0192:s06": {
+          "truth": "correct"
+        },
+        "sf-0192:s07": {
+          "truth": "correct"
+        },
+        "sf-0192:s08": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0192",
+    "trueAge": 42,
+    "birth": {
+      "date": "1984-10-08",
+      "localTime": "09:06",
+      "timeZone": "America/New_York",
+      "city": "Boston, MA",
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "utc": "1984-10-08T13:06:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Scorpio",
+      "sunLongitude": 195.436,
+      "ascendantLongitude": 220.9568
+    }
+  },
+  "dating": {
+    "memberId": "sf-0192",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "zip:94117",
+    "maxMiles": 8,
+    "goal": "long_term",
+    "free": [
+      "fri_eve",
+      "mon_eve",
+      "tue_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:age:38-46"
+    ],
+    "interests": [
+      "parenting",
+      "volunteering"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0192/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67019,
+      "sha256": "b57dc9c0afbf44ff3f9b7b97221b8b4873fc80aec291cc3a72a4eeccfda90ebc"
+    },
+    {
+      "path": "../images/sf-0192/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 89932,
+      "sha256": "2472eedaec193606620a3907ca9e0ccf27eaa5b62d75ecf49247c4c3e0ba8e1e"
+    },
+    {
+      "path": "../images/sf-0192/03.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 75687,
+      "sha256": "9cde5cda7d1d85224de17502f3337351dfe5e27bfa7d565e1a01be96e6ce6e04"
+    },
+    {
+      "path": "../images/sf-0192/04.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 75884,
+      "sha256": "e0716542074e8e16921d8364127db46e4b9bd2413ec253732d28ce9f0f4d1e5f"
+    }
+  ]
+}

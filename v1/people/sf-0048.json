@@ -1,0 +1,501 @@
+{
+  "synthetic": true,
+  "id": "sf-0048",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0048",
+    "name": "Lumen Peraarez",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0029",
+    "joinedAt": 1786842000000,
+    "age": 41,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Japantown",
+      "occupation": "food and ceramics writer",
+      "bio": "I write about food and ceramics in Japantown. The best story I've heard lately was from a kid explaining exactly why soup tastes better in the chipped blue bowl.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "Need a Thursday dinner plan for six. Japantown area. 7pm. No loud venues."
+        ]
+      },
+      "contact": {
+        "phone": "+1-628-555-0123",
+        "email": "member+sf-0048@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 10,
+      "birth": {
+        "date": "1985-04-24",
+        "localTime": "19:31",
+        "timeZone": "America/Chicago",
+        "city": "Austin, TX",
+        "latitude": 30.27,
+        "longitude": -97.74,
+        "utc": "1985-04-25T01:31:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Scorpio",
+        "sunLongitude": 34.7986,
+        "ascendantLongitude": 221.3172
+      },
+      "detail": {
+        "background": "Lumen, 41, in San Francisco. Works as food and ceramics writer. Into parenting.",
+        "personality": {
+          "motivation": "Little rituals matter to me, especially the ones I can keep on a busy week.",
+          "firstImpression": "I usually start with one question and stay with the answer for a while."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like figuring things out with someone who's also learning.",
+            "facetId": "sf-0048:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Japantown",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94115"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0048:f00",
+      "memberId": "sf-0048",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1786842000000,
+      "source": "chat",
+      "observedAt": 1786842000000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0048:f01",
+      "memberId": "sf-0048",
+      "kind": "boundary",
+      "value": "No romantic setups unless I ask.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786842000000,
+      "source": "chat",
+      "observedAt": 1788685488000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0048:f02",
+      "memberId": "sf-0048",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 36-49",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:36-49"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786842000000,
+      "source": "chat",
+      "observedAt": 1790528976000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0048:f03",
+      "memberId": "sf-0048",
+      "kind": "fact",
+      "value": "works as food and ceramics writer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786842000000,
+      "source": "chat",
+      "observedAt": 1787390063999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0048:interview:01",
+      "memberId": "sf-0048",
+      "kind": "trait",
+      "value": "I like figuring things out with someone who's also learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0048:i0",
+      "memberId": "sf-0048",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790557200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0048",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Japantown"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0048",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786842000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0048",
+      "type": "knows",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1786842000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0048",
+      "to": "sf-0113",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791684000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0048",
+      "type": "vouched_for",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1786842000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0048",
+    "name": "Lumen Peraarez",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "sf:arts",
+    "routine": {
+      "wake": 9,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        4
+      ],
+      "homeArea": "Japantown",
+      "workArea": "Japantown"
+    },
+    "relationships": [
+      {
+        "to": "sf-0029",
+        "type": "friend",
+        "closeness": 0.6
+      },
+      {
+        "to": "sf-0113",
+        "type": "friend",
+        "closeness": 0.7
+      }
+    ],
+    "hidden": {
+      "trueAge": 41,
+      "interests": [
+        "parenting",
+        "gardening",
+        "ceramics",
+        "wine"
+      ],
+      "skills": [
+        "pottery_wheel",
+        "hosting"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.5,
+          "lapsesAt": 1815613257156
+        },
+        {
+          "id": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "strength": 0.69,
+          "lapsesAt": 1788474970520
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.68,
+          "lapsesAt": 1795539152218
+        }
+      ],
+      "boundaries": [
+        "no early mornings",
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          36,
+          49
+        ]
+      },
+      "socialEnergy": 0.21806751203336158,
+      "preferredGroupSize": 2,
+      "capacity": 0.35371851513951336,
+      "responsiveness": {
+        "latencyMedianMin": 99,
+        "latencySigma": 1,
+        "ignoreProb": 0.155385387928589
+      },
+      "verbosity": 0.39191786354841374,
+      "style": "terse",
+      "flakiness": 0.10021856002214247,
+      "honesty": 0.8601671272539534,
+      "openness": 0.5103918832711355,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "parenting",
+        "gardening",
+        "ceramics",
+        "wine"
+      ],
+      "statedSkills": [
+        "pottery_wheel",
+        "hosting"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1787965200000
+        },
+        {
+          "desireId": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "statedAt": 1787619600000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1787533200000
+        }
+      ],
+      "claimedAge": 41,
+      "bio": "Lumen writes about seasonal SF cooking and keeps a small, crowded kitchen table in Japantown. She throws mugs on weekends and plans guest dinners around natural wine, quiet rooms, and one good conversation. She favors four or five people at the table.",
+      "voiceSample": "Need a Thursday dinner plan for six. Japantown area. 7pm. No loud venues."
+    },
+    "personaTexture": {
+      "occupation": "food and ceramics writer",
+      "routine": "Her week starts around 9 and ends around 11. Weekdays are for writing, garden prep, and household dinners; Sundays and Thursdays are open for hosting or a short walk near Japantown.",
+      "availability": "Sun/Thu after 5, late mornings sometimes",
+      "voiceSamples": [
+        "Need a Thursday dinner plan for six. Japantown area. 7pm. No loud venues.",
+        "Make a natural wine shortlist for a clay-studio dinner. Five bottles. Low-intervention only.",
+        "Find a tiny pottery open evening near Japantown. Start after 7. Four seats max."
+      ],
+      "offers": [
+        "I'll host a quiet dinner for six.",
+        "I'll share a seasonal garden list.",
+        "I'll help plan a natural wine pairing for one tiny group."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 10,
+        "interests": [
+          "parenting"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0048",
+    "trueAge": 41,
+    "birth": {
+      "date": "1985-04-24",
+      "localTime": "19:31",
+      "timeZone": "America/Chicago",
+      "city": "Austin, TX",
+      "latitude": 30.27,
+      "longitude": -97.74,
+      "utc": "1985-04-25T01:31:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Scorpio",
+      "sunLongitude": 34.7986,
+      "ascendantLongitude": 221.3172
+    }
+  },
+  "dating": {
+    "memberId": "sf-0048",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "zip:94115",
+    "maxMiles": 15,
+    "goal": "long_term",
+    "free": [
+      "fri_eve",
+      "mon_eve",
+      "thu_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:36-49"
+    ],
+    "interests": []
+  },
+  "images": [
+    {
+      "path": "../images/sf-0048/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 72738,
+      "sha256": "a687a8ad2f4365ac47d4c86e120766e95aa4237a3e23d5ef2720e66db4260285"
+    },
+    {
+      "path": "../images/sf-0048/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 66858,
+      "sha256": "a32821776f3c0e99218d190cf32bbb6f0e8a1d0bb184a5ae3a710ea6d8686951"
+    },
+    {
+      "path": "../images/sf-0048/03.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 84041,
+      "sha256": "a73dadeac3c46be891b373b7b1c84a179efb0c09dd4c960bda34226a6e3a1614"
+    }
+  ]
+}

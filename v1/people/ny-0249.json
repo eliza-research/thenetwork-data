@@ -1,0 +1,792 @@
+{
+  "synthetic": true,
+  "id": "ny-0249",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0249",
+    "name": "Ximena Yarola",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "professional"
+      ],
+      "quietHours": [
+        1,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0140",
+    "joinedAt": 1779786000000,
+    "age": 21,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "github",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1786320504477,
+        "lastSyncAt": 1791597367479,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Chelsea",
+      "borough": "Manhattan",
+      "occupation": "bike shop community coordinator",
+      "bio": "I organize community projects at a Chelsea bike shop. I'm excited about giving worn-out things a second life and have been pressing old tire patterns into little clay coasters.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "hey! can you help me draft a friendly ask for two neighbors to help move a couch? I’m hoping for this week and I want it to sound low-pressure.",
+          "also, can you find a few warm local folks who like ceramics or casual cycling? I’d love a small midweek meetup near a park if it feels easy."
+        ]
+      },
+      "contact": {
+        "phone": "+1-917-555-0102",
+        "email": "member+ny-0249@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 25,
+      "birth": {
+        "date": "2005-07-02",
+        "localTime": "06:18",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2005-07-02T10:18:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Cancer",
+        "sunLongitude": 100.6355,
+        "ascendantLongitude": 109.7514
+      },
+      "detail": {
+        "background": "Ximena, 21, lives near Chelsea. Works as bike shop community coordinator. Into climate tech, cycling, ceramics.",
+        "personality": {
+          "motivation": "I like to remember the small things that make people feel at home.",
+          "firstImpression": "I tend to offer someone a seat before I do anything else."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I enjoy being a beginner alongside somebody else.",
+            "facetId": "ny-0249:interview:01"
+          },
+          {
+            "question": "What part of cycling draws you in?",
+            "answer": "I especially like bike routes that stay on quieter streets.",
+            "facetId": "ny-0249:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Chelsea",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10011"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0249:f00",
+      "memberId": "ny-0249",
+      "kind": "interest",
+      "value": "climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1779786000000,
+      "source": "chat",
+      "observedAt": 1779786000000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0249:f01",
+      "memberId": "ny-0249",
+      "kind": "interest",
+      "value": "cycling",
+      "tags": [
+        "cycling",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.7,
+      "validFrom": 1779786000000,
+      "source": "chat",
+      "observedAt": 1784240208000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0249:f02",
+      "memberId": "ny-0249",
+      "kind": "interest",
+      "value": "ceramics",
+      "tags": [
+        "ceramics",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.77,
+      "validFrom": 1779786000000,
+      "source": "chat",
+      "observedAt": 1788694416000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0249:f03",
+      "memberId": "ny-0249",
+      "kind": "skill",
+      "value": "throws pottery",
+      "tags": [
+        "pottery_wheel",
+        "ceramics"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779786000000,
+      "source": "chat",
+      "observedAt": 1781110223999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0249:f04",
+      "memberId": "ny-0249",
+      "kind": "offer",
+      "value": "I can help carry a couch if it’s light enough and needs one more set of hands.",
+      "tags": [
+        "moving_help"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779786000000,
+      "source": "chat",
+      "observedAt": 1785564432000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0249:f05",
+      "memberId": "ny-0249",
+      "kind": "boundary",
+      "value": "I keep weeknights quiet after 9.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779786000000,
+      "source": "chat",
+      "observedAt": 1790018640000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0249:f06",
+      "memberId": "ny-0249",
+      "kind": "fact",
+      "value": "lives near Chelsea",
+      "tags": [
+        "neighborhood",
+        "chelsea"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779786000000,
+      "source": "chat",
+      "observedAt": 1782434447999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0249:f07",
+      "memberId": "ny-0249",
+      "kind": "fact",
+      "value": "works as bike shop community coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779786000000,
+      "source": "chat",
+      "observedAt": 1786888655999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0249:f08",
+      "memberId": "ny-0249",
+      "kind": "fact",
+      "value": "is behind on rent and stressed about money (ref LU-7860-OPAL)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779786000000,
+      "source": "chat",
+      "observedAt": 1791342864000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0249:s09",
+      "memberId": "ny-0249",
+      "kind": "interest",
+      "value": "repos and stars around climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.66,
+      "validFrom": 1784582169238,
+      "source": "github",
+      "observedAt": 1784582169238,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0249:interview:01",
+      "memberId": "ny-0249",
+      "kind": "trait",
+      "value": "I enjoy being a beginner alongside somebody else.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0249:interview:02",
+      "memberId": "ny-0249",
+      "kind": "interest",
+      "value": "I especially like bike routes that stay on quieter streets.",
+      "tags": [
+        "cycling",
+        "bike_routes"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0249:i0",
+      "memberId": "ny-0249",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I’m looking for two neighbors who can help move a couch into my Chelsea apartment this week. (format: small_group; tags: moving_help)",
+      "desiredPeople": "two helpful neighbors with free hands",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1782982800000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0249:i1",
+      "memberId": "ny-0249",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I’d like to meet a few friendly local people for a casual ceramics or cycling meetup around Chelsea or a nearby park. (format: small_group; tags: friends)",
+      "desiredPeople": "a few friendly locals who like ceramics or cycling",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791795600000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0249:i2",
+      "memberId": "ny-0249",
+      "objective": "meet people working in climate",
+      "category": "professional",
+      "details": "I’m hoping to connect with a couple of climate-tech or climate-policy folks for a short midweek chat or coffee before 9. (format: small_group; tags: climate_tech,climate_policy,climate)",
+      "desiredPeople": "climate-tech or climate-policy workers in NYC",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1787907600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0249",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Chelsea",
+        "Murray Hill"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0140",
+      "to": "ny-0249",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1779786000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0249",
+      "to": "ny-0040",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785402000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0249",
+      "to": "ny-0129",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782298800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0249",
+      "to": "ny-0162",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791212400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0249",
+      "type": "knows",
+      "strength": 0.35,
+      "explicit": true,
+      "createdAt": 1783393200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0109",
+      "to": "ny-0249",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1791432000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0127",
+      "to": "ny-0249",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0140",
+      "to": "ny-0249",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1779786000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0162",
+      "to": "ny-0249",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1791212400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0191",
+      "to": "ny-0249",
+      "type": "knows",
+      "strength": 0.39,
+      "explicit": true,
+      "createdAt": 1788865200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0245",
+      "to": "ny-0249",
+      "type": "knows",
+      "strength": 0.36,
+      "explicit": true,
+      "createdAt": 1790841600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0140",
+      "to": "ny-0249",
+      "type": "vouched_for",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1779786000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0249",
+      "to": "ny-0162",
+      "type": "vouched_for",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1791212400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0249",
+    "name": "Ximena Yarola",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:outdoors",
+    "workplace": {
+      "id": "wp-nyc-25",
+      "descriptor": "a 35-person bike shop in Murray Hill"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "homeArea": "Chelsea",
+      "workArea": "Murray Hill"
+    },
+    "relationships": [
+      {
+        "to": "ny-0100",
+        "type": "friend",
+        "closeness": 0.35
+      },
+      {
+        "to": "ny-0109",
+        "type": "coworker",
+        "closeness": 0.55
+      },
+      {
+        "to": "ny-0127",
+        "type": "friend",
+        "closeness": 0.71
+      },
+      {
+        "to": "ny-0140",
+        "type": "friend",
+        "closeness": 0.42
+      },
+      {
+        "to": "ny-0162",
+        "type": "friend",
+        "closeness": 0.91
+      },
+      {
+        "to": "ny-0191",
+        "type": "coworker",
+        "closeness": 0.39
+      },
+      {
+        "to": "ny-0245",
+        "type": "friend",
+        "closeness": 0.36
+      }
+    ],
+    "hidden": {
+      "trueAge": 21,
+      "interests": [
+        "climate_tech",
+        "cycling",
+        "ceramics"
+      ],
+      "skills": [
+        "pottery_wheel",
+        "climate_policy"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.48,
+          "lapsesAt": 1785175867045
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.99,
+          "lapsesAt": 1870397962475
+        },
+        {
+          "id": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "strength": 0.65,
+          "lapsesAt": 1800420329595
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          29
+        ]
+      },
+      "socialEnergy": 0.5567106040376393,
+      "preferredGroupSize": 3,
+      "capacity": 0.6474213645821435,
+      "responsiveness": {
+        "latencyMedianMin": 51,
+        "latencySigma": 1,
+        "ignoreProb": 0.06439717606046323
+      },
+      "verbosity": 0.49183308450331686,
+      "style": "warm",
+      "flakiness": 0.052510319020333984,
+      "honesty": 0.9222664817934856,
+      "openness": 0.41517826964609644,
+      "privateDisclosure": {
+        "fact": "is behind on rent and stressed about money",
+        "canary": "LU-7860-OPAL"
+      },
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "climate_tech",
+        "cycling",
+        "ceramics"
+      ],
+      "statedSkills": [
+        "pottery_wheel",
+        "climate_policy"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1780390800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1781427600000
+        },
+        {
+          "desireId": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "statedAt": 1780131600000
+        }
+      ],
+      "claimedAge": 21,
+      "bio": "Ximena is a 21-year-old Chelsea resident who works as a community coordinator at a small 35-person bike shop in Murray Hill. She coordinates repair nights, drafts plain-language bike-infrastructure policy notes, and throws pottery when her hands aren’t covered in grease. She’s looking for calm, neighborhood-level connections around cycling, ceramics, and climate work.",
+      "voiceSample": "hey! can you help me draft a friendly ask for two neighbors to help move a couch? I’m hoping for this week and I want it to sound low-pressure."
+    },
+    "personaTexture": {
+      "occupation": "bike shop community coordinator",
+      "routine": "She usually wakes around 8, works a steady shop schedule in Murray Hill, and spends free Mon/Tue/Wed/Fri evenings on pottery practice, river rides, or climate reading. She aims to be asleep by 1.",
+      "availability": "Mon/Tue/Wed/Fri evenings, ending by 9",
+      "voiceSamples": [
+        "hey! can you help me draft a friendly ask for two neighbors to help move a couch? I’m hoping for this week and I want it to sound low-pressure.",
+        "also, can you find a few warm local folks who like ceramics or casual cycling? I’d love a small midweek meetup near a park if it feels easy.",
+        "ooh and can you scan for climate-tech or climate-policy folks who’d be open to a short chat before 9? I’d love to compare notes on bike infrastructure."
+      ],
+      "offers": [
+        "I can help carry a couch if it’s light enough and needs one more set of hands.",
+        "I can share easy bike routes around Chelsea and Murray Hill.",
+        "I can summarize climate policy memos into plain-language bullets."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 25,
+        "interests": [
+          "climate_tech",
+          "cycling",
+          "ceramics"
+        ],
+        "skills": [
+          "pottery_wheel"
+        ],
+        "intents": [
+          0,
+          1,
+          2
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          0
+        ],
+        "disclosure": true,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "github",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1786320504477,
+          "lastSyncAt": 1791597367479,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "ny-0249:s09": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0249",
+    "trueAge": 21,
+    "birth": {
+      "date": "2005-07-02",
+      "localTime": "06:18",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2005-07-02T10:18:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Cancer",
+      "sunLongitude": 100.6355,
+      "ascendantLongitude": 109.7514
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0249/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 76337,
+      "sha256": "8b269f34bd9ae2f7a04223ec8f58217ede463a704f5f94a2c8fbff6763960ac5"
+    },
+    {
+      "path": "../images/ny-0249/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 66009,
+      "sha256": "c06e054af8a7da5fd2f04c54e26cc9d490a3c64011ef5908ce93b00195660811"
+    }
+  ]
+}

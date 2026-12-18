@@ -1,0 +1,392 @@
+{
+  "synthetic": true,
+  "id": "ny-0167",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0167",
+    "name": "Ha-eun Wenarez",
+    "homeCity": "nyc",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        21,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0209",
+    "joinedAt": 1787547600000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Tribeca",
+      "borough": "Manhattan",
+      "bio": "I have a favorite spot in Tribeca where you can see the sky reflected in three buildings at once. I stop there when my day needs a little extra breathing room.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-212-555-0111",
+        "email": "member+ny-0167@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 1,
+      "birth": {
+        "date": "1997-07-18",
+        "localTime": "01:43",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1997-07-18T05:43:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Taurus",
+        "sunLongitude": 115.6473,
+        "ascendantLongitude": 58.0409
+      },
+      "detail": {
+        "background": "Ha-eun, 29, in New York City. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "I like having small traditions to pass along.",
+          "firstImpression": "People tell me I sound calm even when I'm a little nervous."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "Coming back to the same place each week helps me settle in.",
+            "facetId": "ny-0167:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Tribeca",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10013"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0167:interview:01",
+      "memberId": "ny-0167",
+      "kind": "trait",
+      "value": "Coming back to the same place each week helps me settle in.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0167",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Tribeca"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0167",
+      "to": "ny-0150",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791313200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0209",
+      "to": "ny-0167",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787547600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0150",
+      "to": "ny-0167",
+      "type": "knows",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1791313200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0167",
+      "to": "ny-0209",
+      "type": "knows",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1787547600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0167",
+      "to": "ny-0238",
+      "type": "knows",
+      "strength": 0.9,
+      "explicit": true,
+      "createdAt": 1787547600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0209",
+      "to": "ny-0167",
+      "type": "vouched_for",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1787547600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0167",
+    "name": "Ha-eun Wenarez",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "woman",
+    "community": "nyc:family",
+    "routine": {
+      "wake": 6,
+      "sleep": 21,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        5
+      ],
+      "homeArea": "Tribeca",
+      "workArea": "Tribeca"
+    },
+    "relationships": [
+      {
+        "to": "ny-0150",
+        "type": "friend",
+        "closeness": 0.63
+      },
+      {
+        "to": "ny-0209",
+        "type": "friend",
+        "closeness": 0.81
+      },
+      {
+        "to": "ny-0238",
+        "type": "friend",
+        "closeness": 0.9
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "rock_music",
+        "dancing",
+        "sailing",
+        "coffee",
+        "parenting",
+        "ai"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.79,
+          "lapsesAt": 1838112865185
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.57,
+          "lapsesAt": 1796102783786
+        },
+        {
+          "id": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "strength": 0.67,
+          "lapsesAt": 1803751203188
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          25,
+          36
+        ]
+      },
+      "socialEnergy": 0.4365165249726625,
+      "preferredGroupSize": 3,
+      "capacity": 0.12501634585886895,
+      "responsiveness": {
+        "latencyMedianMin": 171,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.18280307095650677
+      },
+      "verbosity": 0.43358047410161193,
+      "style": "warm",
+      "flakiness": 0.16088341498569883,
+      "honesty": 0.8677666081930511,
+      "openness": 0.45801973554822534,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "rock_music",
+        "dancing",
+        "sailing",
+        "coffee",
+        "parenting",
+        "ai"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1787720400000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1788584400000
+        },
+        {
+          "desireId": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "statedAt": 1789275600000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Ha-eun lives in Tribeca near Hudson River Park and coordinates family art mornings at a small neighborhood center. She keeps her week running with strong cortados and quick messages to her AI helper. On clear weekends she looks forward to short sails and loud rock playlists.",
+      "voiceSample": "Hey! Can you remind me at 6:10 to grab the couch blanket before drop-off?"
+    },
+    "personaTexture": {
+      "occupation": "community programs coordinator",
+      "routine": "Her days run from 6am wake-up to 9pm sleep, with weekday evenings mostly dinners, baths, and bedtime. Friday is her rare open evening, so she usually texts around 7 or takes a short walk by the river.",
+      "availability": "Friday evenings after 7; brief weekday texts around 6am or before 6pm",
+      "voiceSamples": [
+        "Hey! Can you remind me at 6:10 to grab the couch blanket before drop-off?",
+        "Could you check if the Hudson path is clear for a quick walk tomorrow?",
+        "Thanks! Can you draft a short, warm ask for a senior AI mentor to chat 20 min Friday?"
+      ],
+      "offers": [
+        "I can be a second pair of hands for a short couch move on a weekend.",
+        "I can help plan a parent-friendly evening near a public park.",
+        "I can share a short rock dance playlist and swap simple ML learning questions."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 1,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0167",
+    "trueAge": 29,
+    "birth": {
+      "date": "1997-07-18",
+      "localTime": "01:43",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1997-07-18T05:43:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Taurus",
+      "sunLongitude": 115.6473,
+      "ascendantLongitude": 58.0409
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0167/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 60776,
+      "sha256": "fa4f7477e6543da1f140e499c6a8c58daa99fa1a9515b6b555c28153398cb922"
+    }
+  ]
+}

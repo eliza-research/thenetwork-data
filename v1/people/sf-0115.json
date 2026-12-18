@@ -1,0 +1,414 @@
+{
+  "synthetic": true,
+  "id": "sf-0115",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0115",
+    "name": "Viktor Iloski",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0165",
+    "joinedAt": 1780588800000,
+    "age": 18,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Cole Valley",
+      "bio": "I live in Cole Valley. I have recently started keeping a record of the trees on my block, with a small drawing of each leaf beside the date I found it.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-628-555-0198",
+        "email": "member+sf-0115@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 2,
+      "birth": {
+        "date": "2008-08-12",
+        "localTime": "01:06",
+        "timeZone": "America/Los_Angeles",
+        "city": "Los Angeles, CA",
+        "latitude": 34.05,
+        "longitude": -118.24,
+        "utc": "2008-08-12T08:06:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Gemini",
+        "sunLongitude": 139.9841,
+        "ascendantLongitude": 71.9368
+      },
+      "detail": {
+        "background": "Viktor, 18, in San Francisco.",
+        "personality": {
+          "motivation": "I take silly creative challenges surprisingly seriously.",
+          "firstImpression": "I start by asking a few questions and sometimes forget to introduce myself."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I find it easier to talk when my hands have something to do.",
+            "facetId": "sf-0115:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Cole Valley",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94117"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0115:interview:01",
+      "memberId": "sf-0115",
+      "kind": "trait",
+      "value": "I find it easier to talk when my hands have something to do.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0115:i0",
+      "memberId": "sf-0115",
+      "objective": "find something fun to do on weekends",
+      "category": "hobby",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1787068800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0115",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Cole Valley",
+        "Hayes Valley"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0115",
+      "to": "sf-0112",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788732000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0115",
+      "to": "sf-0238",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783242000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0165",
+      "to": "sf-0115",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1780588800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0112",
+      "to": "sf-0115",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1788732000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0115",
+      "to": "sf-0165",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1780588800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0115",
+      "to": "sf-0246",
+      "type": "knows",
+      "strength": 0.9,
+      "explicit": true,
+      "createdAt": 1780588800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0115",
+      "to": "sf-0112",
+      "type": "vouched_for",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1788732000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0115",
+    "name": "Viktor Iloski",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "man",
+    "community": "sf:ideas_civic",
+    "routine": {
+      "wake": 9,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        3,
+        6
+      ],
+      "homeArea": "Cole Valley",
+      "workArea": "Hayes Valley"
+    },
+    "relationships": [
+      {
+        "to": "sf-0112",
+        "type": "friend",
+        "closeness": 0.62
+      },
+      {
+        "to": "sf-0165",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "sf-0246",
+        "type": "friend",
+        "closeness": 0.9
+      }
+    ],
+    "hidden": {
+      "trueAge": 18,
+      "interests": [
+        "rock_music",
+        "books",
+        "climate_tech",
+        "writing",
+        "ai",
+        "film"
+      ],
+      "skills": [
+        "bass",
+        "climate_policy"
+      ],
+      "desires": [
+        {
+          "id": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "strength": 0.69,
+          "lapsesAt": 1788280388568
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          18,
+          26
+        ]
+      },
+      "socialEnergy": 0.36354701307229587,
+      "preferredGroupSize": 2,
+      "capacity": 0.5658584092549042,
+      "responsiveness": {
+        "latencyMedianMin": 132,
+        "latencySigma": 1,
+        "ignoreProb": 0.10106399272476124
+      },
+      "verbosity": 0.4250974462256961,
+      "style": "formal",
+      "flakiness": 0.08850911485164642,
+      "honesty": 0.965983993827831,
+      "openness": 0.5707986862729858,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "rock_music",
+        "books",
+        "climate_tech",
+        "writing",
+        "ai",
+        "film"
+      ],
+      "statedSkills": [
+        "bass",
+        "climate_policy"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "statedAt": 1781884800000
+        }
+      ],
+      "claimedAge": 18,
+      "bio": "Viktor is an 18-year-old climate policy research intern from Cole Valley who often walks through the Presidio for evening reading sessions. He plays bass in small practice settings and writes fiction between work, climate-tech research, and film study.",
+      "voiceSample": "Please outline three ways I could recruit a drummer and a guitarist for a small rock band without using public platforms."
+    },
+    "personaTexture": {
+      "occupation": "Climate policy research intern",
+      "routine": "Viktor usually keeps a late morning start with climate policy work during weekdays, then reserves Sunday, Tuesday, Wednesday, and Saturday evenings for bass practice, reading, or film.",
+      "availability": "Sunday, Tuesday, Wednesday, and Saturday evenings after 7",
+      "voiceSamples": [
+        "Please outline three ways I could recruit a drummer and a guitarist for a small rock band without using public platforms.",
+        "Could you create a weekly rehearsal schedule for Sunday, Tuesday, Wednesday, and Saturday evenings, assuming I wake around 9 a.m. and sleep around 11 p.m.?",
+        "Would you summarize two climate policy topics and two science-fiction themes that might mix well into short band lyrics?"
+      ],
+      "offers": [
+        "I can share bass exercises and simple song structures.",
+        "I can help organize a small, private rehearsal plan.",
+        "I can recommend climate-tech reading and film titles for group discussion."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 2,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0115",
+    "trueAge": 18,
+    "birth": {
+      "date": "2008-08-12",
+      "localTime": "01:06",
+      "timeZone": "America/Los_Angeles",
+      "city": "Los Angeles, CA",
+      "latitude": 34.05,
+      "longitude": -118.24,
+      "utc": "2008-08-12T08:06:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Gemini",
+      "sunLongitude": 139.9841,
+      "ascendantLongitude": 71.9368
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0115/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 58878,
+      "sha256": "c759d7893b7bd2b6861cb147b94c5075dc2bb1134278532444f42260bac79d4c"
+    },
+    {
+      "path": "../images/sf-0115/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 73171,
+      "sha256": "fcb90adbcd32eebb4fddf5ccdc88093de7ffc9f5d4db9203a4962f8412105e06"
+    },
+    {
+      "path": "../images/sf-0115/03.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 73074,
+      "sha256": "bb05cc2a3490298c2c515ba6850cecc32c0bf74ab4e2c171c03dd21546c71914"
+    }
+  ]
+}

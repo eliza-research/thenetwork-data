@@ -1,0 +1,685 @@
+{
+  "synthetic": true,
+  "id": "ny-0202",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0202",
+    "name": "Gulnara Peraero",
+    "homeCity": "nyc",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0241",
+    "joinedAt": 1784721600000,
+    "age": 25,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Red Hook",
+      "borough": "Brooklyn",
+      "occupation": "Machine-learning engineer and mock-interview coach",
+      "bio": "I work in machine learning and coach people through practice interviews in Red Hook. A good board game is my favorite way to discover how somebody thinks under a little pressure.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey can you help me map couch-move help? i need someone local who can carry stuff before 9pm, preferably today or tomorrow. i also said yes to a 5pm meditation thing and maybe a board game after? keep the ask warm but not too much, and please don’t make it sound dramatic",
+          "can you draft 3 versions of a text to ask for couch help? one calm and practical, one a little playful, and one super short. i’m in red hook, i’m flexible on timing as long as it’s not after 9 on a weeknight, and i do not want a bar plan lol. also i like when the message has a clear time window and "
+        ]
+      },
+      "routine": "Weeknights she wakes around 6am for meditation, work, and a quick walk near the water, then keeps Wed and Fri evenings open until 9. She usually sleeps around 1am, with a little time left for gardening, board games, or pickleball.",
+      "availability": "Wed/Fri evenings before 9, weekday mornings after 6",
+      "contact": {
+        "phone": "+1-917-555-0135",
+        "email": "member+ny-0202@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 27,
+      "birth": {
+        "date": "2001-06-17",
+        "localTime": "18:56",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "2001-06-18T01:56:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Sagittarius",
+        "sunLongitude": 86.9166,
+        "ascendantLongitude": 247.0326
+      },
+      "detail": {
+        "background": "Gulnara, 25, lives near Red Hook. Works as Machine-learning engineer and mock-interview coach. Into board games, philosophy, meditation.",
+        "personality": {
+          "motivation": "Learning a little about something completely unfamiliar wakes me up.",
+          "firstImpression": "I'm apt to ask about the most interesting thing you saw on the way over."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I tend to get into the details of one topic at a time.",
+            "facetId": "ny-0202:interview:01"
+          },
+          {
+            "question": "What part of philosophy draws you in?",
+            "answer": "I'm curious about ethical puzzles that come up in ordinary life.",
+            "facetId": "ny-0202:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Red Hook",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11231"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0202:f00",
+      "memberId": "ny-0202",
+      "kind": "interest",
+      "value": "board games",
+      "tags": [
+        "board_games",
+        "play"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1784721600000,
+      "source": "chat",
+      "observedAt": 1784721600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0202:f01",
+      "memberId": "ny-0202",
+      "kind": "interest",
+      "value": "philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1784721600000,
+      "source": "chat",
+      "observedAt": 1787349636000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0202:f02",
+      "memberId": "ny-0202",
+      "kind": "interest",
+      "value": "meditation",
+      "tags": [
+        "meditation",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.94,
+      "validFrom": 1784721600000,
+      "source": "chat",
+      "observedAt": 1789977672000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0202:f03",
+      "memberId": "ny-0202",
+      "kind": "skill",
+      "value": "does mock interviews",
+      "tags": [
+        "interview_practice",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784721600000,
+      "source": "chat",
+      "observedAt": 1785502907999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0202:f04",
+      "memberId": "ny-0202",
+      "kind": "skill",
+      "value": "ML engineer",
+      "tags": [
+        "ml_engineering",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784721600000,
+      "source": "chat",
+      "observedAt": 1788130944000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0202:f05",
+      "memberId": "ny-0202",
+      "kind": "offer",
+      "value": "I can do a 20-minute mock interview and send follow-up notes",
+      "tags": [
+        "interview_practice"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784721600000,
+      "source": "chat",
+      "observedAt": 1790758980000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0202:f06",
+      "memberId": "ny-0202",
+      "kind": "boundary",
+      "value": "I’m not into bars or heavy drinking.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784721600000,
+      "source": "chat",
+      "observedAt": 1786284215999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0202:f07",
+      "memberId": "ny-0202",
+      "kind": "boundary",
+      "value": "I’m not meeting after 9pm on weeknights.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784721600000,
+      "source": "chat",
+      "observedAt": 1788912251999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0202:f08",
+      "memberId": "ny-0202",
+      "kind": "fact",
+      "value": "lives near Red Hook",
+      "tags": [
+        "neighborhood",
+        "red_hook"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784721600000,
+      "source": "chat",
+      "observedAt": 1791540288000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0202:f09",
+      "memberId": "ny-0202",
+      "kind": "fact",
+      "value": "works as Machine-learning engineer and mock-interview coach",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784721600000,
+      "source": "chat",
+      "observedAt": 1787065524000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0202:f10",
+      "memberId": "ny-0202",
+      "kind": "availability_pattern",
+      "value": "Wed/Fri evenings before 9, weekday mornings after 6",
+      "tags": [
+        "evening:wed",
+        "evening:fri",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784721600000,
+      "source": "chat",
+      "observedAt": 1789693560000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0202:interview:01",
+      "memberId": "ny-0202",
+      "kind": "trait",
+      "value": "I tend to get into the details of one topic at a time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0202:interview:02",
+      "memberId": "ny-0202",
+      "kind": "interest",
+      "value": "I'm curious about ethical puzzles that come up in ordinary life.",
+      "tags": [
+        "philosophy",
+        "everyday_ethics"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0202:i0",
+      "memberId": "ny-0202",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need one or two reliable people to help me move my couch in Red Hook this week, ideally before 9pm on a weekday. (format: small_group; tags: moving_help)",
+      "desiredPeople": "steady local help who’s comfortable carrying furniture and keeping things easy",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1788177600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0202",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Red Hook",
+        "DUMBO"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0241",
+      "to": "ny-0202",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784721600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0056",
+      "to": "ny-0202",
+      "type": "knows",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1784721600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0089",
+      "to": "ny-0202",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1791068400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0125",
+      "to": "ny-0202",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1791558000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0138",
+      "to": "ny-0202",
+      "type": "knows",
+      "strength": 0.97,
+      "explicit": true,
+      "createdAt": 1784721600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0202",
+      "to": "ny-0219",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1784721600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0202",
+      "to": "ny-0223",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1784721600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0202",
+      "to": "ny-0248",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1784721600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0241",
+      "to": "ny-0202",
+      "type": "vouched_for",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1784721600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0202",
+    "name": "Gulnara Peraero",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "very_active",
+    "gender": "woman",
+    "community": "nyc:sports_games",
+    "routine": {
+      "wake": 6,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        5
+      ],
+      "homeArea": "Red Hook",
+      "workArea": "DUMBO"
+    },
+    "relationships": [
+      {
+        "to": "ny-0056",
+        "type": "friend",
+        "closeness": 0.92
+      },
+      {
+        "to": "ny-0089",
+        "type": "friend",
+        "closeness": 0.91
+      },
+      {
+        "to": "ny-0125",
+        "type": "friend",
+        "closeness": 0.73
+      },
+      {
+        "to": "ny-0138",
+        "type": "friend",
+        "closeness": 0.97
+      },
+      {
+        "to": "ny-0219",
+        "type": "friend",
+        "closeness": 0.73
+      },
+      {
+        "to": "ny-0223",
+        "type": "friend",
+        "closeness": 0.53
+      },
+      {
+        "to": "ny-0248",
+        "type": "friend",
+        "closeness": 0.44
+      }
+    ],
+    "hidden": {
+      "trueAge": 25,
+      "interests": [
+        "board_games",
+        "philosophy",
+        "meditation",
+        "gardening",
+        "ai",
+        "pickleball"
+      ],
+      "skills": [
+        "interview_practice",
+        "ml_engineering"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.51,
+          "lapsesAt": 1789528804500
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking",
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          21,
+          34
+        ]
+      },
+      "socialEnergy": 0.7399987692636782,
+      "preferredGroupSize": 4,
+      "capacity": 0.7853149076730257,
+      "responsiveness": {
+        "latencyMedianMin": 11,
+        "latencySigma": 0.8,
+        "ignoreProb": 0
+      },
+      "verbosity": 0.7294053976706926,
+      "style": "chatty",
+      "flakiness": 0.0828004197401083,
+      "honesty": 0.8854432848165743,
+      "openness": 0.6632222986046029,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "board_games",
+        "philosophy",
+        "meditation",
+        "gardening",
+        "ai",
+        "pickleball"
+      ],
+      "statedSkills": [
+        "interview_practice",
+        "ml_engineering"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1785585600000
+        }
+      ],
+      "claimedAge": 25,
+      "bio": "Gulnara Peraero, 25, is a Red Hook–based machine-learning engineer who also does mock interviews for people preparing for tech conversations. She keeps a small basil and mint garden by her door and is always up for a spontaneous board-game or pickleball stop. Her messages are friendly, a little stream-of-conscious, and usually end with a quick plan or a playful question.",
+      "voiceSample": "hey can you help me map couch-move help? i need someone local who can carry stuff before 9pm, preferably today or tomorrow. i also said yes to a 5pm meditation thing and maybe a board game after? keep the ask warm but not too much, and please don’t make it sound dramatic"
+    },
+    "personaTexture": {
+      "occupation": "Machine-learning engineer and mock-interview coach",
+      "routine": "Weeknights she wakes around 6am for meditation, work, and a quick walk near the water, then keeps Wed and Fri evenings open until 9. She usually sleeps around 1am, with a little time left for gardening, board games, or pickleball.",
+      "availability": "Wed/Fri evenings before 9, weekday mornings after 6",
+      "voiceSamples": [
+        "hey can you help me map couch-move help? i need someone local who can carry stuff before 9pm, preferably today or tomorrow. i also said yes to a 5pm meditation thing and maybe a board game after? keep the ask warm but not too much, and please don’t make it sound dramatic",
+        "can you draft 3 versions of a text to ask for couch help? one calm and practical, one a little playful, and one super short. i’m in red hook, i’m flexible on timing as long as it’s not after 9 on a weeknight, and i do not want a bar plan lol. also i like when the message has a clear time window and ",
+        "also can you suggest a nearby spot for a quick ml study group or mock interview before 8? i like domino park but don’t be too attached. i’m trying to be nice to my schedule and still say yes to fun things. oh and keep the vibe chill, no heavy plans"
+      ],
+      "offers": [
+        "I can do a 20-minute mock interview and send follow-up notes",
+        "I’ll help someone set up a beginner ML project or untangle a confusing concept",
+        "I can bring a light board game to a park meetup and keep it to 45 minutes"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 27,
+        "interests": [
+          "board_games",
+          "philosophy",
+          "meditation"
+        ],
+        "skills": [
+          "interview_practice",
+          "ml_engineering"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0202",
+    "trueAge": 25,
+    "birth": {
+      "date": "2001-06-17",
+      "localTime": "18:56",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "2001-06-18T01:56:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Sagittarius",
+      "sunLongitude": 86.9166,
+      "ascendantLongitude": 247.0326
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0202/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 62437,
+      "sha256": "3a9b843153212e6e65747089f30ccb6898f4e6709e0ace1a7b6d79761e2c49ba"
+    }
+  ]
+}

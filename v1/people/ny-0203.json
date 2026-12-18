@@ -1,0 +1,397 @@
+{
+  "synthetic": true,
+  "id": "ny-0203",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0203",
+    "name": "Hana Banobury",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0164",
+    "joinedAt": 1791255600000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "East Village",
+      "borough": "Manhattan",
+      "bio": "When I walk home through the East Village I sometimes stop to read the concert posters. I save the names that sound like the start of a really good story.",
+      "bioSource": "member",
+      "voice": {
+        "style": "non-native English",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-917-555-0112",
+        "email": "member+ny-0203@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 4,
+      "birth": {
+        "date": "1996-11-03",
+        "localTime": "04:17",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1996-11-03T09:17:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Libra",
+        "sunLongitude": 221.2352,
+        "ascendantLongitude": 194.3918
+      },
+      "detail": {
+        "background": "Hana, 29, in New York City. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "When something catches my attention I'll stick with it for months.",
+          "firstImpression": "I often ask what everyone else feels like doing first."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "East Village",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10003"
+  },
+  "facets": [],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0203",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "East Village",
+        "Lower East Side"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0164",
+      "to": "ny-0203",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791255600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0039",
+      "to": "ny-0203",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1791255600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0046",
+      "to": "ny-0203",
+      "type": "knows",
+      "strength": 0.97,
+      "explicit": true,
+      "createdAt": 1791255600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0090",
+      "to": "ny-0203",
+      "type": "knows",
+      "strength": 0.38,
+      "explicit": true,
+      "createdAt": 1791255600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0157",
+      "to": "ny-0203",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1791255600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0161",
+      "to": "ny-0203",
+      "type": "knows",
+      "strength": 0.39,
+      "explicit": true,
+      "createdAt": 1791255600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0164",
+      "to": "ny-0203",
+      "type": "vouched_for",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1791255600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0203",
+    "name": "Hana Banobury",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "nyc:music",
+    "workplace": {
+      "id": "wp-nyc-22",
+      "descriptor": "a 20-person recording studio in Lower East Side"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        4,
+        6
+      ],
+      "homeArea": "East Village",
+      "workArea": "Lower East Side"
+    },
+    "relationships": [
+      {
+        "to": "ny-0039",
+        "type": "coworker",
+        "closeness": 0.53
+      },
+      {
+        "to": "ny-0046",
+        "type": "friend",
+        "closeness": 0.97
+      },
+      {
+        "to": "ny-0090",
+        "type": "friend",
+        "closeness": 0.38
+      },
+      {
+        "to": "ny-0157",
+        "type": "coworker",
+        "closeness": 0.71
+      },
+      {
+        "to": "ny-0161",
+        "type": "coworker",
+        "closeness": 0.39
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "volunteering",
+        "rock_music",
+        "sailing",
+        "tennis",
+        "climate_tech"
+      ],
+      "skills": [
+        "guitar",
+        "drums"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.52,
+          "lapsesAt": 1816833936389
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.8,
+          "lapsesAt": 1795099611375
+        },
+        {
+          "id": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "strength": 0.51,
+          "lapsesAt": 1846182939783
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking",
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          25,
+          34
+        ]
+      },
+      "socialEnergy": 0.7011533925442728,
+      "preferredGroupSize": 4,
+      "capacity": 0.6600685464164489,
+      "responsiveness": {
+        "latencyMedianMin": 19,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.05054585774646593
+      },
+      "verbosity": 0.5656596120253106,
+      "style": "non-native English",
+      "flakiness": 0.08127351494378682,
+      "honesty": 0.9505753070581704,
+      "openness": 0.6284919948104524,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "volunteering",
+        "rock_music",
+        "sailing",
+        "tennis",
+        "climate_tech"
+      ],
+      "statedSkills": [
+        "guitar",
+        "drums"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Hana is a 29-year-old studio assistant at a 20-person recording studio in Lower East Side. She recently moved to East Village and spends free time organizing cables, playing guitar, and looking for sailing and tennis groups. She likes volunteer work, rock music, and climate tech conversations.",
+      "voiceSample": "Please find volunteer event this wednesday near East Village. I like sailing or rock music, but place must be calm, no bar."
+    },
+    "personaTexture": {
+      "occupation": "studio assistant",
+      "routine": "She wakes around 8am, works during the day, and sleeps around 10pm. Her free evenings are Wednesday, Thursday, and Saturday.",
+      "availability": "Wednesday, Thursday, and Saturday evenings",
+      "voiceSamples": [
+        "Please find volunteer event this wednesday near East Village. I like sailing or rock music, but place must be calm, no bar.",
+        "Can you make plan for Thursday? I walk in Tompkins Square Park and listen to rock songs, not loud venue.",
+        "Remind me to ask about climate tech meet up. I want meet people, but keep simple, no drinking."
+      ],
+      "offers": [
+        "I can help plan a calm volunteer cleanup.",
+        "I can lend my guitar for a small practice session.",
+        "I can make a simple climate-tech question list for a meet-up."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 4,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0203",
+    "trueAge": 29,
+    "birth": {
+      "date": "1996-11-03",
+      "localTime": "04:17",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1996-11-03T09:17:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Libra",
+      "sunLongitude": 221.2352,
+      "ascendantLongitude": 194.3918
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0203/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 56170,
+      "sha256": "6f8f7db248a85dc60f6f7aa7e37361779b8ebc21f6ae69e670e4ffbc94d66949"
+    }
+  ]
+}

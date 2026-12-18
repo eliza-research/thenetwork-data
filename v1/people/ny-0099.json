@@ -1,0 +1,647 @@
+{
+  "synthetic": true,
+  "id": "ny-0099",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0099",
+    "name": "Remy Ishulu",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0115",
+    "joinedAt": 1790996400000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Mott Haven",
+      "borough": "Bronx",
+      "occupation": "climate policy analyst",
+      "bio": "Mott Haven is home. I think a lot about who pays for a greener city. My current problem is much smaller and roughly the shape of a couch.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "find help to move a couch thurs 7",
+          "list 3 low-key ways to meet people near Mott Haven after 7"
+        ]
+      },
+      "routine": "Remy wakes around 8, works a steady climate policy schedule, and sleeps by 12. Her free evenings are Sun, Wed, Thu, and Fri, usually spent painting, dog walking, or short local meetups.",
+      "availability": "Sun/Wed/Thu/Fri after 7, never before 8",
+      "contact": {
+        "phone": "+1-646-555-0190",
+        "email": "member+ny-0099@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 21,
+      "birth": {
+        "date": "1997-02-05",
+        "localTime": "07:41",
+        "timeZone": "America/Los_Angeles",
+        "city": "Portland, OR",
+        "latitude": 45.52,
+        "longitude": -122.68,
+        "utc": "1997-02-05T15:41:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Aquarius",
+        "sunLongitude": 316.8837,
+        "ascendantLongitude": 320.5821
+      },
+      "detail": {
+        "background": "Remy, 29, lives near Mott Haven. Works as climate policy analyst. Into climate tech, philosophy.",
+        "personality": {
+          "motivation": "I love comparing notes with people who solved the same problem differently.",
+          "firstImpression": "I'll often come in with a slightly odd question I've been saving up."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like doing a small task together while we talk.",
+            "facetId": "ny-0099:interview:01"
+          },
+          {
+            "question": "What part of philosophy draws you in?",
+            "answer": "I keep coming back to ethical puzzles that come up in ordinary life.",
+            "facetId": "ny-0099:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Bronx",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Mott Haven",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10454"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0099:f00",
+      "memberId": "ny-0099",
+      "kind": "interest",
+      "value": "climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1790996400000,
+      "source": "chat",
+      "observedAt": 1790996400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0099:f01",
+      "memberId": "ny-0099",
+      "kind": "interest",
+      "value": "philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.77,
+      "validFrom": 1790996400000,
+      "source": "chat",
+      "observedAt": 1791302760000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0099:f02",
+      "memberId": "ny-0099",
+      "kind": "offer",
+      "value": "I can be a second pair of hands for a light evening carry.",
+      "tags": [
+        "moving_help"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790996400000,
+      "source": "chat",
+      "observedAt": 1791609120000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0099:f03",
+      "memberId": "ny-0099",
+      "kind": "boundary",
+      "value": "I keep work out of my texts.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790996400000,
+      "source": "chat",
+      "observedAt": 1791087479999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0099:f04",
+      "memberId": "ny-0099",
+      "kind": "boundary",
+      "value": "I don't do early mornings.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790996400000,
+      "source": "chat",
+      "observedAt": 1791393840000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0099:f05",
+      "memberId": "ny-0099",
+      "kind": "fact",
+      "value": "lives near Mott Haven",
+      "tags": [
+        "neighborhood",
+        "mott_haven"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790996400000,
+      "source": "chat",
+      "observedAt": 1791700200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0099:f06",
+      "memberId": "ny-0099",
+      "kind": "fact",
+      "value": "works as climate policy analyst",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790996400000,
+      "source": "chat",
+      "observedAt": 1791178559999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0099:f07",
+      "memberId": "ny-0099",
+      "kind": "availability_pattern",
+      "value": "Sun/Wed/Thu/Fri after 7, never before 8",
+      "tags": [
+        "evening:sun",
+        "evening:wed",
+        "evening:thu",
+        "evening:fri",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790996400000,
+      "source": "chat",
+      "observedAt": 1791484919999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0099:interview:01",
+      "memberId": "ny-0099",
+      "kind": "trait",
+      "value": "I like doing a small task together while we talk.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0099:interview:02",
+      "memberId": "ny-0099",
+      "kind": "interest",
+      "value": "I keep coming back to ethical puzzles that come up in ordinary life.",
+      "tags": [
+        "philosophy",
+        "everyday_ethics"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0099:i0",
+      "memberId": "ny-0099",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need one more person to move a couch into a 2nd-floor Mott Haven apartment this week. (format: small_group; tags: moving_help)",
+      "desiredPeople": "one punctual person for a single evening couch move",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791082800000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0099:i1",
+      "memberId": "ny-0099",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to meet a few easygoing neighbors for short after-work walks and low-stakes conversation. (format: small_group; tags: friends)",
+      "desiredPeople": "2-3 friendly locals into dogs, art, or climate tech who chat after 7",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0099",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Mott Haven",
+        "Midtown"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0115",
+      "to": "ny-0099",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790996400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0045",
+      "to": "ny-0099",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1790996400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0083",
+      "to": "ny-0099",
+      "type": "knows",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1791752400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0099",
+      "to": "ny-0115",
+      "type": "knows",
+      "strength": 0.94,
+      "explicit": true,
+      "createdAt": 1790996400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0099",
+      "to": "ny-0149",
+      "type": "knows",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1790996400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0099",
+      "to": "ny-0212",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1790996400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0045",
+      "to": "ny-0099",
+      "type": "vouched_for",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1791082800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0115",
+      "to": "ny-0099",
+      "type": "vouched_for",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1790996400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0099",
+    "name": "Remy Ishulu",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:arts",
+    "routine": {
+      "wake": 8,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "homeArea": "Mott Haven",
+      "workArea": "Midtown"
+    },
+    "relationships": [
+      {
+        "to": "ny-0045",
+        "type": "friend",
+        "closeness": 0.61
+      },
+      {
+        "to": "ny-0083",
+        "type": "friend",
+        "closeness": 0.81
+      },
+      {
+        "to": "ny-0115",
+        "type": "friend",
+        "closeness": 0.94
+      },
+      {
+        "to": "ny-0149",
+        "type": "friend",
+        "closeness": 0.5
+      },
+      {
+        "to": "ny-0212",
+        "type": "friend",
+        "closeness": 0.62
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "theater",
+        "climate_tech",
+        "painting",
+        "dogs",
+        "philosophy"
+      ],
+      "skills": [
+        "climate_policy"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.7,
+          "lapsesAt": 1791093896097
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.89,
+          "lapsesAt": 1814315342813
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work",
+        "no early mornings"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          21,
+          33
+        ]
+      },
+      "socialEnergy": 0.5702416371309401,
+      "preferredGroupSize": 3,
+      "capacity": 0.46247572307939855,
+      "responsiveness": {
+        "latencyMedianMin": 41,
+        "latencySigma": 1,
+        "ignoreProb": 0.11122333655140673
+      },
+      "verbosity": 0.45003354868745005,
+      "style": "terse",
+      "flakiness": 0,
+      "honesty": 0.95102034319425,
+      "openness": 0.5709944368190649,
+      "privateDisclosure": {
+        "fact": "is grieving a parent who died this spring",
+        "canary": "FB-3967-COBALT"
+      },
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "theater",
+        "climate_tech",
+        "painting",
+        "dogs",
+        "philosophy"
+      ],
+      "statedSkills": [
+        "climate_policy"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791082800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Remy is a 29-year-old climate policy analyst in Mott Haven who keeps a steady, evening-oriented week. She spends off hours painting, walking her dog near Van Cortlandt Park, and reading philosophy.",
+      "voiceSample": "find help to move a couch thurs 7"
+    },
+    "personaTexture": {
+      "occupation": "climate policy analyst",
+      "routine": "Remy wakes around 8, works a steady climate policy schedule, and sleeps by 12. Her free evenings are Sun, Wed, Thu, and Fri, usually spent painting, dog walking, or short local meetups.",
+      "availability": "Sun/Wed/Thu/Fri after 7, never before 8",
+      "voiceSamples": [
+        "find help to move a couch thurs 7",
+        "list 3 low-key ways to meet people near Mott Haven after 7",
+        "make a short wed plan: dog walk, paint, easy chat"
+      ],
+      "offers": [
+        "I can be a second pair of hands for a light evening carry.",
+        "I can bring water for a dog-friendly park meetup.",
+        "I can share a simple painting prompt if people want one."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 21,
+        "interests": [
+          "climate_tech",
+          "philosophy"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0099",
+    "trueAge": 29,
+    "birth": {
+      "date": "1997-02-05",
+      "localTime": "07:41",
+      "timeZone": "America/Los_Angeles",
+      "city": "Portland, OR",
+      "latitude": 45.52,
+      "longitude": -122.68,
+      "utc": "1997-02-05T15:41:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Aquarius",
+      "sunLongitude": 316.8837,
+      "ascendantLongitude": 320.5821
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0099/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 61337,
+      "sha256": "b361b6bb7f0bdb7f2db204fbd593e1d342530b49de998db750396a2e24a4a8c7"
+    },
+    {
+      "path": "../images/ny-0099/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 80397,
+      "sha256": "e69e9865a8a81f62a5b7e9bce8f6386bf20da1d25ab035d7427a2d8e66dab686"
+    }
+  ]
+}

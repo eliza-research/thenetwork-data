@@ -1,0 +1,651 @@
+{
+  "synthetic": true,
+  "id": "ny-0214",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0214",
+    "name": "Nikhil Novlund",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0036",
+    "joinedAt": 1783843200000,
+    "age": 15,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791201697501,
+        "lastSyncAt": 1791628894563,
+        "observations": 0
+      },
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787359250760,
+        "lastSyncAt": 1791639510589,
+        "observations": 3
+      },
+      {
+        "source": "github",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787492262936,
+        "lastSyncAt": 1791603956891,
+        "observations": 1
+      }
+    ],
+    "segment": "minor",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Bushwick",
+      "borough": "Brooklyn",
+      "occupation": "10th grader",
+      "bio": "I'm a sophomore in Bushwick. I run the same route after school and take pictures of where the puddles form. I'm working out how to turn that into a climate project.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey i need help making a realistic run schedule around my free evenings, like 3 short workouts this week before 10 pm",
+          "can you help me turn my Bushwick and park runs into a simple checklist? i want something quick to mark off after each one",
+          "one more thing, i’ve been practicing portrait shots at the park and i want to get better at making a 3 photo set feel connected, can you give me prompts?"
+        ]
+      },
+      "routine": "He usually wakes around 7 am, goes to a public high school day, and sleeps around 10 pm. Sunday, Tuesday, and Thursday evenings are his main open blocks for running, editing photos, and reading about climate tech.",
+      "availability": "Sun/Tue/Thu evenings after 7, before 10 pm",
+      "contact": {
+        "phone": "+1-917-555-0110",
+        "email": "member+ny-0214@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 316,
+      "birth": {
+        "date": "2011-10-08",
+        "localTime": "15:20",
+        "timeZone": "America/New_York",
+        "city": "Philadelphia, PA",
+        "latitude": 39.95,
+        "longitude": -75.17,
+        "utc": "2011-10-08T19:20:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Aquarius",
+        "sunLongitude": 195.1593,
+        "ascendantLongitude": 302.2239
+      },
+      "detail": {
+        "background": "Nikhil is a 15-year-old Bushwick high schooler who likes shooting portrait photos in nearby parks. He follows climate-tech news and wants to build a consistent running and photography routine on his own.",
+        "personality": {
+          "motivation": "I keep changing my mind because I can see both sides.",
+          "firstImpression": "My first contribution is usually an idea for doing things a little differently."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Bushwick",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11237"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0214:f00",
+      "memberId": "ny-0214",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1783843200000,
+      "source": "chat",
+      "observedAt": 1783843200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0214:f01",
+      "memberId": "ny-0214",
+      "kind": "interest",
+      "value": "running",
+      "tags": [
+        "running",
+        "outdoors"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1783843200000,
+      "source": "chat",
+      "observedAt": 1786796244000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0214:f02",
+      "memberId": "ny-0214",
+      "kind": "interest",
+      "value": "climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1783843200000,
+      "source": "chat",
+      "observedAt": 1789749288000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0214:f03",
+      "memberId": "ny-0214",
+      "kind": "interest",
+      "value": "photography",
+      "tags": [
+        "photography",
+        "arts"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1783843200000,
+      "source": "chat",
+      "observedAt": 1784721131999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0214:f04",
+      "memberId": "ny-0214",
+      "kind": "skill",
+      "value": "shoots portraits",
+      "tags": [
+        "photography_pro",
+        "photography"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783843200000,
+      "source": "chat",
+      "observedAt": 1787674176000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0214:f05",
+      "memberId": "ny-0214",
+      "kind": "offer",
+      "value": "shooting portraits with natural light",
+      "tags": [
+        "photography"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783843200000,
+      "source": "chat",
+      "observedAt": 1790627220000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0214:f06",
+      "memberId": "ny-0214",
+      "kind": "offer",
+      "value": "planning short neighborhood and park hiking routes",
+      "tags": [
+        "hiking"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783843200000,
+      "source": "chat",
+      "observedAt": 1785599063999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0214:f07",
+      "memberId": "ny-0214",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1783843200000,
+      "source": "chat",
+      "observedAt": 1788552107999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0214:f08",
+      "memberId": "ny-0214",
+      "kind": "fact",
+      "value": "lives near Bushwick",
+      "tags": [
+        "neighborhood",
+        "bushwick"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783843200000,
+      "source": "chat",
+      "observedAt": 1791505152000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0214:f09",
+      "memberId": "ny-0214",
+      "kind": "fact",
+      "value": "10th grader",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783843200000,
+      "source": "chat",
+      "observedAt": 1786476996000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0214:f10",
+      "memberId": "ny-0214",
+      "kind": "availability_pattern",
+      "value": "Sun/Tue/Thu evenings after 7, before 10 pm",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:thu",
+        "wake:7"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783843200000,
+      "source": "chat",
+      "observedAt": 1789430040000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0214:s11",
+      "memberId": "ny-0214",
+      "kind": "availability_pattern",
+      "value": "calendar usually free sun/tue evenings",
+      "tags": [
+        "evening:sun",
+        "evening:tue"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1788397587098,
+      "source": "google_calendar",
+      "observedAt": 1788397587098,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0214:s12",
+      "memberId": "ny-0214",
+      "kind": "availability_pattern",
+      "value": "calendar looks free wed evenings",
+      "tags": [
+        "evening:wed"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1781284993386,
+      "source": "google_calendar",
+      "observedAt": 1781284993386,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0214:s13",
+      "memberId": "ny-0214",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 7:30am-3:30pm",
+      "tags": [
+        "routine",
+        "wake:7"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1778922787607,
+      "source": "google_calendar",
+      "observedAt": 1778922787607,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0214:s14",
+      "memberId": "ny-0214",
+      "kind": "interest",
+      "value": "repos and stars around climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.6,
+      "validFrom": 1784877440475,
+      "source": "github",
+      "observedAt": 1784877440475,
+      "inferred": true,
+      "confirmedByMember": false
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0214:i0",
+      "memberId": "ny-0214",
+      "objective": "find people to run with",
+      "category": "hobby",
+      "details": "I want help building a solo running plan with routes, pacing goals, and reminders so I can keep running consistently on my own. (format: solo; tags: running,run)",
+      "desiredPeople": "run-planning help, route ideas, and self-tracking resources",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790323200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0214",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Bushwick"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0036",
+      "to": "ny-0214",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783843200000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0214",
+    "name": "Nikhil Novlund",
+    "homeCity": "nyc",
+    "segment": "minor",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "nyc:outdoors",
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        4
+      ],
+      "homeArea": "Bushwick",
+      "workArea": "Bushwick"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 15,
+      "interests": [
+        "hiking",
+        "running",
+        "climate_tech",
+        "photography"
+      ],
+      "skills": [
+        "photography_pro"
+      ],
+      "desires": [
+        {
+          "id": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "strength": 0.91,
+          "lapsesAt": 1823219273996
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          15,
+          15
+        ]
+      },
+      "socialEnergy": 0.44291688945194935,
+      "preferredGroupSize": 3,
+      "capacity": 0.5079212857262467,
+      "responsiveness": {
+        "latencyMedianMin": 29,
+        "latencySigma": 1,
+        "ignoreProb": 0.1278251948283407
+      },
+      "verbosity": 0.4441292792234617,
+      "style": "chatty",
+      "flakiness": 0.05789663757133578,
+      "honesty": 0.9984367022057995,
+      "openness": 0.5425103837066172,
+      "trips": [],
+      "richness": "very_rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hiking",
+        "running",
+        "climate_tech",
+        "photography"
+      ],
+      "statedSkills": [
+        "photography_pro"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "statedAt": 1785139200000
+        }
+      ],
+      "claimedAge": 15,
+      "bio": "Nikhil is a 15-year-old Bushwick high schooler who likes shooting portrait photos in nearby parks. He follows climate-tech news and wants to build a consistent running and photography routine on his own.",
+      "voiceSample": "hey i need help making a realistic run schedule around my free evenings, like 3 short workouts this week before 10 pm"
+    },
+    "personaTexture": {
+      "occupation": "10th grader",
+      "routine": "He usually wakes around 7 am, goes to a public high school day, and sleeps around 10 pm. Sunday, Tuesday, and Thursday evenings are his main open blocks for running, editing photos, and reading about climate tech.",
+      "availability": "Sun/Tue/Thu evenings after 7, before 10 pm",
+      "voiceSamples": [
+        "hey i need help making a realistic run schedule around my free evenings, like 3 short workouts this week before 10 pm",
+        "can you help me turn my Bushwick and park runs into a simple checklist? i want something quick to mark off after each one",
+        "one more thing, i’ve been practicing portrait shots at the park and i want to get better at making a 3 photo set feel connected, can you give me prompts?"
+      ],
+      "offers": [
+        "shooting portraits with natural light",
+        "planning short neighborhood and park hiking routes"
+      ]
+    },
+    "knowledge": {
+      "richness": "very_rich",
+      "chat": {
+        "messages": 316,
+        "interests": [
+          "hiking",
+          "running",
+          "climate_tech",
+          "photography"
+        ],
+        "skills": [
+          "photography_pro"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791201697501,
+          "lastSyncAt": 1791628894563,
+          "observations": 0
+        },
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787359250760,
+          "lastSyncAt": 1791639510589,
+          "observations": 3
+        },
+        {
+          "source": "github",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787492262936,
+          "lastSyncAt": 1791603956891,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "ny-0214:s11": {
+          "truth": "correct"
+        },
+        "ny-0214:s12": {
+          "truth": "wrong_inference",
+          "note": "commitment never put on the calendar"
+        },
+        "ny-0214:s13": {
+          "truth": "correct"
+        },
+        "ny-0214:s14": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0214",
+    "trueAge": 15,
+    "birth": {
+      "date": "2011-10-08",
+      "localTime": "15:20",
+      "timeZone": "America/New_York",
+      "city": "Philadelphia, PA",
+      "latitude": 39.95,
+      "longitude": -75.17,
+      "utc": "2011-10-08T19:20:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Aquarius",
+      "sunLongitude": 195.1593,
+      "ascendantLongitude": 302.2239
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0214/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 70035,
+      "sha256": "0c4bb0bfd154d0c9f8051ea7724cd4c0f1be60db93549350fc877258e0e0784d"
+    }
+  ]
+}

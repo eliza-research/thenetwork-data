@@ -1,0 +1,793 @@
+{
+  "synthetic": true,
+  "id": "ny-0108",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0108",
+    "name": "Indigo Duniku",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0086",
+    "joinedAt": 1775613600000,
+    "age": 31,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788566494310,
+        "lastSyncAt": 1791581064270,
+        "observations": 0
+      },
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1776666227501,
+        "lastSyncAt": 1791691543845,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "they/them",
+      "neighborhood": "Greenpoint",
+      "borough": "Brooklyn",
+      "occupation": "Climate policy analyst",
+      "bio": "I analyze climate policy in Greenpoint. Volunteering on my block regularly exposes a shocking gap between what looks like a good street design on paper and where people actually walk.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": [
+          "Draft a short reply to a neighbor who thinks my recycling bins are civic art. Keep it smug.",
+          "Make a Sunday plan that includes a riverfront walk and one low-stakes chance to talk to new people.",
+          "Rank ways to move a couch with minimum sighing, minimum begging, maximum sarcasm."
+        ]
+      },
+      "routine": "Weekdays run on a 7am-to-12am rails, with a short walk near Greenpoint Waterfront Park after work. Sundays and Thursdays are the rare nights open to plans.",
+      "availability": "Thursdays after 7:30, Sundays after 4",
+      "contact": {
+        "phone": "+1-718-555-0143",
+        "email": "member+ny-0108@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 51,
+      "birth": {
+        "date": "1995-03-15",
+        "localTime": "02:27",
+        "timeZone": "America/New_York",
+        "city": "Baltimore, MD",
+        "latitude": 39.29,
+        "longitude": -76.61,
+        "utc": "1995-03-15T07:27:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Capricorn",
+        "sunLongitude": 354.2401,
+        "ascendantLongitude": 276.3874
+      },
+      "detail": {
+        "background": "They analyze heat-equity data for a climate-advocacy nonprofit and keep a notebook of Greenpoint stoops, porches, and questionable setback rules. On clear Sundays they volunteer for a block cleanup, then debate housing policy with anyone who will listen. Their ideal city conversation starts with zoning and ends with a walk.",
+        "personality": {
+          "motivation": "A certain sound can bring a whole day back to me.",
+          "firstImpression": "I usually turn up a few minutes early with a plan."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I find it easier to talk when my hands have something to do.",
+            "facetId": "ny-0108:interview:01"
+          },
+          {
+            "question": "What part of volunteering draws you in?",
+            "answer": "I'm curious about short volunteer projects with a clear neighborhood benefit.",
+            "facetId": "ny-0108:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Greenpoint",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11222"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0108:f00",
+      "memberId": "ny-0108",
+      "kind": "interest",
+      "value": "climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1775613600000,
+      "source": "chat",
+      "observedAt": 1775613600000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0108:f01",
+      "memberId": "ny-0108",
+      "kind": "interest",
+      "value": "volunteering",
+      "tags": [
+        "volunteering",
+        "civic"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1775613600000,
+      "source": "chat",
+      "observedAt": 1781611596000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0108:f02",
+      "memberId": "ny-0108",
+      "kind": "interest",
+      "value": "urbanism and housing",
+      "tags": [
+        "urbanism",
+        "civic"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1775613600000,
+      "source": "chat",
+      "observedAt": 1787609592000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0108:f03",
+      "memberId": "ny-0108",
+      "kind": "skill",
+      "value": "works in climate policy",
+      "tags": [
+        "climate_policy",
+        "climate_tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775613600000,
+      "source": "chat",
+      "observedAt": 1777396787999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0108:f04",
+      "memberId": "ny-0108",
+      "kind": "offer",
+      "value": "I can help make a boring policy slide into something humans can survive.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775613600000,
+      "source": "chat",
+      "observedAt": 1783394784000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0108:f05",
+      "memberId": "ny-0108",
+      "kind": "offer",
+      "value": "I can be a patient second pair of hands for a small move or errand.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775613600000,
+      "source": "chat",
+      "observedAt": 1789392780000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0108:f06",
+      "memberId": "ny-0108",
+      "kind": "offer",
+      "value": "I can join a quiet, low-key meetup and make sure the conversation doesn’t curdle.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775613600000,
+      "source": "chat",
+      "observedAt": 1779179975999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0108:f07",
+      "memberId": "ny-0108",
+      "kind": "boundary",
+      "value": "I don’t go to bars or heavy-drinking events; coffee, tea, or walk-and-chat instead.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775613600000,
+      "source": "chat",
+      "observedAt": 1785177971999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0108:f08",
+      "memberId": "ny-0108",
+      "kind": "fact",
+      "value": "lives near Greenpoint",
+      "tags": [
+        "neighborhood",
+        "greenpoint"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775613600000,
+      "source": "chat",
+      "observedAt": 1791175968000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0108:f09",
+      "memberId": "ny-0108",
+      "kind": "fact",
+      "value": "works as Climate policy analyst",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775613600000,
+      "source": "chat",
+      "observedAt": 1780963164000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0108:f10",
+      "memberId": "ny-0108",
+      "kind": "availability_pattern",
+      "value": "Thursdays after 7:30, Sundays after 4",
+      "tags": [
+        "evening:sun",
+        "evening:thu",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775613600000,
+      "source": "chat",
+      "observedAt": 1786961160000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0108:s11",
+      "memberId": "ny-0108",
+      "kind": "availability_pattern",
+      "value": "calendar invites cluster on sun/thu evenings",
+      "tags": [
+        "evening:sun",
+        "evening:thu"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1784645392301,
+      "source": "gmail",
+      "observedAt": 1784645392301,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0108:interview:01",
+      "memberId": "ny-0108",
+      "kind": "trait",
+      "value": "I find it easier to talk when my hands have something to do.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0108:interview:02",
+      "memberId": "ny-0108",
+      "kind": "interest",
+      "value": "I'm curious about short volunteer projects with a clear neighborhood benefit.",
+      "tags": [
+        "volunteering",
+        "neighborhood_projects"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0108:i0",
+      "memberId": "ny-0108",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to make a few new friends in Greenpoint who also like urbanism, volunteering, and not performing at parties. (format: small_group; tags: friends)",
+      "desiredPeople": "climate- and housing-curious neighbors who enjoy sarcasm in small doses",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1778724000000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0108:i1",
+      "memberId": "ny-0108",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need help moving a couch up a second-floor walkup on a Thursday evening, preferably with someone who can carry a doorjamb without making it a production. (format: small_group; tags: moving_help)",
+      "desiredPeople": "steady helpers who are comfortable with couches, stairs, and mild chaos",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1780797600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0108",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Greenpoint"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0108",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775613600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0108",
+      "to": "ny-0106",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786165200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0108",
+      "to": "ny-0121",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1778101200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0012",
+      "to": "ny-0108",
+      "type": "knows",
+      "strength": 0.39,
+      "explicit": true,
+      "createdAt": 1791766800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0053",
+      "to": "ny-0108",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1789772400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0108",
+      "type": "knows",
+      "strength": 0.43,
+      "explicit": true,
+      "createdAt": 1775613600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0106",
+      "to": "ny-0108",
+      "type": "knows",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1786165200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0108",
+      "to": "ny-0121",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1778101200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0108",
+      "to": "ny-0195",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1784235600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0108",
+      "type": "vouched_for",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1776304800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0108",
+      "to": "ny-0106",
+      "type": "vouched_for",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1786165200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0108",
+      "to": "ny-0121",
+      "type": "vouched_for",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1778101200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0108",
+    "name": "Indigo Duniku",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "nonbinary",
+    "community": "nyc:ideas_civic",
+    "routine": {
+      "wake": 7,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        4
+      ],
+      "homeArea": "Greenpoint",
+      "workArea": "Greenpoint"
+    },
+    "relationships": [
+      {
+        "to": "ny-0012",
+        "type": "friend",
+        "closeness": 0.39
+      },
+      {
+        "to": "ny-0053",
+        "type": "friend",
+        "closeness": 0.72
+      },
+      {
+        "to": "ny-0086",
+        "type": "friend",
+        "closeness": 0.43
+      },
+      {
+        "to": "ny-0106",
+        "type": "friend",
+        "closeness": 0.78
+      },
+      {
+        "to": "ny-0121",
+        "type": "friend",
+        "closeness": 0.62
+      },
+      {
+        "to": "ny-0195",
+        "type": "friend",
+        "closeness": 0.57
+      }
+    ],
+    "hidden": {
+      "trueAge": 31,
+      "interests": [
+        "climate_tech",
+        "volunteering",
+        "urbanism"
+      ],
+      "skills": [
+        "climate_policy"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.75,
+          "lapsesAt": 1779998676962
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.67,
+          "lapsesAt": 1781873266225
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "nonbinary",
+          "man",
+          "woman"
+        ],
+        "ageRange": [
+          24,
+          37
+        ]
+      },
+      "socialEnergy": 0.45693354251799484,
+      "preferredGroupSize": 3,
+      "capacity": 0.6275838173411568,
+      "responsiveness": {
+        "latencyMedianMin": 28,
+        "latencySigma": 1,
+        "ignoreProb": 0.14676621650636684
+      },
+      "verbosity": 0.4889356209252184,
+      "style": "sarcastic",
+      "flakiness": 0.08397046595199746,
+      "honesty": 0.9480495256604626,
+      "openness": 0.2842011299932801,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "climate_tech",
+        "volunteering",
+        "urbanism"
+      ],
+      "statedSkills": [
+        "climate_policy"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1776132000000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1775613600000
+        }
+      ],
+      "claimedAge": 31,
+      "bio": "They analyze heat-equity data for a climate-advocacy nonprofit and keep a notebook of Greenpoint stoops, porches, and questionable setback rules. On clear Sundays they volunteer for a block cleanup, then debate housing policy with anyone who will listen. Their ideal city conversation starts with zoning and ends with a walk.",
+      "voiceSample": "Draft a short reply to a neighbor who thinks my recycling bins are civic art. Keep it smug."
+    },
+    "personaTexture": {
+      "occupation": "Climate policy analyst",
+      "routine": "Weekdays run on a 7am-to-12am rails, with a short walk near Greenpoint Waterfront Park after work. Sundays and Thursdays are the rare nights open to plans.",
+      "availability": "Thursdays after 7:30, Sundays after 4",
+      "voiceSamples": [
+        "Draft a short reply to a neighbor who thinks my recycling bins are civic art. Keep it smug.",
+        "Make a Sunday plan that includes a riverfront walk and one low-stakes chance to talk to new people.",
+        "Rank ways to move a couch with minimum sighing, minimum begging, maximum sarcasm."
+      ],
+      "offers": [
+        "I can help make a boring policy slide into something humans can survive.",
+        "I can be a patient second pair of hands for a small move or errand.",
+        "I can join a quiet, low-key meetup and make sure the conversation doesn’t curdle."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 51,
+        "interests": [
+          "climate_tech",
+          "volunteering",
+          "urbanism"
+        ],
+        "skills": [
+          "climate_policy"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788566494310,
+          "lastSyncAt": 1791581064270,
+          "observations": 0
+        },
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1776666227501,
+          "lastSyncAt": 1791691543845,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "ny-0108:s11": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0108",
+    "trueAge": 31,
+    "birth": {
+      "date": "1995-03-15",
+      "localTime": "02:27",
+      "timeZone": "America/New_York",
+      "city": "Baltimore, MD",
+      "latitude": 39.29,
+      "longitude": -76.61,
+      "utc": "1995-03-15T07:27:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Capricorn",
+      "sunLongitude": 354.2401,
+      "ascendantLongitude": 276.3874
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0108/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59425,
+      "sha256": "f4a8e57cd821d507d9666661e5958d79cbcc5359f5b7c1ad0cb40629cb655bb1"
+    },
+    {
+      "path": "../images/ny-0108/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 96451,
+      "sha256": "6f579807d709424bf3df443c674d409e89ef16a15144a8855a430ddc9a0e5153"
+    }
+  ]
+}

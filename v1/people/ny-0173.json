@@ -1,0 +1,493 @@
+{
+  "synthetic": true,
+  "id": "ny-0173",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0173",
+    "name": "Viktor Odavale",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0185",
+    "joinedAt": 1790647200000,
+    "age": 25,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Sunnyside",
+      "borough": "Queens",
+      "bio": "i take apart old bike lights in sunnyside. i'm curious how the angle of a tiny reflector changes what someone waiting at a crosswalk can see.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey can you look for writing groups in queens that meet mon tue wed or sat after 7? i want something small and not too intense"
+        ]
+      },
+      "contact": {
+        "phone": "+1-718-555-0188",
+        "email": "member+ny-0173@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 9,
+      "birth": {
+        "date": "2001-09-15",
+        "localTime": "20:40",
+        "timeZone": "America/Los_Angeles",
+        "city": "Los Angeles, CA",
+        "latitude": 34.05,
+        "longitude": -118.24,
+        "utc": "2001-09-16T03:40:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Taurus",
+        "sunLongitude": 173.349,
+        "ascendantLongitude": 32.6648
+      },
+      "detail": {
+        "background": "Viktor, 25, lives near Sunnyside. Into urbanism and housing, hardware hacking.",
+        "personality": {
+          "motivation": "I tend to get lost in the details, usually the ones you notice on the second try.",
+          "firstImpression": "People tell me I sound calm even when I'm a little nervous."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i enjoy being a beginner alongside somebody else.",
+            "facetId": "ny-0173:interview:01"
+          },
+          {
+            "question": "What part of hardware hacking draws you in?",
+            "answer": "i especially like getting old audio equipment working again.",
+            "facetId": "ny-0173:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Queens",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Sunnyside",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11104"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0173:f00",
+      "memberId": "ny-0173",
+      "kind": "interest",
+      "value": "urbanism and housing",
+      "tags": [
+        "urbanism",
+        "civic"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1790647200000,
+      "source": "chat",
+      "observedAt": 1790647200000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0173:f01",
+      "memberId": "ny-0173",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1790647200000,
+      "source": "chat",
+      "observedAt": 1791082764000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0173:f02",
+      "memberId": "ny-0173",
+      "kind": "fact",
+      "value": "lives near Sunnyside",
+      "tags": [
+        "neighborhood",
+        "sunnyside"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790647200000,
+      "source": "chat",
+      "observedAt": 1791518328000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0173:interview:01",
+      "memberId": "ny-0173",
+      "kind": "trait",
+      "value": "i enjoy being a beginner alongside somebody else.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0173:interview:02",
+      "memberId": "ny-0173",
+      "kind": "interest",
+      "value": "i especially like getting old audio equipment working again.",
+      "tags": [
+        "hardware",
+        "repair"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0173:i0",
+      "memberId": "ny-0173",
+      "objective": "join a writing group",
+      "category": "growth",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0173",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Sunnyside"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0185",
+      "to": "ny-0173",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790647200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0031",
+      "to": "ny-0173",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1790647200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0173",
+      "to": "ny-0185",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1790647200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0173",
+      "to": "ny-0204",
+      "type": "knows",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1790647200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0185",
+      "to": "ny-0173",
+      "type": "vouched_for",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1790647200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0173",
+    "name": "Viktor Odavale",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "nyc:ideas_civic",
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "homeArea": "Sunnyside",
+      "workArea": "Sunnyside"
+    },
+    "relationships": [
+      {
+        "to": "ny-0031",
+        "type": "friend",
+        "closeness": 0.44
+      },
+      {
+        "to": "ny-0185",
+        "type": "friend",
+        "closeness": 0.71
+      },
+      {
+        "to": "ny-0204",
+        "type": "friend",
+        "closeness": 0.52
+      }
+    ],
+    "hidden": {
+      "trueAge": 25,
+      "interests": [
+        "dancing",
+        "basketball",
+        "writing",
+        "urbanism",
+        "meditation",
+        "hardware"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "strength": 0.53,
+          "lapsesAt": 1910244473441
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1823505811570
+        },
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.81,
+          "lapsesAt": 1827860022340
+        }
+      ],
+      "boundaries": [
+        "no early mornings"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          18,
+          32
+        ]
+      },
+      "socialEnergy": 0.7149838387654297,
+      "preferredGroupSize": 4,
+      "capacity": 0.7809765841183315,
+      "responsiveness": {
+        "latencyMedianMin": 44,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.02328663998978512
+      },
+      "verbosity": 0.5929345741661509,
+      "style": "lowercase-casual",
+      "flakiness": 0.06843733043122206,
+      "honesty": 0.8856808251934126,
+      "openness": 0.3349270072992735,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "dancing",
+        "basketball",
+        "writing",
+        "urbanism",
+        "meditation",
+        "hardware"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1791338400000
+        }
+      ],
+      "claimedAge": 25,
+      "bio": "Viktor is a 25-year-old community program coordinator who recently moved to Sunnyside and notices building lines while walking near Gantry Park. He drafts short neighborhood essays before bed and keeps a small soldering board on his desk for odd hardware ideas.",
+      "voiceSample": "hey can you look for writing groups in queens that meet mon tue wed or sat after 7? i want something small and not too intense"
+    },
+    "personaTexture": {
+      "occupation": "community program coordinator",
+      "routine": "he wakes around 6, works through the day, and sleeps around 10. he keeps mon, tues, wed, and sat evenings open for writing, basketball, or side-project tinkering.",
+      "availability": "mon/tue/wed/sat after 7",
+      "voiceSamples": [
+        "hey can you look for writing groups in queens that meet mon tue wed or sat after 7? i want something small and not too intense",
+        "remind me to bring the little dev board to my desk on tues? also is there a casual pickup basketball game near the park around 8",
+        "help me reply to the hardware person — keep it casual and say i’m excited but i mostly want to help with sensors and testing, not the business side"
+      ],
+      "offers": [
+        "i can host a low-pressure writing prompt session on one of my free nights",
+        "i can help test a hardware project and keep simple notes on what works",
+        "i can show a new person a few quiet spots around sunnyside"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 9,
+        "interests": [
+          "urbanism",
+          "hardware"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0173",
+    "trueAge": 25,
+    "birth": {
+      "date": "2001-09-15",
+      "localTime": "20:40",
+      "timeZone": "America/Los_Angeles",
+      "city": "Los Angeles, CA",
+      "latitude": 34.05,
+      "longitude": -118.24,
+      "utc": "2001-09-16T03:40:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Taurus",
+      "sunLongitude": 173.349,
+      "ascendantLongitude": 32.6648
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0173/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 57923,
+      "sha256": "fbe204f8c83ee0ea64d8cee403bb26b662a7d56d3cffff39aeb492d548b64017"
+    },
+    {
+      "path": "../images/ny-0173/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 52502,
+      "sha256": "978f6075bf61a7f94ec67f783b7bb0db191800555aef10d5b4b3da646de02561"
+    }
+  ]
+}

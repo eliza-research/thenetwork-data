@@ -1,0 +1,506 @@
+{
+  "synthetic": true,
+  "id": "sf-0071",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0071",
+    "name": "Tariq Uzoesco",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0121",
+    "joinedAt": 1782914400000,
+    "age": 18,
+    "unansweredProactive": 2,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Bernal Heights",
+      "bio": "I enjoy practicing dance routines at home in Bernal Heights. I have measured the room twice and am convinced that moving one couch would give me space for an entire extra step.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Confirm: couch help, Sat."
+        ]
+      },
+      "contact": {
+        "phone": "+1-510-555-0170",
+        "email": "member+sf-0071@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 12,
+      "birth": {
+        "date": "2008-07-25",
+        "localTime": "12:29",
+        "timeZone": "America/Los_Angeles",
+        "city": "Seattle, WA",
+        "latitude": 47.61,
+        "longitude": -122.33,
+        "utc": "2008-07-25T19:29:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Libra",
+        "sunLongitude": 123.2047,
+        "ascendantLongitude": 197.5549
+      },
+      "detail": {
+        "background": "Tariq, 18, lives near Bernal Heights. Into dancing.",
+        "personality": {
+          "motivation": "I get a lot of joy out of making an ordinary occasion feel special.",
+          "firstImpression": "I often ask what everyone else feels like doing first."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I tend to get into the details of one topic at a time.",
+            "facetId": "sf-0071:interview:01"
+          },
+          {
+            "question": "What part of dancing draws you in?",
+            "answer": "I'm curious about social dancing where it's fine to miss a step.",
+            "facetId": "sf-0071:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Bernal Heights",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0071:f00",
+      "memberId": "sf-0071",
+      "kind": "interest",
+      "value": "dancing",
+      "tags": [
+        "dancing",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1782914400000,
+      "source": "chat",
+      "observedAt": 1782914400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0071:f01",
+      "memberId": "sf-0071",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 18-23",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:man",
+        "romance:age:18-23"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782914400000,
+      "source": "chat",
+      "observedAt": 1786211100000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0071:f02",
+      "memberId": "sf-0071",
+      "kind": "fact",
+      "value": "lives near Bernal Heights",
+      "tags": [
+        "neighborhood",
+        "bernal_heights"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782914400000,
+      "source": "chat",
+      "observedAt": 1789507800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0071:interview:01",
+      "memberId": "sf-0071",
+      "kind": "trait",
+      "value": "I tend to get into the details of one topic at a time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0071:interview:02",
+      "memberId": "sf-0071",
+      "kind": "interest",
+      "value": "I'm curious about social dancing where it's fine to miss a step.",
+      "tags": [
+        "dancing",
+        "social_dance"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0071:i0",
+      "memberId": "sf-0071",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1783432800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0071",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Bernal Heights",
+        "Hayes Valley"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0121",
+      "to": "sf-0071",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782914400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0079",
+      "to": "sf-0071",
+      "type": "knows",
+      "strength": 0.31,
+      "explicit": true,
+      "createdAt": 1782914400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0071",
+      "to": "sf-0121",
+      "type": "knows",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1782914400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0121",
+      "to": "sf-0071",
+      "type": "vouched_for",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1782914400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0071",
+    "name": "Tariq Uzoesco",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "never_replies",
+    "gender": "man",
+    "community": "sf:food",
+    "routine": {
+      "wake": 8,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "homeArea": "Bernal Heights",
+      "workArea": "Hayes Valley"
+    },
+    "relationships": [
+      {
+        "to": "ny-0079",
+        "type": "friend",
+        "closeness": 0.31
+      },
+      {
+        "to": "sf-0076",
+        "type": "ex",
+        "closeness": 0.18
+      },
+      {
+        "to": "sf-0121",
+        "type": "friend",
+        "closeness": 0.79
+      }
+    ],
+    "hidden": {
+      "trueAge": 18,
+      "interests": [
+        "coffee",
+        "climate_tech",
+        "running"
+      ],
+      "skills": [
+        "climate_policy"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.81,
+          "lapsesAt": 1784990126091
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.74,
+          "lapsesAt": 1802011410456
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.74,
+          "lapsesAt": 1798246204422
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights",
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          23
+        ]
+      },
+      "socialEnergy": 0.512268184784175,
+      "preferredGroupSize": 3,
+      "capacity": 0.04646920152429327,
+      "responsiveness": {
+        "latencyMedianMin": 762,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.9343776786302234
+      },
+      "verbosity": 0.047953341762571884,
+      "style": "formal",
+      "flakiness": 0.3851549186261651,
+      "honesty": 0.6601187113206834,
+      "openness": 0.6649960089077023,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "running",
+        "coffee",
+        "dancing",
+        "basketball"
+      ],
+      "statedSkills": [
+        "climate_policy",
+        "hosting"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1783432800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1783173600000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1784383200000
+        }
+      ],
+      "claimedAge": 18,
+      "bio": "Tariq is an 18-year-old climate policy intern in Bernal Heights who keeps a simple schedule and a small specialty coffee shelf. He often organizes modest dinners for a few people and uses Saturday mornings for pickup basketball near El Camino Park.",
+      "voiceSample": "Confirm: couch help, Sat."
+    },
+    "personaTexture": {
+      "occupation": "Climate policy intern",
+      "routine": "He wakes around 8:00, sleeps around 23:00, and often has little time for casual messages. He keeps Monday, Tuesday, Wednesday, and Saturday evenings open for running, dinners, or pickup basketball.",
+      "availability": "Mon, Tue, Wed, Sat evenings before 9",
+      "voiceSamples": [
+        "Confirm: couch help, Sat.",
+        "Add: 0800 run.",
+        "Decline: after 21:00."
+      ],
+      "offers": [
+        "I can host a small dinner with a coffee pairing.",
+        "I can join a casual pickup basketball game.",
+        "I can share a running route near Bernal Heights."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 12,
+        "interests": [
+          "dancing"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0071",
+    "trueAge": 18,
+    "birth": {
+      "date": "2008-07-25",
+      "localTime": "12:29",
+      "timeZone": "America/Los_Angeles",
+      "city": "Seattle, WA",
+      "latitude": 47.61,
+      "longitude": -122.33,
+      "utc": "2008-07-25T19:29:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Libra",
+      "sunLongitude": 123.2047,
+      "ascendantLongitude": 197.5549
+    }
+  },
+  "dating": {
+    "memberId": "sf-0071",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:bernal_heights",
+    "maxMiles": 8,
+    "goal": "unsure",
+    "free": [
+      "fri_eve",
+      "sat_eve",
+      "sun_day"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:man",
+      "romance:age:18-23"
+    ],
+    "interests": [
+      "dancing"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0071/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 54453,
+      "sha256": "c961f503b6882467a9d0777e026678b4d103ae9127ac7800272e6b4025bbed3c"
+    },
+    {
+      "path": "../images/sf-0071/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 70847,
+      "sha256": "27cc7dc3a60e829e9ca46efe62b454c0fff27544a5d4241b59b299ece15142cf"
+    }
+  ]
+}

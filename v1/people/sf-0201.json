@@ -1,0 +1,481 @@
+{
+  "synthetic": true,
+  "id": "sf-0201",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0201",
+    "name": "Tamar Zanquist",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0029",
+    "joinedAt": 1791000000000,
+    "age": 17,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791391728029,
+        "lastSyncAt": 1791720406866,
+        "observations": 2
+      }
+    ],
+    "segment": "minor",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Bernal Heights",
+      "occupation": "12th grader at a public high school",
+      "bio": "Senior in Bernal Heights. I run before basketball practice. In ceramics class I'm making a tiny model of the court with a clay ball that keeps rolling off the table.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "need a solo run plan for thurs",
+          "what’s a 30 min loop in bernal"
+        ]
+      },
+      "contact": {
+        "phone": "+1-510-555-0148",
+        "email": "member+sf-0201@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 35,
+      "birth": {
+        "date": "2008-12-27",
+        "localTime": "22:14",
+        "timeZone": "America/Phoenix",
+        "city": "Phoenix, AZ",
+        "latitude": 33.45,
+        "longitude": -112.07,
+        "utc": "2008-12-28T05:14:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Virgo",
+        "sunLongitude": 276.8414,
+        "ascendantLongitude": 157.6064
+      },
+      "detail": {
+        "background": "Tamar, 17, lives near Bernal Heights. A 12th grader at a public high school.",
+        "personality": {
+          "motivation": "A promise on the calendar works much better for me than a burst of inspiration.",
+          "firstImpression": "I'm the person who double-checks the directions on the way in."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Bernal Heights",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0201:f00",
+      "memberId": "sf-0201",
+      "kind": "interest",
+      "value": "ceramics",
+      "tags": [
+        "ceramics",
+        "arts"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1791000000000,
+      "source": "chat",
+      "observedAt": 1791000000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0201:f01",
+      "memberId": "sf-0201",
+      "kind": "interest",
+      "value": "pickup basketball",
+      "tags": [
+        "basketball",
+        "sports"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1791000000000,
+      "source": "chat",
+      "observedAt": 1791305028000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0201:f02",
+      "memberId": "sf-0201",
+      "kind": "interest",
+      "value": "running",
+      "tags": [
+        "running",
+        "outdoors"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1791000000000,
+      "source": "chat",
+      "observedAt": 1791610056000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0201:f03",
+      "memberId": "sf-0201",
+      "kind": "offer",
+      "value": "basic pottery trimming",
+      "tags": [
+        "ceramics"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791000000000,
+      "source": "chat",
+      "observedAt": 1791090683999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0201:f04",
+      "memberId": "sf-0201",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1791000000000,
+      "source": "chat",
+      "observedAt": 1791395712000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0201:f05",
+      "memberId": "sf-0201",
+      "kind": "fact",
+      "value": "lives near Bernal Heights",
+      "tags": [
+        "neighborhood",
+        "bernal_heights"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791000000000,
+      "source": "chat",
+      "observedAt": 1791700740000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0201:f06",
+      "memberId": "sf-0201",
+      "kind": "fact",
+      "value": "12th grader at a public high school",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791000000000,
+      "source": "chat",
+      "observedAt": 1791181367999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0201:s07",
+      "memberId": "sf-0201",
+      "kind": "availability_pattern",
+      "value": "calendar usually free mon/thu/fri evenings",
+      "tags": [
+        "evening:mon",
+        "evening:thu",
+        "evening:fri"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.74,
+      "validFrom": 1781916510389,
+      "source": "google_calendar",
+      "observedAt": 1781916510389,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0201:s08",
+      "memberId": "sf-0201",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 7:30am-3:30pm",
+      "tags": [
+        "routine",
+        "wake:6"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.67,
+      "validFrom": 1783219583597,
+      "source": "google_calendar",
+      "observedAt": 1783219583597,
+      "inferred": true,
+      "confirmedByMember": false
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0201:i0",
+      "memberId": "sf-0201",
+      "objective": "find people to run with",
+      "category": "hobby",
+      "details": "I want help making a 30-minute solo run plan for my free evenings. (format: solo; tags: running,run)",
+      "desiredPeople": "solo run plan and route ideas for Bernal Heights",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0201",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Bernal Heights"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0201",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791000000000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0201",
+    "name": "Tamar Zanquist",
+    "homeCity": "sf",
+    "segment": "minor",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:sports_games",
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        4,
+        5
+      ],
+      "homeArea": "Bernal Heights",
+      "workArea": "Bernal Heights"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 17,
+      "interests": [
+        "ceramics",
+        "basketball",
+        "running"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "strength": 0.84,
+          "lapsesAt": 1859699223455
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          17,
+          17
+        ]
+      },
+      "socialEnergy": 0.4813958185873603,
+      "preferredGroupSize": 3,
+      "capacity": 0.5279755490662768,
+      "responsiveness": {
+        "latencyMedianMin": 66,
+        "latencySigma": 1,
+        "ignoreProb": 0.09551644465913627
+      },
+      "verbosity": 0.2821506707438871,
+      "style": "terse",
+      "flakiness": 0.0944361168614204,
+      "honesty": 0.85,
+      "openness": 0.3662077238092859,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "ceramics",
+        "basketball",
+        "running"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 17,
+      "bio": "Tamar is a 17-year-old 12th grader at a public high school in Bernal Heights who likes clay, pickup basketball, and evening runs. She usually wakes around 6 am, sleeps by 10 pm, and keeps Mon, Thu, and Fri free for practice. She prefers short, direct help with solo running plans.",
+      "voiceSample": "need a solo run plan for thurs"
+    },
+    "personaTexture": {
+      "occupation": "12th grader at a public high school",
+      "routine": "Wakes around 6 am and sleeps by 10 pm. Free evenings are Mon, Thu, and Fri for ceramics, pickup basketball, or running.",
+      "availability": "Mon/Thu/Fri after 7",
+      "voiceSamples": [
+        "need a solo run plan for thurs",
+        "what’s a 30 min loop in bernal",
+        "how do I split clay and ball on fri"
+      ],
+      "offers": [
+        "basic pottery trimming",
+        "defensive footwork in pickup basketball"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 35,
+        "interests": [
+          "ceramics",
+          "basketball",
+          "running"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791391728029,
+          "lastSyncAt": 1791720406866,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "sf-0201:s07": {
+          "truth": "correct"
+        },
+        "sf-0201:s08": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0201",
+    "trueAge": 17,
+    "birth": {
+      "date": "2008-12-27",
+      "localTime": "22:14",
+      "timeZone": "America/Phoenix",
+      "city": "Phoenix, AZ",
+      "latitude": 33.45,
+      "longitude": -112.07,
+      "utc": "2008-12-28T05:14:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Virgo",
+      "sunLongitude": 276.8414,
+      "ascendantLongitude": 157.6064
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0201/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 82494,
+      "sha256": "f2fca8a827962e4a8a05298a722bf53b5b7f5268bcdbdc940a59bc1bf0690bb4"
+    }
+  ]
+}

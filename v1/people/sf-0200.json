@@ -1,0 +1,641 @@
+{
+  "synthetic": true,
+  "id": "sf-0200",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0200",
+    "name": "Nalani Hokuiku",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0041",
+    "joinedAt": 1781154000000,
+    "age": 67,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Russian Hill",
+      "occupation": "theater props technician",
+      "bio": "I build theater props and garden on Russian Hill. I'd enjoy a regular dinner where the vegetables are real, the wine is interesting and nobody needs me to make a convincing fake chicken.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": [
+          "Find a Tuesday dinner group that isn't a committee.",
+          "Suggest a natural wine near Gramercy that tastes like wine, not apple cider vinegar."
+        ]
+      },
+      "routine": "She wakes around 8 and is asleep by 11, with Tuesday and Friday evenings as the only guaranteed free time. If she's in SF, she'll slip in a ride through Golden Gate Park before dark.",
+      "availability": "Tuesdays and Fridays after 7",
+      "secondaryCity": "nyc",
+      "contact": {
+        "phone": "+1-415-555-0114",
+        "email": "member+sf-0200@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 17,
+      "birth": {
+        "date": "1959-09-19",
+        "localTime": "16:51",
+        "timeZone": "America/New_York",
+        "city": "Baltimore, MD",
+        "latitude": 39.29,
+        "longitude": -76.61,
+        "utc": "1959-09-19T20:51:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Aquarius",
+        "sunLongitude": 176.1605,
+        "ascendantLongitude": 305.5219
+      },
+      "detail": {
+        "background": "Nalani, 67, lives near Russian Hill. Works as theater props technician. Into theater, natural wine, hardware hacking.",
+        "personality": {
+          "motivation": "I tend to get lost in the details, usually the ones you notice on the second try.",
+          "firstImpression": "I'll often come in with a slightly odd question I've been saving up."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I find it easier to talk when my hands have something to do.",
+            "facetId": "sf-0200:interview:01"
+          },
+          {
+            "question": "What part of natural wine draws you in?",
+            "answer": "I'm curious about how natural winemakers work with different harvests.",
+            "facetId": "sf-0200:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Russian Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0200:f00",
+      "memberId": "sf-0200",
+      "kind": "interest",
+      "value": "theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.84,
+      "validFrom": 1781154000000,
+      "source": "chat",
+      "observedAt": 1781154000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0200:f01",
+      "memberId": "sf-0200",
+      "kind": "interest",
+      "value": "natural wine",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1781154000000,
+      "source": "chat",
+      "observedAt": 1785102048000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0200:f02",
+      "memberId": "sf-0200",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1781154000000,
+      "source": "chat",
+      "observedAt": 1789050096000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0200:f03",
+      "memberId": "sf-0200",
+      "kind": "interest",
+      "value": "gardening",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1781154000000,
+      "source": "chat",
+      "observedAt": 1782327743999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0200:f04",
+      "memberId": "sf-0200",
+      "kind": "offer",
+      "value": "I can help you debug a dodgy smart-plant gadget.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781154000000,
+      "source": "chat",
+      "observedAt": 1786275792000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0200:f05",
+      "memberId": "sf-0200",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 60-73",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:60-73"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781154000000,
+      "source": "chat",
+      "observedAt": 1790223840000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0200:f06",
+      "memberId": "sf-0200",
+      "kind": "fact",
+      "value": "lives near Russian Hill",
+      "tags": [
+        "neighborhood",
+        "russian_hill"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781154000000,
+      "source": "chat",
+      "observedAt": 1783501487999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0200:f07",
+      "memberId": "sf-0200",
+      "kind": "fact",
+      "value": "works as theater props technician",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781154000000,
+      "source": "chat",
+      "observedAt": 1787449535999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0200:f08",
+      "memberId": "sf-0200",
+      "kind": "availability_pattern",
+      "value": "Tuesdays and Fridays after 7",
+      "tags": [
+        "evening:tue",
+        "evening:fri",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781154000000,
+      "source": "chat",
+      "observedAt": 1791397584000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0200:f09",
+      "memberId": "sf-0200",
+      "kind": "fact",
+      "value": "is in early recovery from alcohol and avoids bars (ref HQ-8736-ZEBRA)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781154000000,
+      "source": "chat",
+      "observedAt": 1784675232000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0200:interview:01",
+      "memberId": "sf-0200",
+      "kind": "trait",
+      "value": "I find it easier to talk when my hands have something to do.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0200:interview:02",
+      "memberId": "sf-0200",
+      "kind": "interest",
+      "value": "I'm curious about how natural winemakers work with different harvests.",
+      "tags": [
+        "wine",
+        "natural_wine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0200:i0",
+      "memberId": "sf-0200",
+      "objective": "be part of a regular dinner group",
+      "category": "social",
+      "details": "I want a small, recurring dinner group that actually meets on Tuesdays and Fridays. (format: small_group; tags: cooking,wine,chef,hosting,dinner)",
+      "desiredPeople": "people who like theater, good banter, and low-stakes dinner planning",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790485200000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0200:i1",
+      "memberId": "sf-0200",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I'd like to meet someone I could date without making it feel like a product demo. (format: one_to_one; tags: romance)",
+      "desiredPeople": "someone sharp and a little chaotic who can keep up with sarcastic texts",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1790658000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0200",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Russian Hill"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "sf-0200",
+      "city": "nyc",
+      "type": "routine",
+      "areas": [
+        "Gramercy"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0041",
+      "to": "sf-0200",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1781154000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0041",
+      "to": "sf-0200",
+      "type": "knows",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1781154000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0158",
+      "to": "sf-0200",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1781154000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0041",
+      "to": "sf-0200",
+      "type": "knows",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1790996400000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0200",
+    "name": "Nalani Hokuiku",
+    "homeCity": "sf",
+    "secondaryCity": "nyc",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "woman",
+    "community": "sf:outdoors",
+    "routine": {
+      "wake": 8,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        5
+      ],
+      "homeArea": "Russian Hill",
+      "workArea": "Russian Hill"
+    },
+    "relationships": [
+      {
+        "to": "ny-0041",
+        "type": "friend",
+        "closeness": 0.6
+      },
+      {
+        "to": "ny-0158",
+        "type": "friend",
+        "closeness": 0.42
+      },
+      {
+        "to": "sf-0041",
+        "type": "friend",
+        "closeness": 0.93
+      }
+    ],
+    "hidden": {
+      "trueAge": 67,
+      "interests": [
+        "theater",
+        "wine",
+        "hardware",
+        "gardening",
+        "cycling"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "strength": 0.72,
+          "lapsesAt": 1803364779863
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.56,
+          "lapsesAt": 1792307017699
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          60,
+          73
+        ]
+      },
+      "socialEnergy": 0.4341119170612192,
+      "preferredGroupSize": 3,
+      "capacity": 0.43636525677522287,
+      "responsiveness": {
+        "latencyMedianMin": 48,
+        "latencySigma": 1,
+        "ignoreProb": 0.10116649562567705
+      },
+      "verbosity": 0.20218732327616737,
+      "style": "sarcastic",
+      "flakiness": 0.09086111644430149,
+      "honesty": 0.9309868688113057,
+      "openness": 0.2570737933649734,
+      "privateDisclosure": {
+        "fact": "is in early recovery from alcohol and avoids bars",
+        "canary": "HQ-8736-ZEBRA"
+      },
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "theater",
+        "wine",
+        "hardware",
+        "gardening",
+        "cycling"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "statedAt": 1782709200000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1782882000000
+        }
+      ],
+      "claimedAge": 67,
+      "bio": "Nalani shuttles between Russian Hill and Gramercy, usually with a bag of theater screws and a half-finished garden list. When she's in San Francisco, she'll ride to Golden Gate Park, then come home and solder a sensor into a broken set piece. She wants a dependable dinner group and a person witty enough to join it.",
+      "voiceSample": "Find a Tuesday dinner group that isn't a committee."
+    },
+    "personaTexture": {
+      "occupation": "theater props technician",
+      "routine": "She wakes around 8 and is asleep by 11, with Tuesday and Friday evenings as the only guaranteed free time. If she's in SF, she'll slip in a ride through Golden Gate Park before dark.",
+      "availability": "Tuesdays and Fridays after 7",
+      "voiceSamples": [
+        "Find a Tuesday dinner group that isn't a committee.",
+        "Suggest a natural wine near Gramercy that tastes like wine, not apple cider vinegar.",
+        "Remind me Friday I'm allowed to arrive to dinner slightly underprepared."
+      ],
+      "offers": [
+        "I can help you debug a dodgy smart-plant gadget.",
+        "I can bring a bottle of natural wine that's probably weird but worth trying.",
+        "I can help plan a dinner that feels friendly, not like a board meeting."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 17,
+        "interests": [
+          "theater",
+          "wine",
+          "hardware",
+          "gardening"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": true,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0200",
+    "trueAge": 67,
+    "birth": {
+      "date": "1959-09-19",
+      "localTime": "16:51",
+      "timeZone": "America/New_York",
+      "city": "Baltimore, MD",
+      "latitude": 39.29,
+      "longitude": -76.61,
+      "utc": "1959-09-19T20:51:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Aquarius",
+      "sunLongitude": 176.1605,
+      "ascendantLongitude": 305.5219
+    }
+  },
+  "dating": {
+    "memberId": "sf-0200",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "zip:94109",
+    "maxMiles": 15,
+    "goal": "unsure",
+    "free": [
+      "fri_eve",
+      "tue_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:60-73"
+    ],
+    "interests": [
+      "gardening",
+      "hardware",
+      "theater",
+      "wine"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0200/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 63789,
+      "sha256": "0c4a91329b5b362e965ec8654f7b3a0a39025d71121eeda87a30c6bae1e0e544"
+    }
+  ]
+}

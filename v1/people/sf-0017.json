@@ -1,0 +1,898 @@
+{
+  "synthetic": true,
+  "id": "sf-0017",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0017",
+    "name": "Ines Ashsen",
+    "homeCity": "sf",
+    "state": "paused",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "joinedAt": 1772125200000,
+    "age": 18,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1782174883998,
+        "lastSyncAt": 1791602721229,
+        "observations": 3
+      },
+      {
+        "source": "linkedin",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1787366294788,
+        "lastSyncAt": 1787366294788,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Cow Hollow",
+      "occupation": "Specialty coffee barista",
+      "bio": "I make coffee in Cow Hollow. I have started learning ceramics because I would like to feel the difference between a cup I made and the ones I use at work.",
+      "bioSource": "member",
+      "voice": {
+        "style": "non-native English",
+        "samples": [
+          "Can you help me find a beginner-friendly ceramics class? I know the wheel a little, but want to try more.",
+          "I have free time Thursday before 9. Maybe coffee and a walk near the Marina?",
+          "Please make this message sound friendly, but not too formal. English is not my first language."
+        ]
+      },
+      "routine": "She usually wakes around 7am and goes to sleep around midnight. Her evenings are generally free Tuesday, Thursday, Friday, and Saturday, with weeknights kept open only until 9.",
+      "availability": "Tue/Thu before 9pm; Fri/Sat evenings",
+      "contact": {
+        "phone": "+1-415-555-0126",
+        "email": "member+sf-0017@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 110,
+      "birth": {
+        "date": "2008-05-04",
+        "localTime": "18:51",
+        "timeZone": "America/Los_Angeles",
+        "city": "Portland, OR",
+        "latitude": 45.52,
+        "longitude": -122.68,
+        "utc": "2008-05-05T01:51:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Libra",
+        "sunLongitude": 44.9467,
+        "ascendantLongitude": 208.9104
+      },
+      "detail": {
+        "background": "Ines is an 18-year-old Cow Hollow resident with a steady routine and a soft spot for carefully made coffee. She throws pottery, enjoys yoga and tennis, and likes fitting a run or a bouldering session into her week.",
+        "personality": {
+          "motivation": "Little rituals matter to me, especially the ones I can keep on a busy week.",
+          "firstImpression": "I often ask what everyone else feels like doing first."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I get to know people best when we have a repeating plan.",
+            "facetId": "sf-0017:interview:01"
+          },
+          {
+            "question": "What part of yoga draws you in?",
+            "answer": "I especially like quiet yoga practices with plenty of time between poses.",
+            "facetId": "sf-0017:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Cow Hollow",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94123"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0017:f00",
+      "memberId": "sf-0017",
+      "kind": "interest",
+      "value": "yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1772125200000,
+      "source": "chat",
+      "observedAt": 1772125200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0017:f01",
+      "memberId": "sf-0017",
+      "kind": "interest",
+      "value": "tennis",
+      "tags": [
+        "tennis",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.71,
+      "validFrom": 1772125200000,
+      "source": "chat",
+      "observedAt": 1779413904000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0017:f02",
+      "memberId": "sf-0017",
+      "kind": "interest",
+      "value": "ceramics",
+      "tags": [
+        "ceramics",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1772125200000,
+      "source": "chat",
+      "observedAt": 1786702608000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0017:f03",
+      "memberId": "sf-0017",
+      "kind": "interest",
+      "value": "running",
+      "tags": [
+        "running",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1772125200000,
+      "source": "chat",
+      "observedAt": 1774292111999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0017:f04",
+      "memberId": "sf-0017",
+      "kind": "interest",
+      "value": "bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.76,
+      "validFrom": 1772125200000,
+      "source": "chat",
+      "observedAt": 1781580816000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0017:f05",
+      "memberId": "sf-0017",
+      "kind": "offer",
+      "value": "I can share tips for getting started with wheel throwing.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1772125200000,
+      "source": "chat",
+      "observedAt": 1788869520000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0017:f06",
+      "memberId": "sf-0017",
+      "kind": "offer",
+      "value": "I’d be happy to pick a good specialty coffee to try together.",
+      "tags": [
+        "coffee"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1772125200000,
+      "source": "chat",
+      "observedAt": 1776459023999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0017:f07",
+      "memberId": "sf-0017",
+      "kind": "offer",
+      "value": "I can join for an easy tennis hit or a bouldering session.",
+      "tags": [
+        "tennis",
+        "climbing"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1772125200000,
+      "source": "chat",
+      "observedAt": 1783747727999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0017:f08",
+      "memberId": "sf-0017",
+      "kind": "boundary",
+      "value": "I don’t make plans after 9pm on weeknights.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1772125200000,
+      "source": "chat",
+      "observedAt": 1791036432000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0017:f09",
+      "memberId": "sf-0017",
+      "kind": "fact",
+      "value": "lives near Cow Hollow",
+      "tags": [
+        "neighborhood",
+        "cow_hollow"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1772125200000,
+      "source": "chat",
+      "observedAt": 1778625936000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0017:f10",
+      "memberId": "sf-0017",
+      "kind": "fact",
+      "value": "works as Specialty coffee barista",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1772125200000,
+      "source": "chat",
+      "observedAt": 1785914640000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0017:f11",
+      "memberId": "sf-0017",
+      "kind": "availability_pattern",
+      "value": "Tue/Thu before 9pm; Fri/Sat evenings",
+      "tags": [
+        "evening:tue",
+        "evening:thu",
+        "evening:fri",
+        "evening:sat",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1772125200000,
+      "source": "chat",
+      "observedAt": 1773504144000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0017:s12",
+      "memberId": "sf-0017",
+      "kind": "availability_pattern",
+      "value": "calendar usually free tue/thu/sat evenings",
+      "tags": [
+        "evening:tue",
+        "evening:thu",
+        "evening:sat"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1788834244902,
+      "source": "google_calendar",
+      "observedAt": 1788834244902,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0017:s13",
+      "memberId": "sf-0017",
+      "kind": "availability_pattern",
+      "value": "calendar looks free mon evenings",
+      "tags": [
+        "evening:mon"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.44,
+      "validFrom": 1783008887629,
+      "source": "google_calendar",
+      "observedAt": 1783008887629,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0017:s14",
+      "memberId": "sf-0017",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:7"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.79,
+      "validFrom": 1786506440231,
+      "source": "google_calendar",
+      "observedAt": 1786506440231,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0017:s15",
+      "memberId": "sf-0017",
+      "kind": "fact",
+      "value": "works as Specialty coffee barista",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1775998102839,
+      "source": "linkedin",
+      "observedAt": 1775998102839,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0017:s16",
+      "memberId": "sf-0017",
+      "kind": "fact",
+      "value": "employer type: restaurant group",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1777709574915,
+      "source": "linkedin",
+      "observedAt": 1777709574915,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0017:s17",
+      "memberId": "sf-0017",
+      "kind": "fact",
+      "value": "junior-level career stage",
+      "tags": [
+        "seniority:junior"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1785484398168,
+      "source": "linkedin",
+      "observedAt": 1785484398168,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0017:interview:01",
+      "memberId": "sf-0017",
+      "kind": "trait",
+      "value": "I get to know people best when we have a repeating plan.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0017:interview:02",
+      "memberId": "sf-0017",
+      "kind": "interest",
+      "value": "I especially like quiet yoga practices with plenty of time between poses.",
+      "tags": [
+        "yoga",
+        "gentle_yoga"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0017:i0",
+      "memberId": "sf-0017",
+      "objective": "try ceramics",
+      "category": "growth",
+      "details": "I want to try a ceramics class with new forms or techniques, even though I already know how to throw pottery. (format: small_group; tags: ceramics,pottery_wheel,ceramics)",
+      "desiredPeople": "Someone curious about ceramics who’d enjoy trying a class together",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1779987600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0017",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Cow Hollow",
+        "Mission"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0017",
+      "to": "sf-0042",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791280800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0017",
+      "to": "sf-0051",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775710800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0017",
+      "to": "sf-0103",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1779350400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0017",
+      "to": "sf-0128",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1781427600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0017",
+      "to": "sf-0211",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788084000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0017",
+      "to": "sf-0028",
+      "type": "knows",
+      "strength": 0.38,
+      "explicit": true,
+      "createdAt": 1787302800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0017",
+      "to": "sf-0051",
+      "type": "knows",
+      "strength": 0.98,
+      "explicit": true,
+      "createdAt": 1775710800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0017",
+      "to": "sf-0086",
+      "type": "knows",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1789275600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0017",
+      "to": "sf-0127",
+      "type": "knows",
+      "strength": 0.26,
+      "explicit": true,
+      "createdAt": 1786705200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0017",
+      "to": "sf-0211",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1788084000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0017",
+      "to": "sf-0128",
+      "type": "vouched_for",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1781427600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0017",
+    "name": "Ines Ashsen",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:food",
+    "routine": {
+      "wake": 7,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "homeArea": "Cow Hollow",
+      "workArea": "Mission"
+    },
+    "relationships": [
+      {
+        "to": "sf-0028",
+        "type": "friend",
+        "closeness": 0.38
+      },
+      {
+        "to": "sf-0051",
+        "type": "friend",
+        "closeness": 0.98
+      },
+      {
+        "to": "sf-0086",
+        "type": "friend",
+        "closeness": 0.78
+      },
+      {
+        "to": "sf-0127",
+        "type": "friend",
+        "closeness": 0.26
+      },
+      {
+        "to": "sf-0211",
+        "type": "friend",
+        "closeness": 0.64
+      }
+    ],
+    "hidden": {
+      "trueAge": 18,
+      "interests": [
+        "wine",
+        "tennis",
+        "coffee",
+        "yoga",
+        "ceramics"
+      ],
+      "skills": [
+        "pottery_wheel"
+      ],
+      "desires": [
+        {
+          "id": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "strength": 0.53,
+          "lapsesAt": 1781585508482
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          18,
+          25
+        ]
+      },
+      "socialEnergy": 0.6766907034631745,
+      "preferredGroupSize": 3,
+      "capacity": 0.49926439420677104,
+      "responsiveness": {
+        "latencyMedianMin": 47,
+        "latencySigma": 1,
+        "ignoreProb": 0.08645707600484438
+      },
+      "verbosity": 0.4350570875921792,
+      "style": "non-native English",
+      "flakiness": 0.06550140328135484,
+      "honesty": 0.4655573782278225,
+      "openness": 0.45238938771337195,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "coffee",
+        "yoga",
+        "tennis",
+        "ceramics",
+        "running",
+        "climbing"
+      ],
+      "statedSkills": [
+        "pottery_wheel"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "statedAt": 1772211600000
+        }
+      ],
+      "claimedAge": 18,
+      "bio": "Ines is an 18-year-old Cow Hollow resident with a steady routine and a soft spot for carefully made coffee. She throws pottery, enjoys yoga and tennis, and likes fitting a run or a bouldering session into her week.",
+      "voiceSample": "Can you help me find a beginner-friendly ceramics class? I know the wheel a little, but want to try more."
+    },
+    "personaTexture": {
+      "occupation": "Specialty coffee barista",
+      "routine": "She usually wakes around 7am and goes to sleep around midnight. Her evenings are generally free Tuesday, Thursday, Friday, and Saturday, with weeknights kept open only until 9.",
+      "availability": "Tue/Thu before 9pm; Fri/Sat evenings",
+      "voiceSamples": [
+        "Can you help me find a beginner-friendly ceramics class? I know the wheel a little, but want to try more.",
+        "I have free time Thursday before 9. Maybe coffee and a walk near the Marina?",
+        "Please make this message sound friendly, but not too formal. English is not my first language."
+      ],
+      "offers": [
+        "I can share tips for getting started with wheel throwing.",
+        "I’d be happy to pick a good specialty coffee to try together.",
+        "I can join for an easy tennis hit or a bouldering session."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 110,
+        "interests": [
+          "yoga",
+          "tennis",
+          "ceramics",
+          "running",
+          "climbing"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1782174883998,
+          "lastSyncAt": 1791602721229,
+          "observations": 3
+        },
+        {
+          "source": "linkedin",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1787366294788,
+          "lastSyncAt": 1787366294788,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "sf-0017:s12": {
+          "truth": "correct"
+        },
+        "sf-0017:s13": {
+          "truth": "wrong_inference",
+          "note": "commitment never put on the calendar"
+        },
+        "sf-0017:s14": {
+          "truth": "correct"
+        },
+        "sf-0017:s15": {
+          "truth": "correct"
+        },
+        "sf-0017:s16": {
+          "truth": "correct"
+        },
+        "sf-0017:s17": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0017",
+    "trueAge": 18,
+    "birth": {
+      "date": "2008-05-04",
+      "localTime": "18:51",
+      "timeZone": "America/Los_Angeles",
+      "city": "Portland, OR",
+      "latitude": 45.52,
+      "longitude": -122.68,
+      "utc": "2008-05-05T01:51:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Libra",
+      "sunLongitude": 44.9467,
+      "ascendantLongitude": 208.9104
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0017/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 50883,
+      "sha256": "40e49261d69e9921cf21e18f74b289cd1d49b3b59c8ebd7f6130ab7652dd6b6e"
+    },
+    {
+      "path": "../images/sf-0017/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 82968,
+      "sha256": "5272274166dd8f855d1ed31af63fd4b0904d93abce000cd7d94316cdc57961f1"
+    },
+    {
+      "path": "../images/sf-0017/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 53932,
+      "sha256": "bc48c67736d74d68d38dce49b7183df4a8f05cf20727fefabaa01cc2164674ce"
+    }
+  ]
+}

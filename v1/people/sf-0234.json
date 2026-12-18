@@ -1,0 +1,555 @@
+{
+  "synthetic": true,
+  "id": "sf-0234",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0234",
+    "name": "Nayeli Lunbury",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0158",
+    "joinedAt": 1784325600000,
+    "age": 33,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "github",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1785274009134,
+        "lastSyncAt": 1785274009134,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Bernal Heights",
+      "occupation": "Machine Learning Engineer",
+      "bio": "I work in machine learning and live in Bernal Heights. I'm trying to make space for a proper board game table. The last obstacle is a couch with very stubborn feet.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "hey! can you remind me at 5:30 Saturday to ask if two people can help with my couch move?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-510-555-0187",
+        "email": "member+sf-0234@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 5,
+      "birth": {
+        "date": "1993-03-30",
+        "localTime": "19:57",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1993-03-31T03:57:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Libra",
+        "sunLongitude": 10.449,
+        "ascendantLongitude": 208.7198
+      },
+      "detail": {
+        "background": "Nayeli, 33, in San Francisco. Works as Machine Learning Engineer. Into board games.",
+        "personality": {
+          "motivation": "I find it easier to start things than to wait for the right moment.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like knowing what we'll do and roughly how long it'll take.",
+            "facetId": "sf-0234:interview:01"
+          },
+          {
+            "question": "What part of board games draws you in?",
+            "answer": "Lately I've been into cooperative board games we can learn in a practice round.",
+            "facetId": "sf-0234:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Bernal Heights",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0234:f00",
+      "memberId": "sf-0234",
+      "kind": "interest",
+      "value": "board games",
+      "tags": [
+        "board_games",
+        "play"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1784325600000,
+      "source": "chat",
+      "observedAt": 1784325600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0234:f01",
+      "memberId": "sf-0234",
+      "kind": "fact",
+      "value": "works as Machine Learning Engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784325600000,
+      "source": "chat",
+      "observedAt": 1787100156000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0234:s02",
+      "memberId": "sf-0234",
+      "kind": "skill",
+      "value": "ML engineer",
+      "tags": [
+        "ml_engineering",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1779492954186,
+      "source": "github",
+      "observedAt": 1779492954186,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0234:s03",
+      "memberId": "sf-0234",
+      "kind": "interest",
+      "value": "repos and stars around AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1778095775138,
+      "source": "github",
+      "observedAt": 1778095775138,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0234:interview:01",
+      "memberId": "sf-0234",
+      "kind": "trait",
+      "value": "I like knowing what we'll do and roughly how long it'll take.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0234:interview:02",
+      "memberId": "sf-0234",
+      "kind": "interest",
+      "value": "Lately I've been into cooperative board games we can learn in a practice round.",
+      "tags": [
+        "board_games",
+        "cooperative_games"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0234:i0",
+      "memberId": "sf-0234",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790978400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0234",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Bernal Heights",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0158",
+      "to": "sf-0234",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784325600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0019",
+      "to": "sf-0234",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1785744000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0063",
+      "to": "sf-0234",
+      "type": "knows",
+      "strength": 0.29,
+      "explicit": true,
+      "createdAt": 1789682400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0075",
+      "to": "sf-0234",
+      "type": "knows",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1790168400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0123",
+      "to": "sf-0234",
+      "type": "knows",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1784325600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0138",
+      "to": "sf-0234",
+      "type": "knows",
+      "strength": 0.88,
+      "explicit": true,
+      "createdAt": 1784325600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0234",
+      "to": "sf-0240",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1786312800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0158",
+      "to": "sf-0234",
+      "type": "vouched_for",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1784325600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0234",
+    "name": "Nayeli Lunbury",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:tech",
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        6
+      ],
+      "homeArea": "Bernal Heights",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0019",
+        "type": "friend",
+        "closeness": 0.55
+      },
+      {
+        "to": "sf-0063",
+        "type": "friend",
+        "closeness": 0.29
+      },
+      {
+        "to": "sf-0075",
+        "type": "friend",
+        "closeness": 0.84
+      },
+      {
+        "to": "sf-0123",
+        "type": "friend",
+        "closeness": 0.95
+      },
+      {
+        "to": "sf-0138",
+        "type": "friend",
+        "closeness": 0.88
+      },
+      {
+        "to": "sf-0240",
+        "type": "friend",
+        "closeness": 0.59
+      }
+    ],
+    "hidden": {
+      "trueAge": 33,
+      "interests": [
+        "ai",
+        "dogs",
+        "volunteering"
+      ],
+      "skills": [
+        "ml_engineering",
+        "interview_practice"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.51,
+          "lapsesAt": 1793777085698
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          27,
+          40
+        ]
+      },
+      "socialEnergy": 0.5869462704636413,
+      "preferredGroupSize": 3,
+      "capacity": 0.5234595633574198,
+      "responsiveness": {
+        "latencyMedianMin": 44,
+        "latencySigma": 1,
+        "ignoreProb": 0.1208726154317756
+      },
+      "verbosity": 0.38575254918709606,
+      "style": "warm",
+      "flakiness": 0.07223539191213602,
+      "honesty": 0.5346567802829668,
+      "openness": 0.7363672652902014,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "ai",
+        "volunteering",
+        "board_games"
+      ],
+      "statedSkills": [
+        "ml_engineering",
+        "interview_practice",
+        "vocals"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1785794400000
+        }
+      ],
+      "claimedAge": 33,
+      "bio": "Nayeli is a machine learning engineer in Bernal Heights who keeps a settled, low-drama routine. She likes polishing ML features, volunteering in small ways, and running board-game nights with familiar neighbors. Her evenings are quiet, with most extra energy saved for weekend plans.",
+      "voiceSample": "hey! can you remind me at 5:30 Saturday to ask if two people can help with my couch move?"
+    },
+    "personaTexture": {
+      "occupation": "Machine Learning Engineer",
+      "routine": "She wakes around 7, keeps weekday evenings simple, and uses Saturday/Sunday evenings for errands, board games, or rest.",
+      "availability": "Saturday/Sunday evenings; weekday mornings for quick messages",
+      "voiceSamples": [
+        "hey! can you remind me at 5:30 Saturday to ask if two people can help with my couch move?",
+        "also, check if I have Sunday board-game plans yet, and nudge me if not.",
+        "before 9:30, remind me to wind down, read, and get ready for bed by 10, please."
+      ],
+      "offers": [
+        "I can run a short ML mock interview and send warm, specific notes afterward.",
+        "I am happy to help organize a small board-game meetup in a local common space.",
+        "I could sing a few songs at a low-key volunteer mixer."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 5,
+        "interests": [
+          "board_games"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "github",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1785274009134,
+          "lastSyncAt": 1785274009134,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "sf-0234:s02": {
+          "truth": "correct"
+        },
+        "sf-0234:s03": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0234",
+    "trueAge": 33,
+    "birth": {
+      "date": "1993-03-30",
+      "localTime": "19:57",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1993-03-31T03:57:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Libra",
+      "sunLongitude": 10.449,
+      "ascendantLongitude": 208.7198
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0234/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 55449,
+      "sha256": "26c42d4b7acd01fe9e2835c743017bd4136357dbef410fe37d7a4fc1df877510"
+    },
+    {
+      "path": "../images/sf-0234/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67489,
+      "sha256": "fb5e592e13b72a1fd4d323693d6993457c99323efd82a940f54a83afd9d6f71a"
+    }
+  ]
+}

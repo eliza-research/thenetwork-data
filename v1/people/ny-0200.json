@@ -1,0 +1,480 @@
+{
+  "synthetic": true,
+  "id": "ny-0200",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0200",
+    "name": "Diego Ashwick",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0112",
+    "joinedAt": 1775779200000,
+    "age": 58,
+    "unansweredProactive": 2,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Bed-Stuy",
+      "borough": "Brooklyn",
+      "bio": "I live in Bed-Stuy. I have kept a handwritten record of the first cool day each autumn for several years. The notes about what I cooked are the part I reread most.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-718-555-0108",
+        "email": "member+ny-0200@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 3,
+      "birth": {
+        "date": "1968-06-05",
+        "localTime": "03:22",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1968-06-05T07:22:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Taurus",
+        "sunLongitude": 74.6834,
+        "ascendantLongitude": 33.7662
+      },
+      "detail": {
+        "background": "Diego, 58, in New York City.",
+        "personality": {
+          "motivation": "Learning a little about something completely unfamiliar wakes me up.",
+          "firstImpression": "I take my time settling in and usually find a comfortable spot to stay."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I get to know people best when we have a repeating plan.",
+            "facetId": "ny-0200:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Bed-Stuy",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11216"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0200:f00",
+      "memberId": "ny-0200",
+      "kind": "preference",
+      "value": "Open to dating; interested in women, ages 50-63",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:age:50-63"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775779200000,
+      "source": "chat",
+      "observedAt": 1775779200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0200:interview:01",
+      "memberId": "ny-0200",
+      "kind": "trait",
+      "value": "I get to know people best when we have a repeating plan.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0200:i0",
+      "memberId": "ny-0200",
+      "objective": "maybe meet someone",
+      "category": "romance",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1776643200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0200",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Bed-Stuy",
+        "Crown Heights"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0200",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775779200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0200",
+      "to": "ny-0089",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791068400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0056",
+      "to": "ny-0200",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1780128000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0066",
+      "to": "ny-0200",
+      "type": "knows",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1782846000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0089",
+      "to": "ny-0200",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1791068400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0200",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1775779200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0131",
+      "to": "ny-0200",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1787058000000,
+      "relation": "coworker"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0200",
+    "name": "Diego Ashwick",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "never_replies",
+    "gender": "man",
+    "community": "nyc:sports_games",
+    "workplace": {
+      "id": "wp-nyc-23",
+      "descriptor": "a 35-person climbing gym in Crown Heights"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        3
+      ],
+      "homeArea": "Bed-Stuy",
+      "workArea": "Crown Heights"
+    },
+    "relationships": [
+      {
+        "to": "ny-0056",
+        "type": "coworker",
+        "closeness": 0.33
+      },
+      {
+        "to": "ny-0066",
+        "type": "coworker",
+        "closeness": 0.65
+      },
+      {
+        "to": "ny-0089",
+        "type": "friend",
+        "closeness": 0.42
+      },
+      {
+        "to": "ny-0112",
+        "type": "friend",
+        "closeness": 0.71
+      },
+      {
+        "to": "ny-0131",
+        "type": "coworker",
+        "closeness": 0.56
+      }
+    ],
+    "hidden": {
+      "trueAge": 58,
+      "interests": [
+        "basketball",
+        "cooking",
+        "chess",
+        "startups"
+      ],
+      "skills": [
+        "hosting",
+        "fundraising"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.62,
+          "lapsesAt": 1796818976249
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.94,
+          "lapsesAt": 1785705492470
+        },
+        {
+          "id": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "strength": 0.82,
+          "lapsesAt": 1794940700344
+        }
+      ],
+      "boundaries": [
+        "no early mornings"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          50,
+          63
+        ]
+      },
+      "socialEnergy": 0.3845129465330469,
+      "preferredGroupSize": 3,
+      "capacity": 0.1778024025231738,
+      "responsiveness": {
+        "latencyMedianMin": 1223,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.9321130948684672
+      },
+      "verbosity": 0.14035919553739187,
+      "style": "formal",
+      "flakiness": 0.4303660671199563,
+      "honesty": 0.973751994012855,
+      "openness": 0.6376292945198444,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "basketball",
+        "cooking",
+        "chess",
+        "startups"
+      ],
+      "statedSkills": [
+        "hosting",
+        "fundraising"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1776643200000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1776124800000
+        },
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1776902400000
+        }
+      ],
+      "claimedAge": 58,
+      "bio": "Diego manages daily operations at a 35-person climbing gym in Crown Heights and hosts dinners with a seasonal grain course. He lives in Bed-Stuy and likes pickup basketball near Prospect Park. He keeps his text replies brief and often responds after evening.",
+      "voiceSample": "Please confirm Tuesday dinner guests."
+    },
+    "personaTexture": {
+      "occupation": "Operations Manager",
+      "routine": "He wakes around 7 a.m., works through gym duties, and sleeps around 1 a.m. after a short review of messages. He keeps Tuesday and Wednesday evenings free, though he may reply late.",
+      "availability": "Tuesday and Wednesday evenings after 8; late Sunday after 5",
+      "voiceSamples": [
+        "Please confirm Tuesday dinner guests.",
+        "Please add Wednesday chess session.",
+        "Please decline morning calls."
+      ],
+      "offers": [
+        "I would be glad to host a dinner for four.",
+        "I can suggest a quiet route in Prospect Park.",
+        "I can review a startup pitch memo."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 3,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0200",
+    "trueAge": 58,
+    "birth": {
+      "date": "1968-06-05",
+      "localTime": "03:22",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1968-06-05T07:22:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Taurus",
+      "sunLongitude": 74.6834,
+      "ascendantLongitude": 33.7662
+    }
+  },
+  "dating": {
+    "memberId": "ny-0200",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:bed_stuy",
+    "maxMiles": 5,
+    "goal": "long_term",
+    "free": [
+      "sun_eve",
+      "thu_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:age:50-63"
+    ],
+    "interests": []
+  },
+  "images": [
+    {
+      "path": "../images/ny-0200/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 64331,
+      "sha256": "70aefbe65ba613a2bd95b76581d3f91b54454e291ad830907ab5a76ed2c09de7"
+    },
+    {
+      "path": "../images/ny-0200/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 72845,
+      "sha256": "25590b20f0f5494f000eb244dba1f618f9b4b034aede49bbb4499dd2b2da248b"
+    }
+  ]
+}

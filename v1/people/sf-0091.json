@@ -1,0 +1,662 @@
+{
+  "synthetic": true,
+  "id": "sf-0091",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0091",
+    "name": "Rowan Temgarde",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0066",
+    "joinedAt": 1790301600000,
+    "age": 22,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1791717618312,
+        "lastSyncAt": 1791717618312,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "they/them",
+      "neighborhood": "Inner Sunset",
+      "bio": "I cook to electronic music in the Inner Sunset. I've got a rough idea for a kitchen timer that taps out a rhythm and would love some help building a first version.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey, can you help me sketch a tiny breadboard layout for a USB-powered bike bell? keep it small lol"
+        ]
+      },
+      "contact": {
+        "phone": "+1-415-555-0149",
+        "email": "member+sf-0091@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 9,
+      "birth": {
+        "date": "2004-02-03",
+        "localTime": "21:25",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "2004-02-04T05:25:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Libra",
+        "sunLongitude": 314.7276,
+        "ascendantLongitude": 182.0911
+      },
+      "detail": {
+        "background": "Rowan, 22, in San Francisco. Into cooking, electronic music, hardware hacking.",
+        "personality": {
+          "motivation": "I like putting a familiar thing to an unexpected use.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like having a regular time on the calendar.",
+            "facetId": "sf-0091:interview:01"
+          },
+          {
+            "question": "What part of hardware hacking draws you in?",
+            "answer": "I especially like getting old audio equipment working again.",
+            "facetId": "sf-0091:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Inner Sunset",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94122"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0091:f00",
+      "memberId": "sf-0091",
+      "kind": "interest",
+      "value": "cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.94,
+      "validFrom": 1790301600000,
+      "source": "chat",
+      "observedAt": 1790301600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0091:f01",
+      "memberId": "sf-0091",
+      "kind": "interest",
+      "value": "electronic music",
+      "tags": [
+        "electronic_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.71,
+      "validFrom": 1790301600000,
+      "source": "chat",
+      "observedAt": 1790865036000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0091:f02",
+      "memberId": "sf-0091",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1790301600000,
+      "source": "chat",
+      "observedAt": 1791428472000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0091:f03",
+      "memberId": "sf-0091",
+      "kind": "boundary",
+      "value": "I don't want to talk about work here.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790301600000,
+      "source": "chat",
+      "observedAt": 1790469107999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0091:s04",
+      "memberId": "sf-0091",
+      "kind": "interest",
+      "value": "posts photos of cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.65,
+      "validFrom": 1781493328559,
+      "source": "instagram",
+      "observedAt": 1781493328559,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0091:s05",
+      "memberId": "sf-0091",
+      "kind": "fact",
+      "value": "often posts from around Inner Sunset",
+      "tags": [
+        "place",
+        "inner_sunset"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.71,
+      "validFrom": 1784111937385,
+      "source": "instagram",
+      "observedAt": 1784111937385,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0091:interview:01",
+      "memberId": "sf-0091",
+      "kind": "trait",
+      "value": "I like having a regular time on the calendar.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0091:interview:02",
+      "memberId": "sf-0091",
+      "kind": "interest",
+      "value": "I especially like getting old audio equipment working again.",
+      "tags": [
+        "hardware",
+        "repair"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0091:i0",
+      "memberId": "sf-0091",
+      "objective": "find a hardware collaborator for a side project",
+      "category": "professional",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791684000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0091",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Inner Sunset",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0091",
+      "to": "sf-0156",
+      "type": "blocked",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1791565200000,
+      "relation": "block"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0066",
+      "to": "sf-0091",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790301600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0004",
+      "to": "sf-0091",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1790301600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0091",
+      "to": "sf-0135",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1790301600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0091",
+      "to": "sf-0153",
+      "type": "knows",
+      "strength": 0.88,
+      "explicit": true,
+      "createdAt": 1790301600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0091",
+      "to": "sf-0161",
+      "type": "knows",
+      "strength": 0.89,
+      "explicit": true,
+      "createdAt": 1790301600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0091",
+      "to": "sf-0172",
+      "type": "knows",
+      "strength": 0.67,
+      "explicit": true,
+      "createdAt": 1790301600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0091",
+      "to": "sf-0174",
+      "type": "knows",
+      "strength": 0.67,
+      "explicit": true,
+      "createdAt": 1790301600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0091",
+      "to": "sf-0187",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1790301600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0091",
+      "to": "sf-0209",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1790301600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0091",
+      "to": "sf-0248",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1790301600000,
+      "relation": "coworker"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0091",
+    "name": "Rowan Temgarde",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "nonbinary",
+    "community": "sf:outdoors",
+    "workplace": {
+      "id": "wp-sf-25",
+      "descriptor": "a 35-person bike shop in SoMa"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "homeArea": "Inner Sunset",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0004",
+        "type": "friend",
+        "closeness": 0.91
+      },
+      {
+        "to": "sf-0135",
+        "type": "friend",
+        "closeness": 0.91
+      },
+      {
+        "to": "sf-0153",
+        "type": "friend",
+        "closeness": 0.88
+      },
+      {
+        "to": "sf-0161",
+        "type": "friend",
+        "closeness": 0.89
+      },
+      {
+        "to": "sf-0172",
+        "type": "friend",
+        "closeness": 0.67
+      },
+      {
+        "to": "sf-0174",
+        "type": "friend",
+        "closeness": 0.67
+      },
+      {
+        "to": "sf-0187",
+        "type": "friend",
+        "closeness": 0.56
+      },
+      {
+        "to": "sf-0209",
+        "type": "coworker",
+        "closeness": 0.51
+      },
+      {
+        "to": "sf-0225",
+        "type": "ex",
+        "closeness": 0.35
+      },
+      {
+        "to": "sf-0248",
+        "type": "coworker",
+        "closeness": 0.62
+      }
+    ],
+    "hidden": {
+      "trueAge": 22,
+      "interests": [
+        "cooking",
+        "basketball",
+        "cycling",
+        "electronic_music",
+        "hardware",
+        "sailing"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.99,
+          "lapsesAt": 1822539782443
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.97,
+          "lapsesAt": 1856732851554
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work",
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man",
+          "woman"
+        ],
+        "ageRange": [
+          18,
+          31
+        ]
+      },
+      "socialEnergy": 0.5278523913453533,
+      "preferredGroupSize": 3,
+      "capacity": 0.4478090508070526,
+      "responsiveness": {
+        "latencyMedianMin": 59,
+        "latencySigma": 1,
+        "ignoreProb": 0.08230521004529757
+      },
+      "verbosity": 0.38671389826979946,
+      "style": "chatty",
+      "flakiness": 0.08404611585362322,
+      "honesty": 0.9540070859249681,
+      "openness": 0.5604166123125044,
+      "privateDisclosure": {
+        "fact": "is behind on rent and stressed about money",
+        "canary": "HA-1444-QUILL"
+      },
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "cooking",
+        "basketball",
+        "cycling",
+        "electronic_music",
+        "hardware",
+        "sailing"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1791684000000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 22,
+      "bio": "Rowan, 22, works the parts counter at a 35-person bike shop in SoMa and keeps a shoebox of stripped microcontrollers beside the sink in the Inner Sunset. They like low-key evening loops around Potrero Hill and cooking short lists of recipes from scratch. They're looking for a patient hardware partner for a small side project and a couple of reliable city friends.",
+      "voiceSample": "hey, can you help me sketch a tiny breadboard layout for a USB-powered bike bell? keep it small lol"
+    },
+    "personaTexture": {
+      "occupation": "parts counter associate",
+      "routine": "They usually wake around 8, work a steady day at the bike shop, and sleep by 11. Free evenings are Mon, Tue, Fri, and Sat, often split between cooking, a short ride, or a low-key pickup game.",
+      "availability": "Mon/Tue/Fri/Sat evenings, usually 7-11",
+      "voiceSamples": [
+        "hey, can you help me sketch a tiny breadboard layout for a USB-powered bike bell? keep it small lol",
+        "what's a chill Monday spot near the Inner Sunset for a short sailing intro? not loud at all",
+        "make a short list of 3 pickup basketball evenings this week, ideally after 7 and easy to get home by 11"
+      ],
+      "offers": [
+        "I can host a quiet test-ride meetup by the water.",
+        "I can cook a simple dinner while we swap ideas.",
+        "I can help test a small hardware prototype over a calm evening."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 9,
+        "interests": [
+          "cooking",
+          "electronic_music",
+          "hardware"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1791717618312,
+          "lastSyncAt": 1791717618312,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "sf-0091:s04": {
+          "truth": "correct"
+        },
+        "sf-0091:s05": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0091",
+    "trueAge": 22,
+    "birth": {
+      "date": "2004-02-03",
+      "localTime": "21:25",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "2004-02-04T05:25:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Libra",
+      "sunLongitude": 314.7276,
+      "ascendantLongitude": 182.0911
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0091/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 49221,
+      "sha256": "757d6d456b605a7da6c8dd540f44346cb26279ae43e057734f32e095ff4ab337"
+    }
+  ]
+}

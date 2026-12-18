@@ -1,0 +1,575 @@
+{
+  "synthetic": true,
+  "id": "sf-0204",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0204",
+    "name": "Oren Kellund",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0100",
+    "joinedAt": 1778439600000,
+    "age": 37,
+    "unansweredProactive": 2,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Chinatown",
+      "occupation": "Conservancy facilities engineer",
+      "bio": "I look after facilities for a conservancy in Chinatown 🌱 I'm good at reading the wind in a garden. I want to find out how much of that translates to handling a sail.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": [
+          "sail? 🚤"
+        ]
+      },
+      "routine": "He wakes around 8, sleeps near 10, and keeps Friday and Sunday evenings open for practice, pottery, or sailing prep.",
+      "availability": "Fri/Sun evenings; brief Sunday mornings",
+      "contact": {
+        "phone": "+1-628-555-0180",
+        "email": "member+sf-0204@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 12,
+      "birth": {
+        "date": "1989-09-05",
+        "localTime": "03:25",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1989-09-05T10:25:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Leo",
+        "sunLongitude": 162.8332,
+        "ascendantLongitude": 122.16
+      },
+      "detail": {
+        "background": "Oren, 37, lives near Chinatown. Works as Conservancy facilities engineer. Into gardening.",
+        "personality": {
+          "motivation": "I tend to get lost in the details, usually the ones you notice on the second try.",
+          "firstImpression": "I break the ice by telling a story, preferably at my own expense."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I find it easier to talk when my hands have something to do.",
+            "facetId": "sf-0204:interview:01"
+          },
+          {
+            "question": "What part of gardening draws you in?",
+            "answer": "I keep coming back to growing herbs in small containers.",
+            "facetId": "sf-0204:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Chinatown",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "10013"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0204:f00",
+      "memberId": "sf-0204",
+      "kind": "interest",
+      "value": "gardening",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1778439600000,
+      "source": "chat",
+      "observedAt": 1778439600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0204:f01",
+      "memberId": "sf-0204",
+      "kind": "fact",
+      "value": "lives near Chinatown",
+      "tags": [
+        "neighborhood",
+        "chinatown"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778439600000,
+      "source": "chat",
+      "observedAt": 1783391976000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0204:f02",
+      "memberId": "sf-0204",
+      "kind": "fact",
+      "value": "works as Conservancy facilities engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778439600000,
+      "source": "chat",
+      "observedAt": 1788344352000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0204:f03",
+      "memberId": "sf-0204",
+      "kind": "availability_pattern",
+      "value": "Fri/Sun evenings; brief Sunday mornings",
+      "tags": [
+        "evening:sun",
+        "evening:fri",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1778439600000,
+      "source": "chat",
+      "observedAt": 1779911927999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0204:interview:01",
+      "memberId": "sf-0204",
+      "kind": "trait",
+      "value": "I find it easier to talk when my hands have something to do.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0204:interview:02",
+      "memberId": "sf-0204",
+      "kind": "interest",
+      "value": "I keep coming back to growing herbs in small containers.",
+      "tags": [
+        "gardening",
+        "container_gardening"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0204:i0",
+      "memberId": "sf-0204",
+      "objective": "learn to sail",
+      "category": "growth",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1780167600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0204",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Chinatown",
+        "Cole Valley"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0100",
+      "to": "sf-0204",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1778439600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0036",
+      "to": "sf-0204",
+      "type": "knows",
+      "strength": 0.31,
+      "explicit": true,
+      "createdAt": 1786863600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0100",
+      "to": "sf-0204",
+      "type": "knows",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1778439600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0141",
+      "to": "sf-0204",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1791673200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0149",
+      "to": "sf-0204",
+      "type": "knows",
+      "strength": 0.46,
+      "explicit": true,
+      "createdAt": 1790532000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0161",
+      "to": "sf-0204",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1789408800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0204",
+      "to": "sf-0214",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1791633600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0204",
+      "to": "sf-0217",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1778439600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0100",
+      "to": "sf-0204",
+      "type": "vouched_for",
+      "strength": 0.67,
+      "explicit": true,
+      "createdAt": 1778439600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0204",
+    "name": "Oren Kellund",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "never_replies",
+    "gender": "man",
+    "community": "sf:outdoors",
+    "workplace": {
+      "id": "wp-sf-26",
+      "descriptor": "a 120-person parks conservancy nonprofit in Cole Valley"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        5
+      ],
+      "homeArea": "Chinatown",
+      "workArea": "Cole Valley"
+    },
+    "relationships": [
+      {
+        "to": "sf-0036",
+        "type": "friend",
+        "closeness": 0.31
+      },
+      {
+        "to": "sf-0100",
+        "type": "friend",
+        "closeness": 0.63
+      },
+      {
+        "to": "sf-0141",
+        "type": "friend",
+        "closeness": 0.33
+      },
+      {
+        "to": "sf-0149",
+        "type": "coworker",
+        "closeness": 0.46
+      },
+      {
+        "to": "sf-0161",
+        "type": "coworker",
+        "closeness": 0.41
+      },
+      {
+        "to": "sf-0214",
+        "type": "coworker",
+        "closeness": 0.74
+      },
+      {
+        "to": "sf-0217",
+        "type": "coworker",
+        "closeness": 0.74
+      }
+    ],
+    "hidden": {
+      "trueAge": 37,
+      "interests": [
+        "volunteering",
+        "gardening",
+        "books",
+        "sailing",
+        "ceramics",
+        "rock_music"
+      ],
+      "skills": [
+        "pottery_wheel",
+        "bass"
+      ],
+      "desires": [
+        {
+          "id": "learn_sailing",
+          "text": "learn to sail",
+          "category": "growth",
+          "strength": 0.99,
+          "lapsesAt": 1822998698603
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          32,
+          42
+        ]
+      },
+      "socialEnergy": 0.4301753694339642,
+      "preferredGroupSize": 3,
+      "capacity": 0.07705852224293296,
+      "responsiveness": {
+        "latencyMedianMin": 705,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.9491588214238073
+      },
+      "verbosity": 0.01422400141709454,
+      "style": "emoji-heavy",
+      "flakiness": 0.3923247768363979,
+      "honesty": 0.7269293042365461,
+      "openness": 0.696042883846572,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "gardening",
+        "rock_music",
+        "books",
+        "sailing",
+        "ceramics",
+        "climate_tech"
+      ],
+      "statedSkills": [
+        "pottery_wheel",
+        "bass",
+        "hardware_eng"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "learn_sailing",
+          "text": "learn to sail",
+          "category": "growth",
+          "statedAt": 1780167600000
+        }
+      ],
+      "claimedAge": 37,
+      "bio": "Oren, 37, is a facilities engineer at a Cole Valley parks conservancy and tends a window-box garden in Chinatown. He spends spare hours at the pottery wheel and wants a patient sailing introduction near China Beach. He replies briefly when his schedule spikes.",
+      "voiceSample": "sail? 🚤"
+    },
+    "personaTexture": {
+      "occupation": "Conservancy facilities engineer",
+      "routine": "He wakes around 8, sleeps near 10, and keeps Friday and Sunday evenings open for practice, pottery, or sailing prep.",
+      "availability": "Fri/Sun evenings; brief Sunday mornings",
+      "voiceSamples": [
+        "sail? 🚤",
+        "when? 🗓️",
+        "clay? 🏺"
+      ],
+      "offers": [
+        "I can help troubleshoot simple stage wiring 🔌",
+        "I can swap tomato seedling tips 🍅",
+        "I can play a bass line for your project 🎸"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 12,
+        "interests": [
+          "gardening"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0204",
+    "trueAge": 37,
+    "birth": {
+      "date": "1989-09-05",
+      "localTime": "03:25",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1989-09-05T10:25:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Leo",
+      "sunLongitude": 162.8332,
+      "ascendantLongitude": 122.16
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0204/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 75334,
+      "sha256": "e2c60333c67755907e0a8eaa7212b95158464abd5f767d6cd74aa0064dc76289"
+    },
+    {
+      "path": "../images/sf-0204/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 82222,
+      "sha256": "6dec4335a7f388fa9da901f903ac6e76ab74177cfa8685f8cff660ba27892750"
+    },
+    {
+      "path": "../images/sf-0204/03.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 70666,
+      "sha256": "6705de5591ded10e7a4c38c865dd62d21681d0f76be8363a29a700b9f1158c18"
+    },
+    {
+      "path": "../images/sf-0204/04.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 76121,
+      "sha256": "c2cb5d4b17f345ed95712ee3701e9fa0eb6f5ba8e03cd3a09f427860380c84ee"
+    }
+  ]
+}

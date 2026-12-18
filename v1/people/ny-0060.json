@@ -1,0 +1,541 @@
+{
+  "synthetic": true,
+  "id": "ny-0060",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0060",
+    "name": "Rohan Ostovic",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0077",
+    "joinedAt": 1791122400000,
+    "age": 33,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791586499428,
+        "lastSyncAt": 1791586499428,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Mott Haven",
+      "borough": "Bronx",
+      "occupation": "freelance drama tutor",
+      "bio": "I tutor drama in Mott Haven 🎭 I want to try making a pair of clay masks to see how much expression I can get out of just the eyebrows.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": [
+          "hey AI, find me a small group ceramics class in the Bronx this Fri 🫶🏽🏺 I can throw a little, but no 1:1 with strangers please 😅🙏🏽"
+        ]
+      },
+      "contact": {
+        "phone": "+1-718-555-0180",
+        "email": "member+ny-0060@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 12,
+      "birth": {
+        "date": "1993-10-11",
+        "localTime": "01:59",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1993-10-11T08:59:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Leo",
+        "sunLongitude": 198.0536,
+        "ascendantLongitude": 133.3619
+      },
+      "detail": {
+        "background": "Rohan, 33, in New York City. Works as freelance drama tutor. Into theater.",
+        "personality": {
+          "motivation": "I like finding common ground between people with very different tastes.",
+          "firstImpression": "I can be a little theatrical when I'm trying to make someone laugh."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like knowing what we'll do and roughly how long it'll take.",
+            "facetId": "ny-0060:interview:01"
+          },
+          {
+            "question": "What part of theater draws you in?",
+            "answer": "Lately I've been into how small theaters use light to make one set feel like several places.",
+            "facetId": "ny-0060:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Bronx",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Mott Haven",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10454"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0060:f00",
+      "memberId": "ny-0060",
+      "kind": "interest",
+      "value": "theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1791122400000,
+      "source": "chat",
+      "observedAt": 1791122400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0060:f01",
+      "memberId": "ny-0060",
+      "kind": "fact",
+      "value": "works as freelance drama tutor",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791122400000,
+      "source": "chat",
+      "observedAt": 1791382140000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0060:s02",
+      "memberId": "ny-0060",
+      "kind": "fact",
+      "value": "works as freelance drama tutor",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.91,
+      "validFrom": 1780355150836,
+      "source": "linkedin",
+      "observedAt": 1780355150836,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0060:s03",
+      "memberId": "ny-0060",
+      "kind": "fact",
+      "value": "employer type: design studio",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1781889411519,
+      "source": "linkedin",
+      "observedAt": 1781889411519,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0060:s04",
+      "memberId": "ny-0060",
+      "kind": "fact",
+      "value": "senior-level career stage",
+      "tags": [
+        "seniority:senior"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.78,
+      "validFrom": 1780288263969,
+      "source": "linkedin",
+      "observedAt": 1780288263969,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0060:interview:01",
+      "memberId": "ny-0060",
+      "kind": "trait",
+      "value": "I like knowing what we'll do and roughly how long it'll take.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0060:interview:02",
+      "memberId": "ny-0060",
+      "kind": "interest",
+      "value": "Lately I've been into how small theaters use light to make one set feel like several places.",
+      "tags": [
+        "theater",
+        "stagecraft"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0060:i0",
+      "memberId": "ny-0060",
+      "objective": "try ceramics",
+      "category": "growth",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0060",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Mott Haven",
+        "Chelsea"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0077",
+      "to": "ny-0060",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791122400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0060",
+      "to": "ny-0077",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1791122400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0060",
+      "to": "ny-0121",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1791122400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0060",
+      "to": "ny-0204",
+      "type": "knows",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1791122400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0060",
+      "to": "ny-0121",
+      "type": "vouched_for",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1791208800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0060",
+    "name": "Rohan Ostovic",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "nyc:ideas_civic",
+    "routine": {
+      "wake": 7,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        3,
+        5
+      ],
+      "homeArea": "Mott Haven",
+      "workArea": "Chelsea"
+    },
+    "relationships": [
+      {
+        "to": "ny-0077",
+        "type": "friend",
+        "closeness": 0.72
+      },
+      {
+        "to": "ny-0121",
+        "type": "friend",
+        "closeness": 0.56
+      },
+      {
+        "to": "ny-0204",
+        "type": "friend",
+        "closeness": 0.79
+      }
+    ],
+    "hidden": {
+      "trueAge": 33,
+      "interests": [
+        "theater",
+        "volunteering",
+        "books",
+        "coffee",
+        "ceramics"
+      ],
+      "skills": [
+        "pottery_wheel"
+      ],
+      "desires": [
+        {
+          "id": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "strength": 0.83,
+          "lapsesAt": 1889313603788
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1852119074116
+        }
+      ],
+      "boundaries": [
+        "prefers groups over one-on-one with strangers"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          25,
+          41
+        ]
+      },
+      "socialEnergy": 0.6484717227811108,
+      "preferredGroupSize": 4,
+      "capacity": 0.5732892694134042,
+      "responsiveness": {
+        "latencyMedianMin": 27,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.09596133946617408
+      },
+      "verbosity": 0.510043540114153,
+      "style": "emoji-heavy",
+      "flakiness": 0.03339520462733816,
+      "honesty": 0.8703265532851219,
+      "openness": 0.4383112276847061,
+      "privateDisclosure": {
+        "fact": "is in early recovery from alcohol and avoids bars",
+        "canary": "CH-4700-COBALT"
+      },
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "theater",
+        "volunteering",
+        "books",
+        "coffee",
+        "ceramics"
+      ],
+      "statedSkills": [
+        "pottery_wheel"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791727200000
+        }
+      ],
+      "claimedAge": 33,
+      "bio": "Rohan, 33, is a freelance drama tutor who recently moved to Mott Haven and is still learning his way around the city. He throws simple stoneware pots at a shared community kiln and wants to find a small group ceramics class near Pelham Bay Park. He likes specialty coffee, fiction, and volunteering, and he sends messages in playful, emoji-heavy bursts.",
+      "voiceSample": "hey AI, find me a small group ceramics class in the Bronx this Fri 🫶🏽🏺 I can throw a little, but no 1:1 with strangers please 😅🙏🏽"
+    },
+    "personaTexture": {
+      "occupation": "freelance drama tutor",
+      "routine": "Rohan wakes around 7am, works during the day, and keeps Sunday, Wednesday, and Friday evenings open for group activities. He usually winds down at home and aims to be asleep by 12am.",
+      "availability": "Sun/Wed/Fri after 6pm",
+      "voiceSamples": [
+        "hey AI, find me a small group ceramics class in the Bronx this Fri 🫶🏽🏺 I can throw a little, but no 1:1 with strangers please 😅🙏🏽",
+        "can you suggest a low-pressure Wed evening group near Mott Haven? 2-3 people max, coffee + book swap vibes ☕️📚✨",
+        "what volunteer theater things are open near Pelham Bay Park on Sunday? I want a casual group where I can help with set notes 🎭🙌🏽"
+      ],
+      "offers": [
+        "I can help write simple stage directions for a small reading.",
+        "I can bring my basic pottery tips to a group wheel intro.",
+        "I can help organize a casual fiction book swap in a public park."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 12,
+        "interests": [
+          "theater"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791586499428,
+          "lastSyncAt": 1791586499428,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "ny-0060:s02": {
+          "truth": "correct"
+        },
+        "ny-0060:s03": {
+          "truth": "correct"
+        },
+        "ny-0060:s04": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0060",
+    "trueAge": 33,
+    "birth": {
+      "date": "1993-10-11",
+      "localTime": "01:59",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1993-10-11T08:59:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Leo",
+      "sunLongitude": 198.0536,
+      "ascendantLongitude": 133.3619
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0060/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 55351,
+      "sha256": "8f59f63c084a858d7dffff56b0fc1345300e393d1e3133ed6b7458ccac60efcc"
+    }
+  ]
+}

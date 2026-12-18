@@ -1,0 +1,517 @@
+{
+  "synthetic": true,
+  "id": "ny-0151",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0151",
+    "name": "Hiroshi Yukihollow",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0044",
+    "joinedAt": 1777564800000,
+    "age": 33,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "St. George",
+      "borough": "Staten Island",
+      "occupation": "ML engineer",
+      "bio": "i work on machine learning in st. george. i keep a trail log on paper because a muddy fingerprint brings back more of a hike for me than a neat line on a map.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "can u find 2 ppl near st george to help move a couch thurs"
+        ]
+      },
+      "contact": {
+        "phone": "+1-646-555-0161",
+        "email": "member+ny-0151@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 8,
+      "birth": {
+        "date": "1992-12-05",
+        "localTime": "15:26",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1992-12-05T20:26:00Z",
+        "sunSign": "Sagittarius",
+        "risingSign": "Taurus",
+        "sunLongitude": 253.9647,
+        "ascendantLongitude": 57.4863
+      },
+      "detail": {
+        "background": "Hiroshi, 33, lives near St. George. Works as ML engineer. Into hiking.",
+        "personality": {
+          "motivation": "I learn a lot when I get a little outside my usual routine.",
+          "firstImpression": "People tell me I sound calm even when I'm a little nervous."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i warm up slowly and usually say more the second time.",
+            "facetId": "ny-0151:interview:01"
+          },
+          {
+            "question": "What part of hiking draws you in?",
+            "answer": "i keep coming back to short day hikes where there's time to stop and identify trees.",
+            "facetId": "ny-0151:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Staten Island",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "St. George",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10301"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0151:f00",
+      "memberId": "ny-0151",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1777564800000,
+      "source": "chat",
+      "observedAt": 1777564800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0151:f01",
+      "memberId": "ny-0151",
+      "kind": "boundary",
+      "value": "skip networking-heavy events for me",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777564800000,
+      "source": "chat",
+      "observedAt": 1782840852000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0151:f02",
+      "memberId": "ny-0151",
+      "kind": "fact",
+      "value": "lives near St. George",
+      "tags": [
+        "neighborhood",
+        "st_george"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777564800000,
+      "source": "chat",
+      "observedAt": 1788116904000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0151:f03",
+      "memberId": "ny-0151",
+      "kind": "fact",
+      "value": "works as ML engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777564800000,
+      "source": "chat",
+      "observedAt": 1779133355999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0151:interview:01",
+      "memberId": "ny-0151",
+      "kind": "trait",
+      "value": "i warm up slowly and usually say more the second time.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0151:interview:02",
+      "memberId": "ny-0151",
+      "kind": "interest",
+      "value": "i keep coming back to short day hikes where there's time to stop and identify trees.",
+      "tags": [
+        "hiking",
+        "day_hikes"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0151:i0",
+      "memberId": "ny-0151",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1778688000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0151",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "St. George",
+        "Flatiron"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0044",
+      "to": "ny-0151",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777564800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0151",
+      "to": "ny-0015",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785682800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0015",
+      "to": "ny-0151",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1785682800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0044",
+      "to": "ny-0151",
+      "type": "knows",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1777564800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0097",
+      "to": "ny-0151",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1790895600000,
+      "relation": "roommate"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0044",
+      "to": "ny-0151",
+      "type": "vouched_for",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1777564800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0151",
+      "to": "ny-0015",
+      "type": "vouched_for",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1785682800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0151",
+    "name": "Hiroshi Yukihollow",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "man",
+    "community": "nyc:arts",
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        4
+      ],
+      "homeArea": "St. George",
+      "workArea": "Flatiron"
+    },
+    "relationships": [
+      {
+        "to": "ny-0015",
+        "type": "friend",
+        "closeness": 0.91
+      },
+      {
+        "to": "ny-0044",
+        "type": "friend",
+        "closeness": 0.66
+      },
+      {
+        "to": "ny-0097",
+        "type": "roommate",
+        "closeness": 0.74
+      }
+    ],
+    "hidden": {
+      "trueAge": 33,
+      "interests": [
+        "crypto",
+        "ceramics",
+        "running",
+        "meditation",
+        "painting",
+        "books"
+      ],
+      "skills": [
+        "pottery_wheel",
+        "drums"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.99,
+          "lapsesAt": 1779770718979
+        },
+        {
+          "id": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "strength": 0.55,
+          "lapsesAt": 1825004399345
+        }
+      ],
+      "boundaries": [
+        "prefers groups over one-on-one with strangers",
+        "no networking-heavy events"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          28,
+          42
+        ]
+      },
+      "socialEnergy": 0.33839554198889366,
+      "preferredGroupSize": 2,
+      "capacity": 0.403606888115025,
+      "responsiveness": {
+        "latencyMedianMin": 86,
+        "latencySigma": 1,
+        "ignoreProb": 0.14139901748729303
+      },
+      "verbosity": 0.20188735976859623,
+      "style": "lowercase-casual",
+      "flakiness": 0.058255618163104025,
+      "honesty": 0.5297532806755044,
+      "openness": 0.4135940628056273,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "books",
+        "painting",
+        "ceramics",
+        "running",
+        "crypto",
+        "pickleball",
+        "hiking"
+      ],
+      "statedSkills": [
+        "pottery_wheel",
+        "drums",
+        "ml_engineering"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1778688000000
+        },
+        {
+          "desireId": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "statedAt": 1777824000000
+        }
+      ],
+      "claimedAge": 33,
+      "bio": "Hiroshi is a 33-year-old ML engineer in St. George who plans quiet weeks around short runs, small pottery batches, and paperback mysteries. He paints lightly in spare evenings, drums when the apartment is empty, and looks for low-key group plans rather than big social scenes.",
+      "voiceSample": "can u find 2 ppl near st george to help move a couch thurs"
+    },
+    "personaTexture": {
+      "occupation": "ML engineer",
+      "routine": "He wakes around 7, works through the day, and sleeps by 11. Wednesdays and Thursdays are his most open evenings for pottery, running, or a quick hike.",
+      "availability": "Wed/Thu after 7",
+      "voiceSamples": [
+        "can u find 2 ppl near st george to help move a couch thurs",
+        "any small running grp wed after 7 near fort wadsworth?",
+        "remind me t paint 20 min after dinner"
+      ],
+      "offers": [
+        "i can help load a couch if it’s a small group",
+        "i can join a 2-3 person pickleball rally",
+        "i can keep a steady pace on a short run"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 8,
+        "interests": [
+          "hiking"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0151",
+    "trueAge": 33,
+    "birth": {
+      "date": "1992-12-05",
+      "localTime": "15:26",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1992-12-05T20:26:00Z",
+      "sunSign": "Sagittarius",
+      "risingSign": "Taurus",
+      "sunLongitude": 253.9647,
+      "ascendantLongitude": 57.4863
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0151/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68351,
+      "sha256": "1a9f82e036244f31867b8ee0224ae4d356f0c28af860552c75e5d037bfc5f6ec"
+    }
+  ]
+}

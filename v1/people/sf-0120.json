@@ -1,0 +1,511 @@
+{
+  "synthetic": true,
+  "id": "sf-0120",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0120",
+    "name": "Haruto Galenko",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby",
+        "events",
+        "romance"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0108",
+    "joinedAt": 1783767600000,
+    "age": 31,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Portola",
+      "bio": "I play basketball in Portola and have been studying the way a team creates space. I would like to explore the same idea in a game of chess across a real board.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Could you find a quiet over-the-board chess meetup in San Francisco on a Tuesday or Wednesday evening, preferably near a public park?"
+        ]
+      },
+      "secondaryCity": "nyc",
+      "contact": {
+        "phone": "+1-628-555-0106",
+        "email": "member+sf-0120@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 12,
+      "birth": {
+        "date": "1995-04-16",
+        "localTime": "18:23",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1995-04-17T01:23:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Libra",
+        "sunLongitude": 26.5756,
+        "ascendantLongitude": 190.632
+      },
+      "detail": {
+        "background": "Haruto, 31, in San Francisco. Into pickup basketball.",
+        "personality": {
+          "motivation": "I find it easier to start things than to wait for the right moment.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "It helps to try something new with another person who's still learning.",
+            "facetId": "sf-0120:interview:01"
+          },
+          {
+            "question": "What part of pickup basketball draws you in?",
+            "answer": "I especially like quick half-court pickup games.",
+            "facetId": "sf-0120:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Portola",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94134"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0120:f00",
+      "memberId": "sf-0120",
+      "kind": "interest",
+      "value": "pickup basketball",
+      "tags": [
+        "basketball",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1783767600000,
+      "source": "chat",
+      "observedAt": 1783767600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0120:f01",
+      "memberId": "sf-0120",
+      "kind": "skill",
+      "value": "rated chess player",
+      "tags": [
+        "chess_strong",
+        "chess"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783767600000,
+      "source": "chat",
+      "observedAt": 1786748616000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0120:f02",
+      "memberId": "sf-0120",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 27-35",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:man",
+        "romance:age:27-35"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783767600000,
+      "source": "chat",
+      "observedAt": 1789729632000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0120:interview:01",
+      "memberId": "sf-0120",
+      "kind": "trait",
+      "value": "It helps to try something new with another person who's still learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0120:interview:02",
+      "memberId": "sf-0120",
+      "kind": "interest",
+      "value": "I especially like quick half-court pickup games.",
+      "tags": [
+        "basketball",
+        "pickup_games"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0120:i0",
+      "memberId": "sf-0120",
+      "objective": "play chess over the board",
+      "category": "hobby",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790247600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0120",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Portola",
+        "SoMa"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "sf-0120",
+      "city": "nyc",
+      "type": "routine",
+      "areas": [
+        "West Village"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "sf-0120",
+      "city": "nyc",
+      "type": "temporary",
+      "areas": [],
+      "from": 1792825200000,
+      "to": 1793343600000
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0108",
+      "to": "sf-0120",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783767600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0221",
+      "to": "sf-0120",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1783767600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0023",
+      "to": "sf-0120",
+      "type": "knows",
+      "strength": 0.87,
+      "explicit": true,
+      "createdAt": 1786914000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0108",
+      "to": "sf-0120",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1783767600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0120",
+      "to": "sf-0170",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1791097200000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0120",
+    "name": "Haruto Galenko",
+    "homeCity": "sf",
+    "secondaryCity": "nyc",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "man",
+    "community": "sf:sports_games",
+    "routine": {
+      "wake": 7,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        3,
+        6
+      ],
+      "homeArea": "Portola",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "ny-0221",
+        "type": "friend",
+        "closeness": 0.59
+      },
+      {
+        "to": "sf-0023",
+        "type": "friend",
+        "closeness": 0.87
+      },
+      {
+        "to": "sf-0108",
+        "type": "friend",
+        "closeness": 0.69
+      },
+      {
+        "to": "sf-0170",
+        "type": "friend",
+        "closeness": 0.62
+      }
+    ],
+    "hidden": {
+      "trueAge": 31,
+      "interests": [
+        "crypto",
+        "photography",
+        "chess",
+        "running",
+        "basketball"
+      ],
+      "skills": [
+        "chess_strong"
+      ],
+      "desires": [
+        {
+          "id": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "strength": 0.49,
+          "lapsesAt": 1823366258750
+        }
+      ],
+      "boundaries": [
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          27,
+          35
+        ]
+      },
+      "socialEnergy": 0.5303155486081617,
+      "preferredGroupSize": 3,
+      "capacity": 0.5487254574083552,
+      "responsiveness": {
+        "latencyMedianMin": 77,
+        "latencySigma": 1,
+        "ignoreProb": 0.06572648219992917
+      },
+      "verbosity": 0.5424247088351273,
+      "style": "formal",
+      "flakiness": 0.15159611002556653,
+      "honesty": 0.8838271325570531,
+      "openness": 0.8628537763444719,
+      "trips": [
+        {
+          "city": "nyc",
+          "fromDay": 12,
+          "toDay": 17
+        }
+      ],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "crypto",
+        "photography",
+        "chess",
+        "running",
+        "basketball"
+      ],
+      "statedSkills": [
+        "chess_strong"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "statedAt": 1785063600000
+        }
+      ],
+      "claimedAge": 31,
+      "bio": "Haruto Galenko, 31, lives in Portola and splits his months between San Francisco and the West Village. He writes protocol documentation for open-source cryptography projects, photographs the Presidio in early light, and keeps quiet evening slots for over-the-board chess and pickup basketball.",
+      "voiceSample": "Could you find a quiet over-the-board chess meetup in San Francisco on a Tuesday or Wednesday evening, preferably near a public park?"
+    },
+    "personaTexture": {
+      "occupation": "Cryptography documentation specialist",
+      "routine": "He wakes around seven, works remote documentation tasks, and sleeps near one; he travels between San Francisco and New York most months. When in San Francisco, his Tuesday, Wednesday, and Saturday evenings are generally available for chess, running, or pickup basketball.",
+      "availability": "Tuesday, Wednesday, and Saturday evenings after 7 p.m.",
+      "voiceSamples": [
+        "Could you find a quiet over-the-board chess meetup in San Francisco on a Tuesday or Wednesday evening, preferably near a public park?",
+        "Please draft a low-key Saturday evening plan: a short run near the Presidio, followed by pickup basketball at a reasonably quiet court.",
+        "I would like a concise summary of the cryptography protocol notes I have open, focusing on unclear sections and possible documentation questions."
+      ],
+      "offers": [
+        "I can run a short over-the-board chess session if the setting is calm.",
+        "I can meet for a brief photography walk along the Presidio when the schedule allows.",
+        "I can join a casual pickup basketball game if the court is not too loud."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 12,
+        "interests": [
+          "basketball"
+        ],
+        "skills": [
+          "chess_strong"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0120",
+    "trueAge": 31,
+    "birth": {
+      "date": "1995-04-16",
+      "localTime": "18:23",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1995-04-17T01:23:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Libra",
+      "sunLongitude": 26.5756,
+      "ascendantLongitude": 190.632
+    }
+  },
+  "dating": {
+    "memberId": "sf-0120",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "zip:94134",
+    "maxMiles": 12,
+    "goal": "unsure",
+    "free": [
+      "sun_day"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:man",
+      "romance:age:27-35"
+    ],
+    "interests": [
+      "basketball"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0120/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68660,
+      "sha256": "bb9ab3ecfb86720038faa689c9071d3cfa4c53070a36fe333b86cfc23be19844"
+    }
+  ]
+}

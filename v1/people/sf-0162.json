@@ -1,0 +1,936 @@
+{
+  "synthetic": true,
+  "id": "sf-0162",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0162",
+    "name": "Yuna Ashora",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance",
+        "professional"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0073",
+    "joinedAt": 1790348400000,
+    "age": 33,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790424423960,
+        "lastSyncAt": 1791768039868,
+        "observations": 1
+      },
+      {
+        "source": "eventbrite",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790955161063,
+        "lastSyncAt": 1791790184967,
+        "observations": 0
+      },
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791473978599,
+        "lastSyncAt": 1791473978599,
+        "observations": 4
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Russian Hill",
+      "occupation": "Post-Production Coordinator",
+      "bio": "I coordinate post-production and live on Russian Hill. I'm writing a scene set in a pottery studio and wondering how to weave the sound of a wheel into an electronic score.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hi! Could you remind me to book a ceramics class for Friday? I’d love something near Russian Hill if there’s an opening.",
+          "Please set a 10 p.m. note to tidy the writing draft — it’s giving late-night radio vibes.",
+          "Can you make a short list of electronic tracks that feel good for a Sunday walk in Dolores Park?"
+        ]
+      },
+      "routine": "She wakes around 6 a.m., works in Mission Bay through the day, and keeps Sun/Tue/Fri/Sat evenings free for pottery, writing, or travel between SF and NYC.",
+      "availability": "Sun/Tue/Fri/Sat after 7, plus some Saturday mornings",
+      "secondaryCity": "nyc",
+      "contact": {
+        "phone": "+1-415-555-0190",
+        "email": "member+sf-0162@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 53,
+      "birth": {
+        "date": "1993-01-22",
+        "localTime": "15:19",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1993-01-22T23:19:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Cancer",
+        "sunLongitude": 302.9594,
+        "ascendantLongitude": 98.2836
+      },
+      "detail": {
+        "background": "Yuna is a 33-year-old post-production coordinator at an independent film production company in Mission Bay. She spends her week juggling edit notes, writing projects, and electronic music playlists, with a strong love for ceramics. Most months she splits time between Russian Hill and Park Slope, keeping Sunday, Tuesday, Friday, and Saturday evenings open for creative work.",
+        "personality": {
+          "motivation": "I keep trying to find a simpler way for people to share what they know.",
+          "firstImpression": "I usually check that everyone has what they need before I settle in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "Coming back to the same place each week helps me settle in.",
+            "facetId": "sf-0162:interview:01"
+          },
+          {
+            "question": "What part of electronic music draws you in?",
+            "answer": "I especially like electronic tracks made with sounds recorded on the street.",
+            "facetId": "sf-0162:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Russian Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0162:f00",
+      "memberId": "sf-0162",
+      "kind": "interest",
+      "value": "writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1790348400000,
+      "source": "chat",
+      "observedAt": 1790348400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0162:f01",
+      "memberId": "sf-0162",
+      "kind": "interest",
+      "value": "electronic music",
+      "tags": [
+        "electronic_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.71,
+      "validFrom": 1790348400000,
+      "source": "chat",
+      "observedAt": 1790894520000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0162:f02",
+      "memberId": "sf-0162",
+      "kind": "interest",
+      "value": "ceramics",
+      "tags": [
+        "ceramics",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.95,
+      "validFrom": 1790348400000,
+      "source": "chat",
+      "observedAt": 1791440640000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0162:f03",
+      "memberId": "sf-0162",
+      "kind": "interest",
+      "value": "AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1790348400000,
+      "source": "chat",
+      "observedAt": 1790510759999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0162:f04",
+      "memberId": "sf-0162",
+      "kind": "skill",
+      "value": "throws pottery",
+      "tags": [
+        "pottery_wheel",
+        "ceramics"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790348400000,
+      "source": "chat",
+      "observedAt": 1791056880000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0162:f05",
+      "memberId": "sf-0162",
+      "kind": "skill",
+      "value": "edits writing",
+      "tags": [
+        "writing_editor",
+        "writing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790348400000,
+      "source": "chat",
+      "observedAt": 1791603000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0162:f06",
+      "memberId": "sf-0162",
+      "kind": "offer",
+      "value": "I can proofread a short personal message or bio.",
+      "tags": [
+        "writing_editor"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790348400000,
+      "source": "chat",
+      "observedAt": 1790673119999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0162:f07",
+      "memberId": "sf-0162",
+      "kind": "offer",
+      "value": "I can help brainstorm a warm, clear question for a senior AI mentor.",
+      "tags": [
+        "ai"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790348400000,
+      "source": "chat",
+      "observedAt": 1791219239999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0162:f08",
+      "memberId": "sf-0162",
+      "kind": "offer",
+      "value": "I can share a short electronic music listening set for your week.",
+      "tags": [
+        "electronic_music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790348400000,
+      "source": "chat",
+      "observedAt": 1791765360000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0162:f09",
+      "memberId": "sf-0162",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 25-40",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:25-40"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790348400000,
+      "source": "chat",
+      "observedAt": 1790835480000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0162:f10",
+      "memberId": "sf-0162",
+      "kind": "fact",
+      "value": "lives near Russian Hill",
+      "tags": [
+        "neighborhood",
+        "russian_hill"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790348400000,
+      "source": "chat",
+      "observedAt": 1791381600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0162:f11",
+      "memberId": "sf-0162",
+      "kind": "fact",
+      "value": "works as Post-Production Coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790348400000,
+      "source": "chat",
+      "observedAt": 1790451720000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0162:f12",
+      "memberId": "sf-0162",
+      "kind": "availability_pattern",
+      "value": "Sun/Tue/Fri/Sat after 7, plus some Saturday mornings",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:fri",
+        "evening:sat",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790348400000,
+      "source": "chat",
+      "observedAt": 1790997839999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0162:s13",
+      "memberId": "sf-0162",
+      "kind": "availability_pattern",
+      "value": "calendar usually free tue evenings",
+      "tags": [
+        "evening:tue"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.57,
+      "validFrom": 1789734221821,
+      "source": "google_calendar",
+      "observedAt": 1789734221821,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0162:s14",
+      "memberId": "sf-0162",
+      "kind": "fact",
+      "value": "works as teaching assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.76,
+      "validFrom": 1707802210955,
+      "source": "linkedin",
+      "observedAt": 1707802210955,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0162:s15",
+      "memberId": "sf-0162",
+      "kind": "fact",
+      "value": "employer type: university lab",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.73,
+      "validFrom": 1732269941651,
+      "source": "linkedin",
+      "observedAt": 1732269941651,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0162:s16",
+      "memberId": "sf-0162",
+      "kind": "fact",
+      "value": "senior-level career stage",
+      "tags": [
+        "seniority:senior"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1789922399342,
+      "source": "linkedin",
+      "observedAt": 1789922399342,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0162:s17",
+      "memberId": "sf-0162",
+      "kind": "skill",
+      "value": "edits writing",
+      "tags": [
+        "writing_editor",
+        "writing"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.85,
+      "validFrom": 1789127231887,
+      "source": "linkedin",
+      "observedAt": 1789127231887,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0162:interview:01",
+      "memberId": "sf-0162",
+      "kind": "trait",
+      "value": "Coming back to the same place each week helps me settle in.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0162:interview:02",
+      "memberId": "sf-0162",
+      "kind": "interest",
+      "value": "I especially like electronic tracks made with sounds recorded on the street.",
+      "tags": [
+        "electronic_music",
+        "field_recordings"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0162:i0",
+      "memberId": "sf-0162",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I’d love to meet a thoughtful person for a low-pressure coffee or walk in Dolores Park, with the possibility of dating. (format: one_to_one; tags: romance)",
+      "desiredPeople": "someone curious, easygoing, and open to slow dating",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1790866800000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0162:i1",
+      "memberId": "sf-0162",
+      "objective": "get advice from someone senior in AI",
+      "category": "professional",
+      "details": "I want to ask a senior AI practitioner for 20 minutes of candid advice about how I can use machine learning in my writing and film workflow. (format: one_to_one; tags: ai,ml_engineering,interview_practice)",
+      "desiredPeople": "a senior AI practitioner who is warm but direct",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791126000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0162",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Russian Hill",
+        "Mission Bay"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "sf-0162",
+      "city": "nyc",
+      "type": "routine",
+      "areas": [
+        "Park Slope"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0073",
+      "to": "sf-0162",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790348400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0068",
+      "to": "sf-0162",
+      "type": "knows",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1790762400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0080",
+      "to": "sf-0162",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1790348400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0162",
+      "to": "sf-0166",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0162",
+      "to": "sf-0230",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1790636400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0162",
+      "to": "sf-0239",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1790348400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0162",
+      "to": "sf-0241",
+      "type": "knows",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1790348400000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0162",
+    "name": "Yuna Ashora",
+    "homeCity": "sf",
+    "secondaryCity": "nyc",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "woman",
+    "community": "sf:arts",
+    "workplace": {
+      "id": "wp-sf-08",
+      "descriptor": "a 600-person independent film production company in Mission Bay"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        5,
+        6
+      ],
+      "homeArea": "Russian Hill",
+      "workArea": "Mission Bay"
+    },
+    "relationships": [
+      {
+        "to": "sf-0068",
+        "type": "friend",
+        "closeness": 0.81
+      },
+      {
+        "to": "sf-0080",
+        "type": "coworker",
+        "closeness": 0.44
+      },
+      {
+        "to": "sf-0166",
+        "type": "coworker",
+        "closeness": 0.47
+      },
+      {
+        "to": "sf-0230",
+        "type": "coworker",
+        "closeness": 0.51
+      },
+      {
+        "to": "sf-0239",
+        "type": "friend",
+        "closeness": 0.47
+      },
+      {
+        "to": "sf-0241",
+        "type": "friend",
+        "closeness": 0.58
+      }
+    ],
+    "hidden": {
+      "trueAge": 33,
+      "interests": [
+        "writing",
+        "electronic_music",
+        "ceramics",
+        "ai"
+      ],
+      "skills": [
+        "pottery_wheel",
+        "writing_editor"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.99,
+          "lapsesAt": 1794178339963
+        },
+        {
+          "id": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "strength": 0.54,
+          "lapsesAt": 1793707243927
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          25,
+          40
+        ]
+      },
+      "socialEnergy": 0.5677755577625603,
+      "preferredGroupSize": 3,
+      "capacity": 0.44312733422144346,
+      "responsiveness": {
+        "latencyMedianMin": 58,
+        "latencySigma": 1,
+        "ignoreProb": 0.10547961753990849
+      },
+      "verbosity": 0.4130509056506092,
+      "style": "warm",
+      "flakiness": 0.08376449122479018,
+      "honesty": 0.8760126342182047,
+      "openness": 0.6565030639110374,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "writing",
+        "electronic_music",
+        "ceramics",
+        "ai"
+      ],
+      "statedSkills": [
+        "pottery_wheel",
+        "writing_editor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1790866800000
+        },
+        {
+          "desireId": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "statedAt": 1791126000000
+        }
+      ],
+      "claimedAge": 33,
+      "bio": "Yuna is a 33-year-old post-production coordinator at an independent film production company in Mission Bay. She spends her week juggling edit notes, writing projects, and electronic music playlists, with a strong love for ceramics. Most months she splits time between Russian Hill and Park Slope, keeping Sunday, Tuesday, Friday, and Saturday evenings open for creative work.",
+      "voiceSample": "Hi! Could you remind me to book a ceramics class for Friday? I’d love something near Russian Hill if there’s an opening."
+    },
+    "personaTexture": {
+      "occupation": "Post-Production Coordinator",
+      "routine": "She wakes around 6 a.m., works in Mission Bay through the day, and keeps Sun/Tue/Fri/Sat evenings free for pottery, writing, or travel between SF and NYC.",
+      "availability": "Sun/Tue/Fri/Sat after 7, plus some Saturday mornings",
+      "voiceSamples": [
+        "Hi! Could you remind me to book a ceramics class for Friday? I’d love something near Russian Hill if there’s an opening.",
+        "Please set a 10 p.m. note to tidy the writing draft — it’s giving late-night radio vibes.",
+        "Can you make a short list of electronic tracks that feel good for a Sunday walk in Dolores Park?"
+      ],
+      "offers": [
+        "I can proofread a short personal message or bio.",
+        "I can help brainstorm a warm, clear question for a senior AI mentor.",
+        "I can share a short electronic music listening set for your week."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 53,
+        "interests": [
+          "writing",
+          "electronic_music",
+          "ceramics",
+          "ai"
+        ],
+        "skills": [
+          "pottery_wheel",
+          "writing_editor"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790424423960,
+          "lastSyncAt": 1791768039868,
+          "observations": 1
+        },
+        {
+          "source": "eventbrite",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790955161063,
+          "lastSyncAt": 1791790184967,
+          "observations": 0
+        },
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791473978599,
+          "lastSyncAt": 1791473978599,
+          "observations": 4
+        }
+      ],
+      "observationTruth": {
+        "sf-0162:s13": {
+          "truth": "correct"
+        },
+        "sf-0162:s14": {
+          "truth": "stale",
+          "note": "profile not updated since an old job"
+        },
+        "sf-0162:s15": {
+          "truth": "stale",
+          "note": "previous employer"
+        },
+        "sf-0162:s16": {
+          "truth": "correct"
+        },
+        "sf-0162:s17": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0162",
+    "trueAge": 33,
+    "birth": {
+      "date": "1993-01-22",
+      "localTime": "15:19",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1993-01-22T23:19:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Cancer",
+      "sunLongitude": 302.9594,
+      "ascendantLongitude": 98.2836
+    }
+  },
+  "dating": {
+    "memberId": "sf-0162",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "zip:94109",
+    "maxMiles": 5,
+    "goal": "long_term",
+    "free": [
+      "fri_eve",
+      "sat_eve",
+      "sun_eve",
+      "tue_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:25-40"
+    ],
+    "interests": [
+      "ai",
+      "ceramics",
+      "electronic_music",
+      "writing"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0162/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 55949,
+      "sha256": "fcf2e4c7d422abee53bf45d4ec92bb9fb65280af46180d7238a77abcfd422f7e"
+    },
+    {
+      "path": "../images/sf-0162/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 63859,
+      "sha256": "30ecb5e76e314ff35f62e5f1da9b60c380b759520495466f910766ab9a20cb9e"
+    }
+  ]
+}

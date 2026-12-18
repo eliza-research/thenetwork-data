@@ -1,0 +1,284 @@
+{
+  "synthetic": true,
+  "id": "ny-0118",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0118",
+    "name": "Kai Odaola",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0045",
+    "joinedAt": 1790928000000,
+    "age": 16,
+    "unansweredProactive": 0,
+    "segment": "minor",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Chelsea",
+      "borough": "Manhattan",
+      "bio": "my school bag is full of tiny sketches of shoes i see in chelsea. i like adding impossible details when i get home, usually wings or really elaborate buckles.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-718-555-0111",
+        "email": "member+ny-0118@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 4,
+      "birth": {
+        "date": "2010-08-02",
+        "localTime": "22:44",
+        "timeZone": "America/New_York",
+        "city": "Atlanta, GA",
+        "latitude": 33.75,
+        "longitude": -84.39,
+        "utc": "2010-08-03T02:44:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Pisces",
+        "sunLongitude": 130.6808,
+        "ascendantLongitude": 357.221
+      },
+      "detail": {
+        "background": "Kai, 16, in New York City. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "I love the moment when something I've made gets a laugh.",
+          "firstImpression": "I tend to notice the mood of the room before I notice the names."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Chelsea",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10011"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0118:f00",
+      "memberId": "ny-0118",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1790928000000,
+      "source": "chat",
+      "observedAt": 1790928000000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0118",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Chelsea"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0045",
+      "to": "ny-0118",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790928000000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0118",
+    "name": "Kai Odaola",
+    "homeCity": "nyc",
+    "segment": "minor",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "nyc:outdoors",
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        5
+      ],
+      "homeArea": "Chelsea",
+      "workArea": "Chelsea"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 16,
+      "interests": [
+        "climbing",
+        "cycling",
+        "dancing",
+        "yoga"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "strength": 0.63,
+          "lapsesAt": 1894768428117
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          16,
+          16
+        ]
+      },
+      "socialEnergy": 0.6984917349360438,
+      "preferredGroupSize": 4,
+      "capacity": 0.9010761186462584,
+      "responsiveness": {
+        "latencyMedianMin": 26,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.05804863403286631
+      },
+      "verbosity": 0.5681878242010232,
+      "style": "lowercase-casual",
+      "flakiness": 0.06601198976192697,
+      "honesty": 0.8540366152185015,
+      "openness": 0.47637955172087265,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "climbing",
+        "cycling",
+        "dancing",
+        "yoga"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 16,
+      "bio": "Kai is a 16-year-old 11th grader in Chelsea, Manhattan, who likes bouldering, cycling, dancing, and yoga. He wakes around 7am, goes to a public high school, and keeps Tuesday and Friday evenings open for practice. He is working on a solo training plan to get ready for a regular climbing partner.",
+      "voiceSample": "can u make a solo bouldering plan for tues and fri nights so i can get ready for a regular climbing partner"
+    },
+    "personaTexture": {
+      "occupation": "11th grader",
+      "routine": "Kai wakes around 7am, goes to a public high school, and keeps Tuesday and Friday evenings free for practice. He usually sleeps around 11pm.",
+      "availability": "tue/fri evenings after school, weekend mornings",
+      "voiceSamples": [
+        "can u make a solo bouldering plan for tues and fri nights so i can get ready for a regular climbing partner",
+        "i need a chill 20 min cycling route near central park or the highline that i can do after school",
+        "help me break a dance move into smaller steps and pair it with a short yoga flow before practice"
+      ],
+      "offers": [
+        "keeping a simple practice log",
+        "staying consistent on a weekly schedule"
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 4,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0118",
+    "trueAge": 16,
+    "birth": {
+      "date": "2010-08-02",
+      "localTime": "22:44",
+      "timeZone": "America/New_York",
+      "city": "Atlanta, GA",
+      "latitude": 33.75,
+      "longitude": -84.39,
+      "utc": "2010-08-03T02:44:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Pisces",
+      "sunLongitude": 130.6808,
+      "ascendantLongitude": 357.221
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0118/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67081,
+      "sha256": "f44346d09942cda6900b5619e2d06aeffd892c04486ae3d49017e77d783580fa"
+    }
+  ]
+}

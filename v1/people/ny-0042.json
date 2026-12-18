@@ -1,0 +1,445 @@
+{
+  "synthetic": true,
+  "id": "ny-0042",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0042",
+    "name": "Ezra Nkoini",
+    "homeCity": "nyc",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        21,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0229",
+    "joinedAt": 1788274800000,
+    "age": 39,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Sunset Park",
+      "borough": "Brooklyn",
+      "bio": "i've been making a little book of family sayings in sunset park. every time i read one back to someone they tell me i've got the words all wrong.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-347-555-0142",
+        "email": "member+ny-0042@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 3,
+      "birth": {
+        "date": "1986-10-13",
+        "localTime": "15:02",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1986-10-13T19:02:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Aquarius",
+        "sunLongitude": 200.1464,
+        "ascendantLongitude": 303.6451
+      },
+      "detail": {
+        "background": "Ezra, 39, in New York City. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "I keep changing my mind because I can see both sides.",
+          "firstImpression": "I'll often come in with a slightly odd question I've been saving up."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i prefer a little time to listen before i tell my own story.",
+            "facetId": "ny-0042:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Sunset Park",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11220"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0042:interview:01",
+      "memberId": "ny-0042",
+      "kind": "trait",
+      "value": "i prefer a little time to listen before i tell my own story.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0042",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Sunset Park",
+        "Chinatown"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0229",
+      "to": "ny-0042",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788274800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0038",
+      "to": "ny-0042",
+      "type": "knows",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1788274800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0042",
+      "to": "ny-0074",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1788274800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0042",
+      "to": "ny-0100",
+      "type": "knows",
+      "strength": 0.37,
+      "explicit": true,
+      "createdAt": 1788274800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0042",
+      "to": "ny-0105",
+      "type": "knows",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1788274800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0042",
+      "to": "ny-0142",
+      "type": "knows",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1788274800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0042",
+      "to": "ny-0168",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1788274800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0042",
+      "to": "ny-0189",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1788274800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0042",
+      "to": "ny-0229",
+      "type": "knows",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1788274800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0229",
+      "to": "ny-0042",
+      "type": "vouched_for",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1788274800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0042",
+    "name": "Ezra Nkoini",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "man",
+    "community": "nyc:family",
+    "workplace": {
+      "id": "wp-nyc-20",
+      "descriptor": "a 12-person pediatric dental practice in Chinatown"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 21,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        3
+      ],
+      "homeArea": "Sunset Park",
+      "workArea": "Chinatown"
+    },
+    "relationships": [
+      {
+        "to": "ny-0038",
+        "type": "coworker",
+        "closeness": 0.52
+      },
+      {
+        "to": "ny-0074",
+        "type": "coworker",
+        "closeness": 0.64
+      },
+      {
+        "to": "ny-0100",
+        "type": "coworker",
+        "closeness": 0.37
+      },
+      {
+        "to": "ny-0105",
+        "type": "friend",
+        "closeness": 0.81
+      },
+      {
+        "to": "ny-0142",
+        "type": "friend",
+        "closeness": 0.76
+      },
+      {
+        "to": "ny-0168",
+        "type": "friend",
+        "closeness": 0.69
+      },
+      {
+        "to": "ny-0189",
+        "type": "coworker",
+        "closeness": 0.71
+      },
+      {
+        "to": "ny-0229",
+        "type": "friend",
+        "closeness": 0.6
+      }
+    ],
+    "hidden": {
+      "trueAge": 39,
+      "interests": [
+        "meditation",
+        "electronic_music",
+        "dogs",
+        "parenting"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.48,
+          "lapsesAt": 1822510971284
+        },
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.7,
+          "lapsesAt": 1789225078606
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          31,
+          48
+        ]
+      },
+      "socialEnergy": 0.5968452417067536,
+      "preferredGroupSize": 3,
+      "capacity": 0.27059150084765676,
+      "responsiveness": {
+        "latencyMedianMin": 237,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.2630017812589176
+      },
+      "verbosity": 0.18731990875217622,
+      "style": "lowercase-casual",
+      "flakiness": 0.08944967578931086,
+      "honesty": 0.9319882417912595,
+      "openness": 0.6356369096890313,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "meditation",
+        "electronic_music",
+        "dogs",
+        "parenting"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1788361200000
+        },
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1788620400000
+        }
+      ],
+      "claimedAge": 39,
+      "bio": "Ezra is a 39-year-old office assistant at a small 12-person pediatric dental practice in Chinatown. He lives in Sunset Park with young kids, so his spare time is short and often ends by bedtime. He keeps to a simple routine of quick meditations, electronic music, and dog-friendly walks when he gets them.",
+      "voiceSample": "hey, find a 10 min meditation for tonight"
+    },
+    "personaTexture": {
+      "occupation": "office assistant",
+      "routine": "He wakes around 6am, runs kid morning and a Chinatown workday, and tries to keep Wednesday evenings quiet. He usually heads to sleep by 9pm.",
+      "availability": "wednesday evenings after 7",
+      "voiceSamples": [
+        "hey, find a 10 min meditation for tonight",
+        "any dog friendly spots near sunset park",
+        "quick rec for chill electronic after kids"
+      ],
+      "offers": [
+        "i can share a short meditation prompt",
+        "i can point people to calm dog-friendly walk spots",
+        "i can connect with nearby parents for quick park meetups"
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 3,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0042",
+    "trueAge": 39,
+    "birth": {
+      "date": "1986-10-13",
+      "localTime": "15:02",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1986-10-13T19:02:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Aquarius",
+      "sunLongitude": 200.1464,
+      "ascendantLongitude": 303.6451
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0042/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 47925,
+      "sha256": "9ce6cb64876457359937d1c7cd7e3d087f769ceb7f2de56f4c55c602d3f3b086"
+    }
+  ]
+}

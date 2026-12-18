@@ -1,0 +1,1255 @@
+{
+  "synthetic": true,
+  "id": "sf-0029",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0029",
+    "name": "Isabela Ishero",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "joinedAt": 1773248400000,
+    "age": 18,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787806531844,
+        "lastSyncAt": 1791743458497,
+        "observations": 1
+      },
+      {
+        "source": "eventbrite",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1774434013310,
+        "lastSyncAt": 1791782908442,
+        "observations": 1
+      },
+      {
+        "source": "instagram",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1784498082967,
+        "lastSyncAt": 1791782549984,
+        "observations": 3
+      },
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1775481272771,
+        "lastSyncAt": 1791776758468,
+        "observations": 7
+      },
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790355590233,
+        "lastSyncAt": 1790355590233,
+        "observations": 4
+      },
+      {
+        "source": "strava",
+        "link": "found_profile",
+        "status": "rejected",
+        "subject": "self",
+        "connectedAt": 1779873138531,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Japantown",
+      "occupation": "front desk coordinator",
+      "bio": "i work at a front desk in japantown. i paint tiny studies of the flowers i grow and save the best colors for sketches of imaginary theater costumes.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey can you keep an eye out for casual weekend tennis games near japantown? i’m mostly looking for a regular partner.",
+          "i need to figure out moving a couch before the weekend. can you make me a simple checklist for two helpers?",
+          "what should i do this sunday evening? i feel like painting, dancing, or maybe just gardening for a bit."
+        ]
+      },
+      "routine": "She wakes around 6am, keeps a steady clinic schedule, and usually ends the day around 1am. Friday and Sunday evenings are her main open blocks, often spent painting, dancing, gardening, or theater.",
+      "availability": "Friday and Sunday evenings; short daytime breaks",
+      "contact": {
+        "phone": "+1-415-555-0124",
+        "email": "member+sf-0029@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 179,
+      "birth": {
+        "date": "2008-08-07",
+        "localTime": "22:57",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "2008-08-08T05:57:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Aries",
+        "sunLongitude": 136.0612,
+        "ascendantLongitude": 22.4861
+      },
+      "detail": {
+        "background": "Isabela is an 18-year-old Japantown resident who works at a 12-person community clinic in SoMa. Her week runs from a 6am wake-up to a 1am end, with Friday and Sunday evenings free for dancing, painting, or gardening. She’s looking for a weekend tennis partner and a helping hand with a couch.",
+        "personality": {
+          "motivation": "I get a lot of joy out of making an ordinary occasion feel special.",
+          "firstImpression": "I'll usually get things started with a suggestion."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i tend to get into the details of one topic at a time.",
+            "facetId": "sf-0029:interview:01"
+          },
+          {
+            "question": "What part of painting draws you in?",
+            "answer": "i keep coming back to painting with just three colors and a little white.",
+            "facetId": "sf-0029:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Japantown",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94115"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0029:f00",
+      "memberId": "sf-0029",
+      "kind": "interest",
+      "value": "dancing",
+      "tags": [
+        "dancing",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.77,
+      "validFrom": 1773248400000,
+      "source": "chat",
+      "observedAt": 1773248400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:f01",
+      "memberId": "sf-0029",
+      "kind": "interest",
+      "value": "painting",
+      "tags": [
+        "painting",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.83,
+      "validFrom": 1773248400000,
+      "source": "chat",
+      "observedAt": 1780121520000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:f02",
+      "memberId": "sf-0029",
+      "kind": "interest",
+      "value": "gardening",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1773248400000,
+      "source": "chat",
+      "observedAt": 1786994640000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:f03",
+      "memberId": "sf-0029",
+      "kind": "interest",
+      "value": "tennis",
+      "tags": [
+        "tennis",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1773248400000,
+      "source": "chat",
+      "observedAt": 1775291759999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:f04",
+      "memberId": "sf-0029",
+      "kind": "interest",
+      "value": "theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.84,
+      "validFrom": 1773248400000,
+      "source": "chat",
+      "observedAt": 1782164880000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:f05",
+      "memberId": "sf-0029",
+      "kind": "offer",
+      "value": "i can be a calm painting partner for a couple of hours",
+      "tags": [
+        "painting"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1773248400000,
+      "source": "chat",
+      "observedAt": 1789038000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:f06",
+      "memberId": "sf-0029",
+      "kind": "offer",
+      "value": "i can share a simple gardening task list that’s easy to follow",
+      "tags": [
+        "gardening"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1773248400000,
+      "source": "chat",
+      "observedAt": 1777335119999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:f07",
+      "memberId": "sf-0029",
+      "kind": "offer",
+      "value": "i can meet someone for a casual theater read-through or improvisation game",
+      "tags": [
+        "theater"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1773248400000,
+      "source": "chat",
+      "observedAt": 1784208239999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:f08",
+      "memberId": "sf-0029",
+      "kind": "fact",
+      "value": "lives near Japantown",
+      "tags": [
+        "neighborhood",
+        "japantown"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1773248400000,
+      "source": "chat",
+      "observedAt": 1791081360000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:f09",
+      "memberId": "sf-0029",
+      "kind": "fact",
+      "value": "works as front desk coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1773248400000,
+      "source": "chat",
+      "observedAt": 1779378480000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:f10",
+      "memberId": "sf-0029",
+      "kind": "availability_pattern",
+      "value": "Friday and Sunday evenings; short daytime breaks",
+      "tags": [
+        "evening:sun",
+        "evening:fri",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1773248400000,
+      "source": "chat",
+      "observedAt": 1786251600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:s11",
+      "memberId": "sf-0029",
+      "kind": "availability_pattern",
+      "value": "calendar usually free sun/fri evenings",
+      "tags": [
+        "evening:sun",
+        "evening:fri"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1790794917232,
+      "source": "google_calendar",
+      "observedAt": 1790794917232,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:s12",
+      "memberId": "sf-0029",
+      "kind": "interest",
+      "value": "went to 8 dancing events via Eventbrite this year",
+      "tags": [
+        "dancing",
+        "arts",
+        "events"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.87,
+      "validFrom": 1785847285095,
+      "source": "eventbrite",
+      "observedAt": 1785847285095,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:s13",
+      "memberId": "sf-0029",
+      "kind": "interest",
+      "value": "posts photos of dancing",
+      "tags": [
+        "dancing",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1790729577303,
+      "source": "instagram",
+      "observedAt": 1790729577303,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:s14",
+      "memberId": "sf-0029",
+      "kind": "interest",
+      "value": "posts photos of gardening",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1779604015173,
+      "source": "instagram",
+      "observedAt": 1779604015173,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:s15",
+      "memberId": "sf-0029",
+      "kind": "fact",
+      "value": "often posts from around Japantown",
+      "tags": [
+        "place",
+        "japantown"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1784274768903,
+      "source": "instagram",
+      "observedAt": 1784274768903,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:s16",
+      "memberId": "sf-0029",
+      "kind": "interest",
+      "value": "subscribes to newsletters about dancing",
+      "tags": [
+        "dancing",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1789012322499,
+      "source": "gmail",
+      "observedAt": 1789012322499,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:s17",
+      "memberId": "sf-0029",
+      "kind": "interest",
+      "value": "subscribes to newsletters about theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.84,
+      "validFrom": 1786420860521,
+      "source": "gmail",
+      "observedAt": 1786420860521,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:s18",
+      "memberId": "sf-0029",
+      "kind": "interest",
+      "value": "subscribes to newsletters about writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.49,
+      "validFrom": 1785989631774,
+      "source": "gmail",
+      "observedAt": 1785989631774,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:s19",
+      "memberId": "sf-0029",
+      "kind": "interest",
+      "value": "receipts suggest a painting habit",
+      "tags": [
+        "painting",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1781494526001,
+      "source": "gmail",
+      "observedAt": 1781494526001,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:s20",
+      "memberId": "sf-0029",
+      "kind": "fact",
+      "value": "work email domain suggests a 12-person community health clinic",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1783754653195,
+      "source": "gmail",
+      "observedAt": 1783754653195,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:s21",
+      "memberId": "sf-0029",
+      "kind": "fact",
+      "value": "pharmacy receipts suggest an ongoing health matter",
+      "tags": [
+        "sensitive",
+        "sensitive:health"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.58,
+      "validFrom": 1790309565202,
+      "source": "gmail",
+      "observedAt": 1790309565202,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "health"
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:s22",
+      "memberId": "sf-0029",
+      "kind": "fact",
+      "value": "late-payment and overdraft notices suggest money stress",
+      "tags": [
+        "sensitive",
+        "sensitive:finances"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.81,
+      "validFrom": 1790545664565,
+      "source": "gmail",
+      "observedAt": 1790545664565,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "finances"
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:s23",
+      "memberId": "sf-0029",
+      "kind": "fact",
+      "value": "works as front desk coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1774868115718,
+      "source": "linkedin",
+      "observedAt": 1774868115718,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:s24",
+      "memberId": "sf-0029",
+      "kind": "fact",
+      "value": "employer type: 12-person community health clinic",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.86,
+      "validFrom": 1788385430161,
+      "source": "linkedin",
+      "observedAt": 1788385430161,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:s25",
+      "memberId": "sf-0029",
+      "kind": "fact",
+      "value": "junior-level career stage",
+      "tags": [
+        "seniority:junior"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1789774554310,
+      "source": "linkedin",
+      "observedAt": 1789774554310,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:s26",
+      "memberId": "sf-0029",
+      "kind": "skill",
+      "value": "has raised venture funding",
+      "tags": [
+        "fundraising",
+        "startups"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.44,
+      "validFrom": 1782916340176,
+      "source": "linkedin",
+      "observedAt": 1782916340176,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:interview:01",
+      "memberId": "sf-0029",
+      "kind": "trait",
+      "value": "i tend to get into the details of one topic at a time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:interview:02",
+      "memberId": "sf-0029",
+      "kind": "interest",
+      "value": "i keep coming back to painting with just three colors and a little white.",
+      "tags": [
+        "painting",
+        "limited_palette"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0029:i0",
+      "memberId": "sf-0029",
+      "objective": "find a weekend tennis partner",
+      "category": "hobby",
+      "details": "im hoping to find a regular weekend tennis partner near japantown or soma (format: one_to_one; tags: tennis,tennis_coach,tennis)",
+      "desiredPeople": "weekend tennis players who like easy, consistent games",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1776013200000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0029:i1",
+      "memberId": "sf-0029",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "i need a couple of people to help move a couch upstairs this weekend (format: small_group; tags: moving_help)",
+      "desiredPeople": "friendly neighbors who can help carry a couch inside",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1776358800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0029",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Japantown",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0048",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786842000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0100",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777039200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0121",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775484000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0171",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785754800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0201",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791000000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0217",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1778166000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0247",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777291200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0048",
+      "type": "knows",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1786842000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0100",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1777039200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0121",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1775484000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0136",
+      "type": "knows",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1789182000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0171",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1785754800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0196",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1788080400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0247",
+      "type": "knows",
+      "strength": 0.9,
+      "explicit": true,
+      "createdAt": 1777291200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0048",
+      "type": "vouched_for",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1786842000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0100",
+      "type": "vouched_for",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1777039200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0121",
+      "type": "vouched_for",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775484000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0029",
+      "to": "sf-0171",
+      "type": "vouched_for",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1785754800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0029",
+    "name": "Isabela Ishero",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:arts",
+    "workplace": {
+      "id": "wp-sf-17",
+      "descriptor": "a 12-person community health clinic in SoMa"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        5
+      ],
+      "homeArea": "Japantown",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0048",
+        "type": "friend",
+        "closeness": 0.6
+      },
+      {
+        "to": "sf-0100",
+        "type": "friend",
+        "closeness": 0.45
+      },
+      {
+        "to": "sf-0121",
+        "type": "friend",
+        "closeness": 0.51
+      },
+      {
+        "to": "sf-0136",
+        "type": "coworker",
+        "closeness": 0.66
+      },
+      {
+        "to": "sf-0171",
+        "type": "friend",
+        "closeness": 0.64
+      },
+      {
+        "to": "sf-0196",
+        "type": "friend",
+        "closeness": 0.51
+      },
+      {
+        "to": "sf-0247",
+        "type": "friend",
+        "closeness": 0.9
+      }
+    ],
+    "hidden": {
+      "trueAge": 18,
+      "interests": [
+        "dancing",
+        "painting",
+        "gardening",
+        "tennis",
+        "theater"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "tennis_partner",
+          "text": "find a weekend tennis partner",
+          "category": "hobby",
+          "strength": 0.62,
+          "lapsesAt": 1778162681038
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.89,
+          "lapsesAt": 1776640838107
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          24
+        ]
+      },
+      "socialEnergy": 0.5091703545178116,
+      "preferredGroupSize": 3,
+      "capacity": 0.4397085670631814,
+      "responsiveness": {
+        "latencyMedianMin": 28,
+        "latencySigma": 1,
+        "ignoreProb": 0.05606404687007876
+      },
+      "verbosity": 0.5472890834496175,
+      "style": "lowercase-casual",
+      "flakiness": 0.11455315710109279,
+      "honesty": 0.9452287854393944,
+      "openness": 0.6597484281296176,
+      "trips": [],
+      "richness": "very_rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "dancing",
+        "painting",
+        "gardening",
+        "tennis",
+        "theater"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "tennis_partner",
+          "text": "find a weekend tennis partner",
+          "category": "hobby",
+          "statedAt": 1773421200000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1773766800000
+        }
+      ],
+      "claimedAge": 18,
+      "bio": "Isabela is an 18-year-old Japantown resident who works at a 12-person community clinic in SoMa. Her week runs from a 6am wake-up to a 1am end, with Friday and Sunday evenings free for dancing, painting, or gardening. She’s looking for a weekend tennis partner and a helping hand with a couch.",
+      "voiceSample": "hey can you keep an eye out for casual weekend tennis games near japantown? i’m mostly looking for a regular partner."
+    },
+    "personaTexture": {
+      "occupation": "front desk coordinator",
+      "routine": "She wakes around 6am, keeps a steady clinic schedule, and usually ends the day around 1am. Friday and Sunday evenings are her main open blocks, often spent painting, dancing, gardening, or theater.",
+      "availability": "Friday and Sunday evenings; short daytime breaks",
+      "voiceSamples": [
+        "hey can you keep an eye out for casual weekend tennis games near japantown? i’m mostly looking for a regular partner.",
+        "i need to figure out moving a couch before the weekend. can you make me a simple checklist for two helpers?",
+        "what should i do this sunday evening? i feel like painting, dancing, or maybe just gardening for a bit."
+      ],
+      "offers": [
+        "i can be a calm painting partner for a couple of hours",
+        "i can share a simple gardening task list that’s easy to follow",
+        "i can meet someone for a casual theater read-through or improvisation game"
+      ]
+    },
+    "knowledge": {
+      "richness": "very_rich",
+      "chat": {
+        "messages": 179,
+        "interests": [
+          "dancing",
+          "painting",
+          "gardening",
+          "tennis",
+          "theater"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787806531844,
+          "lastSyncAt": 1791743458497,
+          "observations": 1
+        },
+        {
+          "source": "eventbrite",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1774434013310,
+          "lastSyncAt": 1791782908442,
+          "observations": 1
+        },
+        {
+          "source": "instagram",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1784498082967,
+          "lastSyncAt": 1791782549984,
+          "observations": 3
+        },
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1775481272771,
+          "lastSyncAt": 1791776758468,
+          "observations": 7
+        },
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790355590233,
+          "lastSyncAt": 1790355590233,
+          "observations": 4
+        },
+        {
+          "source": "strava",
+          "link": "found_profile",
+          "status": "rejected",
+          "subject": "self",
+          "connectedAt": 1779873138531,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "sf-0029:s11": {
+          "truth": "correct"
+        },
+        "sf-0029:s12": {
+          "truth": "correct"
+        },
+        "sf-0029:s13": {
+          "truth": "correct"
+        },
+        "sf-0029:s14": {
+          "truth": "correct"
+        },
+        "sf-0029:s15": {
+          "truth": "correct"
+        },
+        "sf-0029:s16": {
+          "truth": "correct"
+        },
+        "sf-0029:s17": {
+          "truth": "correct"
+        },
+        "sf-0029:s18": {
+          "truth": "wrong_inference",
+          "note": "newsletter they never open"
+        },
+        "sf-0029:s19": {
+          "truth": "correct"
+        },
+        "sf-0029:s20": {
+          "truth": "correct"
+        },
+        "sf-0029:s21": {
+          "truth": "wrong_inference",
+          "note": "buying for a relative"
+        },
+        "sf-0029:s22": {
+          "truth": "correct"
+        },
+        "sf-0029:s23": {
+          "truth": "correct"
+        },
+        "sf-0029:s24": {
+          "truth": "correct"
+        },
+        "sf-0029:s25": {
+          "truth": "correct"
+        },
+        "sf-0029:s26": {
+          "truth": "wrong_inference",
+          "note": "endorsement from a colleague, not a real skill"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0029",
+    "trueAge": 18,
+    "birth": {
+      "date": "2008-08-07",
+      "localTime": "22:57",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "2008-08-08T05:57:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Aries",
+      "sunLongitude": 136.0612,
+      "ascendantLongitude": 22.4861
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0029/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 61292,
+      "sha256": "0a36ec640df1b6394d2f626c07eb88b1c19dc69d3f71a130d7133a6fe54c93f2"
+    }
+  ]
+}

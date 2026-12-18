@@ -1,0 +1,717 @@
+{
+  "synthetic": true,
+  "id": "ny-0073",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0073",
+    "name": "Lior Ashwick",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0112",
+    "joinedAt": 1775332800000,
+    "age": 40,
+    "unansweredProactive": 2,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790830218211,
+        "lastSyncAt": 1790830218211,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Financial District",
+      "borough": "Manhattan",
+      "occupation": "Production baker",
+      "bio": "I'm a production baker downtown. My oven schedule is precise to the minute. My dinner plans are embarrassingly dependent on whether anybody else remembered to buy vegetables.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": [
+          "Find me a quiet dinner plan. Revolutionary, I know.",
+          "Remind me to text back. I have once again entered the message swamp."
+        ]
+      },
+      "routine": "She usually wakes around 8am and turns in around midnight. Monday and Tuesday evenings are her clearest windows; the rest of the week tends to fill up quickly.",
+      "availability": "Monday and Tuesday evenings",
+      "contact": {
+        "phone": "+1-917-555-0148",
+        "email": "member+ny-0073@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 27,
+      "birth": {
+        "date": "1986-07-06",
+        "localTime": "15:12",
+        "timeZone": "America/Los_Angeles",
+        "city": "Oakland, CA",
+        "latitude": 37.8,
+        "longitude": -122.27,
+        "utc": "1986-07-06T22:12:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Scorpio",
+        "sunLongitude": 104.5313,
+        "ascendantLongitude": 216.7114
+      },
+      "detail": {
+        "background": "Lior, 40, lives near Financial District. Works as Production baker. Into cooking, climate tech.",
+        "personality": {
+          "motivation": "I like having small traditions to pass along.",
+          "firstImpression": "I listen for a while before I decide what to share."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like to agree on a time and a place before I commit.",
+            "facetId": "ny-0073:interview:01"
+          },
+          {
+            "question": "What part of cooking draws you in?",
+            "answer": "I'm curious about using what's left in the pantry to make dinner.",
+            "facetId": "ny-0073:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Financial District",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10005"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0073:f00",
+      "memberId": "ny-0073",
+      "kind": "interest",
+      "value": "cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1775332800000,
+      "source": "chat",
+      "observedAt": 1775332800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0073:f01",
+      "memberId": "ny-0073",
+      "kind": "interest",
+      "value": "climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1775332800000,
+      "source": "chat",
+      "observedAt": 1781434692000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0073:f02",
+      "memberId": "ny-0073",
+      "kind": "skill",
+      "value": "cooks for groups",
+      "tags": [
+        "chef",
+        "cooking",
+        "host"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775332800000,
+      "source": "chat",
+      "observedAt": 1787536584000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0073:f03",
+      "memberId": "ny-0073",
+      "kind": "offer",
+      "value": "I can cook dinner for a group.",
+      "tags": [
+        "cooking"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775332800000,
+      "source": "chat",
+      "observedAt": 1777146875999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0073:f04",
+      "memberId": "ny-0073",
+      "kind": "boundary",
+      "value": "I prefer quiet places where we can actually hear each other.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775332800000,
+      "source": "chat",
+      "observedAt": 1783248768000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0073:f05",
+      "memberId": "ny-0073",
+      "kind": "boundary",
+      "value": "I’m not looking for events that feel like networking in disguise.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775332800000,
+      "source": "chat",
+      "observedAt": 1789350660000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0073:f06",
+      "memberId": "ny-0073",
+      "kind": "fact",
+      "value": "lives near Financial District",
+      "tags": [
+        "neighborhood",
+        "financial_district"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775332800000,
+      "source": "chat",
+      "observedAt": 1778960951999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0073:f07",
+      "memberId": "ny-0073",
+      "kind": "fact",
+      "value": "works as Production baker",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775332800000,
+      "source": "chat",
+      "observedAt": 1785062843999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0073:f08",
+      "memberId": "ny-0073",
+      "kind": "availability_pattern",
+      "value": "Monday and Tuesday evenings",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775332800000,
+      "source": "chat",
+      "observedAt": 1791164736000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0073:s09",
+      "memberId": "ny-0073",
+      "kind": "fact",
+      "value": "works as Production baker",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.91,
+      "validFrom": 1784426966199,
+      "source": "linkedin",
+      "observedAt": 1784426966199,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0073:s10",
+      "memberId": "ny-0073",
+      "kind": "fact",
+      "value": "employer type: 12-person neighborhood bakery",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.91,
+      "validFrom": 1776376735847,
+      "source": "linkedin",
+      "observedAt": 1776376735847,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0073:s11",
+      "memberId": "ny-0073",
+      "kind": "fact",
+      "value": "senior-level career stage",
+      "tags": [
+        "seniority:senior"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1786136764530,
+      "source": "linkedin",
+      "observedAt": 1786136764530,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0073:interview:01",
+      "memberId": "ny-0073",
+      "kind": "trait",
+      "value": "I like to agree on a time and a place before I commit.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0073:interview:02",
+      "memberId": "ny-0073",
+      "kind": "interest",
+      "value": "I'm curious about using what's left in the pantry to make dinner.",
+      "tags": [
+        "cooking",
+        "pantry_cooking"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0073:i0",
+      "memberId": "ny-0073",
+      "objective": "be part of a regular dinner group",
+      "category": "social",
+      "details": "I want to find a regular dinner group that meets often enough to become a real routine. (format: small_group; tags: cooking,wine,chef,hosting,dinner)",
+      "desiredPeople": "People who enjoy relaxed, recurring dinners and can help keep the plan simple.",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1775419200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0073",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Financial District",
+        "Flushing"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0073",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775332800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0052",
+      "to": "ny-0073",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1789722000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0073",
+      "to": "ny-0077",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1790589600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0073",
+      "to": "ny-0092",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1781838000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0073",
+      "to": "ny-0137",
+      "type": "knows",
+      "strength": 0.29,
+      "explicit": true,
+      "createdAt": 1777075200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0073",
+      "to": "sf-0100",
+      "type": "knows",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1777039200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0073",
+      "type": "vouched_for",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1775332800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0073",
+    "name": "Lior Ashwick",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "never_replies",
+    "gender": "woman",
+    "community": "nyc:food",
+    "workplace": {
+      "id": "wp-nyc-11",
+      "descriptor": "a 12-person neighborhood bakery in Flushing"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2
+      ],
+      "homeArea": "Financial District",
+      "workArea": "Flushing"
+    },
+    "relationships": [
+      {
+        "to": "ny-0052",
+        "type": "coworker",
+        "closeness": 0.59
+      },
+      {
+        "to": "ny-0077",
+        "type": "coworker",
+        "closeness": 0.72
+      },
+      {
+        "to": "ny-0092",
+        "type": "coworker",
+        "closeness": 0.41
+      },
+      {
+        "to": "ny-0137",
+        "type": "friend",
+        "closeness": 0.29
+      },
+      {
+        "to": "ny-0227",
+        "type": "ex",
+        "closeness": 0.22
+      },
+      {
+        "to": "sf-0100",
+        "type": "friend",
+        "closeness": 0.63
+      }
+    ],
+    "hidden": {
+      "trueAge": 40,
+      "interests": [
+        "cooking",
+        "ceramics",
+        "climate_tech",
+        "coffee",
+        "crypto"
+      ],
+      "skills": [
+        "pottery_wheel",
+        "chef"
+      ],
+      "desires": [
+        {
+          "id": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "strength": 0.54,
+          "lapsesAt": 1801567701404
+        }
+      ],
+      "boundaries": [
+        "no loud venues",
+        "no networking-heavy events"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          32,
+          49
+        ]
+      },
+      "socialEnergy": 0.5319238392664637,
+      "preferredGroupSize": 3,
+      "capacity": 0,
+      "responsiveness": {
+        "latencyMedianMin": 1395,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.9532378466664461
+      },
+      "verbosity": 0.012716864661150684,
+      "style": "sarcastic",
+      "flakiness": 0.40199848971915886,
+      "honesty": 0.9437239342369139,
+      "openness": 0.6578823465733569,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "cooking",
+        "ceramics",
+        "climate_tech",
+        "coffee",
+        "crypto"
+      ],
+      "statedSkills": [
+        "pottery_wheel",
+        "chef"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "statedAt": 1775419200000
+        }
+      ],
+      "claimedAge": 40,
+      "bio": "Lior Ashwick, 40, lives in the Financial District and works at a 12-person neighborhood bakery in Flushing, where she shapes dough and keeps an eye on the ovens. She throws pottery, cooks for groups, and follows climate tech, specialty coffee, and crypto—because apparently one set of hobbies wasn’t enough.",
+      "voiceSample": "Find me a quiet dinner plan. Revolutionary, I know."
+    },
+    "personaTexture": {
+      "occupation": "Production baker",
+      "routine": "She usually wakes around 8am and turns in around midnight. Monday and Tuesday evenings are her clearest windows; the rest of the week tends to fill up quickly.",
+      "availability": "Monday and Tuesday evenings",
+      "voiceSamples": [
+        "Find me a quiet dinner plan. Revolutionary, I know.",
+        "Remind me to text back. I have once again entered the message swamp.",
+        "Coffee, but make it interesting and not a whole loud production."
+      ],
+      "offers": [
+        "I can cook dinner for a group.",
+        "I can show you the basics of throwing pottery.",
+        "I can help pick a good specialty coffee."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 27,
+        "interests": [
+          "cooking",
+          "climate_tech"
+        ],
+        "skills": [
+          "chef"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790830218211,
+          "lastSyncAt": 1790830218211,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "ny-0073:s09": {
+          "truth": "correct"
+        },
+        "ny-0073:s10": {
+          "truth": "correct"
+        },
+        "ny-0073:s11": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0073",
+    "trueAge": 40,
+    "birth": {
+      "date": "1986-07-06",
+      "localTime": "15:12",
+      "timeZone": "America/Los_Angeles",
+      "city": "Oakland, CA",
+      "latitude": 37.8,
+      "longitude": -122.27,
+      "utc": "1986-07-06T22:12:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Scorpio",
+      "sunLongitude": 104.5313,
+      "ascendantLongitude": 216.7114
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0073/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59114,
+      "sha256": "57ab529be6cf54350c42b22644416acbca0861ab9b8d25f480b8d371c65e1b1f"
+    },
+    {
+      "path": "../images/ny-0073/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 91959,
+      "sha256": "157994b865a6247bd980a156c780774142205aca0f85baff8188e07334b49ee1"
+    }
+  ]
+}

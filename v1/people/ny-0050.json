@@ -1,0 +1,730 @@
+{
+  "synthetic": true,
+  "id": "ny-0050",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0050",
+    "name": "Zofia Nkothorne",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0026",
+    "joinedAt": 1774918800000,
+    "age": 20,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1786007580039,
+        "lastSyncAt": 1791595047846,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "St. George",
+      "borough": "Staten Island",
+      "occupation": "housing programs assistant",
+      "bio": "i work in housing programs and spend my walks around st. george looking at where people can actually sit. i'm trying to repair a folding stool for the tennis courts.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey can you help me break down a tiny arcade button build into steps? i have a couple evenings on tuesday and wednesday and want to keep it simple",
+          "write a short casual intro for a local makers chat that says i’m into hardware hacking and want to test a small pinball board with someone",
+          "remind me to read through my notes on transit-friendly housing before friday, but only after 6 and not after 9"
+        ]
+      },
+      "routine": "wakes around 8, works steady hours, and keeps tennis, yoga, and meditation in the afternoons. sun/tue/wed/fri evenings are usually open, but on weeknights she wraps up around 9 and is asleep by 10",
+      "availability": "sun/tue/wed/fri evenings, weeknights 7-9",
+      "contact": {
+        "phone": "+1-212-555-0130",
+        "email": "member+ny-0050@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 44,
+      "birth": {
+        "date": "2005-11-07",
+        "localTime": "09:38",
+        "timeZone": "America/Los_Angeles",
+        "city": "Los Angeles, CA",
+        "latitude": 34.05,
+        "longitude": -118.24,
+        "utc": "2005-11-07T17:38:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Sagittarius",
+        "sunLongitude": 225.4124,
+        "ascendantLongitude": 266.5875
+      },
+      "detail": {
+        "background": "Zofia, 20, lives in St. George and works as a housing programs assistant, mostly looking at how street layout and building placement shape daily neighborhood life. Her afternoons often include tennis near the waterfront, yoga, and short meditation breaks. She spends free evenings taping over old electronics, sketching pins and buttons, and thinking about small hardware projects.",
+        "personality": {
+          "motivation": "When something catches my attention I'll stick with it for months.",
+          "firstImpression": "I'm apt to ask about the most interesting thing you saw on the way over."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i tend to get into the details of one topic at a time.",
+            "facetId": "ny-0050:interview:01"
+          },
+          {
+            "question": "What part of urbanism and housing draws you in?",
+            "answer": "i keep coming back to how street design changes a walk to the bus stop.",
+            "facetId": "ny-0050:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Staten Island",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "St. George",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10301"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0050:f00",
+      "memberId": "ny-0050",
+      "kind": "interest",
+      "value": "tennis",
+      "tags": [
+        "tennis",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1774918800000,
+      "source": "chat",
+      "observedAt": 1774918800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0050:f01",
+      "memberId": "ny-0050",
+      "kind": "interest",
+      "value": "urbanism and housing",
+      "tags": [
+        "urbanism",
+        "civic"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1774918800000,
+      "source": "chat",
+      "observedAt": 1781173872000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0050:f02",
+      "memberId": "ny-0050",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1774918800000,
+      "source": "chat",
+      "observedAt": 1787428944000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0050:f03",
+      "memberId": "ny-0050",
+      "kind": "offer",
+      "value": "i can help test a small hardware prototype for an hour",
+      "tags": [
+        "hardware"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774918800000,
+      "source": "chat",
+      "observedAt": 1776778415999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0050:f04",
+      "memberId": "ny-0050",
+      "kind": "offer",
+      "value": "i can do a short walk-and-talk about what housing types feel walkable in st george or bay ridge",
+      "tags": [
+        "urbanism"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774918800000,
+      "source": "chat",
+      "observedAt": 1783033488000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0050:f05",
+      "memberId": "ny-0050",
+      "kind": "offer",
+      "value": "i can help write a short project blurb for your invite",
+      "tags": [
+        "writing"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774918800000,
+      "source": "chat",
+      "observedAt": 1789288560000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0050:f06",
+      "memberId": "ny-0050",
+      "kind": "fact",
+      "value": "lives near St. George",
+      "tags": [
+        "neighborhood",
+        "st_george"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774918800000,
+      "source": "chat",
+      "observedAt": 1778638031999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0050:f07",
+      "memberId": "ny-0050",
+      "kind": "fact",
+      "value": "works as housing programs assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774918800000,
+      "source": "chat",
+      "observedAt": 1784893103999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0050:f08",
+      "memberId": "ny-0050",
+      "kind": "availability_pattern",
+      "value": "sun/tue/wed/fri evenings, weeknights 7-9",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:wed",
+        "evening:fri",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1774918800000,
+      "source": "chat",
+      "observedAt": 1791148176000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0050:s09",
+      "memberId": "ny-0050",
+      "kind": "interest",
+      "value": "receipts suggest a cooking habit",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.55,
+      "validFrom": 1790034705862,
+      "source": "gmail",
+      "observedAt": 1790034705862,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0050:s10",
+      "memberId": "ny-0050",
+      "kind": "interest",
+      "value": "buys tickets for tennis",
+      "tags": [
+        "tennis",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.62,
+      "validFrom": 1786940228370,
+      "source": "gmail",
+      "observedAt": 1786940228370,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0050:interview:01",
+      "memberId": "ny-0050",
+      "kind": "trait",
+      "value": "i tend to get into the details of one topic at a time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0050:interview:02",
+      "memberId": "ny-0050",
+      "kind": "interest",
+      "value": "i keep coming back to how street design changes a walk to the bus stop.",
+      "tags": [
+        "urbanism",
+        "pedestrian_design"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0050:i0",
+      "memberId": "ny-0050",
+      "objective": "find a hardware collaborator for a side project",
+      "category": "professional",
+      "details": "i want to find a hardware collaborator to help me build and test a small interactive pinball board that uses a few sensors (format: one_to_one; tags: hardware,hardware_eng)",
+      "desiredPeople": "a patient hardware person who likes slow prototyping and clear evening schedules",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1776387600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0050",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "St. George",
+        "Midtown"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0026",
+      "to": "ny-0050",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1774918800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0050",
+      "to": "ny-0049",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790690400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0050",
+      "to": "ny-0124",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775484000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0007",
+      "to": "ny-0050",
+      "type": "knows",
+      "strength": 0.98,
+      "explicit": true,
+      "createdAt": 1782194400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0049",
+      "to": "ny-0050",
+      "type": "knows",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1790690400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0050",
+      "to": "ny-0079",
+      "type": "knows",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1777190400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0050",
+      "to": "ny-0124",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1775484000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0050",
+      "to": "ny-0244",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1779055200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0050",
+      "to": "sf-0121",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1775484000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0026",
+      "to": "ny-0050",
+      "type": "vouched_for",
+      "strength": 0.86,
+      "explicit": true,
+      "createdAt": 1774918800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0050",
+      "to": "ny-0049",
+      "type": "vouched_for",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1790690400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0050",
+    "name": "Zofia Nkothorne",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:wellness",
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "homeArea": "St. George",
+      "workArea": "Midtown"
+    },
+    "relationships": [
+      {
+        "to": "ny-0007",
+        "type": "friend",
+        "closeness": 0.98
+      },
+      {
+        "to": "ny-0049",
+        "type": "friend",
+        "closeness": 0.78
+      },
+      {
+        "to": "ny-0079",
+        "type": "friend",
+        "closeness": 0.63
+      },
+      {
+        "to": "ny-0124",
+        "type": "friend",
+        "closeness": 0.68
+      },
+      {
+        "to": "ny-0244",
+        "type": "friend",
+        "closeness": 0.62
+      },
+      {
+        "to": "sf-0121",
+        "type": "friend",
+        "closeness": 0.51
+      }
+    ],
+    "hidden": {
+      "trueAge": 20,
+      "interests": [
+        "meditation",
+        "tennis",
+        "yoga",
+        "urbanism",
+        "hardware"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.87,
+          "lapsesAt": 1778001967591
+        }
+      ],
+      "boundaries": [
+        "no early mornings",
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          29
+        ]
+      },
+      "socialEnergy": 0.2606850014647256,
+      "preferredGroupSize": 3,
+      "capacity": 0.522804226927167,
+      "responsiveness": {
+        "latencyMedianMin": 31,
+        "latencySigma": 1,
+        "ignoreProb": 0.10192923656464926
+      },
+      "verbosity": 0.574284366078353,
+      "style": "lowercase-casual",
+      "flakiness": 0.1104363625042531,
+      "honesty": 0.8796977916616014,
+      "openness": 0.43151543090407796,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "meditation",
+        "tennis",
+        "yoga",
+        "urbanism",
+        "hardware"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1776387600000
+        }
+      ],
+      "claimedAge": 20,
+      "bio": "Zofia, 20, lives in St. George and works as a housing programs assistant, mostly looking at how street layout and building placement shape daily neighborhood life. Her afternoons often include tennis near the waterfront, yoga, and short meditation breaks. She spends free evenings taping over old electronics, sketching pins and buttons, and thinking about small hardware projects.",
+      "voiceSample": "hey can you help me break down a tiny arcade button build into steps? i have a couple evenings on tuesday and wednesday and want to keep it simple"
+    },
+    "personaTexture": {
+      "occupation": "housing programs assistant",
+      "routine": "wakes around 8, works steady hours, and keeps tennis, yoga, and meditation in the afternoons. sun/tue/wed/fri evenings are usually open, but on weeknights she wraps up around 9 and is asleep by 10",
+      "availability": "sun/tue/wed/fri evenings, weeknights 7-9",
+      "voiceSamples": [
+        "hey can you help me break down a tiny arcade button build into steps? i have a couple evenings on tuesday and wednesday and want to keep it simple",
+        "write a short casual intro for a local makers chat that says i’m into hardware hacking and want to test a small pinball board with someone",
+        "remind me to read through my notes on transit-friendly housing before friday, but only after 6 and not after 9"
+      ],
+      "offers": [
+        "i can help test a small hardware prototype for an hour",
+        "i can do a short walk-and-talk about what housing types feel walkable in st george or bay ridge",
+        "i can help write a short project blurb for your invite"
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 44,
+        "interests": [
+          "tennis",
+          "urbanism",
+          "hardware"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1786007580039,
+          "lastSyncAt": 1791595047846,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "ny-0050:s09": {
+          "truth": "wrong_inference",
+          "note": "gift purchase read as their own hobby"
+        },
+        "ny-0050:s10": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0050",
+    "trueAge": 20,
+    "birth": {
+      "date": "2005-11-07",
+      "localTime": "09:38",
+      "timeZone": "America/Los_Angeles",
+      "city": "Los Angeles, CA",
+      "latitude": 34.05,
+      "longitude": -118.24,
+      "utc": "2005-11-07T17:38:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Sagittarius",
+      "sunLongitude": 225.4124,
+      "ascendantLongitude": 266.5875
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0050/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 53294,
+      "sha256": "efc6950f6d45745dd72638867fd50fe356a098c9be6bce980efc9b2e0802d043"
+    },
+    {
+      "path": "../images/ny-0050/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 86056,
+      "sha256": "d0ac31eb2837785ded757a9600338616df13e3294fc7d2f60fa54833dda4579c"
+    }
+  ]
+}

@@ -1,0 +1,564 @@
+{
+  "synthetic": true,
+  "id": "ny-0095",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0095",
+    "name": "Soraya Junoovic",
+    "homeCity": "nyc",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0129",
+    "joinedAt": 1786028400000,
+    "age": 52,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "West Village",
+      "borough": "Manhattan",
+      "bio": "i miss the crackle of a small amp in a crowded room. i have a box of parts in the west village and a rough idea for a portable practice speaker.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey can you flag me if i miss the 5am alarm, the kid routine is a mess",
+          "block friday 6 to 8 for a hardware call, but leave 20 minutes for pickup"
+        ]
+      },
+      "routine": "her week runs from 5am to 10pm with school logistics, work, and a dog walk. friday evening is the one clear window before bedtime.",
+      "availability": "friday evenings after 6",
+      "contact": {
+        "phone": "+1-646-555-0181",
+        "email": "member+ny-0095@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 30,
+      "birth": {
+        "date": "1974-02-06",
+        "localTime": "11:30",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1974-02-06T15:30:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Taurus",
+        "sunLongitude": 317.4651,
+        "ascendantLongitude": 40.6353
+      },
+      "detail": {
+        "background": "Soraya, 52, lives near West Village. Into startups, rock music, hardware hacking.",
+        "personality": {
+          "motivation": "I keep trying to find a simpler way for people to share what they know.",
+          "firstImpression": "People tell me I sound calm even when I'm a little nervous."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "it helps to try something new with another person who's still learning.",
+            "facetId": "ny-0095:interview:01"
+          },
+          {
+            "question": "What part of startups draws you in?",
+            "answer": "i keep coming back to how small teams decide what to build after their first customer interviews.",
+            "facetId": "ny-0095:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "West Village",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10014"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0095:f00",
+      "memberId": "ny-0095",
+      "kind": "interest",
+      "value": "startups",
+      "tags": [
+        "startups",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1786028400000,
+      "source": "chat",
+      "observedAt": 1786028400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0095:f01",
+      "memberId": "ny-0095",
+      "kind": "interest",
+      "value": "rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1786028400000,
+      "source": "chat",
+      "observedAt": 1788172920000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0095:f02",
+      "memberId": "ny-0095",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1786028400000,
+      "source": "chat",
+      "observedAt": 1790317440000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0095:f03",
+      "memberId": "ny-0095",
+      "kind": "offer",
+      "value": "i can look at a rough prototype and say what feels confusing",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786028400000,
+      "source": "chat",
+      "observedAt": 1786665959999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0095:f04",
+      "memberId": "ny-0095",
+      "kind": "fact",
+      "value": "lives near West Village",
+      "tags": [
+        "neighborhood",
+        "west_village"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786028400000,
+      "source": "chat",
+      "observedAt": 1788810480000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0095:f05",
+      "memberId": "ny-0095",
+      "kind": "availability_pattern",
+      "value": "friday evenings after 6",
+      "tags": [
+        "evening:fri",
+        "wake:5"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786028400000,
+      "source": "chat",
+      "observedAt": 1790955000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0095:interview:01",
+      "memberId": "ny-0095",
+      "kind": "trait",
+      "value": "it helps to try something new with another person who's still learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0095:interview:02",
+      "memberId": "ny-0095",
+      "kind": "interest",
+      "value": "i keep coming back to how small teams decide what to build after their first customer interviews.",
+      "tags": [
+        "startups",
+        "product_research"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0095:i0",
+      "memberId": "ny-0095",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "i want to make a few new friends in the city through low-key meetups around the west village (format: small_group; tags: friends)",
+      "desiredPeople": "easygoing neighbors or parents with similar free-time constraints",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789311600000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0095:i1",
+      "memberId": "ny-0095",
+      "objective": "find a hardware collaborator for a side project",
+      "category": "professional",
+      "details": "i want to find a hardware collaborator to help me take a guitar pedal side project from idea to a working test build (format: one_to_one; tags: hardware,hardware_eng)",
+      "desiredPeople": "a steady maker or engineer who likes small electronics and direct feedback",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791558000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0095",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "West Village"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0095",
+      "to": "ny-0078",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789927200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0129",
+      "to": "ny-0095",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786028400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0057",
+      "to": "ny-0095",
+      "type": "knows",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1789056000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0095",
+      "to": "ny-0129",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1786028400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0095",
+      "to": "ny-0166",
+      "type": "knows",
+      "strength": 0.94,
+      "explicit": true,
+      "createdAt": 1786669200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0129",
+      "to": "ny-0095",
+      "type": "vouched_for",
+      "strength": 0.83,
+      "explicit": true,
+      "createdAt": 1786028400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0095",
+    "name": "Soraya Junoovic",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "woman",
+    "community": "nyc:family",
+    "routine": {
+      "wake": 5,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        5
+      ],
+      "homeArea": "West Village",
+      "workArea": "West Village"
+    },
+    "relationships": [
+      {
+        "to": "ny-0057",
+        "type": "friend",
+        "closeness": 0.66
+      },
+      {
+        "to": "ny-0129",
+        "type": "friend",
+        "closeness": 0.41
+      },
+      {
+        "to": "ny-0166",
+        "type": "friend",
+        "closeness": 0.94
+      }
+    ],
+    "hidden": {
+      "trueAge": 52,
+      "interests": [
+        "parenting",
+        "startups",
+        "rock_music",
+        "dogs",
+        "hardware"
+      ],
+      "skills": [
+        "guitar"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.66,
+          "lapsesAt": 1835562677547
+        },
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.52,
+          "lapsesAt": 1809614343982
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          47,
+          57
+        ]
+      },
+      "socialEnergy": 0.5266605711647504,
+      "preferredGroupSize": 3,
+      "capacity": 0.19371104548865595,
+      "responsiveness": {
+        "latencyMedianMin": 267,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.21882081789105662
+      },
+      "verbosity": 0.6089142527892087,
+      "style": "lowercase-casual",
+      "flakiness": 0.16553200112632482,
+      "honesty": 0.8575153795769438,
+      "openness": 0.12635651998732855,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "parenting",
+        "startups",
+        "rock_music",
+        "dogs",
+        "hardware"
+      ],
+      "statedSkills": [
+        "guitar"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1786719600000
+        },
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1786374000000
+        }
+      ],
+      "claimedAge": 52,
+      "bio": "soraya is a west village product designer who helps small hardware teams move from sketch to prototype. she squeezes guitar practice between school runs and usually takes her dog, biscuit, for a friday loop around washington square park. her side project is a simple guitar pedal idea that keeps getting pushed to the bottom of the list.",
+      "voiceSample": "hey can you flag me if i miss the 5am alarm, the kid routine is a mess"
+    },
+    "personaTexture": {
+      "occupation": "hardware product designer",
+      "routine": "her week runs from 5am to 10pm with school logistics, work, and a dog walk. friday evening is the one clear window before bedtime.",
+      "availability": "friday evenings after 6",
+      "voiceSamples": [
+        "hey can you flag me if i miss the 5am alarm, the kid routine is a mess",
+        "block friday 6 to 8 for a hardware call, but leave 20 minutes for pickup",
+        "can you write a quick test plan for my pedal idea, keep it boring and doable"
+      ],
+      "offers": [
+        "i can look at a rough prototype and say what feels confusing",
+        "i can track a few guitar riffs for a small demo",
+        "i can help plan a simple test with a couple of people"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 30,
+        "interests": [
+          "startups",
+          "rock_music",
+          "hardware"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0095",
+    "trueAge": 52,
+    "birth": {
+      "date": "1974-02-06",
+      "localTime": "11:30",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1974-02-06T15:30:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Taurus",
+      "sunLongitude": 317.4651,
+      "ascendantLongitude": 40.6353
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0095/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 49161,
+      "sha256": "651aedbc44a161744bbc7b121337e499cdb8bd8b35f6b4134bdcf84a3299abd5"
+    },
+    {
+      "path": "../images/ny-0095/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 70377,
+      "sha256": "33f5af68d227a912583e2aecaf85b56c280c969bc88adae049fa75ecdb6c054b"
+    }
+  ]
+}

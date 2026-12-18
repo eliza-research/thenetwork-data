@@ -1,0 +1,668 @@
+{
+  "synthetic": true,
+  "id": "ny-0046",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0046",
+    "name": "Ahmed Chistad",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0090",
+    "joinedAt": 1784282400000,
+    "age": 45,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "ai_memory",
+        "link": "paste",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1786047939149,
+        "lastSyncAt": 1786047939149,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Financial District",
+      "borough": "Manhattan",
+      "occupation": "IT support technician",
+      "bio": "i fix computers for work and save the really stubborn old gear for home. the best part of a run downtown is catching a sound check through an open door.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey, look for a writing group that meets on tue",
+          "make a 7pm reminder for my run by the water"
+        ]
+      },
+      "routine": "He wakes around 7am, takes a short run, works, and keeps Sun/Tue/Wed/Thu evenings open for writing, shows, or meeting someone. He winds down and sleeps by 10pm.",
+      "availability": "Sun/Tue/Wed/Thu evenings, often after 6pm",
+      "contact": {
+        "phone": "+1-347-555-0129",
+        "email": "member+ny-0046@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 22,
+      "birth": {
+        "date": "1981-02-05",
+        "localTime": "08:27",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1981-02-05T13:27:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Pisces",
+        "sunLongitude": 316.6706,
+        "ascendantLongitude": 348.4975
+      },
+      "detail": {
+        "background": "Ahmed, 45, lives near Financial District. Works as IT support technician. Into hardware hacking, running, going to shows.",
+        "personality": {
+          "motivation": "I like putting a familiar thing to an unexpected use.",
+          "firstImpression": "I tend to notice the mood of the room before I notice the names."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i find it easier to talk when my hands have something to do.",
+            "facetId": "ny-0046:interview:01"
+          },
+          {
+            "question": "What part of going to shows draws you in?",
+            "answer": "i keep coming back to catching the opening set when i go to a show.",
+            "facetId": "ny-0046:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Financial District",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10005"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0046:f00",
+      "memberId": "ny-0046",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.77,
+      "validFrom": 1784282400000,
+      "source": "chat",
+      "observedAt": 1784282400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0046:f01",
+      "memberId": "ny-0046",
+      "kind": "interest",
+      "value": "running",
+      "tags": [
+        "running",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1784282400000,
+      "source": "chat",
+      "observedAt": 1787072940000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0046:f02",
+      "memberId": "ny-0046",
+      "kind": "interest",
+      "value": "going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1784282400000,
+      "source": "chat",
+      "observedAt": 1789863480000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0046:f03",
+      "memberId": "ny-0046",
+      "kind": "offer",
+      "value": "i can help scout a quiet writing spot",
+      "tags": [
+        "writing"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784282400000,
+      "source": "chat",
+      "observedAt": 1785112019999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0046:f04",
+      "memberId": "ny-0046",
+      "kind": "preference",
+      "value": "Open to dating; interested in women, ages 40-50",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:age:40-50"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784282400000,
+      "source": "chat",
+      "observedAt": 1787902560000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0046:f05",
+      "memberId": "ny-0046",
+      "kind": "fact",
+      "value": "lives near Financial District",
+      "tags": [
+        "neighborhood",
+        "financial_district"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784282400000,
+      "source": "chat",
+      "observedAt": 1790693100000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0046:f06",
+      "memberId": "ny-0046",
+      "kind": "fact",
+      "value": "works as IT support technician",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784282400000,
+      "source": "chat",
+      "observedAt": 1785941639999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0046:f07",
+      "memberId": "ny-0046",
+      "kind": "availability_pattern",
+      "value": "Sun/Tue/Wed/Thu evenings, often after 6pm",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:wed",
+        "evening:thu",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784282400000,
+      "source": "chat",
+      "observedAt": 1788732179999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0046:interview:01",
+      "memberId": "ny-0046",
+      "kind": "trait",
+      "value": "i find it easier to talk when my hands have something to do.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0046:interview:02",
+      "memberId": "ny-0046",
+      "kind": "interest",
+      "value": "i keep coming back to catching the opening set when i go to a show.",
+      "tags": [
+        "live_music",
+        "opening_acts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0046:i0",
+      "memberId": "ny-0046",
+      "objective": "join a writing group",
+      "category": "growth",
+      "details": "i want to find a small writing group that meets a few times a month (format: small_group; tags: writing,writing_editor,writing)",
+      "desiredPeople": "writers who like short fiction or essays",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1790935200000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0046:i1",
+      "memberId": "ny-0046",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "i want to meet one person for a low-key date over coffee or a walk (format: one_to_one; tags: romance)",
+      "desiredPeople": "a curious person who enjoys running and shows",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1791021600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0046",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Financial District",
+        "DUMBO"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0046",
+      "to": "ny-0114",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788163200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0090",
+      "to": "ny-0046",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784282400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0046",
+      "to": "ny-0090",
+      "type": "knows",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1784282400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0046",
+      "to": "ny-0114",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1788163200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0046",
+      "to": "ny-0183",
+      "type": "knows",
+      "strength": 0.54,
+      "explicit": true,
+      "createdAt": 1784282400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0046",
+      "to": "ny-0203",
+      "type": "knows",
+      "strength": 0.97,
+      "explicit": true,
+      "createdAt": 1791255600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0046",
+      "to": "ny-0114",
+      "type": "vouched_for",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1788163200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0090",
+      "to": "ny-0046",
+      "type": "vouched_for",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1784282400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0046",
+    "name": "Ahmed Chistad",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "nyc:music",
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "homeArea": "Financial District",
+      "workArea": "DUMBO"
+    },
+    "relationships": [
+      {
+        "to": "ny-0090",
+        "type": "friend",
+        "closeness": 0.6
+      },
+      {
+        "to": "ny-0114",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "ny-0183",
+        "type": "friend",
+        "closeness": 0.54
+      },
+      {
+        "to": "ny-0198",
+        "type": "ex",
+        "closeness": 0.27
+      },
+      {
+        "to": "ny-0203",
+        "type": "friend",
+        "closeness": 0.97
+      }
+    ],
+    "hidden": {
+      "trueAge": 45,
+      "interests": [
+        "hardware",
+        "running",
+        "writing",
+        "live_music"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "strength": 0.53,
+          "lapsesAt": 1792530678458
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.98,
+          "lapsesAt": 1827221428629
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          40,
+          50
+        ]
+      },
+      "socialEnergy": 0.6292132375415687,
+      "preferredGroupSize": 3,
+      "capacity": 0.5076073944125095,
+      "responsiveness": {
+        "latencyMedianMin": 28,
+        "latencySigma": 1,
+        "ignoreProb": 0.0941231137962432
+      },
+      "verbosity": 0.32532570534051486,
+      "style": "lowercase-casual",
+      "flakiness": 0.05833757989347397,
+      "honesty": 0.8929785275133326,
+      "openness": 0.3423570751314577,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hardware",
+        "running",
+        "writing",
+        "live_music"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "statedAt": 1785751200000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1785837600000
+        }
+      ],
+      "claimedAge": 45,
+      "bio": "Ahmed keeps a steady life in the Financial District, splitting time between IT support work and small hardware projects. He runs near the waterfront in the evening and keeps a notebook for short scenes. He is looking for a writing group and a low-key date.",
+      "voiceSample": "hey, look for a writing group that meets on tue"
+    },
+    "personaTexture": {
+      "occupation": "IT support technician",
+      "routine": "He wakes around 7am, takes a short run, works, and keeps Sun/Tue/Wed/Thu evenings open for writing, shows, or meeting someone. He winds down and sleeps by 10pm.",
+      "availability": "Sun/Tue/Wed/Thu evenings, often after 6pm",
+      "voiceSamples": [
+        "hey, look for a writing group that meets on tue",
+        "make a 7pm reminder for my run by the water",
+        "find a show on wed, maybe music"
+      ],
+      "offers": [
+        "i can help scout a quiet writing spot",
+        "i can trade show recs",
+        "i can join a short evening run"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 22,
+        "interests": [
+          "hardware",
+          "running",
+          "live_music"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "ai_memory",
+          "link": "paste",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1786047939149,
+          "lastSyncAt": 1786047939149,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0046",
+    "trueAge": 45,
+    "birth": {
+      "date": "1981-02-05",
+      "localTime": "08:27",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1981-02-05T13:27:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Pisces",
+      "sunLongitude": 316.6706,
+      "ascendantLongitude": 348.4975
+    }
+  },
+  "dating": {
+    "memberId": "ny-0046",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:financial_district",
+    "maxMiles": 8,
+    "goal": "long_term",
+    "free": [
+      "sun_eve",
+      "thu_eve",
+      "tue_eve",
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:age:40-50"
+    ],
+    "interests": [
+      "hardware",
+      "live_music",
+      "running"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0046/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 55823,
+      "sha256": "c6934a689a94e825d9bd40fcde8bd31410ddda5ee553e266d1ce7615bb9e4492"
+    }
+  ]
+}

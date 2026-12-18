@@ -1,0 +1,416 @@
+{
+  "synthetic": true,
+  "id": "sf-0215",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0215",
+    "name": "Amara Temini",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0229",
+    "joinedAt": 1783620000000,
+    "age": 18,
+    "unansweredProactive": 2,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Dogpatch",
+      "bio": "I'm in Dogpatch and still adding to a list of places where you can sit with a sketchbook for an hour. It would be nice to swap a few favorite spots.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-628-555-0167",
+        "email": "member+sf-0215@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 4,
+      "birth": {
+        "date": "2008-05-27",
+        "localTime": "02:00",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2008-05-27T06:00:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Pisces",
+        "sunLongitude": 66.3216,
+        "ascendantLongitude": 344.7605
+      },
+      "detail": {
+        "background": "Amara, 18, in San Francisco.",
+        "personality": {
+          "motivation": "I love bringing a question from one part of my life into another.",
+          "firstImpression": "I'm a bit of a daydreamer until someone starts telling a story."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Dogpatch",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94107"
+  },
+  "facets": [],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0215:i0",
+      "memberId": "sf-0215",
+      "objective": "meet some new people",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1785002400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0215",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Dogpatch",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0229",
+      "to": "sf-0215",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783620000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0135",
+      "to": "sf-0215",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1786100400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0141",
+      "to": "sf-0215",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1791673200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0209",
+      "to": "sf-0215",
+      "type": "knows",
+      "strength": 0.48,
+      "explicit": true,
+      "createdAt": 1783620000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0215",
+      "to": "sf-0223",
+      "type": "knows",
+      "strength": 0.38,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0215",
+      "to": "sf-0229",
+      "type": "knows",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1783620000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0215",
+      "to": "sf-0135",
+      "type": "vouched_for",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1786186800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0215",
+    "name": "Amara Temini",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "never_replies",
+    "gender": "woman",
+    "community": "sf:outdoors",
+    "workplace": {
+      "id": "wp-sf-25",
+      "descriptor": "a 35-person bike shop in SoMa"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        4,
+        6
+      ],
+      "homeArea": "Dogpatch",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0135",
+        "type": "friend",
+        "closeness": 0.33
+      },
+      {
+        "to": "sf-0141",
+        "type": "coworker",
+        "closeness": 0.59
+      },
+      {
+        "to": "sf-0209",
+        "type": "coworker",
+        "closeness": 0.48
+      },
+      {
+        "to": "sf-0223",
+        "type": "coworker",
+        "closeness": 0.38
+      },
+      {
+        "to": "sf-0229",
+        "type": "friend",
+        "closeness": 0.92
+      }
+    ],
+    "hidden": {
+      "trueAge": 18,
+      "interests": [
+        "writing",
+        "climbing",
+        "pickleball",
+        "urbanism",
+        "jazz",
+        "sailing"
+      ],
+      "skills": [
+        "piano",
+        "sailing_instructor"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.47,
+          "lapsesAt": 1794259126715
+        },
+        {
+          "id": "learn_sailing",
+          "text": "learn to sail",
+          "category": "growth",
+          "strength": 0.87,
+          "lapsesAt": 1797589853113
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          23
+        ]
+      },
+      "socialEnergy": 0.5791643642613328,
+      "preferredGroupSize": 3,
+      "capacity": 0.2489533070469958,
+      "responsiveness": {
+        "latencyMedianMin": 751,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.9693977834929577
+      },
+      "verbosity": 0.19032001129813292,
+      "style": "chatty",
+      "flakiness": 0.4659385196979136,
+      "honesty": 0.6696040027542041,
+      "openness": 0.7119949218218473,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "sailing",
+        "jazz",
+        "writing",
+        "climbing",
+        "urbanism",
+        "ai",
+        "books"
+      ],
+      "statedSkills": [
+        "piano",
+        "sailing_instructor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1785002400000
+        },
+        {
+          "desireId": "learn_sailing",
+          "text": "learn to sail",
+          "category": "growth",
+          "statedAt": 1783706400000
+        }
+      ],
+      "claimedAge": 18,
+      "bio": "Amara (she/her) is an 18-year-old apprentice bike mechanic at a 35-person SoMa shop, where she spends shifts tuning commuter bikes and listening to jazz records. She lives in Dogpatch and keeps free evenings for bouldering, writing about housing, and learning to sail around the bay.",
+      "voiceSample": "hey can u find sailing spots near the bay where i can practice on small boats"
+    },
+    "personaTexture": {
+      "occupation": "Apprentice bike mechanic",
+      "routine": "She wakes around 8 and usually sleeps near 12, with a packed shop schedule most days. She can best chat on Tuesday, Thursday, and Saturday evenings, and is often slow to reply otherwise.",
+      "availability": "Tue/Thu/Sat evenings after 7, slow the rest of the week",
+      "voiceSamples": [
+        "hey can u find sailing spots near the bay where i can practice on small boats",
+        "omg remind me to practice piano + write 1 short fiction page tonight",
+        "what jazz album fits a rainy tuesday night in dogpatch"
+      ],
+      "offers": [
+        "I can teach beginner sailing knots and basic boat handling.",
+        "I can host a casual writing + jazz night near a public park.",
+        "I can share urbanism notes when I read about housing or streets."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 4,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0215",
+    "trueAge": 18,
+    "birth": {
+      "date": "2008-05-27",
+      "localTime": "02:00",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2008-05-27T06:00:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Pisces",
+      "sunLongitude": 66.3216,
+      "ascendantLongitude": 344.7605
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0215/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 63647,
+      "sha256": "f7f21643ee132be5a2799b22865cc06f332f8a01773452d9fac0f3186b37046f"
+    },
+    {
+      "path": "../images/sf-0215/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 82668,
+      "sha256": "50f3f4b53b144a7ab889ffc7d26be01366531fe785e1740143a260be16bf1b17"
+    },
+    {
+      "path": "../images/sf-0215/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 83565,
+      "sha256": "b51a74ad9e7f14fbf5d604a6fd846fbe20267c91f436ba8881097144c282226c"
+    }
+  ]
+}

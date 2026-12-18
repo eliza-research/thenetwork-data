@@ -1,0 +1,889 @@
+{
+  "synthetic": true,
+  "id": "ny-0079",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0079",
+    "name": "Sefa Duncroft",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0051",
+    "joinedAt": 1777190400000,
+    "age": 35,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1782753596560,
+        "lastSyncAt": 1791645394192,
+        "observations": 2
+      },
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787068227889,
+        "lastSyncAt": 1791665463159,
+        "observations": 2
+      },
+      {
+        "source": "github",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1780162284946,
+        "lastSyncAt": 1780162284946,
+        "observations": 0
+      },
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1785520052772,
+        "lastSyncAt": 1785520052772,
+        "observations": 2
+      },
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790543573579,
+        "lastSyncAt": 1791711154313,
+        "observations": 0
+      },
+      {
+        "source": "partiful",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1780517404336,
+        "lastSyncAt": 1791747599902,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "St. George",
+      "borough": "Staten Island",
+      "occupation": "climate policy analyst",
+      "bio": "i spend a lot of work hours reading climate policy. when i switch off in st. george i like a quiet stretch on the mat and an old movie with practical effects.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "can you find me a low-key climate event for tuesday?",
+          "help me pick a film for a rainy evening, something thoughtful but not too bleak",
+          "remind me to pack my yoga mat before i head back to sf"
+        ]
+      },
+      "routine": "He usually wakes around 8 and stays up until about 1, with work and travel split between New York and San Francisco most months. Sunday, Tuesday, and Wednesday evenings are usually open.",
+      "availability": "Sunday, Tuesday, and Wednesday evenings",
+      "secondaryCity": "sf",
+      "contact": {
+        "phone": "+1-917-555-0196",
+        "email": "member+ny-0079@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 134,
+      "birth": {
+        "date": "1991-01-29",
+        "localTime": "08:50",
+        "timeZone": "America/Los_Angeles",
+        "city": "Oakland, CA",
+        "latitude": 37.8,
+        "longitude": -122.27,
+        "utc": "1991-01-29T16:50:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Pisces",
+        "sunLongitude": 309.2775,
+        "ascendantLongitude": 341.6044
+      },
+      "detail": {
+        "background": "Sefa Duncroft is a climate policy analyst who splits his time between St. George and the Outer Sunset in San Francisco. He likes post-screening film conversations, tracking practical climate solutions, and winding down with yoga.",
+        "personality": {
+          "motivation": "I like putting a familiar thing to an unexpected use.",
+          "firstImpression": "I'm a bit of a daydreamer until someone starts telling a story."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i love a conversation that keeps going where we left off last time.",
+            "facetId": "ny-0079:interview:01"
+          },
+          {
+            "question": "What part of film and cinema draws you in?",
+            "answer": "i'm curious about films that tell a whole second story through their sound design.",
+            "facetId": "ny-0079:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Staten Island",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "St. George",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10301"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0079:f00",
+      "memberId": "ny-0079",
+      "kind": "interest",
+      "value": "film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1777190400000,
+      "source": "chat",
+      "observedAt": 1777190400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0079:f01",
+      "memberId": "ny-0079",
+      "kind": "interest",
+      "value": "climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1777190400000,
+      "source": "chat",
+      "observedAt": 1782604980000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0079:f02",
+      "memberId": "ny-0079",
+      "kind": "interest",
+      "value": "yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.95,
+      "validFrom": 1777190400000,
+      "source": "chat",
+      "observedAt": 1788019560000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0079:f03",
+      "memberId": "ny-0079",
+      "kind": "skill",
+      "value": "works in climate policy",
+      "tags": [
+        "climate_policy",
+        "climate_tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777190400000,
+      "source": "chat",
+      "observedAt": 1778800139999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0079:f04",
+      "memberId": "ny-0079",
+      "kind": "offer",
+      "value": "I can swap notes on climate policy projects.",
+      "tags": [
+        "climate_policy"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777190400000,
+      "source": "chat",
+      "observedAt": 1784214720000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0079:f05",
+      "memberId": "ny-0079",
+      "kind": "offer",
+      "value": "I’d happily join a group film discussion.",
+      "tags": [
+        "film"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777190400000,
+      "source": "chat",
+      "observedAt": 1789629300000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0079:f06",
+      "memberId": "ny-0079",
+      "kind": "offer",
+      "value": "I can share a few beginner-friendly yoga stretches.",
+      "tags": [
+        "yoga"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777190400000,
+      "source": "chat",
+      "observedAt": 1780409879999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0079:f07",
+      "memberId": "ny-0079",
+      "kind": "boundary",
+      "value": "I prefer meeting new people in a group rather than one-on-one.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777190400000,
+      "source": "chat",
+      "observedAt": 1785824459999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0079:f08",
+      "memberId": "ny-0079",
+      "kind": "fact",
+      "value": "lives near St. George",
+      "tags": [
+        "neighborhood",
+        "st_george"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777190400000,
+      "source": "chat",
+      "observedAt": 1791239040000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0079:f09",
+      "memberId": "ny-0079",
+      "kind": "fact",
+      "value": "works as climate policy analyst",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777190400000,
+      "source": "chat",
+      "observedAt": 1782019620000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0079:f10",
+      "memberId": "ny-0079",
+      "kind": "availability_pattern",
+      "value": "Sunday, Tuesday, and Wednesday evenings",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:wed",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777190400000,
+      "source": "chat",
+      "observedAt": 1787434200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0079:s11",
+      "memberId": "ny-0079",
+      "kind": "interest",
+      "value": "buys tickets for film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.76,
+      "validFrom": 1781650340525,
+      "source": "gmail",
+      "observedAt": 1781650340525,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0079:s12",
+      "memberId": "ny-0079",
+      "kind": "availability_pattern",
+      "value": "calendar invites cluster on sun/tue/wed evenings",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:wed"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1789793130691,
+      "source": "gmail",
+      "observedAt": 1789793130691,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0079:s13",
+      "memberId": "ny-0079",
+      "kind": "availability_pattern",
+      "value": "calendar usually free sun/tue/wed evenings",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:wed"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1781894013381,
+      "source": "google_calendar",
+      "observedAt": 1781894013381,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0079:s14",
+      "memberId": "ny-0079",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:8"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1790710821000,
+      "source": "google_calendar",
+      "observedAt": 1790710821000,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0079:s15",
+      "memberId": "ny-0079",
+      "kind": "interest",
+      "value": "posts photos of yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.79,
+      "validFrom": 1771006192932,
+      "source": "instagram",
+      "observedAt": 1771006192932,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0079:s16",
+      "memberId": "ny-0079",
+      "kind": "fact",
+      "value": "often posts from around St. George",
+      "tags": [
+        "place",
+        "st_george"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1774840333117,
+      "source": "instagram",
+      "observedAt": 1774840333117,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0079:interview:01",
+      "memberId": "ny-0079",
+      "kind": "trait",
+      "value": "i love a conversation that keeps going where we left off last time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0079:interview:02",
+      "memberId": "ny-0079",
+      "kind": "interest",
+      "value": "i'm curious about films that tell a whole second story through their sound design.",
+      "tags": [
+        "film",
+        "film_sound"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0079:i0",
+      "memberId": "ny-0079",
+      "objective": "meet people working in climate",
+      "category": "professional",
+      "details": "I’d like to meet more people working on climate and hear what they’re focused on. (format: small_group; tags: climate_tech,climate_policy,climate)",
+      "desiredPeople": "People working in climate policy, research, or climate tech",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1780646400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0079",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "St. George",
+        "Financial District"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "ny-0079",
+      "city": "sf",
+      "type": "routine",
+      "areas": [
+        "Outer Sunset"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "ny-0079",
+      "city": "sf",
+      "type": "temporary",
+      "areas": [],
+      "from": 1792393200000,
+      "to": 1792911600000
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0051",
+      "to": "ny-0079",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777190400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0048",
+      "to": "ny-0079",
+      "type": "knows",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1779400800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0050",
+      "to": "ny-0079",
+      "type": "knows",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1777190400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0079",
+      "to": "sf-0071",
+      "type": "knows",
+      "strength": 0.31,
+      "explicit": true,
+      "createdAt": 1782914400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0051",
+      "to": "ny-0079",
+      "type": "vouched_for",
+      "strength": 0.87,
+      "explicit": true,
+      "createdAt": 1777190400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0079",
+    "name": "Sefa Duncroft",
+    "homeCity": "nyc",
+    "secondaryCity": "sf",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "man",
+    "community": "nyc:wellness",
+    "routine": {
+      "wake": 8,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        3
+      ],
+      "homeArea": "St. George",
+      "workArea": "Financial District"
+    },
+    "relationships": [
+      {
+        "to": "ny-0048",
+        "type": "friend",
+        "closeness": 0.76
+      },
+      {
+        "to": "ny-0050",
+        "type": "friend",
+        "closeness": 0.63
+      },
+      {
+        "to": "sf-0071",
+        "type": "friend",
+        "closeness": 0.31
+      }
+    ],
+    "hidden": {
+      "trueAge": 35,
+      "interests": [
+        "film",
+        "climate_tech",
+        "yoga"
+      ],
+      "skills": [
+        "climate_policy"
+      ],
+      "desires": [
+        {
+          "id": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "strength": 0.63,
+          "lapsesAt": 1782145941689
+        }
+      ],
+      "boundaries": [
+        "prefers groups over one-on-one with strangers"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          27,
+          40
+        ]
+      },
+      "socialEnergy": 0.6583036180724894,
+      "preferredGroupSize": 3,
+      "capacity": 0.5488200594608924,
+      "responsiveness": {
+        "latencyMedianMin": 80,
+        "latencySigma": 1,
+        "ignoreProb": 0.08655880397417917
+      },
+      "verbosity": 0.2893331508437226,
+      "style": "lowercase-casual",
+      "flakiness": 0.11119450027284251,
+      "honesty": 0.8856858655810356,
+      "openness": 0.30333336330004074,
+      "trips": [
+        {
+          "city": "sf",
+          "fromDay": 7,
+          "toDay": 12
+        }
+      ],
+      "richness": "very_rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "film",
+        "climate_tech",
+        "yoga"
+      ],
+      "statedSkills": [
+        "climate_policy"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "statedAt": 1778054400000
+        }
+      ],
+      "claimedAge": 35,
+      "bio": "Sefa Duncroft is a climate policy analyst who splits his time between St. George and the Outer Sunset in San Francisco. He likes post-screening film conversations, tracking practical climate solutions, and winding down with yoga.",
+      "voiceSample": "can you find me a low-key climate event for tuesday?"
+    },
+    "personaTexture": {
+      "occupation": "climate policy analyst",
+      "routine": "He usually wakes around 8 and stays up until about 1, with work and travel split between New York and San Francisco most months. Sunday, Tuesday, and Wednesday evenings are usually open.",
+      "availability": "Sunday, Tuesday, and Wednesday evenings",
+      "voiceSamples": [
+        "can you find me a low-key climate event for tuesday?",
+        "help me pick a film for a rainy evening, something thoughtful but not too bleak",
+        "remind me to pack my yoga mat before i head back to sf"
+      ],
+      "offers": [
+        "I can swap notes on climate policy projects.",
+        "I’d happily join a group film discussion.",
+        "I can share a few beginner-friendly yoga stretches."
+      ]
+    },
+    "knowledge": {
+      "richness": "very_rich",
+      "chat": {
+        "messages": 134,
+        "interests": [
+          "film",
+          "climate_tech",
+          "yoga"
+        ],
+        "skills": [
+          "climate_policy"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1782753596560,
+          "lastSyncAt": 1791645394192,
+          "observations": 2
+        },
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787068227889,
+          "lastSyncAt": 1791665463159,
+          "observations": 2
+        },
+        {
+          "source": "github",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1780162284946,
+          "lastSyncAt": 1780162284946,
+          "observations": 0
+        },
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1785520052772,
+          "lastSyncAt": 1785520052772,
+          "observations": 2
+        },
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790543573579,
+          "lastSyncAt": 1791711154313,
+          "observations": 0
+        },
+        {
+          "source": "partiful",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1780517404336,
+          "lastSyncAt": 1791747599902,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "ny-0079:s11": {
+          "truth": "correct"
+        },
+        "ny-0079:s12": {
+          "truth": "correct"
+        },
+        "ny-0079:s13": {
+          "truth": "correct"
+        },
+        "ny-0079:s14": {
+          "truth": "correct"
+        },
+        "ny-0079:s15": {
+          "truth": "correct"
+        },
+        "ny-0079:s16": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0079",
+    "trueAge": 35,
+    "birth": {
+      "date": "1991-01-29",
+      "localTime": "08:50",
+      "timeZone": "America/Los_Angeles",
+      "city": "Oakland, CA",
+      "latitude": 37.8,
+      "longitude": -122.27,
+      "utc": "1991-01-29T16:50:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Pisces",
+      "sunLongitude": 309.2775,
+      "ascendantLongitude": 341.6044
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0079/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 57628,
+      "sha256": "edca3c4be8f11c988a46fd7144ea808250821dd5c2d186dfe1e4cd38c6f5fca7"
+    }
+  ]
+}

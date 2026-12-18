@@ -1,0 +1,590 @@
+{
+  "synthetic": true,
+  "id": "ny-0017",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0017",
+    "name": "Priya Kelovic",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0103",
+    "joinedAt": 1783170000000,
+    "age": 14,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787480196406,
+        "lastSyncAt": 1791588658769,
+        "observations": 2
+      },
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790979299475,
+        "lastSyncAt": 1791767026009,
+        "observations": 2
+      }
+    ],
+    "segment": "minor",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "East Village",
+      "borough": "Manhattan",
+      "occupation": "9th grader",
+      "bio": "I'm in ninth grade and I've been trying to make dinner in the time it takes to play one side of a rock record. Pancakes count in our kitchen.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "hey can you help me pick a short east village photo walk route for saturday? i want somewhere i can stop and shoot without rushing",
+          "i’m making a tiny shot list for the walk — can you give me 4 things to look for that aren’t too obvious?",
+          "after the walk i want to edit 3 photos, can you help me make a simple before/after plan?"
+        ]
+      },
+      "routine": "She wakes around 7am, heads to a public high school by bike, and tries to keep evenings low-key. She usually has free time Monday, Wednesday, and Saturday evenings, and lights out around 11pm.",
+      "availability": "Mon, Wed, and Sat evenings after 6:30",
+      "contact": {
+        "phone": "+1-917-555-0169",
+        "email": "member+ny-0017@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 73,
+      "birth": {
+        "date": "2012-02-07",
+        "localTime": "13:42",
+        "timeZone": "America/New_York",
+        "city": "Boston, MA",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "utc": "2012-02-07T18:42:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Cancer",
+        "sunLongitude": 318.3893,
+        "ascendantLongitude": 98.887
+      },
+      "detail": {
+        "background": "Priya is a 14-year-old who lives in East Village and usually bikes to a public high school. She spends free time taking photos of street details, learning small recipes, and writing down rock songs she wants to hear live. She likes slow neighborhood walks where she can stop at a corner and take a picture.",
+        "personality": {
+          "motivation": "I keep trying to find a simpler way for people to share what they know.",
+          "firstImpression": "I tend to offer someone a seat before I do anything else."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "East Village",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10003"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0017:f00",
+      "memberId": "ny-0017",
+      "kind": "interest",
+      "value": "rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1783170000000,
+      "source": "chat",
+      "observedAt": 1783170000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0017:f01",
+      "memberId": "ny-0017",
+      "kind": "interest",
+      "value": "cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1783170000000,
+      "source": "chat",
+      "observedAt": 1786372128000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0017:f02",
+      "memberId": "ny-0017",
+      "kind": "interest",
+      "value": "going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1783170000000,
+      "source": "chat",
+      "observedAt": 1789574256000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0017:f03",
+      "memberId": "ny-0017",
+      "kind": "offer",
+      "value": "noticing small light patterns in photos",
+      "tags": [
+        "photography"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783170000000,
+      "source": "chat",
+      "observedAt": 1784121983999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0017:f04",
+      "memberId": "ny-0017",
+      "kind": "offer",
+      "value": "making a simple pasta sauce from scratch",
+      "tags": [
+        "cooking"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783170000000,
+      "source": "chat",
+      "observedAt": 1787324112000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0017:f05",
+      "memberId": "ny-0017",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1783170000000,
+      "source": "chat",
+      "observedAt": 1790526240000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0017:f06",
+      "memberId": "ny-0017",
+      "kind": "fact",
+      "value": "lives near East Village",
+      "tags": [
+        "neighborhood",
+        "east_village"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783170000000,
+      "source": "chat",
+      "observedAt": 1785073967999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0017:f07",
+      "memberId": "ny-0017",
+      "kind": "fact",
+      "value": "9th grader",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783170000000,
+      "source": "chat",
+      "observedAt": 1788276095999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0017:f08",
+      "memberId": "ny-0017",
+      "kind": "availability_pattern",
+      "value": "Mon, Wed, and Sat evenings after 6:30",
+      "tags": [
+        "evening:mon",
+        "evening:wed",
+        "evening:sat",
+        "wake:7"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783170000000,
+      "source": "chat",
+      "observedAt": 1791478224000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0017:s09",
+      "memberId": "ny-0017",
+      "kind": "availability_pattern",
+      "value": "calendar usually free wed/sat evenings",
+      "tags": [
+        "evening:wed",
+        "evening:sat"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1791605203069,
+      "source": "google_calendar",
+      "observedAt": 1791605203069,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0017:s10",
+      "memberId": "ny-0017",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 7:30am-3:30pm",
+      "tags": [
+        "routine",
+        "wake:7"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.77,
+      "validFrom": 1786923750406,
+      "source": "google_calendar",
+      "observedAt": 1786923750406,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0017:s11",
+      "memberId": "ny-0017",
+      "kind": "interest",
+      "value": "listens to a lot of rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.78,
+      "validFrom": 1787360679152,
+      "source": "spotify",
+      "observedAt": 1787360679152,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0017:s12",
+      "memberId": "ny-0017",
+      "kind": "interest",
+      "value": "listens to a lot of going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1787088714748,
+      "source": "spotify",
+      "observedAt": 1787088714748,
+      "inferred": true,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0017:i0",
+      "memberId": "ny-0017",
+      "objective": "go on photo walks",
+      "category": "hobby",
+      "details": "I want help planning a solo photo walk in East Village with a short list of places I can stop and shoot. (format: solo; tags: photography,photography_pro,photo)",
+      "desiredPeople": "route, timing, and shot-list suggestions",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1783861200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0017",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "East Village"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0103",
+      "to": "ny-0017",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783170000000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0017",
+    "name": "Priya Kelovic",
+    "homeCity": "nyc",
+    "segment": "minor",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:music",
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        3,
+        6
+      ],
+      "homeArea": "East Village",
+      "workArea": "East Village"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 14,
+      "interests": [
+        "cycling",
+        "rock_music",
+        "cooking",
+        "live_music",
+        "photography"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "strength": 0.71,
+          "lapsesAt": 1784306843497
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          14,
+          14
+        ]
+      },
+      "socialEnergy": 0.4276601610095365,
+      "preferredGroupSize": 3,
+      "capacity": 0.6125903253032429,
+      "responsiveness": {
+        "latencyMedianMin": 71,
+        "latencySigma": 1,
+        "ignoreProb": 0.15589252479938787
+      },
+      "verbosity": 0.6339883994871077,
+      "style": "warm",
+      "flakiness": 0.09814423160469209,
+      "honesty": 0.85,
+      "openness": 0.5888719340967237,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "cycling",
+        "rock_music",
+        "cooking",
+        "live_music",
+        "photography"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "statedAt": 1783861200000
+        }
+      ],
+      "claimedAge": 14,
+      "bio": "Priya is a 14-year-old who lives in East Village and usually bikes to a public high school. She spends free time taking photos of street details, learning small recipes, and writing down rock songs she wants to hear live. She likes slow neighborhood walks where she can stop at a corner and take a picture.",
+      "voiceSample": "hey can you help me pick a short east village photo walk route for saturday? i want somewhere i can stop and shoot without rushing"
+    },
+    "personaTexture": {
+      "occupation": "9th grader",
+      "routine": "She wakes around 7am, heads to a public high school by bike, and tries to keep evenings low-key. She usually has free time Monday, Wednesday, and Saturday evenings, and lights out around 11pm.",
+      "availability": "Mon, Wed, and Sat evenings after 6:30",
+      "voiceSamples": [
+        "hey can you help me pick a short east village photo walk route for saturday? i want somewhere i can stop and shoot without rushing",
+        "i’m making a tiny shot list for the walk — can you give me 4 things to look for that aren’t too obvious?",
+        "after the walk i want to edit 3 photos, can you help me make a simple before/after plan?"
+      ],
+      "offers": [
+        "noticing small light patterns in photos",
+        "making a simple pasta sauce from scratch"
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 73,
+        "interests": [
+          "rock_music",
+          "cooking",
+          "live_music"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787480196406,
+          "lastSyncAt": 1791588658769,
+          "observations": 2
+        },
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790979299475,
+          "lastSyncAt": 1791767026009,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "ny-0017:s09": {
+          "truth": "correct"
+        },
+        "ny-0017:s10": {
+          "truth": "correct"
+        },
+        "ny-0017:s11": {
+          "truth": "correct"
+        },
+        "ny-0017:s12": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0017",
+    "trueAge": 14,
+    "birth": {
+      "date": "2012-02-07",
+      "localTime": "13:42",
+      "timeZone": "America/New_York",
+      "city": "Boston, MA",
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "utc": "2012-02-07T18:42:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Cancer",
+      "sunLongitude": 318.3893,
+      "ascendantLongitude": 98.887
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0017/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 78920,
+      "sha256": "e5c5839c45aecae6a6bb7aa6045cd921ed031691684e14fa4a123554698952d1"
+    }
+  ]
+}

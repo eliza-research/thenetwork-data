@@ -1,0 +1,583 @@
+{
+  "synthetic": true,
+  "id": "sf-0074",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0074",
+    "name": "Amir Guiovic",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0195",
+    "joinedAt": 1791054000000,
+    "age": 33,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "strava",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791599578598,
+        "lastSyncAt": 1791665215756,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Lower Haight",
+      "bio": "I enjoy discussing the ethics of starting a company over a glass of natural wine in the Lower Haight. I am especially interested in what a business owes its earliest customers.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Please suggest two low-key evening activities near the Lower Haight for this Sunday."
+        ]
+      },
+      "contact": {
+        "phone": "+1-510-555-0196",
+        "email": "member+sf-0074@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 6,
+      "birth": {
+        "date": "1993-10-11",
+        "localTime": "04:54",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1993-10-11T11:54:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Virgo",
+        "sunLongitude": 198.1738,
+        "ascendantLongitude": 168.7177
+      },
+      "detail": {
+        "background": "Amir, 33, lives near Lower Haight. Into philosophy, natural wine, startups.",
+        "personality": {
+          "motivation": "I like finding common ground between people with very different tastes.",
+          "firstImpression": "I usually ask how things work before I join in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like to agree on a time and a place before I commit.",
+            "facetId": "sf-0074:interview:01"
+          },
+          {
+            "question": "What part of startups draws you in?",
+            "answer": "I'm curious about how small teams decide what to build after their first customer interviews.",
+            "facetId": "sf-0074:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Lower Haight",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94117"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0074:f00",
+      "memberId": "sf-0074",
+      "kind": "interest",
+      "value": "philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1791054000000,
+      "source": "chat",
+      "observedAt": 1791054000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0074:f01",
+      "memberId": "sf-0074",
+      "kind": "interest",
+      "value": "natural wine",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1791054000000,
+      "source": "chat",
+      "observedAt": 1791339048000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0074:f02",
+      "memberId": "sf-0074",
+      "kind": "interest",
+      "value": "startups",
+      "tags": [
+        "startups",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1791054000000,
+      "source": "chat",
+      "observedAt": 1791624096000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0074:f03",
+      "memberId": "sf-0074",
+      "kind": "fact",
+      "value": "lives near Lower Haight",
+      "tags": [
+        "neighborhood",
+        "lower_haight"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791054000000,
+      "source": "chat",
+      "observedAt": 1791138743999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0074:s04",
+      "memberId": "sf-0074",
+      "kind": "interest",
+      "value": "logs cycling activities",
+      "tags": [
+        "cycling",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.86,
+      "validFrom": 1788958784071,
+      "source": "strava",
+      "observedAt": 1788958784071,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0074:s05",
+      "memberId": "sf-0074",
+      "kind": "fact",
+      "value": "cycling routes start around Lower Haight",
+      "tags": [
+        "place",
+        "lower_haight"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.58,
+      "validFrom": 1785163570705,
+      "source": "strava",
+      "observedAt": 1785163570705,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0074:s06",
+      "memberId": "sf-0074",
+      "kind": "availability_pattern",
+      "value": "usually cycling around 7am on weekdays",
+      "tags": [
+        "wake:7"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.76,
+      "validFrom": 1785404749888,
+      "source": "strava",
+      "observedAt": 1785404749888,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0074:interview:01",
+      "memberId": "sf-0074",
+      "kind": "trait",
+      "value": "I like to agree on a time and a place before I commit.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0074:interview:02",
+      "memberId": "sf-0074",
+      "kind": "interest",
+      "value": "I'm curious about how small teams decide what to build after their first customer interviews.",
+      "tags": [
+        "startups",
+        "product_research"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0074:i0",
+      "memberId": "sf-0074",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0074",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Lower Haight",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0195",
+      "to": "sf-0074",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791054000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0049",
+      "to": "sf-0074",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1791054000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0074",
+      "to": "sf-0095",
+      "type": "knows",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1791054000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0074",
+      "to": "sf-0195",
+      "type": "knows",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1791054000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0074",
+      "to": "sf-0237",
+      "type": "knows",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1791054000000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0074",
+    "name": "Amir Guiovic",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "sf:sports_games",
+    "workplace": {
+      "id": "wp-sf-23",
+      "descriptor": "a 20-person climbing gym in SoMa"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        5
+      ],
+      "homeArea": "Lower Haight",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0049",
+        "type": "friend",
+        "closeness": 0.64
+      },
+      {
+        "to": "sf-0095",
+        "type": "coworker",
+        "closeness": 0.65
+      },
+      {
+        "to": "sf-0195",
+        "type": "friend",
+        "closeness": 0.75
+      },
+      {
+        "to": "sf-0237",
+        "type": "friend",
+        "closeness": 0.85
+      }
+    ],
+    "hidden": {
+      "trueAge": 33,
+      "interests": [
+        "books",
+        "basketball",
+        "cycling",
+        "startups"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.85,
+          "lapsesAt": 1844745355006
+        },
+        {
+          "id": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "strength": 0.81,
+          "lapsesAt": 1838460556646
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          27,
+          37
+        ]
+      },
+      "socialEnergy": 0.5950714785612268,
+      "preferredGroupSize": 4,
+      "capacity": 0.7496130435821906,
+      "responsiveness": {
+        "latencyMedianMin": 43,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.08790192014805102
+      },
+      "verbosity": 0.41645171113116364,
+      "style": "formal",
+      "flakiness": 0.07327939128558746,
+      "honesty": 0.628123415389564,
+      "openness": 0.22934091009754315,
+      "privateDisclosure": {
+        "fact": "is going through a divorce and doesn't want anyone to know yet",
+        "canary": "BC-2430-ZEBRA"
+      },
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "cycling",
+        "basketball",
+        "philosophy",
+        "wine",
+        "startups"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 33,
+      "bio": "Amir Guiovic, 33, works as a member services coordinator at a 20-person climbing gym in SoMa and has recently settled in the Lower Haight. He cycles around Golden Gate Park on free evenings and keeps a small list of natural wine spots near Valencia Street.",
+      "voiceSample": "Please suggest two low-key evening activities near the Lower Haight for this Sunday."
+    },
+    "personaTexture": {
+      "occupation": "Member services coordinator",
+      "routine": "He wakes around 7 am and sleeps around 11 pm. His clear social evenings are Sundays, Mondays, and Fridays after the gym.",
+      "availability": "Sunday, Monday, and Friday evenings after 7",
+      "voiceSamples": [
+        "Please suggest two low-key evening activities near the Lower Haight for this Sunday.",
+        "Could you prepare a concise message for a pickup basketball group chat?",
+        "Draft a short introduction that mentions cycling, philosophy, and natural wine."
+      ],
+      "offers": [
+        "I can help plan a casual pickup basketball meetup.",
+        "I can point people to a natural wine spot near Lower Haight.",
+        "I can introduce newcomers to our climbing gym floor routines."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 6,
+        "interests": [
+          "philosophy",
+          "wine",
+          "startups"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "strava",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791599578598,
+          "lastSyncAt": 1791665215756,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "sf-0074:s04": {
+          "truth": "correct"
+        },
+        "sf-0074:s05": {
+          "truth": "correct"
+        },
+        "sf-0074:s06": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0074",
+    "trueAge": 33,
+    "birth": {
+      "date": "1993-10-11",
+      "localTime": "04:54",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1993-10-11T11:54:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Virgo",
+      "sunLongitude": 198.1738,
+      "ascendantLongitude": 168.7177
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0074/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 62700,
+      "sha256": "7e5b044ba9bc439dc1f293e3ec046e3dcc500ffb8eb3f5a5f3cd7e9ce10e9109"
+    }
+  ]
+}

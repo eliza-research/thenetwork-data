@@ -1,0 +1,349 @@
+{
+  "synthetic": true,
+  "id": "ny-0176",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0176",
+    "name": "Camila Rinski",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0092",
+    "joinedAt": 1787036400000,
+    "age": 51,
+    "unansweredProactive": 2,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Long Island City",
+      "borough": "Queens",
+      "bio": "I've got a little table by the window in Long Island City that's become a workshop for broken umbrellas. A neighbor showed me how to save the ribs from the good ones.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-917-555-0144",
+        "email": "member+ny-0176@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 2,
+      "birth": {
+        "date": "1975-03-06",
+        "localTime": "01:58",
+        "timeZone": "America/Los_Angeles",
+        "city": "Portland, OR",
+        "latitude": 45.52,
+        "longitude": -122.68,
+        "utc": "1975-03-06T08:58:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Sagittarius",
+        "sunLongitude": 345.1611,
+        "ascendantLongitude": 244.2635
+      },
+      "detail": {
+        "background": "Camila, 51, in New York City. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "A certain sound can bring a whole day back to me.",
+          "firstImpression": "I'm apt to ask about the most interesting thing you saw on the way over."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I tend to get into the details of one topic at a time.",
+            "facetId": "ny-0176:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Queens",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Long Island City",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11101"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0176:interview:01",
+      "memberId": "ny-0176",
+      "kind": "trait",
+      "value": "I tend to get into the details of one topic at a time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0176",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Long Island City"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0092",
+      "to": "ny-0176",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787036400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0091",
+      "to": "ny-0176",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1790636400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0176",
+      "to": "ny-0247",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1790956800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0092",
+      "to": "ny-0176",
+      "type": "vouched_for",
+      "strength": 0.87,
+      "explicit": true,
+      "createdAt": 1787036400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0176",
+    "name": "Camila Rinski",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "never_replies",
+    "gender": "woman",
+    "community": "nyc:food",
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        3,
+        4
+      ],
+      "homeArea": "Long Island City",
+      "workArea": "Long Island City"
+    },
+    "relationships": [
+      {
+        "to": "ny-0091",
+        "type": "friend",
+        "closeness": 0.62
+      },
+      {
+        "to": "ny-0247",
+        "type": "friend",
+        "closeness": 0.45
+      }
+    ],
+    "hidden": {
+      "trueAge": 51,
+      "interests": [
+        "cooking",
+        "chess",
+        "dogs",
+        "running",
+        "coffee",
+        "yoga",
+        "hardware"
+      ],
+      "skills": [
+        "chess_strong"
+      ],
+      "desires": [
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.93,
+          "lapsesAt": 1849362412335
+        }
+      ],
+      "boundaries": [
+        "prefers groups over one-on-one with strangers",
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          43,
+          59
+        ]
+      },
+      "socialEnergy": 0.25931570944120336,
+      "preferredGroupSize": 3,
+      "capacity": 0,
+      "responsiveness": {
+        "latencyMedianMin": 663,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.9649335372286787
+      },
+      "verbosity": 0.007311598159059116,
+      "style": "chatty",
+      "flakiness": 0.42049310272927115,
+      "honesty": 0.8941933961235918,
+      "openness": 0.8176532837835669,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "cooking",
+        "chess",
+        "dogs",
+        "running",
+        "coffee",
+        "yoga",
+        "hardware"
+      ],
+      "statedSkills": [
+        "chess_strong"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1788764400000
+        }
+      ],
+      "claimedAge": 51,
+      "bio": "Camila Rinski, 51, lives in Long Island City and works on small electronic prototypes, often tinkering with salvaged switches and custom enclosures. She’s a rated chess player who likes testing new recipes and finding a quiet coffee spot.",
+      "voiceSample": "Can you help me sketch a parts list for that little sensor idea?"
+    },
+    "personaTexture": {
+      "occupation": "Hardware prototyping engineer",
+      "routine": "She’s usually up around 8am and turns in around 10pm; Mondays, Wednesdays, and Thursdays are her free evenings. She fits in running, yoga, cooking, and occasional hardware tinkering during the week.",
+      "availability": "Monday, Wednesday, and Thursday evenings",
+      "voiceSamples": [
+        "Can you help me sketch a parts list for that little sensor idea?",
+        "Remind me to grab beans and dog treats on the way home, please.",
+        "Find me a quiet place to play chess Wednesday?"
+      ],
+      "offers": [
+        "I’d be happy to help debug a beginner electronics project.",
+        "I can bring a homemade dish to a small group dinner.",
+        "I’m up for a quiet chess game."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 2,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0176",
+    "trueAge": 51,
+    "birth": {
+      "date": "1975-03-06",
+      "localTime": "01:58",
+      "timeZone": "America/Los_Angeles",
+      "city": "Portland, OR",
+      "latitude": 45.52,
+      "longitude": -122.68,
+      "utc": "1975-03-06T08:58:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Sagittarius",
+      "sunLongitude": 345.1611,
+      "ascendantLongitude": 244.2635
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0176/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59440,
+      "sha256": "a61d32ae74ed40026166ce516f11cbf5a28b8339b53318e8e71ec61124da5eb8"
+    }
+  ]
+}

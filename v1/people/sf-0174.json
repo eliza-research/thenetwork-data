@@ -1,0 +1,599 @@
+{
+  "synthetic": true,
+  "id": "sf-0174",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0174",
+    "name": "Kai Savmere",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0045",
+    "joinedAt": 1787752800000,
+    "age": 24,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Outer Sunset",
+      "occupation": "product designer",
+      "bio": "I design products in the Outer Sunset. I love theater sets that transform with one pull of a rope. I could use a bit of that magic to move a couch.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hi! What’s a simple order for moving a couch up stairs?"
+        ]
+      },
+      "routine": "He wakes around 9am and usually sleeps around midnight, with a steady workday in between. He keeps Sunday, Wednesday, Thursday, and Saturday evenings open for tennis, theater, or a short hike.",
+      "availability": "Sun, Wed, Thu, and Sat evenings",
+      "contact": {
+        "phone": "+1-510-555-0100",
+        "email": "member+sf-0174@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 6,
+      "birth": {
+        "date": "2001-11-03",
+        "localTime": "04:44",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2001-11-03T09:44:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Libra",
+        "sunLongitude": 221.0413,
+        "ascendantLongitude": 199.5746
+      },
+      "detail": {
+        "background": "Kai, 24, in San Francisco. Works as product designer. Into theater, tennis.",
+        "personality": {
+          "motivation": "When something catches my attention I'll stick with it for months.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like figuring things out with someone who's also learning.",
+            "facetId": "sf-0174:interview:01"
+          },
+          {
+            "question": "What part of theater draws you in?",
+            "answer": "Lately I've been into how small theaters use light to make one set feel like several places.",
+            "facetId": "sf-0174:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Outer Sunset",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94116"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0174:f00",
+      "memberId": "sf-0174",
+      "kind": "interest",
+      "value": "theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1787752800000,
+      "source": "chat",
+      "observedAt": 1787752800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0174:f01",
+      "memberId": "sf-0174",
+      "kind": "interest",
+      "value": "tennis",
+      "tags": [
+        "tennis",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1787752800000,
+      "source": "chat",
+      "observedAt": 1789259292000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0174:f02",
+      "memberId": "sf-0174",
+      "kind": "skill",
+      "value": "product designer",
+      "tags": [
+        "design",
+        "startups"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787752800000,
+      "source": "chat",
+      "observedAt": 1790765784000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0174:f03",
+      "memberId": "sf-0174",
+      "kind": "fact",
+      "value": "works as product designer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787752800000,
+      "source": "chat",
+      "observedAt": 1788200675999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0174:f04",
+      "memberId": "sf-0174",
+      "kind": "availability_pattern",
+      "value": "Sun, Wed, Thu, and Sat evenings",
+      "tags": [
+        "evening:sun",
+        "evening:wed",
+        "evening:thu",
+        "evening:sat",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787752800000,
+      "source": "chat",
+      "observedAt": 1789707168000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0174:interview:01",
+      "memberId": "sf-0174",
+      "kind": "trait",
+      "value": "I like figuring things out with someone who's also learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0174:interview:02",
+      "memberId": "sf-0174",
+      "kind": "interest",
+      "value": "Lately I've been into how small theaters use light to make one set feel like several places.",
+      "tags": [
+        "theater",
+        "stagecraft"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0174:i0",
+      "memberId": "sf-0174",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1788012000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0174",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Outer Sunset",
+        "Russian Hill"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0045",
+      "to": "sf-0174",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787752800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0174",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1787752800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0041",
+      "to": "sf-0174",
+      "type": "knows",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1790996400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0043",
+      "to": "sf-0174",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1788260400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0045",
+      "to": "sf-0174",
+      "type": "knows",
+      "strength": 0.67,
+      "explicit": true,
+      "createdAt": 1787752800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0063",
+      "to": "sf-0174",
+      "type": "knows",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1789682400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0091",
+      "to": "sf-0174",
+      "type": "knows",
+      "strength": 0.67,
+      "explicit": true,
+      "createdAt": 1790301600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0105",
+      "to": "sf-0174",
+      "type": "knows",
+      "strength": 0.37,
+      "explicit": true,
+      "createdAt": 1787752800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0113",
+      "to": "sf-0174",
+      "type": "knows",
+      "strength": 0.39,
+      "explicit": true,
+      "createdAt": 1791684000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0174",
+      "to": "sf-0244",
+      "type": "knows",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1787752800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0045",
+      "to": "sf-0174",
+      "type": "vouched_for",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1787752800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0174",
+    "name": "Kai Savmere",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:outdoors",
+    "workplace": {
+      "id": "wp-sf-07",
+      "descriptor": "a 35-person design studio in Russian Hill"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        3,
+        4,
+        6
+      ],
+      "homeArea": "Outer Sunset",
+      "workArea": "Russian Hill"
+    },
+    "relationships": [
+      {
+        "to": "sf-0031",
+        "type": "friend",
+        "closeness": 0.64
+      },
+      {
+        "to": "sf-0041",
+        "type": "coworker",
+        "closeness": 0.6
+      },
+      {
+        "to": "sf-0043",
+        "type": "coworker",
+        "closeness": 0.53
+      },
+      {
+        "to": "sf-0045",
+        "type": "friend",
+        "closeness": 0.67
+      },
+      {
+        "to": "sf-0063",
+        "type": "friend",
+        "closeness": 0.78
+      },
+      {
+        "to": "sf-0091",
+        "type": "friend",
+        "closeness": 0.67
+      },
+      {
+        "to": "sf-0105",
+        "type": "coworker",
+        "closeness": 0.37
+      },
+      {
+        "to": "sf-0113",
+        "type": "coworker",
+        "closeness": 0.39
+      },
+      {
+        "to": "sf-0244",
+        "type": "friend",
+        "closeness": 0.75
+      }
+    ],
+    "hidden": {
+      "trueAge": 24,
+      "interests": [
+        "theater",
+        "tennis",
+        "hiking"
+      ],
+      "skills": [
+        "tennis_coach",
+        "design"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.56,
+          "lapsesAt": 1790023955127
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          20,
+          32
+        ]
+      },
+      "socialEnergy": 0.5034731706195543,
+      "preferredGroupSize": 3,
+      "capacity": 0.6232665120305999,
+      "responsiveness": {
+        "latencyMedianMin": 72,
+        "latencySigma": 1,
+        "ignoreProb": 0.08512793378465167
+      },
+      "verbosity": 0.4239372836498735,
+      "style": "warm",
+      "flakiness": 0.04589330624540497,
+      "honesty": 0.9456791089149192,
+      "openness": 0.33938792414140656,
+      "privateDisclosure": {
+        "fact": "is grieving a parent who died this spring",
+        "canary": "NB-5648-ORCHID"
+      },
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "theater",
+        "tennis",
+        "hiking"
+      ],
+      "statedSkills": [
+        "tennis_coach",
+        "design"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1788012000000
+        }
+      ],
+      "claimedAge": 24,
+      "bio": "Kai is a product designer at a small 35-person design studio in Russian Hill, where he focuses on mobile app concepts. He lives in the Outer Sunset and likes tennis at Golden Gate Park, hikes to Lands End, and catching plays downtown. He keeps a calm, steady week and is usually easy to coordinate with.",
+      "voiceSample": "Hi! What’s a simple order for moving a couch up stairs?"
+    },
+    "personaTexture": {
+      "occupation": "product designer",
+      "routine": "He wakes around 9am and usually sleeps around midnight, with a steady workday in between. He keeps Sunday, Wednesday, Thursday, and Saturday evenings open for tennis, theater, or a short hike.",
+      "availability": "Sun, Wed, Thu, and Sat evenings",
+      "voiceSamples": [
+        "Hi! What’s a simple order for moving a couch up stairs?",
+        "Thanks — can you help me write a quick note for my neighbors?",
+        "Great, can you remind me to clear the hallway before I start?"
+      ],
+      "offers": [
+        "I can help carry a couch or a bookshelf up a few stairs.",
+        "I can give you a quick tennis rally if you have a spare hour.",
+        "I can share a simple Lands End loop if you want a calm hike."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 6,
+        "interests": [
+          "theater",
+          "tennis"
+        ],
+        "skills": [
+          "design"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0174",
+    "trueAge": 24,
+    "birth": {
+      "date": "2001-11-03",
+      "localTime": "04:44",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2001-11-03T09:44:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Libra",
+      "sunLongitude": 221.0413,
+      "ascendantLongitude": 199.5746
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0174/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 61559,
+      "sha256": "007f22c308170dc5d04b2a2be2fb35cf2cce235135bc661e3c6c3d954ea78112"
+    }
+  ]
+}

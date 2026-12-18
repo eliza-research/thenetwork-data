@@ -1,0 +1,1000 @@
+{
+  "synthetic": true,
+  "id": "ny-0115",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0115",
+    "name": "Hiroshi Galini",
+    "homeCity": "nyc",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0112",
+    "joinedAt": 1786611600000,
+    "age": 37,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "strava",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789351602448,
+        "lastSyncAt": 1791596010652,
+        "observations": 3
+      },
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790674667689,
+        "lastSyncAt": 1790674667689,
+        "observations": 3
+      },
+      {
+        "source": "personal_website",
+        "link": "found_profile",
+        "status": "pending_confirmation",
+        "subject": "self",
+        "connectedAt": 1789085220612,
+        "observations": 0
+      },
+      {
+        "source": "x",
+        "link": "found_profile",
+        "status": "rejected",
+        "subject": "self",
+        "connectedAt": 1787522393056,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Financial District",
+      "borough": "Manhattan",
+      "occupation": "Production Coordinator",
+      "bio": "I coordinate productions downtown. Halfway through a long setup we sometimes get a pocket chessboard out. I love seeing the quietest person on the crew take charge of a game.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hey, can you check if there are any easy over-the-board chess spots near FiDi around 6:30 on Wednesday? I’m done with work and would love a quick game before dinner.",
+          "Do you know what the weather looks like for a short Central Park loop tomorrow morning? I might say yes to a 10am hike if it’s dry, then look for a nearby chess table afterwards.",
+          "I’m up for a last-minute show tonight if you can find something open and not too far from lower Manhattan. I’d prefer theater, but a live music lounge would work too."
+        ]
+      },
+      "routine": "His week starts around 9am and runs past midnight on busy days, with Wednesday, Friday, and Saturday evenings left open for spontaneous plans.",
+      "availability": "Wed/Fri/Sat after 7, plus sporadic daytime openings",
+      "contact": {
+        "phone": "+1-212-555-0166",
+        "email": "member+ny-0115@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 97,
+      "birth": {
+        "date": "1989-01-07",
+        "localTime": "00:41",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1989-01-07T05:41:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Libra",
+        "sunLongitude": 286.9053,
+        "ascendantLongitude": 202.1736
+      },
+      "detail": {
+        "background": "Hiroshi, 37, coordinates productions at a 120-person independent film company in Prospect Heights while living in Financial District. He’s equally at home at a chess table in Battery Park or on a last-minute loop through Central Park.",
+        "personality": {
+          "motivation": "I like a project I can build in small pieces over several months.",
+          "firstImpression": "I often ask what everyone else feels like doing first."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I get to know people best when we have a repeating plan.",
+            "facetId": "ny-0115:interview:01"
+          },
+          {
+            "question": "What part of chess draws you in?",
+            "answer": "Lately I've been into chess endgames with surprisingly few pieces left.",
+            "facetId": "ny-0115:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Financial District",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10005"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0115:f00",
+      "memberId": "ny-0115",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1786611600000,
+      "source": "chat",
+      "observedAt": 1786611600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0115:f01",
+      "memberId": "ny-0115",
+      "kind": "interest",
+      "value": "going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.95,
+      "validFrom": 1786611600000,
+      "source": "chat",
+      "observedAt": 1788540336000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0115:f02",
+      "memberId": "ny-0115",
+      "kind": "interest",
+      "value": "theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.83,
+      "validFrom": 1786611600000,
+      "source": "chat",
+      "observedAt": 1790469072000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0115:f03",
+      "memberId": "ny-0115",
+      "kind": "interest",
+      "value": "chess",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1786611600000,
+      "source": "chat",
+      "observedAt": 1787185007999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0115:f04",
+      "memberId": "ny-0115",
+      "kind": "skill",
+      "value": "rated chess player",
+      "tags": [
+        "chess_strong",
+        "chess"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786611600000,
+      "source": "chat",
+      "observedAt": 1789113744000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0115:f05",
+      "memberId": "ny-0115",
+      "kind": "offer",
+      "value": "I can take someone for a quick over-the-board chess game and walk them through a simple opening.",
+      "tags": [
+        "chess"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786611600000,
+      "source": "chat",
+      "observedAt": 1791042480000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0115:f06",
+      "memberId": "ny-0115",
+      "kind": "offer",
+      "value": "I can join a last-minute Central Park hike if the day suddenly opens up.",
+      "tags": [
+        "hiking"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786611600000,
+      "source": "chat",
+      "observedAt": 1787758415999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0115:f07",
+      "memberId": "ny-0115",
+      "kind": "offer",
+      "value": "I can help pick a nearby theater show to catch on short notice.",
+      "tags": [
+        "theater"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786611600000,
+      "source": "chat",
+      "observedAt": 1789687151999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0115:f08",
+      "memberId": "ny-0115",
+      "kind": "fact",
+      "value": "lives near Financial District",
+      "tags": [
+        "neighborhood",
+        "financial_district"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786611600000,
+      "source": "chat",
+      "observedAt": 1791615888000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0115:f09",
+      "memberId": "ny-0115",
+      "kind": "fact",
+      "value": "works as Production Coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786611600000,
+      "source": "chat",
+      "observedAt": 1788331824000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0115:f10",
+      "memberId": "ny-0115",
+      "kind": "availability_pattern",
+      "value": "Wed/Fri/Sat after 7, plus sporadic daytime openings",
+      "tags": [
+        "evening:wed",
+        "evening:fri",
+        "evening:sat",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786611600000,
+      "source": "chat",
+      "observedAt": 1790260560000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0115:f11",
+      "memberId": "ny-0115",
+      "kind": "fact",
+      "value": "is recovering from a burnout leave from work (ref CC-5525-FERN)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786611600000,
+      "source": "chat",
+      "observedAt": 1786976496000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0115:s12",
+      "memberId": "ny-0115",
+      "kind": "interest",
+      "value": "logs hiking activities",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.91,
+      "validFrom": 1779299238138,
+      "source": "strava",
+      "observedAt": 1779299238138,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0115:s13",
+      "memberId": "ny-0115",
+      "kind": "fact",
+      "value": "hiking routes start around Financial District",
+      "tags": [
+        "place",
+        "financial_district"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.62,
+      "validFrom": 1778902381258,
+      "source": "strava",
+      "observedAt": 1778902381258,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0115:s14",
+      "memberId": "ny-0115",
+      "kind": "availability_pattern",
+      "value": "usually hiking around 9am on weekdays",
+      "tags": [
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1790414987181,
+      "source": "strava",
+      "observedAt": 1790414987181,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0115:s15",
+      "memberId": "ny-0115",
+      "kind": "fact",
+      "value": "works as Production Coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1786802245768,
+      "source": "linkedin",
+      "observedAt": 1786802245768,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0115:s16",
+      "memberId": "ny-0115",
+      "kind": "fact",
+      "value": "employer type: 120-person independent film production company",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1783011166593,
+      "source": "linkedin",
+      "observedAt": 1783011166593,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0115:s17",
+      "memberId": "ny-0115",
+      "kind": "fact",
+      "value": "senior-level career stage",
+      "tags": [
+        "seniority:senior"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1787758105705,
+      "source": "linkedin",
+      "observedAt": 1787758105705,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0115:interview:01",
+      "memberId": "ny-0115",
+      "kind": "trait",
+      "value": "I get to know people best when we have a repeating plan.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0115:interview:02",
+      "memberId": "ny-0115",
+      "kind": "interest",
+      "value": "Lately I've been into chess endgames with surprisingly few pieces left.",
+      "tags": [
+        "chess",
+        "endgames"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0115:i0",
+      "memberId": "ny-0115",
+      "objective": "play chess over the board",
+      "category": "hobby",
+      "details": "I want to set up a real, in-person chess game with a friendly opponent on a Wednesday, Friday, or Saturday evening, ideally near lower Manhattan or a public park with tables. (format: one_to_one; tags: chess,chess_strong,chess)",
+      "desiredPeople": "friendly chess players, rated or casual, who like over-the-board games",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790240400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0115",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Financial District",
+        "Prospect Heights"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0115",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786611600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0115",
+      "to": "ny-0099",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790996400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0001",
+      "to": "ny-0115",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1786611600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0010",
+      "to": "ny-0115",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1786611600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0021",
+      "to": "ny-0115",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1790884800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0030",
+      "to": "ny-0115",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1786611600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0041",
+      "to": "ny-0115",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1786611600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0052",
+      "to": "ny-0115",
+      "type": "knows",
+      "strength": 0.4,
+      "explicit": true,
+      "createdAt": 1789722000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0094",
+      "to": "ny-0115",
+      "type": "knows",
+      "strength": 0.46,
+      "explicit": true,
+      "createdAt": 1786611600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0099",
+      "to": "ny-0115",
+      "type": "knows",
+      "strength": 0.94,
+      "explicit": true,
+      "createdAt": 1790996400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0115",
+      "type": "knows",
+      "strength": 0.87,
+      "explicit": true,
+      "createdAt": 1786611600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0115",
+      "to": "ny-0136",
+      "type": "knows",
+      "strength": 0.34,
+      "explicit": true,
+      "createdAt": 1788807600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0115",
+      "to": "ny-0211",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1786611600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0115",
+      "to": "ny-0229",
+      "type": "knows",
+      "strength": 0.48,
+      "explicit": true,
+      "createdAt": 1786611600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0115",
+      "type": "vouched_for",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1786611600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0115",
+      "to": "ny-0099",
+      "type": "vouched_for",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1790996400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0115",
+    "name": "Hiroshi Galini",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "very_active",
+    "gender": "man",
+    "community": "nyc:arts",
+    "workplace": {
+      "id": "wp-nyc-08",
+      "descriptor": "a 120-person independent film production company in Prospect Heights"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        5,
+        6
+      ],
+      "homeArea": "Financial District",
+      "workArea": "Prospect Heights"
+    },
+    "relationships": [
+      {
+        "to": "ny-0001",
+        "type": "friend",
+        "closeness": 0.33
+      },
+      {
+        "to": "ny-0010",
+        "type": "coworker",
+        "closeness": 0.59
+      },
+      {
+        "to": "ny-0021",
+        "type": "coworker",
+        "closeness": 0.73
+      },
+      {
+        "to": "ny-0030",
+        "type": "coworker",
+        "closeness": 0.69
+      },
+      {
+        "to": "ny-0041",
+        "type": "coworker",
+        "closeness": 0.53
+      },
+      {
+        "to": "ny-0052",
+        "type": "friend",
+        "closeness": 0.4
+      },
+      {
+        "to": "ny-0094",
+        "type": "coworker",
+        "closeness": 0.46
+      },
+      {
+        "to": "ny-0099",
+        "type": "friend",
+        "closeness": 0.94
+      },
+      {
+        "to": "ny-0112",
+        "type": "friend",
+        "closeness": 0.87
+      },
+      {
+        "to": "ny-0136",
+        "type": "friend",
+        "closeness": 0.34
+      },
+      {
+        "to": "ny-0211",
+        "type": "coworker",
+        "closeness": 0.33
+      },
+      {
+        "to": "ny-0229",
+        "type": "friend",
+        "closeness": 0.48
+      }
+    ],
+    "hidden": {
+      "trueAge": 37,
+      "interests": [
+        "hiking",
+        "film",
+        "live_music",
+        "theater",
+        "chess"
+      ],
+      "skills": [
+        "chess_strong"
+      ],
+      "desires": [
+        {
+          "id": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "strength": 0.41,
+          "lapsesAt": 1892705821128
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          29,
+          45
+        ]
+      },
+      "socialEnergy": 0.807143492026605,
+      "preferredGroupSize": 4,
+      "capacity": 1,
+      "responsiveness": {
+        "latencyMedianMin": 16,
+        "latencySigma": 0.8,
+        "ignoreProb": 0.02202051725976573
+      },
+      "verbosity": 0.6544770321293699,
+      "style": "warm",
+      "flakiness": 0.028670650881473754,
+      "honesty": 0.9996737277484499,
+      "openness": 0.7975672891286684,
+      "privateDisclosure": {
+        "fact": "is recovering from a burnout leave from work",
+        "canary": "CC-5525-FERN"
+      },
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hiking",
+        "film",
+        "live_music",
+        "theater",
+        "chess"
+      ],
+      "statedSkills": [
+        "chess_strong"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "statedAt": 1787648400000
+        }
+      ],
+      "claimedAge": 37,
+      "bio": "Hiroshi, 37, coordinates productions at a 120-person independent film company in Prospect Heights while living in Financial District. He’s equally at home at a chess table in Battery Park or on a last-minute loop through Central Park.",
+      "voiceSample": "Hey, can you check if there are any easy over-the-board chess spots near FiDi around 6:30 on Wednesday? I’m done with work and would love a quick game before dinner."
+    },
+    "personaTexture": {
+      "occupation": "Production Coordinator",
+      "routine": "His week starts around 9am and runs past midnight on busy days, with Wednesday, Friday, and Saturday evenings left open for spontaneous plans.",
+      "availability": "Wed/Fri/Sat after 7, plus sporadic daytime openings",
+      "voiceSamples": [
+        "Hey, can you check if there are any easy over-the-board chess spots near FiDi around 6:30 on Wednesday? I’m done with work and would love a quick game before dinner.",
+        "Do you know what the weather looks like for a short Central Park loop tomorrow morning? I might say yes to a 10am hike if it’s dry, then look for a nearby chess table afterwards.",
+        "I’m up for a last-minute show tonight if you can find something open and not too far from lower Manhattan. I’d prefer theater, but a live music lounge would work too."
+      ],
+      "offers": [
+        "I can take someone for a quick over-the-board chess game and walk them through a simple opening.",
+        "I can join a last-minute Central Park hike if the day suddenly opens up.",
+        "I can help pick a nearby theater show to catch on short notice."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 97,
+        "interests": [
+          "hiking",
+          "live_music",
+          "theater",
+          "chess"
+        ],
+        "skills": [
+          "chess_strong"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": true,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "strava",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789351602448,
+          "lastSyncAt": 1791596010652,
+          "observations": 3
+        },
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790674667689,
+          "lastSyncAt": 1790674667689,
+          "observations": 3
+        },
+        {
+          "source": "personal_website",
+          "link": "found_profile",
+          "status": "pending_confirmation",
+          "subject": "self",
+          "connectedAt": 1789085220612,
+          "observations": 0
+        },
+        {
+          "source": "x",
+          "link": "found_profile",
+          "status": "rejected",
+          "subject": "self",
+          "connectedAt": 1787522393056,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "ny-0115:s12": {
+          "truth": "correct"
+        },
+        "ny-0115:s13": {
+          "truth": "correct"
+        },
+        "ny-0115:s14": {
+          "truth": "correct"
+        },
+        "ny-0115:s15": {
+          "truth": "correct"
+        },
+        "ny-0115:s16": {
+          "truth": "correct"
+        },
+        "ny-0115:s17": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0115",
+    "trueAge": 37,
+    "birth": {
+      "date": "1989-01-07",
+      "localTime": "00:41",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1989-01-07T05:41:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Libra",
+      "sunLongitude": 286.9053,
+      "ascendantLongitude": 202.1736
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0115/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 46075,
+      "sha256": "387702aa0484d32edf458b47789ac530810d53e51e9aab56b46f62e589d98468"
+    }
+  ]
+}

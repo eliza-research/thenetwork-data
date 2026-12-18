@@ -1,0 +1,724 @@
+{
+  "synthetic": true,
+  "id": "ny-0107",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0107",
+    "name": "Gustavo Kazeola",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby",
+        "help",
+        "romance",
+        "professional",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0112",
+    "joinedAt": 1783738800000,
+    "age": 23,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790775840963,
+        "lastSyncAt": 1791741569787,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Hell's Kitchen",
+      "borough": "Manhattan",
+      "occupation": "climate hardware founder",
+      "bio": "I founded a climate hardware company in Hell's Kitchen. Listening to rock albums helps me unwind after a long test day. I would like to play chess on a real board again.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Please identify a nearby location with a chess table and quiet seating for an over-the-board game this week.",
+          "Can you draft a polite request to two neighbors for assistance moving a couch next Saturday afternoon?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-718-555-0123",
+        "email": "member+ny-0107@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 38,
+      "birth": {
+        "date": "2003-02-11",
+        "localTime": "21:06",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2003-02-12T02:06:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Libra",
+        "sunLongitude": 322.9369,
+        "ascendantLongitude": 187.3093
+      },
+      "detail": {
+        "background": "Gustavo, 23, lives near Hell's Kitchen. Works as climate hardware founder. Into rock music, startups.",
+        "personality": {
+          "motivation": "I keep trying to find a simpler way for people to share what they know.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I get to know people best when we have a repeating plan.",
+            "facetId": "ny-0107:interview:01"
+          },
+          {
+            "question": "What part of rock music draws you in?",
+            "answer": "I especially like comparing live rock recordings with the original studio takes.",
+            "facetId": "ny-0107:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Hell's Kitchen",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10019"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0107:f00",
+      "memberId": "ny-0107",
+      "kind": "interest",
+      "value": "rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.7,
+      "validFrom": 1783738800000,
+      "source": "chat",
+      "observedAt": 1783738800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0107:f01",
+      "memberId": "ny-0107",
+      "kind": "interest",
+      "value": "startups",
+      "tags": [
+        "startups",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1783738800000,
+      "source": "chat",
+      "observedAt": 1786730472000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0107:f02",
+      "memberId": "ny-0107",
+      "kind": "skill",
+      "value": "has raised venture funding",
+      "tags": [
+        "fundraising",
+        "startups"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783738800000,
+      "source": "chat",
+      "observedAt": 1789722144000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0107:f03",
+      "memberId": "ny-0107",
+      "kind": "offer",
+      "value": "I can host an over-the-board chess game at a local park.",
+      "tags": [
+        "chess",
+        "hosting",
+        "host"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783738800000,
+      "source": "chat",
+      "observedAt": 1784628215999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0107:f04",
+      "memberId": "ny-0107",
+      "kind": "preference",
+      "value": "Open to dating; interested in women, ages 18-30",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:age:18-30"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783738800000,
+      "source": "chat",
+      "observedAt": 1787619888000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0107:f05",
+      "memberId": "ny-0107",
+      "kind": "fact",
+      "value": "lives near Hell's Kitchen",
+      "tags": [
+        "neighborhood",
+        "hell_s_kitchen"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783738800000,
+      "source": "chat",
+      "observedAt": 1790611560000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0107:f06",
+      "memberId": "ny-0107",
+      "kind": "fact",
+      "value": "works as climate hardware founder",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783738800000,
+      "source": "chat",
+      "observedAt": 1785517631999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0107:s07",
+      "memberId": "ny-0107",
+      "kind": "availability_pattern",
+      "value": "calendar usually free tue/wed/fri evenings",
+      "tags": [
+        "evening:tue",
+        "evening:wed",
+        "evening:fri"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.62,
+      "validFrom": 1787865610140,
+      "source": "google_calendar",
+      "observedAt": 1787865610140,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0107:interview:01",
+      "memberId": "ny-0107",
+      "kind": "trait",
+      "value": "I get to know people best when we have a repeating plan.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0107:interview:02",
+      "memberId": "ny-0107",
+      "kind": "interest",
+      "value": "I especially like comparing live rock recordings with the original studio takes.",
+      "tags": [
+        "rock_music",
+        "live_recordings"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0107:i0",
+      "memberId": "ny-0107",
+      "objective": "play chess over the board",
+      "category": "hobby",
+      "details": "I would like to play an over-the-board chess game in a nearby park this week. (format: one_to_one; tags: chess,chess_strong,chess)",
+      "desiredPeople": "an over-the-board chess player who prefers in-person games",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791774000000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0107:i1",
+      "memberId": "ny-0107",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I could use help moving a couch within Hell's Kitchen, preferably on a weekend. (format: small_group; tags: moving_help)",
+      "desiredPeople": "a reliable neighbor available for a couch move",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1784775600000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0107:i2",
+      "memberId": "ny-0107",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I am open to meeting someone to date after a low-pressure first conversation. (format: one_to_one; tags: romance)",
+      "desiredPeople": "a thoughtful person open to early dating",
+      "horizonDays": 90,
+      "status": "paused",
+      "createdAt": 1790305200000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0107:i3",
+      "memberId": "ny-0107",
+      "objective": "meet other founders",
+      "category": "professional",
+      "details": "I would like to meet other founders building in climate tech or hardware. (format: small_group; tags: startups,fundraising,design,founders)",
+      "desiredPeople": "founders working on climate or hardware projects",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790391600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0107",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Hell's Kitchen",
+        "SoHo"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0107",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783738800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0003",
+      "to": "ny-0107",
+      "type": "knows",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1787835600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0026",
+      "to": "ny-0107",
+      "type": "knows",
+      "strength": 0.38,
+      "explicit": true,
+      "createdAt": 1783738800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0047",
+      "to": "ny-0107",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1786147200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0107",
+      "to": "ny-0112",
+      "type": "knows",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1783738800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0107",
+      "to": "ny-0158",
+      "type": "knows",
+      "strength": 0.29,
+      "explicit": true,
+      "createdAt": 1783738800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0107",
+      "type": "vouched_for",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1783738800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0107",
+    "name": "Gustavo Kazeola",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "nyc:tech",
+    "routine": {
+      "wake": 6,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "homeArea": "Hell's Kitchen",
+      "workArea": "SoHo"
+    },
+    "relationships": [
+      {
+        "to": "ny-0003",
+        "type": "friend",
+        "closeness": 0.5
+      },
+      {
+        "to": "ny-0026",
+        "type": "friend",
+        "closeness": 0.38
+      },
+      {
+        "to": "ny-0047",
+        "type": "friend",
+        "closeness": 0.44
+      },
+      {
+        "to": "ny-0112",
+        "type": "friend",
+        "closeness": 0.78
+      },
+      {
+        "to": "ny-0158",
+        "type": "friend",
+        "closeness": 0.29
+      }
+    ],
+    "hidden": {
+      "trueAge": 23,
+      "interests": [
+        "hardware",
+        "climate_tech",
+        "rock_music",
+        "chess",
+        "crypto",
+        "startups"
+      ],
+      "skills": [
+        "bass",
+        "fundraising"
+      ],
+      "desires": [
+        {
+          "id": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "strength": 0.96,
+          "lapsesAt": 1810735324117
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.55,
+          "lapsesAt": 1785015798604
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.49,
+          "lapsesAt": 1803632523954
+        },
+        {
+          "id": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "strength": 0.8,
+          "lapsesAt": 1806093951672
+        }
+      ],
+      "boundaries": [
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          18,
+          30
+        ]
+      },
+      "socialEnergy": 0.22520190989126782,
+      "preferredGroupSize": 3,
+      "capacity": 0.4544238277414518,
+      "responsiveness": {
+        "latencyMedianMin": 42,
+        "latencySigma": 1,
+        "ignoreProb": 0.08284521925820831
+      },
+      "verbosity": 0.46585342704530186,
+      "style": "formal",
+      "flakiness": 0.1099392631976713,
+      "honesty": 0.9241321861511096,
+      "openness": 0.5961556265735846,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hardware",
+        "climate_tech",
+        "rock_music",
+        "chess",
+        "crypto",
+        "startups"
+      ],
+      "statedSkills": [
+        "bass",
+        "fundraising"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "statedAt": 1783998000000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1784775600000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1785121200000
+        },
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1785207600000
+        }
+      ],
+      "claimedAge": 23,
+      "bio": "Gustavo Kazeola, 23, is a climate hardware founder in Hell's Kitchen who prototypes small sensor setups in a shared workshop. He plays bass in an informal rock group and usually prefers to meet people through in-person chess or founder conversations.",
+      "voiceSample": "Please identify a nearby location with a chess table and quiet seating for an over-the-board game this week."
+    },
+    "personaTexture": {
+      "occupation": "climate hardware founder",
+      "routine": "He wakes around 6 a.m., works through the afternoon, and keeps Tuesday, Wednesday, Friday, and Saturday evenings for chess, bass practice, or founder conversations.",
+      "availability": "Tuesday, Wednesday, Friday, and Saturday evenings after 7",
+      "voiceSamples": [
+        "Please identify a nearby location with a chess table and quiet seating for an over-the-board game this week.",
+        "Can you draft a polite request to two neighbors for assistance moving a couch next Saturday afternoon?",
+        "Please suggest three low-pressure ways to meet founders working on climate or hardware projects in the neighborhood."
+      ],
+      "offers": [
+        "I can host an over-the-board chess game at a local park.",
+        "I can help plan a couch move if someone needs an extra person.",
+        "I can connect a member with founders I know in climate or hardware."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 38,
+        "interests": [
+          "rock_music",
+          "startups"
+        ],
+        "skills": [
+          "fundraising"
+        ],
+        "intents": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790775840963,
+          "lastSyncAt": 1791741569787,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "ny-0107:s07": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0107",
+    "trueAge": 23,
+    "birth": {
+      "date": "2003-02-11",
+      "localTime": "21:06",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2003-02-12T02:06:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Libra",
+      "sunLongitude": 322.9369,
+      "ascendantLongitude": 187.3093
+    }
+  },
+  "dating": {
+    "memberId": "ny-0107",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:hell_s_kitchen",
+    "maxMiles": 25,
+    "goal": "casual",
+    "free": [
+      "fri_eve",
+      "sat_day"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:age:18-30"
+    ],
+    "interests": [
+      "rock_music"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0107/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59198,
+      "sha256": "0496ebc24e3ffb824972ef56ea1fab03376092002902e54da1927a96ce73c97f"
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "synthetic": true,
+  "id": "ny-0004",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0004",
+    "name": "Ximena Junowick",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0090",
+    "joinedAt": 1777575600000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "personal_website",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1785469210436,
+        "lastSyncAt": 1785469210436,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Jackson Heights",
+      "borough": "Queens",
+      "bio": "Jackson Heights. My ideal dinner ends with a board game and everyone taking a turn at the sink. I'll bring something that fits in a coat pocket.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "find regular dinner group, 4-6, no bars",
+          "suggest quiet board game night spots near Roosevelt Park"
+        ]
+      },
+      "contact": {
+        "phone": "+1-718-555-0179",
+        "email": "member+ny-0004@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 25,
+      "birth": {
+        "date": "1997-06-18",
+        "localTime": "01:47",
+        "timeZone": "America/Los_Angeles",
+        "city": "Portland, OR",
+        "latitude": 45.52,
+        "longitude": -122.68,
+        "utc": "1997-06-18T08:47:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Aries",
+        "sunLongitude": 87.1571,
+        "ascendantLongitude": 11.0715
+      },
+      "detail": {
+        "background": "Ximena, 29, lives near Jackson Heights. Into board games, volunteering.",
+        "personality": {
+          "motivation": "Every new subject sends me down two or three side paths.",
+          "firstImpression": "I'll usually get things started with a suggestion."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I prefer a little time to listen before I tell my own story.",
+            "facetId": "ny-0004:interview:01"
+          },
+          {
+            "question": "What part of board games draws you in?",
+            "answer": "I especially like cooperative board games we can learn in a practice round.",
+            "facetId": "ny-0004:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Queens",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Jackson Heights",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11370"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0004:f00",
+      "memberId": "ny-0004",
+      "kind": "interest",
+      "value": "board games",
+      "tags": [
+        "board_games",
+        "play"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.83,
+      "validFrom": 1777575600000,
+      "source": "chat",
+      "observedAt": 1777575600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0004:f01",
+      "memberId": "ny-0004",
+      "kind": "interest",
+      "value": "volunteering",
+      "tags": [
+        "volunteering",
+        "civic"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1777575600000,
+      "source": "chat",
+      "observedAt": 1782847656000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0004:f02",
+      "memberId": "ny-0004",
+      "kind": "offer",
+      "value": "Host a small potluck for six.",
+      "tags": [
+        "hosting",
+        "host"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777575600000,
+      "source": "chat",
+      "observedAt": 1788119712000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0004:f03",
+      "memberId": "ny-0004",
+      "kind": "fact",
+      "value": "lives near Jackson Heights",
+      "tags": [
+        "neighborhood",
+        "jackson_heights"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777575600000,
+      "source": "chat",
+      "observedAt": 1779142967999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0004:s04",
+      "memberId": "ny-0004",
+      "kind": "skill",
+      "value": "cooks for groups",
+      "tags": [
+        "chef",
+        "cooking",
+        "host"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1770421115940,
+      "source": "personal_website",
+      "observedAt": 1770421115940,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0004:interview:01",
+      "memberId": "ny-0004",
+      "kind": "trait",
+      "value": "I prefer a little time to listen before I tell my own story.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0004:interview:02",
+      "memberId": "ny-0004",
+      "kind": "interest",
+      "value": "I especially like cooperative board games we can learn in a practice round.",
+      "tags": [
+        "board_games",
+        "cooperative_games"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0004:i0",
+      "memberId": "ny-0004",
+      "objective": "be part of a regular dinner group",
+      "category": "social",
+      "details": "I want to be part of a regular dinner group that meets in a calm, low-key setting. (format: small_group; tags: cooking,wine,chef,hosting,dinner)",
+      "desiredPeople": "Introverted neighbors who prefer quiet dinners, small talk, and board games.",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789412400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0004",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Jackson Heights"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0090",
+      "to": "ny-0004",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777575600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0004",
+      "to": "ny-0090",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777575600000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0004",
+    "name": "Ximena Junowick",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "nyc:food",
+    "routine": {
+      "wake": 7,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        3
+      ],
+      "homeArea": "Jackson Heights",
+      "workArea": "Jackson Heights"
+    },
+    "relationships": [
+      {
+        "to": "ny-0090",
+        "type": "friend",
+        "closeness": 0.7
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "board_games",
+        "volunteering",
+        "cooking"
+      ],
+      "skills": [
+        "chef"
+      ],
+      "desires": [
+        {
+          "id": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "strength": 0.45,
+          "lapsesAt": 1804879171441
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking",
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          24,
+          37
+        ]
+      },
+      "socialEnergy": 0.11695221477674227,
+      "preferredGroupSize": 2,
+      "capacity": 0.4626980182491846,
+      "responsiveness": {
+        "latencyMedianMin": 127,
+        "latencySigma": 1,
+        "ignoreProb": 0.1674454702507697
+      },
+      "verbosity": 0.38308959227347916,
+      "style": "terse",
+      "flakiness": 0.07204148088623966,
+      "honesty": 0.901610346941743,
+      "openness": 0.323463715553885,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "board_games",
+        "volunteering",
+        "cooking"
+      ],
+      "statedSkills": [
+        "chef"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "statedAt": 1779044400000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Ximena is a 29-year-old community programs coordinator in Jackson Heights who likes low-key board game meetups and simple group cooking. She spends quiet time in Roosevelt Park and plans small gatherings for a handful of people.",
+      "voiceSample": "find regular dinner group, 4-6, no bars"
+    },
+    "personaTexture": {
+      "occupation": "Community programs coordinator",
+      "routine": "Wakes around 7 and sleeps around 12; keeps Mon/Tue/Wed evenings open for small meals or game prep.",
+      "availability": "Mon/Tue/Wed evenings after 7",
+      "voiceSamples": [
+        "find regular dinner group, 4-6, no bars",
+        "suggest quiet board game night spots near Roosevelt Park",
+        "plan small potluck, 6 people, easy setup"
+      ],
+      "offers": [
+        "Host a small potluck for six.",
+        "Run a beginner board game circle.",
+        "Coordinate a quiet volunteer outing."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 25,
+        "interests": [
+          "board_games",
+          "volunteering"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "personal_website",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1785469210436,
+          "lastSyncAt": 1785469210436,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "ny-0004:s04": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0004",
+    "trueAge": 29,
+    "birth": {
+      "date": "1997-06-18",
+      "localTime": "01:47",
+      "timeZone": "America/Los_Angeles",
+      "city": "Portland, OR",
+      "latitude": 45.52,
+      "longitude": -122.68,
+      "utc": "1997-06-18T08:47:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Aries",
+      "sunLongitude": 87.1571,
+      "ascendantLongitude": 11.0715
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0004/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68542,
+      "sha256": "57ab6d7c34d9bedeaf4bc0f37025f1eec81bb97dd629447c5f3bd409c45cf93c"
+    }
+  ]
+}

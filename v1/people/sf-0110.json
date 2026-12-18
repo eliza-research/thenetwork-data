@@ -1,0 +1,693 @@
+{
+  "synthetic": true,
+  "id": "sf-0110",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0110",
+    "name": "Isabela Kelond",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0052",
+    "joinedAt": 1789412400000,
+    "age": 41,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791092628130,
+        "lastSyncAt": 1791704868610,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Chinatown",
+      "occupation": "Copy editor",
+      "bio": "I copyedit in Chinatown. I love a long hike with a dog because there's plenty of time for a complicated thought and a very good reason to stop every few minutes.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Could you help me make this paragraph clearer without making it sound too formal?",
+          "I’m thinking of a Sunday hike with a good view and a little time to write afterward. Any ideas?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-415-555-0176",
+        "email": "member+sf-0110@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 17,
+      "birth": {
+        "date": "1985-10-11",
+        "localTime": "16:59",
+        "timeZone": "America/New_York",
+        "city": "Newark, NJ",
+        "latitude": 40.74,
+        "longitude": -74.17,
+        "utc": "1985-10-11T20:59:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Pisces",
+        "sunLongitude": 198.4869,
+        "ascendantLongitude": 344.4372
+      },
+      "detail": {
+        "background": "Isabela, 41, lives near Chinatown. Works as Copy editor. Into hiking, dogs, philosophy.",
+        "personality": {
+          "motivation": "I want everyone to have a say, even if it takes a little longer.",
+          "firstImpression": "I'm a bit of a daydreamer until someone starts telling a story."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like knowing what we'll do and roughly how long it'll take.",
+            "facetId": "sf-0110:interview:01"
+          },
+          {
+            "question": "What part of dogs draws you in?",
+            "answer": "I keep coming back to how dogs use their ears and tails to communicate.",
+            "facetId": "sf-0110:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Chinatown",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "10013"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0110:f00",
+      "memberId": "sf-0110",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1789412400000,
+      "source": "chat",
+      "observedAt": 1789412400000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0110:f01",
+      "memberId": "sf-0110",
+      "kind": "interest",
+      "value": "dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1789412400000,
+      "source": "chat",
+      "observedAt": 1790304840000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0110:f02",
+      "memberId": "sf-0110",
+      "kind": "interest",
+      "value": "philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1789412400000,
+      "source": "chat",
+      "observedAt": 1791197280000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0110:f03",
+      "memberId": "sf-0110",
+      "kind": "skill",
+      "value": "edits writing",
+      "tags": [
+        "writing_editor",
+        "writing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789412400000,
+      "source": "chat",
+      "observedAt": 1789677719999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0110:f04",
+      "memberId": "sf-0110",
+      "kind": "offer",
+      "value": "I’d be happy to give your draft a careful edit.",
+      "tags": [
+        "writing_editor"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789412400000,
+      "source": "chat",
+      "observedAt": 1790570160000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0110:f05",
+      "memberId": "sf-0110",
+      "kind": "fact",
+      "value": "lives near Chinatown",
+      "tags": [
+        "neighborhood",
+        "chinatown"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789412400000,
+      "source": "chat",
+      "observedAt": 1791462600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0110:f06",
+      "memberId": "sf-0110",
+      "kind": "fact",
+      "value": "works as Copy editor",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789412400000,
+      "source": "chat",
+      "observedAt": 1789943039999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0110:s07",
+      "memberId": "sf-0110",
+      "kind": "interest",
+      "value": "subscribes to newsletters about hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.83,
+      "validFrom": 1790025219527,
+      "source": "gmail",
+      "observedAt": 1790025219527,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0110:s08",
+      "memberId": "sf-0110",
+      "kind": "interest",
+      "value": "buys tickets for tennis",
+      "tags": [
+        "tennis",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.6,
+      "validFrom": 1783408655607,
+      "source": "gmail",
+      "observedAt": 1783408655607,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0110:s09",
+      "memberId": "sf-0110",
+      "kind": "availability_pattern",
+      "value": "calendar invites cluster on sun/mon evenings",
+      "tags": [
+        "evening:sun",
+        "evening:mon"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1780580630307,
+      "source": "gmail",
+      "observedAt": 1780580630307,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0110:interview:01",
+      "memberId": "sf-0110",
+      "kind": "trait",
+      "value": "I like knowing what we'll do and roughly how long it'll take.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0110:interview:02",
+      "memberId": "sf-0110",
+      "kind": "interest",
+      "value": "I keep coming back to how dogs use their ears and tails to communicate.",
+      "tags": [
+        "dogs",
+        "dog_behavior"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0110:i0",
+      "memberId": "sf-0110",
+      "objective": "join a writing group",
+      "category": "growth",
+      "details": "I’d like to join a writing group where we can share work, give thoughtful feedback, and keep each other writing. (format: small_group; tags: writing,writing_editor,writing)",
+      "desiredPeople": "Writers who enjoy sharing drafts and giving kind, useful feedback",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1790535600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0110",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Chinatown"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0052",
+      "to": "sf-0110",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789412400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0039",
+      "to": "sf-0110",
+      "type": "knows",
+      "strength": 0.34,
+      "explicit": true,
+      "createdAt": 1789412400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0052",
+      "to": "sf-0110",
+      "type": "knows",
+      "strength": 0.99,
+      "explicit": true,
+      "createdAt": 1789412400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0110",
+      "to": "sf-0178",
+      "type": "knows",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1791799200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0110",
+      "to": "sf-0182",
+      "type": "knows",
+      "strength": 0.4,
+      "explicit": true,
+      "createdAt": 1789412400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0110",
+      "to": "sf-0188",
+      "type": "knows",
+      "strength": 0.4,
+      "explicit": true,
+      "createdAt": 1789412400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0110",
+      "to": "sf-0194",
+      "type": "knows",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1791489600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0110",
+      "to": "sf-0238",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1789412400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0110",
+      "to": "sf-0178",
+      "type": "vouched_for",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1792576800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0110",
+    "name": "Isabela Kelond",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:ideas_civic",
+    "routine": {
+      "wake": 8,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1
+      ],
+      "homeArea": "Chinatown",
+      "workArea": "Chinatown"
+    },
+    "relationships": [
+      {
+        "to": "sf-0039",
+        "type": "friend",
+        "closeness": 0.34
+      },
+      {
+        "to": "sf-0052",
+        "type": "friend",
+        "closeness": 0.99
+      },
+      {
+        "to": "sf-0178",
+        "type": "friend",
+        "closeness": 0.95
+      },
+      {
+        "to": "sf-0182",
+        "type": "friend",
+        "closeness": 0.4
+      },
+      {
+        "to": "sf-0188",
+        "type": "friend",
+        "closeness": 0.4
+      },
+      {
+        "to": "sf-0194",
+        "type": "friend",
+        "closeness": 0.84
+      },
+      {
+        "to": "sf-0238",
+        "type": "friend",
+        "closeness": 0.82
+      }
+    ],
+    "hidden": {
+      "trueAge": 41,
+      "interests": [
+        "writing",
+        "hiking",
+        "dogs",
+        "philosophy",
+        "film"
+      ],
+      "skills": [
+        "writing_editor"
+      ],
+      "desires": [
+        {
+          "id": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "strength": 0.44,
+          "lapsesAt": 1809881111229
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          37,
+          47
+        ]
+      },
+      "socialEnergy": 0.517668417909918,
+      "preferredGroupSize": 3,
+      "capacity": 0.5198777869301969,
+      "responsiveness": {
+        "latencyMedianMin": 53,
+        "latencySigma": 1,
+        "ignoreProb": 0.06098359524811077
+      },
+      "verbosity": 0.4710212066347261,
+      "style": "warm",
+      "flakiness": 0.10044803522689005,
+      "honesty": 0.937148057424929,
+      "openness": 0.9011124445944307,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "writing",
+        "hiking",
+        "dogs",
+        "philosophy",
+        "film"
+      ],
+      "statedSkills": [
+        "writing_editor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "statedAt": 1790535600000
+        }
+      ],
+      "claimedAge": 41,
+      "bio": "Isabela Kelond is a settled Chinatown resident who spends her days sharpening sentences and her free time writing, watching films, and hiking. She likes taking a notebook to Portsmouth Square and noticing how a film’s final scene changes the story that came before it.",
+      "voiceSample": "Could you help me make this paragraph clearer without making it sound too formal?"
+    },
+    "personaTexture": {
+      "occupation": "Copy editor",
+      "routine": "She usually wakes around 8 a.m. and turns in around midnight, with a steady weekday routine. Sunday and Monday evenings are generally free for writing, films, or a walk.",
+      "availability": "Sunday and Monday evenings",
+      "voiceSamples": [
+        "Could you help me make this paragraph clearer without making it sound too formal?",
+        "I’m thinking of a Sunday hike with a good view and a little time to write afterward. Any ideas?",
+        "Can you suggest a thoughtful film for tonight—something with an ending I’ll still be turning over tomorrow?"
+      ],
+      "offers": [
+        "I’d be happy to give your draft a careful edit.",
+        "I can help you find the clearest version of a sentence."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 17,
+        "interests": [
+          "hiking",
+          "dogs",
+          "philosophy"
+        ],
+        "skills": [
+          "writing_editor"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791092628130,
+          "lastSyncAt": 1791704868610,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "sf-0110:s07": {
+          "truth": "correct"
+        },
+        "sf-0110:s08": {
+          "truth": "wrong_inference",
+          "note": "tickets bought for someone else"
+        },
+        "sf-0110:s09": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0110",
+    "trueAge": 41,
+    "birth": {
+      "date": "1985-10-11",
+      "localTime": "16:59",
+      "timeZone": "America/New_York",
+      "city": "Newark, NJ",
+      "latitude": 40.74,
+      "longitude": -74.17,
+      "utc": "1985-10-11T20:59:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Pisces",
+      "sunLongitude": 198.4869,
+      "ascendantLongitude": 344.4372
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0110/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59751,
+      "sha256": "b4e1c7c03aa29aa03c4cfcb8aff922aa3c7942da167038b925df93649999eba4"
+    },
+    {
+      "path": "../images/sf-0110/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 79345,
+      "sha256": "04c0d0d08c22002a223e2528d41aa42c484156a6444eb6e12e57826d4adf9625"
+    }
+  ]
+}

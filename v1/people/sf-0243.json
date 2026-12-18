@@ -1,0 +1,734 @@
+{
+  "synthetic": true,
+  "id": "sf-0243",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0243",
+    "name": "Camila Xioadi",
+    "homeCity": "sf",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        21,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0165",
+    "joinedAt": 1777456800000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1780579014168,
+        "lastSyncAt": 1791760949033,
+        "observations": 1
+      },
+      {
+        "source": "x",
+        "link": "found_profile",
+        "status": "pending_confirmation",
+        "subject": "self",
+        "connectedAt": 1783193298783,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Lower Haight",
+      "occupation": "front office assistant",
+      "bio": "I work in a front office in the Lower Haight. I love a quiet chapter of a book after a lively basketball game and would be happy to swap recommendations for either.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hi! Can you find a small Tuesday basketball group near the Marina?",
+          "Any simple parent meetups around Lower Haight this week?"
+        ]
+      },
+      "routine": "Wakes around 7, handles school mornings and kid routines all day, and usually gets to bed by 9. Tuesday evenings are her main free time, often used for a short walk, reading, or a quick pickup game.",
+      "availability": "Tuesday evenings around 7-9",
+      "contact": {
+        "phone": "+1-628-555-0168",
+        "email": "member+sf-0243@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 31,
+      "birth": {
+        "date": "1997-08-15",
+        "localTime": "23:13",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1997-08-16T06:13:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Taurus",
+        "sunLongitude": 143.4233,
+        "ascendantLongitude": 39.6431
+      },
+      "detail": {
+        "background": "Camila, 29, lives near Lower Haight. Works as front office assistant. Into pickup basketball, reading fiction, meditation.",
+        "personality": {
+          "motivation": "I get a lot of joy out of making an ordinary occasion feel special.",
+          "firstImpression": "People tell me I sound calm even when I'm a little nervous."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I tend to get into the details of one topic at a time.",
+            "facetId": "sf-0243:interview:01"
+          },
+          {
+            "question": "What part of reading fiction draws you in?",
+            "answer": "Lately I've been into collections where the short stories share a setting.",
+            "facetId": "sf-0243:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Lower Haight",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94117"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0243:f00",
+      "memberId": "sf-0243",
+      "kind": "interest",
+      "value": "pickup basketball",
+      "tags": [
+        "basketball",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1777456800000,
+      "source": "chat",
+      "observedAt": 1777456800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0243:f01",
+      "memberId": "sf-0243",
+      "kind": "interest",
+      "value": "reading fiction",
+      "tags": [
+        "books",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.95,
+      "validFrom": 1777456800000,
+      "source": "chat",
+      "observedAt": 1782772812000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0243:f02",
+      "memberId": "sf-0243",
+      "kind": "interest",
+      "value": "meditation",
+      "tags": [
+        "meditation",
+        "wellness"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1777456800000,
+      "source": "chat",
+      "observedAt": 1788088824000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0243:f03",
+      "memberId": "sf-0243",
+      "kind": "offer",
+      "value": "I can join a casual pickup basketball night.",
+      "tags": [
+        "basketball"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777456800000,
+      "source": "chat",
+      "observedAt": 1779037235999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0243:f04",
+      "memberId": "sf-0243",
+      "kind": "boundary",
+      "value": "I prefer to meet in small groups first rather than one-on-one with strangers.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777456800000,
+      "source": "chat",
+      "observedAt": 1784353248000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0243:f05",
+      "memberId": "sf-0243",
+      "kind": "fact",
+      "value": "lives near Lower Haight",
+      "tags": [
+        "neighborhood",
+        "lower_haight"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777456800000,
+      "source": "chat",
+      "observedAt": 1789669260000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0243:f06",
+      "memberId": "sf-0243",
+      "kind": "fact",
+      "value": "works as front office assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777456800000,
+      "source": "chat",
+      "observedAt": 1780617671999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0243:f07",
+      "memberId": "sf-0243",
+      "kind": "availability_pattern",
+      "value": "Tuesday evenings around 7-9",
+      "tags": [
+        "evening:tue",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777456800000,
+      "source": "chat",
+      "observedAt": 1785933683999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0243:s08",
+      "memberId": "sf-0243",
+      "kind": "interest",
+      "value": "listens to a lot of electronic music",
+      "tags": [
+        "electronic_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.63,
+      "validFrom": 1789813576893,
+      "source": "spotify",
+      "observedAt": 1789813576893,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0243:interview:01",
+      "memberId": "sf-0243",
+      "kind": "trait",
+      "value": "I tend to get into the details of one topic at a time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0243:interview:02",
+      "memberId": "sf-0243",
+      "kind": "interest",
+      "value": "Lately I've been into collections where the short stories share a setting.",
+      "tags": [
+        "books",
+        "short_fiction"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0243:i0",
+      "memberId": "sf-0243",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I'd like to make a few new friends in the city by joining small, friendly groups where I can be myself for a little while. (format: small_group; tags: friends)",
+      "desiredPeople": "friendly city people who enjoy basketball, fiction, or low-key music nights",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791367200000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0243:i1",
+      "memberId": "sf-0243",
+      "objective": "meet other parents nearby",
+      "category": "social",
+      "details": "I want to meet other parents nearby so we can share simple ways to connect around Lower Haight and the Marina. (format: small_group; tags: parenting,parents)",
+      "desiredPeople": "other nearby parents with young kids",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1783591200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0243",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Lower Haight",
+        "Marina"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0165",
+      "to": "sf-0243",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777456800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0243",
+      "to": "sf-0034",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1778673600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0243",
+      "to": "sf-0067",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1779508800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0243",
+      "to": "sf-0107",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790661600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0243",
+      "to": "sf-0111",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1780084800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0005",
+      "to": "sf-0243",
+      "type": "knows",
+      "strength": 0.25,
+      "explicit": true,
+      "createdAt": 1782331200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0049",
+      "to": "sf-0243",
+      "type": "knows",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1777456800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0111",
+      "to": "sf-0243",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1780084800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0165",
+      "to": "sf-0243",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1777456800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0165",
+      "to": "sf-0243",
+      "type": "vouched_for",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1777456800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0243",
+      "to": "sf-0034",
+      "type": "vouched_for",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1778673600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0243",
+      "to": "sf-0067",
+      "type": "vouched_for",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1779508800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0243",
+      "to": "sf-0111",
+      "type": "vouched_for",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1780084800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0243",
+    "name": "Camila Xioadi",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "woman",
+    "community": "sf:family",
+    "workplace": {
+      "id": "wp-sf-19",
+      "descriptor": "a 15-person public elementary school in Marina"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 21,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        2
+      ],
+      "homeArea": "Lower Haight",
+      "workArea": "Marina"
+    },
+    "relationships": [
+      {
+        "to": "sf-0005",
+        "type": "friend",
+        "closeness": 0.25
+      },
+      {
+        "to": "sf-0049",
+        "type": "friend",
+        "closeness": 0.95
+      },
+      {
+        "to": "sf-0111",
+        "type": "friend",
+        "closeness": 0.91
+      },
+      {
+        "to": "sf-0165",
+        "type": "friend",
+        "closeness": 0.73
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "basketball",
+        "books",
+        "meditation",
+        "tennis",
+        "dogs",
+        "electronic_music",
+        "parenting"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.67,
+          "lapsesAt": 1815664359778
+        },
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.7,
+          "lapsesAt": 1785293496810
+        }
+      ],
+      "boundaries": [
+        "prefers groups over one-on-one with strangers"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          25,
+          33
+        ]
+      },
+      "socialEnergy": 0.428493539367135,
+      "preferredGroupSize": 3,
+      "capacity": 0.18824748326516721,
+      "responsiveness": {
+        "latencyMedianMin": 135,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.19530278553064462
+      },
+      "verbosity": 0.28300814398119134,
+      "style": "warm",
+      "flakiness": 0.18871645976463755,
+      "honesty": 0.8813204077305272,
+      "openness": 0.41943172603870715,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "basketball",
+        "books",
+        "meditation",
+        "tennis",
+        "dogs",
+        "electronic_music",
+        "parenting"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1778407200000
+        },
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1778407200000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Camila Xioadi is a 29-year-old front office assistant at a small public elementary school in the Marina. She lives in Lower Haight with her two young kids and fits in pickup basketball, fiction, and short meditation breaks when she can. Tuesday is her most open evening, so she likes low-pressure ways to meet people nearby.",
+      "voiceSample": "Hi! Can you find a small Tuesday basketball group near the Marina?"
+    },
+    "personaTexture": {
+      "occupation": "front office assistant",
+      "routine": "Wakes around 7, handles school mornings and kid routines all day, and usually gets to bed by 9. Tuesday evenings are her main free time, often used for a short walk, reading, or a quick pickup game.",
+      "availability": "Tuesday evenings around 7-9",
+      "voiceSamples": [
+        "Hi! Can you find a small Tuesday basketball group near the Marina?",
+        "Any simple parent meetups around Lower Haight this week?",
+        "Please suggest a quick fiction pick and a mellow electronic track for a walk."
+      ],
+      "offers": [
+        "I can join a casual pickup basketball night.",
+        "I can share quick fiction recommendations.",
+        "I can help plan a small parent meetup at Marina Green."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 31,
+        "interests": [
+          "basketball",
+          "books",
+          "meditation"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1780579014168,
+          "lastSyncAt": 1791760949033,
+          "observations": 1
+        },
+        {
+          "source": "x",
+          "link": "found_profile",
+          "status": "pending_confirmation",
+          "subject": "self",
+          "connectedAt": 1783193298783,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "sf-0243:s08": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0243",
+    "trueAge": 29,
+    "birth": {
+      "date": "1997-08-15",
+      "localTime": "23:13",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1997-08-16T06:13:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Taurus",
+      "sunLongitude": 143.4233,
+      "ascendantLongitude": 39.6431
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0243/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 51255,
+      "sha256": "0d2557965b2747511a80221873b915d6c939350f5cf0124cea196fc30abacd67"
+    }
+  ]
+}

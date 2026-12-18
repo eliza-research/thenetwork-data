@@ -1,0 +1,345 @@
+{
+  "synthetic": true,
+  "id": "ny-0245",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0245",
+    "name": "Nikhil Ademere",
+    "homeCity": "nyc",
+    "state": "paused",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0179",
+    "joinedAt": 1790841600000,
+    "age": 38,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Murray Hill",
+      "borough": "Manhattan",
+      "bio": "I live in Murray Hill and have a great system for keeping track of my umbrellas. Every time it rains I remember precisely which building I left the last one in.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-646-555-0129",
+        "email": "member+ny-0245@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 1,
+      "birth": {
+        "date": "1988-10-05",
+        "localTime": "10:54",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1988-10-05T17:54:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Scorpio",
+        "sunLongitude": 192.7036,
+        "ascendantLongitude": 237.0621
+      },
+      "detail": {
+        "background": "Nikhil, 38, in New York City.",
+        "personality": {
+          "motivation": "I like finding common ground between people with very different tastes.",
+          "firstImpression": "I usually start with one question and stay with the answer for a while."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Murray Hill",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10016"
+  },
+  "facets": [],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0245:i0",
+      "memberId": "ny-0245",
+      "objective": "learn something new",
+      "category": "growth",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1791273600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0245",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Murray Hill",
+        "Midtown"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0179",
+      "to": "ny-0245",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790841600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0179",
+      "to": "ny-0245",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1790841600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0245",
+      "to": "ny-0249",
+      "type": "knows",
+      "strength": 0.36,
+      "explicit": true,
+      "createdAt": 1790841600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0179",
+      "to": "ny-0245",
+      "type": "vouched_for",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1791100800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0245",
+    "name": "Nikhil Ademere",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "nyc:outdoors",
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        5,
+        6
+      ],
+      "homeArea": "Murray Hill",
+      "workArea": "Midtown"
+    },
+    "relationships": [
+      {
+        "to": "ny-0179",
+        "type": "friend",
+        "closeness": 0.72
+      },
+      {
+        "to": "ny-0219",
+        "type": "ex",
+        "closeness": 0.32
+      },
+      {
+        "to": "ny-0249",
+        "type": "friend",
+        "closeness": 0.36
+      }
+    ],
+    "hidden": {
+      "trueAge": 38,
+      "interests": [
+        "writing",
+        "sailing",
+        "rock_music"
+      ],
+      "skills": [
+        "bass"
+      ],
+      "desires": [
+        {
+          "id": "learn_sailing",
+          "text": "learn to sail",
+          "category": "growth",
+          "strength": 0.49,
+          "lapsesAt": 1810582102424
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1811092098805
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          30,
+          44
+        ]
+      },
+      "socialEnergy": 0.45744322770787826,
+      "preferredGroupSize": 4,
+      "capacity": 0.8013799976515529,
+      "responsiveness": {
+        "latencyMedianMin": 31,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.1043985400627096
+      },
+      "verbosity": 0.4773182244904703,
+      "style": "sarcastic",
+      "flakiness": 0.043217233874702846,
+      "honesty": 0.893775114743039,
+      "openness": 0.4382088677485225,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "writing",
+        "sailing",
+        "rock_music"
+      ],
+      "statedSkills": [
+        "bass"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "learn_sailing",
+          "text": "learn to sail",
+          "category": "growth",
+          "statedAt": 1791273600000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791792000000
+        }
+      ],
+      "claimedAge": 38,
+      "bio": "Nikhil Ademere is a 38-year-old technical writer who recently moved to Murray Hill and is still learning which subway exits are the least dramatic. He writes in the mornings, plays bass along to rock records, and has decided that learning to sail sounds like a better use of a Saturday than reorganizing his notes again.",
+      "voiceSample": "Can you find me a beginner sailing lesson? Preferably one where the boat and I both leave with our dignity."
+    },
+    "personaTexture": {
+      "occupation": "Technical writer",
+      "routine": "He usually wakes around 6 a.m. and turns in around 10 p.m., with mornings often set aside for writing. Friday and Saturday evenings are his clearest time for plans.",
+      "availability": "Friday and Saturday evenings",
+      "voiceSamples": [
+        "Can you find me a beginner sailing lesson? Preferably one where the boat and I both leave with our dignity.",
+        "Help me make a low-key plan for Friday. I would like to meet people without having to shout over a drum solo.",
+        "Remind me to bring my bass strings. Apparently instruments do not restring themselves, despite my repeated requests."
+      ],
+      "offers": [
+        "I can help polish a draft or untangle a tricky paragraph.",
+        "I’m happy to trade rock album recommendations or play bass for a casual jam."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 1,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0245",
+    "trueAge": 38,
+    "birth": {
+      "date": "1988-10-05",
+      "localTime": "10:54",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1988-10-05T17:54:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Scorpio",
+      "sunLongitude": 192.7036,
+      "ascendantLongitude": 237.0621
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0245/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 57293,
+      "sha256": "d7dda0f6df70e0ba96362419c2b2a280af08fb32681e60aab420dddf81edca0a"
+    }
+  ]
+}

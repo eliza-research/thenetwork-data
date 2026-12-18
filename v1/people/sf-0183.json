@@ -1,0 +1,817 @@
+{
+  "synthetic": true,
+  "id": "sf-0183",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0183",
+    "name": "Caetano Tavbrook",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0070",
+    "joinedAt": 1789088400000,
+    "age": 20,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790575707928,
+        "lastSyncAt": 1790575707928,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Mission",
+      "occupation": "hardware support technician",
+      "bio": "I help people with hardware in the Mission 🎶 After a day of fixing tiny connections I like a jazz tune with a big enough beat to dance to.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": [
+          "hey can u find a chill jazz spot near downtown for thur? 🎷✨ not too crowded if possible thx",
+          "remind me to grab my camera before sunset at dolores park 📷🌇"
+        ]
+      },
+      "routine": "He wakes around 6am, works through the day, and keeps Tuesday, Wednesday, and Saturday evenings free for coffee, dancing, or photography; he usually sleeps around 1am.",
+      "availability": "Tue/Wed/Sat evenings after 7",
+      "contact": {
+        "phone": "+1-628-555-0183",
+        "email": "member+sf-0183@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 27,
+      "birth": {
+        "date": "2006-07-02",
+        "localTime": "19:49",
+        "timeZone": "America/Los_Angeles",
+        "city": "Portland, OR",
+        "latitude": 45.52,
+        "longitude": -122.68,
+        "utc": "2006-07-03T02:49:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Sagittarius",
+        "sunLongitude": 101.0613,
+        "ascendantLongitude": 264.9495
+      },
+      "detail": {
+        "background": "Caetano, 20, lives near Mission. Works as hardware support technician. Into jazz, dancing, sailing.",
+        "personality": {
+          "motivation": "I like having small traditions to pass along.",
+          "firstImpression": "I'm apt to ask about the most interesting thing you saw on the way over."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "It helps to try something new with another person who's still learning.",
+            "facetId": "sf-0183:interview:01"
+          },
+          {
+            "question": "What part of jazz draws you in?",
+            "answer": "Lately I've been into jazz trios that trade the melody between instruments.",
+            "facetId": "sf-0183:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Mission",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0183:f00",
+      "memberId": "sf-0183",
+      "kind": "interest",
+      "value": "jazz",
+      "tags": [
+        "jazz",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.77,
+      "validFrom": 1789088400000,
+      "source": "chat",
+      "observedAt": 1789088400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0183:f01",
+      "memberId": "sf-0183",
+      "kind": "interest",
+      "value": "dancing",
+      "tags": [
+        "dancing",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1789088400000,
+      "source": "chat",
+      "observedAt": 1790100720000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0183:f02",
+      "memberId": "sf-0183",
+      "kind": "interest",
+      "value": "sailing",
+      "tags": [
+        "sailing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.76,
+      "validFrom": 1789088400000,
+      "source": "chat",
+      "observedAt": 1791113040000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0183:f03",
+      "memberId": "sf-0183",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1789088400000,
+      "source": "chat",
+      "observedAt": 1789389359999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0183:f04",
+      "memberId": "sf-0183",
+      "kind": "offer",
+      "value": "I can plan a casual jazz-and-photography evening.",
+      "tags": [
+        "jazz",
+        "photography"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789088400000,
+      "source": "chat",
+      "observedAt": 1790401680000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0183:f05",
+      "memberId": "sf-0183",
+      "kind": "preference",
+      "value": "Open to dating; interested in women, ages 18-29",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:age:18-29"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789088400000,
+      "source": "chat",
+      "observedAt": 1791414000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0183:f06",
+      "memberId": "sf-0183",
+      "kind": "fact",
+      "value": "lives near Mission",
+      "tags": [
+        "neighborhood",
+        "mission"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789088400000,
+      "source": "chat",
+      "observedAt": 1789690319999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0183:f07",
+      "memberId": "sf-0183",
+      "kind": "fact",
+      "value": "works as hardware support technician",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789088400000,
+      "source": "chat",
+      "observedAt": 1790702639999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0183:f08",
+      "memberId": "sf-0183",
+      "kind": "availability_pattern",
+      "value": "Tue/Wed/Sat evenings after 7",
+      "tags": [
+        "evening:tue",
+        "evening:wed",
+        "evening:sat",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789088400000,
+      "source": "chat",
+      "observedAt": 1791714960000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0183:f09",
+      "memberId": "sf-0183",
+      "kind": "fact",
+      "value": "is going through a divorce and doesn't want anyone to know yet (ref QJ-7861-ZEBRA)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789088400000,
+      "source": "chat",
+      "observedAt": 1789991280000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0183:s10",
+      "memberId": "sf-0183",
+      "kind": "fact",
+      "value": "works as junior analyst",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.79,
+      "validFrom": 1733012613557,
+      "source": "linkedin",
+      "observedAt": 1733012613557,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0183:s11",
+      "memberId": "sf-0183",
+      "kind": "fact",
+      "value": "employer type: law firm",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.82,
+      "validFrom": 1733408208082,
+      "source": "linkedin",
+      "observedAt": 1733408208082,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0183:s12",
+      "memberId": "sf-0183",
+      "kind": "fact",
+      "value": "junior-level career stage",
+      "tags": [
+        "seniority:junior"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.61,
+      "validFrom": 1781535926141,
+      "source": "linkedin",
+      "observedAt": 1781535926141,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0183:interview:01",
+      "memberId": "sf-0183",
+      "kind": "trait",
+      "value": "It helps to try something new with another person who's still learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0183:interview:02",
+      "memberId": "sf-0183",
+      "kind": "interest",
+      "value": "Lately I've been into jazz trios that trade the melody between instruments.",
+      "tags": [
+        "jazz",
+        "small_ensembles"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0183:i0",
+      "memberId": "sf-0183",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I want to meet someone to date who likes slow evenings, honest talk, and little adventures around the city. (format: one_to_one; tags: romance)",
+      "desiredPeople": "easygoing local into music and coffee",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1790384400000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0183:i1",
+      "memberId": "sf-0183",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to make a few new friends in the city who enjoy jazz, specialty coffee, or casual sailing days. (format: small_group; tags: friends)",
+      "desiredPeople": "creative friends for low-key city plans",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790816400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0183",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Mission"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0070",
+      "to": "sf-0183",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789088400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0183",
+      "to": "sf-0085",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789495200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0183",
+      "to": "sf-0203",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790578800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0037",
+      "to": "sf-0183",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1789088400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0070",
+      "to": "sf-0183",
+      "type": "knows",
+      "strength": 0.9,
+      "explicit": true,
+      "createdAt": 1789088400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0154",
+      "to": "sf-0183",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1789088400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0183",
+      "to": "sf-0203",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1790578800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0183",
+      "to": "sf-0241",
+      "type": "knows",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1789088400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0183",
+      "to": "sf-0085",
+      "type": "vouched_for",
+      "strength": 0.67,
+      "explicit": true,
+      "createdAt": 1789495200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0183",
+      "to": "sf-0203",
+      "type": "vouched_for",
+      "strength": 0.89,
+      "explicit": true,
+      "createdAt": 1790578800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0183",
+    "name": "Caetano Tavbrook",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:arts",
+    "routine": {
+      "wake": 6,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        3,
+        6
+      ],
+      "homeArea": "Mission",
+      "workArea": "Mission"
+    },
+    "relationships": [
+      {
+        "to": "sf-0037",
+        "type": "friend",
+        "closeness": 0.73
+      },
+      {
+        "to": "sf-0070",
+        "type": "friend",
+        "closeness": 0.9
+      },
+      {
+        "to": "sf-0154",
+        "type": "friend",
+        "closeness": 0.56
+      },
+      {
+        "to": "sf-0203",
+        "type": "friend",
+        "closeness": 0.47
+      },
+      {
+        "to": "sf-0241",
+        "type": "friend",
+        "closeness": 0.58
+      }
+    ],
+    "hidden": {
+      "trueAge": 20,
+      "interests": [
+        "jazz",
+        "photography",
+        "dancing",
+        "sailing",
+        "hardware",
+        "coffee"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.78,
+          "lapsesAt": 1794591554252
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.57,
+          "lapsesAt": 1793831512609
+        }
+      ],
+      "boundaries": [
+        "no early mornings"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          18,
+          29
+        ]
+      },
+      "socialEnergy": 0.6137506460269396,
+      "preferredGroupSize": 3,
+      "capacity": 0.43082102240981834,
+      "responsiveness": {
+        "latencyMedianMin": 49,
+        "latencySigma": 1,
+        "ignoreProb": 0.08308249103200524
+      },
+      "verbosity": 0.3666530627447848,
+      "style": "emoji-heavy",
+      "flakiness": 0.15056644564389943,
+      "honesty": 0.9927381115267053,
+      "openness": 0.7326694350431145,
+      "privateDisclosure": {
+        "fact": "is going through a divorce and doesn't want anyone to know yet",
+        "canary": "QJ-7861-ZEBRA"
+      },
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "jazz",
+        "photography",
+        "dancing",
+        "sailing",
+        "hardware",
+        "coffee"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1790384400000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1790816400000
+        }
+      ],
+      "claimedAge": 20,
+      "bio": "Caetano is a 20-year-old Mission resident who works as a hardware support technician and scouts street photography spots near Dolores Park after work. He keeps a steady week open for specialty coffee, dancing, and occasional sailing on the bay.",
+      "voiceSample": "hey can u find a chill jazz spot near downtown for thur? 🎷✨ not too crowded if possible thx"
+    },
+    "personaTexture": {
+      "occupation": "hardware support technician",
+      "routine": "He wakes around 6am, works through the day, and keeps Tuesday, Wednesday, and Saturday evenings free for coffee, dancing, or photography; he usually sleeps around 1am.",
+      "availability": "Tue/Wed/Sat evenings after 7",
+      "voiceSamples": [
+        "hey can u find a chill jazz spot near downtown for thur? 🎷✨ not too crowded if possible thx",
+        "remind me to grab my camera before sunset at dolores park 📷🌇",
+        "plan a simple bay sail this sat, no pressure, easy vibes 🌊😌"
+      ],
+      "offers": [
+        "I can plan a casual jazz-and-photography evening.",
+        "I can help set up a small hardware project.",
+        "I can swap specialty coffee tips."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 27,
+        "interests": [
+          "jazz",
+          "dancing",
+          "sailing",
+          "hardware"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": true,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790575707928,
+          "lastSyncAt": 1790575707928,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "sf-0183:s10": {
+          "truth": "stale",
+          "note": "profile not updated since an old job"
+        },
+        "sf-0183:s11": {
+          "truth": "stale",
+          "note": "previous employer"
+        },
+        "sf-0183:s12": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0183",
+    "trueAge": 20,
+    "birth": {
+      "date": "2006-07-02",
+      "localTime": "19:49",
+      "timeZone": "America/Los_Angeles",
+      "city": "Portland, OR",
+      "latitude": 45.52,
+      "longitude": -122.68,
+      "utc": "2006-07-03T02:49:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Sagittarius",
+      "sunLongitude": 101.0613,
+      "ascendantLongitude": 264.9495
+    }
+  },
+  "dating": {
+    "memberId": "sf-0183",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:mission",
+    "maxMiles": 15,
+    "goal": "long_term",
+    "free": [
+      "sat_eve",
+      "tue_eve",
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:age:18-29"
+    ],
+    "interests": [
+      "hardware",
+      "jazz",
+      "sailing"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0183/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 73419,
+      "sha256": "c18c96129ff0f8412617777375e6c5ac44074f6342a0050d665eaebc39652807"
+    },
+    {
+      "path": "../images/sf-0183/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 77230,
+      "sha256": "90badbf956fe7b914eb199b8309c8e4d39ee719b33d3e2d444a6217baee71b7c"
+    },
+    {
+      "path": "../images/sf-0183/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 56456,
+      "sha256": "5666c5e5c26e83f94aeb3f57937ac0f86672a09e6b2cd4e4bb4b7478db5bf275"
+    }
+  ]
+}

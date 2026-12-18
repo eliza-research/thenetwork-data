@@ -1,0 +1,501 @@
+{
+  "synthetic": true,
+  "id": "ny-0087",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0087",
+    "name": "Yuna Vasaenko",
+    "homeCity": "nyc",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0103",
+    "joinedAt": 1789704000000,
+    "age": 31,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Long Island City",
+      "borough": "Queens",
+      "bio": "My favorite break in Long Island City is watching the water for ten minutes. I'm learning to tell which boat just went by from the shape of the wake.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-347-555-0112",
+        "email": "member+ny-0087@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 3,
+      "birth": {
+        "date": "1995-09-08",
+        "localTime": "06:18",
+        "timeZone": "America/Los_Angeles",
+        "city": "Los Angeles, CA",
+        "latitude": 34.05,
+        "longitude": -118.24,
+        "utc": "1995-09-08T13:18:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Virgo",
+        "sunLongitude": 165.4226,
+        "ascendantLongitude": 161.8282
+      },
+      "detail": {
+        "background": "Yuna, 31, in New York City. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "Small improvements I can actually see keep me going.",
+          "firstImpression": "I'm the person who double-checks the directions on the way in."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Queens",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Long Island City",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11101"
+  },
+  "facets": [],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0087",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Long Island City",
+        "Chinatown"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0103",
+      "to": "ny-0087",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789704000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0035",
+      "to": "ny-0087",
+      "type": "knows",
+      "strength": 0.54,
+      "explicit": true,
+      "createdAt": 1789704000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0087",
+      "type": "knows",
+      "strength": 0.36,
+      "explicit": true,
+      "createdAt": 1789704000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0064",
+      "to": "ny-0087",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1789704000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0068",
+      "to": "ny-0087",
+      "type": "knows",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1789704000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0087",
+      "to": "ny-0100",
+      "type": "knows",
+      "strength": 0.43,
+      "explicit": true,
+      "createdAt": 1789704000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0087",
+      "to": "ny-0103",
+      "type": "knows",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1789704000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0087",
+      "to": "ny-0162",
+      "type": "knows",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1791212400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0087",
+      "to": "ny-0180",
+      "type": "knows",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1789704000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0087",
+      "to": "ny-0189",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1789704000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0087",
+      "to": "ny-0198",
+      "type": "knows",
+      "strength": 0.26,
+      "explicit": true,
+      "createdAt": 1789704000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0087",
+      "to": "ny-0210",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1790776800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0087",
+      "to": "ny-0180",
+      "type": "vouched_for",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1789790400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0103",
+      "to": "ny-0087",
+      "type": "vouched_for",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1790222400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0087",
+    "name": "Yuna Vasaenko",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "woman",
+    "community": "nyc:family",
+    "workplace": {
+      "id": "wp-nyc-20",
+      "descriptor": "a 12-person pediatric dental practice in Chinatown"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        3
+      ],
+      "homeArea": "Long Island City",
+      "workArea": "Chinatown"
+    },
+    "relationships": [
+      {
+        "to": "ny-0035",
+        "type": "coworker",
+        "closeness": 0.54
+      },
+      {
+        "to": "ny-0054",
+        "type": "coworker",
+        "closeness": 0.36
+      },
+      {
+        "to": "ny-0064",
+        "type": "coworker",
+        "closeness": 0.72
+      },
+      {
+        "to": "ny-0068",
+        "type": "friend",
+        "closeness": 0.63
+      },
+      {
+        "to": "ny-0100",
+        "type": "friend",
+        "closeness": 0.43
+      },
+      {
+        "to": "ny-0103",
+        "type": "friend",
+        "closeness": 0.92
+      },
+      {
+        "to": "ny-0162",
+        "type": "friend",
+        "closeness": 0.66
+      },
+      {
+        "to": "ny-0180",
+        "type": "friend",
+        "closeness": 0.6
+      },
+      {
+        "to": "ny-0189",
+        "type": "coworker",
+        "closeness": 0.72
+      },
+      {
+        "to": "ny-0198",
+        "type": "friend",
+        "closeness": 0.26
+      },
+      {
+        "to": "ny-0210",
+        "type": "coworker",
+        "closeness": 0.44
+      }
+    ],
+    "hidden": {
+      "trueAge": 31,
+      "interests": [
+        "dogs",
+        "ceramics",
+        "cooking",
+        "running",
+        "hardware",
+        "wine",
+        "parenting"
+      ],
+      "skills": [
+        "hardware_eng",
+        "hosting"
+      ],
+      "desires": [
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.44,
+          "lapsesAt": 1817990766161
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.59,
+          "lapsesAt": 1812733779782
+        }
+      ],
+      "boundaries": [
+        "no networking-heavy events",
+        "no early mornings"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          27,
+          35
+        ]
+      },
+      "socialEnergy": 0.46064661908970594,
+      "preferredGroupSize": 3,
+      "capacity": 0.4628442360446976,
+      "responsiveness": {
+        "latencyMedianMin": 121,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.20528107926726963
+      },
+      "verbosity": 0.3325399947959167,
+      "style": "terse",
+      "flakiness": 0.16606556953002943,
+      "honesty": 0.4673190251691267,
+      "openness": 0.3919342403100782,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hardware",
+        "parenting",
+        "dogs",
+        "running",
+        "wine",
+        "cooking",
+        "meditation"
+      ],
+      "statedSkills": [
+        "hardware_eng",
+        "hosting",
+        "chef"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1790827200000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791345600000
+        }
+      ],
+      "claimedAge": 31,
+      "bio": "Yuna is a 31-year-old parent in Long Island City who keeps a 12-person pediatric dental clinic running in Chinatown. She spends Wednesday nights cooking for a small group and occasionally testing a hardware hack on the balcony. A walk to Gantry Plaza State Park is the only thing that reliably survives a busy week.",
+      "voiceSample": "Find parent meetups near LIC, after 7 Wed."
+    },
+    "personaTexture": {
+      "occupation": "pediatric dental practice manager",
+      "routine": "She wakes around 7, sleeps around 10, and protects Wednesday evenings. Work, kids, and chores fill the rest, so any extra time stays short and nearby.",
+      "availability": "Wednesday after 7, Saturday after 10",
+      "voiceSamples": [
+        "Find parent meetups near LIC, after 7 Wed.",
+        "Couch move help, Sat after 10, LIC.",
+        "Plan quick dinner for 6, natural wine, no networking."
+      ],
+      "offers": [
+        "I’ll host a low-key dinner for parents.",
+        "I can help troubleshoot a small smart-home device.",
+        "I’ll bring a dog to a casual park meetup."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 3,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0087",
+    "trueAge": 31,
+    "birth": {
+      "date": "1995-09-08",
+      "localTime": "06:18",
+      "timeZone": "America/Los_Angeles",
+      "city": "Los Angeles, CA",
+      "latitude": 34.05,
+      "longitude": -118.24,
+      "utc": "1995-09-08T13:18:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Virgo",
+      "sunLongitude": 165.4226,
+      "ascendantLongitude": 161.8282
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0087/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 50231,
+      "sha256": "07d0d97e5d4fd92967f6b102d783a8df81dea009da3211c26622bbb143bd1d31"
+    },
+    {
+      "path": "../images/ny-0087/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65816,
+      "sha256": "3333be993d15bba3e4ad0b62b91972660c3a2c66ced29ca9c189d570903197e9"
+    }
+  ]
+}

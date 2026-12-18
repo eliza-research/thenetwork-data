@@ -1,0 +1,422 @@
+{
+  "synthetic": true,
+  "id": "ny-0062",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0062",
+    "name": "Odessa Ekoski",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0003",
+    "joinedAt": 1786741200000,
+    "age": 44,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Sunnyside",
+      "borough": "Queens",
+      "bio": "I've become the unofficial lost-glove archivist of Sunnyside. One cold week I counted fourteen lefts and three rights. I don't know what the right hands are getting up to.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-212-555-0156",
+        "email": "member+ny-0062@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 2,
+      "birth": {
+        "date": "1982-01-22",
+        "localTime": "11:41",
+        "timeZone": "America/Los_Angeles",
+        "city": "Oakland, CA",
+        "latitude": 37.8,
+        "longitude": -122.27,
+        "utc": "1982-01-22T19:41:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Taurus",
+        "sunLongitude": 302.4698,
+        "ascendantLongitude": 38.6742
+      },
+      "detail": {
+        "background": "Odessa, 44, in New York City. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "I like putting a familiar thing to an unexpected use.",
+          "firstImpression": "People tell me I sound calm even when I'm a little nervous."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Queens",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Sunnyside",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11104"
+  },
+  "facets": [],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0062",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Sunnyside",
+        "Carroll Gardens"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "ny-0062",
+      "city": "sf",
+      "type": "temporary",
+      "areas": [],
+      "from": 1792134000000,
+      "to": 1792738800000
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0003",
+      "to": "ny-0062",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786741200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0028",
+      "to": "ny-0062",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1786741200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0031",
+      "to": "ny-0062",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1786741200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0062",
+      "to": "ny-0077",
+      "type": "knows",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1790589600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0062",
+      "to": "ny-0121",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1786741200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0062",
+      "to": "ny-0127",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0062",
+      "to": "ny-0204",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1789290000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0062",
+      "to": "sf-0003",
+      "type": "knows",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1786741200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0003",
+      "to": "ny-0062",
+      "type": "vouched_for",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1786741200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0062",
+    "name": "Odessa Ekoski",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "woman",
+    "community": "nyc:ideas_civic",
+    "workplace": {
+      "id": "wp-nyc-15",
+      "descriptor": "a 15-person legal-aid nonprofit in Carroll Gardens"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        6
+      ],
+      "homeArea": "Sunnyside",
+      "workArea": "Carroll Gardens"
+    },
+    "relationships": [
+      {
+        "to": "ny-0028",
+        "type": "coworker",
+        "closeness": 0.44
+      },
+      {
+        "to": "ny-0031",
+        "type": "coworker",
+        "closeness": 0.42
+      },
+      {
+        "to": "ny-0077",
+        "type": "friend",
+        "closeness": 0.84
+      },
+      {
+        "to": "ny-0121",
+        "type": "coworker",
+        "closeness": 0.47
+      },
+      {
+        "to": "ny-0127",
+        "type": "coworker",
+        "closeness": 0.56
+      },
+      {
+        "to": "ny-0204",
+        "type": "friend",
+        "closeness": 0.42
+      },
+      {
+        "to": "sf-0003",
+        "type": "friend",
+        "closeness": 0.93
+      }
+    ],
+    "hidden": {
+      "trueAge": 44,
+      "interests": [
+        "books",
+        "crypto",
+        "urbanism",
+        "cooking"
+      ],
+      "skills": [
+        "chef",
+        "hosting"
+      ],
+      "desires": [
+        {
+          "id": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "strength": 0.87,
+          "lapsesAt": 1810819224960
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          40,
+          50
+        ]
+      },
+      "socialEnergy": 0.44218926239724443,
+      "preferredGroupSize": 3,
+      "capacity": 0.5857861302460166,
+      "responsiveness": {
+        "latencyMedianMin": 54,
+        "latencySigma": 1,
+        "ignoreProb": 0.09337954872405722
+      },
+      "verbosity": 0.42191540333372096,
+      "style": "sarcastic",
+      "flakiness": 0.09148988200096156,
+      "honesty": 0.5718968337168917,
+      "openness": 0.649674212268754,
+      "trips": [
+        {
+          "city": "sf",
+          "fromDay": 4,
+          "toDay": 10
+        }
+      ],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "urbanism",
+        "crypto",
+        "books",
+        "ai",
+        "cycling"
+      ],
+      "statedSkills": [
+        "chef",
+        "hosting",
+        "pitch_feedback"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "statedAt": 1788123600000
+        }
+      ],
+      "claimedAge": 44,
+      "bio": "Odessa works as a program director at a 15-person legal-aid nonprofit in Carroll Gardens, where she turns messy casework into something survivable. She splits her weeks between Sunnyside and San Francisco, usually with a bike parked by Gantry Plaza and strong opinions about urbanism, crypto, and fiction.",
+      "voiceSample": "Find me a dinner group that meets Monday evenings and doesn’t turn every meal into a startup pitch. I’m in Sunnyside, so keep it walkable or bikeable."
+    },
+    "personaTexture": {
+      "occupation": "Program Director",
+      "routine": "She wakes around 8, sleeps around 10, and only truly opens up on Monday and Saturday evenings. Next week is San Francisco, so the usual NYC rhythm is suspended for seven days.",
+      "availability": "Mon and Sat evenings; otherwise travel-dependent",
+      "voiceSamples": [
+        "Find me a dinner group that meets Monday evenings and doesn’t turn every meal into a startup pitch. I’m in Sunnyside, so keep it walkable or bikeable.",
+        "I leave for SF in four days. Give me one low-effort way to use the morning that isn’t another spreadsheet.",
+        "If I’m free Saturday evening, what can I cook for six people that tastes better than my optimism? Be brief, I’m tired."
+      ],
+      "offers": [
+        "I can cook for groups and host a dinner that doesn’t require a reservation.",
+        "I can give sharp, no-BS feedback on a pitch deck before it gets too weird.",
+        "I can help turn a loose group of readers into a regular eating club."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 2,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0062",
+    "trueAge": 44,
+    "birth": {
+      "date": "1982-01-22",
+      "localTime": "11:41",
+      "timeZone": "America/Los_Angeles",
+      "city": "Oakland, CA",
+      "latitude": 37.8,
+      "longitude": -122.27,
+      "utc": "1982-01-22T19:41:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Taurus",
+      "sunLongitude": 302.4698,
+      "ascendantLongitude": 38.6742
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0062/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 60447,
+      "sha256": "76a15abef374dee7b5c669b36f6e579cf79f3671a29584b1e3a1b82e1312013f"
+    },
+    {
+      "path": "../images/ny-0062/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 89476,
+      "sha256": "59c1b33d02f0fc352f73441cf5a01b43b1b75194640251d9469ad8be767df76a"
+    }
+  ]
+}

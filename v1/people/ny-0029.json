@@ -1,0 +1,350 @@
+{
+  "synthetic": true,
+  "id": "ny-0029",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0029",
+    "name": "Farida Venbury",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0196",
+    "joinedAt": 1783749600000,
+    "age": 37,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Sunset Park",
+      "borough": "Brooklyn",
+      "bio": "I keep a list of small things I notice on my way through Sunset Park. This week somebody painted the railing on my usual corner the exact yellow of a lemon.",
+      "bioSource": "member",
+      "voice": {
+        "style": "non-native English",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-347-555-0199",
+        "email": "member+ny-0029@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 1,
+      "birth": {
+        "date": "1988-11-13",
+        "localTime": "08:03",
+        "timeZone": "America/Chicago",
+        "city": "Chicago, IL",
+        "latitude": 41.88,
+        "longitude": -87.63,
+        "utc": "1988-11-13T14:03:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Sagittarius",
+        "sunLongitude": 231.4178,
+        "ascendantLongitude": 247.1531
+      },
+      "detail": {
+        "background": "Farida, 37, in New York City.",
+        "personality": {
+          "motivation": "When something catches my attention I'll stick with it for months.",
+          "firstImpression": "I'm apt to ask about the most interesting thing you saw on the way over."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Sunset Park",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11220"
+  },
+  "facets": [],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0029:i0",
+      "memberId": "ny-0029",
+      "objective": "grow my network a bit",
+      "category": "professional",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1785477600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0029",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Sunset Park"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0196",
+      "to": "ny-0029",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783749600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0009",
+      "to": "ny-0029",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1783749600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0029",
+      "to": "ny-0080",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1783749600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0029",
+      "to": "ny-0181",
+      "type": "knows",
+      "strength": 0.3,
+      "explicit": true,
+      "createdAt": 1789506000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0029",
+      "to": "ny-0196",
+      "type": "knows",
+      "strength": 0.99,
+      "explicit": true,
+      "createdAt": 1783749600000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0029",
+    "name": "Farida Venbury",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:family",
+    "routine": {
+      "wake": 9,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        3,
+        6
+      ],
+      "homeArea": "Sunset Park",
+      "workArea": "Sunset Park"
+    },
+    "relationships": [
+      {
+        "to": "ny-0009",
+        "type": "friend",
+        "closeness": 0.72
+      },
+      {
+        "to": "ny-0080",
+        "type": "friend",
+        "closeness": 0.33
+      },
+      {
+        "to": "ny-0181",
+        "type": "friend",
+        "closeness": 0.3
+      },
+      {
+        "to": "ny-0196",
+        "type": "friend",
+        "closeness": 0.99
+      }
+    ],
+    "hidden": {
+      "trueAge": 37,
+      "interests": [
+        "basketball",
+        "climate_tech",
+        "sailing",
+        "urbanism",
+        "parenting"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "strength": 0.83,
+          "lapsesAt": 1787006168189
+        }
+      ],
+      "boundaries": [
+        "no early mornings"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          29,
+          43
+        ]
+      },
+      "socialEnergy": 0.40242776727581775,
+      "preferredGroupSize": 3,
+      "capacity": 0.5102956560187621,
+      "responsiveness": {
+        "latencyMedianMin": 38,
+        "latencySigma": 1,
+        "ignoreProb": 0.11496078196051877
+      },
+      "verbosity": 0.2861389656567431,
+      "style": "non-native English",
+      "flakiness": 0.05971892387265665,
+      "honesty": 0.866731220507063,
+      "openness": 0.34044843307298334,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "basketball",
+        "climate_tech",
+        "sailing",
+        "urbanism",
+        "parenting"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "statedAt": 1785477600000
+        }
+      ],
+      "claimedAge": 37,
+      "bio": "Farida Venbury, 37, lives in Sunset Park and works on community climate programs. She likes pickup basketball at the park, watching boats from the waterfront, and noticing how streets and housing shape daily life; weekends often include a family outing with her kid.",
+      "voiceSample": "Can you help me write a short message to invite people for basketball on Saturday?"
+    },
+    "personaTexture": {
+      "occupation": "Climate outreach coordinator",
+      "routine": "She usually wakes around 9am and goes to sleep close to midnight. Her free evenings are Sunday, Tuesday, Wednesday, and Saturday, often for a neighborhood walk, basketball, or family time.",
+      "availability": "Sunday, Tuesday, Wednesday, and Saturday evenings",
+      "voiceSamples": [
+        "Can you help me write a short message to invite people for basketball on Saturday?",
+        "Find me one simple climate topic to bring up at a meetup, not too technical please.",
+        "I have evening free Tuesday. Suggest a walk near the waterfront and somewhere to sit after."
+      ],
+      "offers": [
+        "I can join a casual pickup basketball game.",
+        "I can compare notes about climate ideas in the city.",
+        "I can take a relaxed walk along the waterfront with you."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 1,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0029",
+    "trueAge": 37,
+    "birth": {
+      "date": "1988-11-13",
+      "localTime": "08:03",
+      "timeZone": "America/Chicago",
+      "city": "Chicago, IL",
+      "latitude": 41.88,
+      "longitude": -87.63,
+      "utc": "1988-11-13T14:03:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Sagittarius",
+      "sunLongitude": 231.4178,
+      "ascendantLongitude": 247.1531
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0029/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 50605,
+      "sha256": "4fbb5fc4cbbeabe6146d3764ac8aa039c77047c2923e153d9c01449db1a0765c"
+    }
+  ]
+}

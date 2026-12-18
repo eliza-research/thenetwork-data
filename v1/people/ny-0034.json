@@ -1,0 +1,708 @@
+{
+  "synthetic": true,
+  "id": "ny-0034",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0034",
+    "name": "Alejandro Daleiro",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0025",
+    "joinedAt": 1787511600000,
+    "age": 23,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Red Hook",
+      "borough": "Brooklyn",
+      "occupation": "Board game café operations lead",
+      "bio": "I like long board games in Red Hook. I am putting together an electronic playlist that keeps a steady pulse without making anyone feel rushed during a long turn.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Hello. Could you suggest a quiet Red Hook evening option that avoids loud venues and ends before 11 p.m.?",
+          "Please provide a practical plan for moving a couch into a small apartment, especially for a narrow hallway."
+        ]
+      },
+      "contact": {
+        "phone": "+1-917-555-0176",
+        "email": "member+ny-0034@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 22,
+      "birth": {
+        "date": "2003-07-04",
+        "localTime": "15:40",
+        "timeZone": "America/New_York",
+        "city": "Miami, FL",
+        "latitude": 25.76,
+        "longitude": -80.19,
+        "utc": "2003-07-04T19:40:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Scorpio",
+        "sunLongitude": 102.4217,
+        "ascendantLongitude": 221.9971
+      },
+      "detail": {
+        "background": "Alejandro, 23, lives near Red Hook. Works as Board game café operations lead. Into electronic music.",
+        "personality": {
+          "motivation": "I like having small traditions to pass along.",
+          "firstImpression": "I usually start with one question and stay with the answer for a while."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I enjoy being a beginner alongside somebody else.",
+            "facetId": "ny-0034:interview:01"
+          },
+          {
+            "question": "What part of electronic music draws you in?",
+            "answer": "Lately I've been into electronic tracks made with sounds recorded on the street.",
+            "facetId": "ny-0034:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Red Hook",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11231"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0034:f00",
+      "memberId": "ny-0034",
+      "kind": "interest",
+      "value": "electronic music",
+      "tags": [
+        "electronic_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.94,
+      "validFrom": 1787511600000,
+      "source": "chat",
+      "observedAt": 1787511600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0034:f01",
+      "memberId": "ny-0034",
+      "kind": "skill",
+      "value": "works in climate policy",
+      "tags": [
+        "climate_policy",
+        "climate_tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787511600000,
+      "source": "chat",
+      "observedAt": 1789107336000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0034:f02",
+      "memberId": "ny-0034",
+      "kind": "skill",
+      "value": "electrical engineer",
+      "tags": [
+        "hardware_eng",
+        "hardware"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787511600000,
+      "source": "chat",
+      "observedAt": 1790703072000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0034:f03",
+      "memberId": "ny-0034",
+      "kind": "offer",
+      "value": "I can suggest a quiet route through Prospect Park for a low-stimulation walk.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787511600000,
+      "source": "chat",
+      "observedAt": 1787986007999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0034:f04",
+      "memberId": "ny-0034",
+      "kind": "boundary",
+      "value": "I would prefer not to discuss work.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787511600000,
+      "source": "chat",
+      "observedAt": 1789581744000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0034:f05",
+      "memberId": "ny-0034",
+      "kind": "fact",
+      "value": "lives near Red Hook",
+      "tags": [
+        "neighborhood",
+        "red_hook"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787511600000,
+      "source": "chat",
+      "observedAt": 1791177480000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0034:f06",
+      "memberId": "ny-0034",
+      "kind": "fact",
+      "value": "works as Board game café operations lead",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787511600000,
+      "source": "chat",
+      "observedAt": 1788460415999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0034:f07",
+      "memberId": "ny-0034",
+      "kind": "fact",
+      "value": "is quietly looking for a new job while still employed (ref PR-7742-MAPLE)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787511600000,
+      "source": "chat",
+      "observedAt": 1790056151999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0034:interview:01",
+      "memberId": "ny-0034",
+      "kind": "trait",
+      "value": "I enjoy being a beginner alongside somebody else.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0034:interview:02",
+      "memberId": "ny-0034",
+      "kind": "interest",
+      "value": "Lately I've been into electronic tracks made with sounds recorded on the street.",
+      "tags": [
+        "electronic_music",
+        "field_recordings"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0034:i0",
+      "memberId": "ny-0034",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I would like help moving a couch into my Red Hook apartment, preferably on a Sunday morning when I can use a steady hand. (format: small_group; tags: moving_help)",
+      "desiredPeople": "a calm, reliable neighbor able to help with a simple move",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1788462000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0034",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Red Hook",
+        "Riverdale"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0025",
+      "to": "ny-0034",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787511600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0034",
+      "to": "ny-0177",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789718400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0002",
+      "to": "ny-0034",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1787511600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0025",
+      "to": "ny-0034",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1787511600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0034",
+      "to": "ny-0093",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1791712800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0034",
+      "to": "ny-0098",
+      "type": "knows",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1791723600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0034",
+      "to": "ny-0168",
+      "type": "knows",
+      "strength": 0.48,
+      "explicit": true,
+      "createdAt": 1787511600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0034",
+      "to": "ny-0177",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1789718400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0034",
+      "to": "ny-0193",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1789963200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0034",
+      "to": "ny-0217",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1787659200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0025",
+      "to": "ny-0034",
+      "type": "vouched_for",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1787511600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0034",
+      "to": "ny-0177",
+      "type": "vouched_for",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1789718400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0193",
+      "to": "ny-0034",
+      "type": "vouched_for",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1790136000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0034",
+    "name": "Alejandro Daleiro",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "nyc:tech",
+    "workplace": {
+      "id": "wp-nyc-24",
+      "descriptor": "a 20-person board game cafe in Riverdale"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        2
+      ],
+      "homeArea": "Red Hook",
+      "workArea": "Riverdale"
+    },
+    "relationships": [
+      {
+        "to": "ny-0002",
+        "type": "coworker",
+        "closeness": 0.53
+      },
+      {
+        "to": "ny-0025",
+        "type": "friend",
+        "closeness": 0.82
+      },
+      {
+        "to": "ny-0093",
+        "type": "coworker",
+        "closeness": 0.73
+      },
+      {
+        "to": "ny-0098",
+        "type": "coworker",
+        "closeness": 0.66
+      },
+      {
+        "to": "ny-0168",
+        "type": "friend",
+        "closeness": 0.48
+      },
+      {
+        "to": "ny-0177",
+        "type": "friend",
+        "closeness": 0.72
+      },
+      {
+        "to": "ny-0193",
+        "type": "friend",
+        "closeness": 0.69
+      },
+      {
+        "to": "ny-0217",
+        "type": "friend",
+        "closeness": 0.57
+      }
+    ],
+    "hidden": {
+      "trueAge": 23,
+      "interests": [
+        "electronic_music",
+        "wine",
+        "climate_tech"
+      ],
+      "skills": [
+        "climate_policy",
+        "hardware_eng"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.61,
+          "lapsesAt": 1789064012528
+        }
+      ],
+      "boundaries": [
+        "no loud venues",
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          18,
+          29
+        ]
+      },
+      "socialEnergy": 0.5578891237620774,
+      "preferredGroupSize": 3,
+      "capacity": 0.416115374073122,
+      "responsiveness": {
+        "latencyMedianMin": 50,
+        "latencySigma": 1,
+        "ignoreProb": 0.07540691892271385
+      },
+      "verbosity": 0.4787128373927671,
+      "style": "formal",
+      "flakiness": 0.06518831826441372,
+      "honesty": 0.9859599534422159,
+      "openness": 0.8149521182638497,
+      "privateDisclosure": {
+        "fact": "is quietly looking for a new job while still employed",
+        "canary": "PR-7742-MAPLE"
+      },
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "electronic_music",
+        "wine",
+        "climate_tech"
+      ],
+      "statedSkills": [
+        "climate_policy",
+        "hardware_eng"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1788462000000
+        }
+      ],
+      "claimedAge": 23,
+      "bio": "Alejandro, 23 (he/him), is a steady Red Hook resident who works as an operations lead at a 20-person board game café in Riverdale. He has background experience in climate policy and electrical engineering, and he spends his free evenings around electronic music, natural wine, and low-key walks near Prospect Park.",
+      "voiceSample": "Hello. Could you suggest a quiet Red Hook evening option that avoids loud venues and ends before 11 p.m.?"
+    },
+    "personaTexture": {
+      "occupation": "Board game café operations lead",
+      "routine": "He wakes around 7 a.m. and sleeps near 11 p.m., with a predictable workweek that leaves his most open evenings on Sunday, Monday, and Tuesday. He usually keeps those evenings low-key, favoring Red Hook, quiet streets, or calm public spaces rather than crowded nightlife.",
+      "availability": "Sunday, Monday, or Tuesday evenings, usually 7-10:30",
+      "voiceSamples": [
+        "Hello. Could you suggest a quiet Red Hook evening option that avoids loud venues and ends before 11 p.m.?",
+        "Please provide a practical plan for moving a couch into a small apartment, especially for a narrow hallway.",
+        "I would appreciate two low-noise Sunday or Tuesday activity ideas that combine walking, electronic music, or natural wine."
+      ],
+      "offers": [
+        "I can suggest a quiet route through Prospect Park for a low-stimulation walk.",
+        "I can share a short list of electronic music tracks that fit a small, calm space.",
+        "I can help plan a careful route for moving bulky furniture through a narrow hallway."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 22,
+        "interests": [
+          "electronic_music"
+        ],
+        "skills": [
+          "climate_policy",
+          "hardware_eng"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          1
+        ],
+        "disclosure": true,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0034",
+    "trueAge": 23,
+    "birth": {
+      "date": "2003-07-04",
+      "localTime": "15:40",
+      "timeZone": "America/New_York",
+      "city": "Miami, FL",
+      "latitude": 25.76,
+      "longitude": -80.19,
+      "utc": "2003-07-04T19:40:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Scorpio",
+      "sunLongitude": 102.4217,
+      "ascendantLongitude": 221.9971
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0034/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 56550,
+      "sha256": "01451f1c9f6180d1fcb466232bee7aa044df91e65a564b87693abe50dea6c8ef"
+    },
+    {
+      "path": "../images/ny-0034/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 69186,
+      "sha256": "fa4304f7242ea4f23a49c6fd6628c71759c2acf3c0c364a3ceeac4800493196c"
+    },
+    {
+      "path": "../images/ny-0034/03.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 57955,
+      "sha256": "6c3c09c618db91f2dfb1e203e474d4762f93af2d4f610b76075523c7f35e1576"
+    },
+    {
+      "path": "../images/ny-0034/04.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65993,
+      "sha256": "dafaec3fa624e5d325807a9b02237387f4ad04f3780cf18d226934532774c33a"
+    },
+    {
+      "path": "../images/ny-0034/05.jpg",
+      "kind": "candid",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 69174,
+      "sha256": "214dd871b62f22b3a1f2dbf0fb41ae7ffabab1baead7e51d6d57fa5c50b963d3"
+    }
+  ]
+}

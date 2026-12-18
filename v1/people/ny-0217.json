@@ -1,0 +1,432 @@
+{
+  "synthetic": true,
+  "id": "ny-0217",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0217",
+    "name": "Lucia Pellovic",
+    "homeCity": "nyc",
+    "state": "paused",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0159",
+    "joinedAt": 1787659200000,
+    "age": 18,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Chelsea",
+      "borough": "Manhattan",
+      "bio": "i carry a roll of bright thread everywhere in chelsea. it started with a torn backpack and now half the things i own have a little orange repair somewhere.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-917-555-0147",
+        "email": "member+ny-0217@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 3,
+      "birth": {
+        "date": "2008-09-18",
+        "localTime": "19:24",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2008-09-18T23:24:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Aries",
+        "sunLongitude": 176.4015,
+        "ascendantLongitude": 9.0709
+      },
+      "detail": {
+        "background": "Lucia, 18, in New York City.",
+        "personality": {
+          "motivation": "Small improvements I can actually see keep me going.",
+          "firstImpression": "I say what I think pretty quickly, then catch up on the introductions."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Chelsea",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10011"
+  },
+  "facets": [],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0217:i0",
+      "memberId": "ny-0217",
+      "objective": "find something fun to do on weekends",
+      "category": "hobby",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1790596800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0217",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Chelsea",
+        "Flatiron"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0159",
+      "to": "ny-0217",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787659200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0014",
+      "to": "ny-0217",
+      "type": "knows",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1787659200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0034",
+      "to": "ny-0217",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1787659200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0075",
+      "to": "ny-0217",
+      "type": "knows",
+      "strength": 0.83,
+      "explicit": true,
+      "createdAt": 1789088400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0168",
+      "to": "ny-0217",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1787659200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0193",
+      "to": "ny-0217",
+      "type": "knows",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1789963200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0217",
+      "to": "ny-0222",
+      "type": "knows",
+      "strength": 0.88,
+      "explicit": true,
+      "createdAt": 1788469200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0217",
+      "to": "ny-0226",
+      "type": "knows",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1787659200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0159",
+      "to": "ny-0217",
+      "type": "vouched_for",
+      "strength": 0.8,
+      "explicit": true,
+      "createdAt": 1787659200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0217",
+    "name": "Lucia Pellovic",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:tech",
+    "workplace": {
+      "id": "wp-nyc-06",
+      "descriptor": "a 45-person consumer app company in Flatiron"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        3
+      ],
+      "homeArea": "Chelsea",
+      "workArea": "Flatiron"
+    },
+    "relationships": [
+      {
+        "to": "ny-0014",
+        "type": "coworker",
+        "closeness": 0.65
+      },
+      {
+        "to": "ny-0034",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "ny-0075",
+        "type": "friend",
+        "closeness": 0.83
+      },
+      {
+        "to": "ny-0168",
+        "type": "friend",
+        "closeness": 0.42
+      },
+      {
+        "to": "ny-0193",
+        "type": "friend",
+        "closeness": 0.76
+      },
+      {
+        "to": "ny-0222",
+        "type": "friend",
+        "closeness": 0.88
+      },
+      {
+        "to": "ny-0226",
+        "type": "coworker",
+        "closeness": 0.65
+      }
+    ],
+    "hidden": {
+      "trueAge": 18,
+      "interests": [
+        "cooking",
+        "startups",
+        "crypto",
+        "tennis",
+        "climbing",
+        "rock_music"
+      ],
+      "skills": [
+        "guitar"
+      ],
+      "desires": [
+        {
+          "id": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "strength": 0.86,
+          "lapsesAt": 1819549630543
+        }
+      ],
+      "boundaries": [
+        "no networking-heavy events",
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          18,
+          24
+        ]
+      },
+      "socialEnergy": 0.5562876772430034,
+      "preferredGroupSize": 3,
+      "capacity": 0.5175123911377464,
+      "responsiveness": {
+        "latencyMedianMin": 53,
+        "latencySigma": 1,
+        "ignoreProb": 0.12034017181243539
+      },
+      "verbosity": 0.22648234064563388,
+      "style": "lowercase-casual",
+      "flakiness": 0.08360334696497213,
+      "honesty": 0.9496090269065462,
+      "openness": 0.737541465985774,
+      "privateDisclosure": {
+        "fact": "is grieving a parent who died this spring",
+        "canary": "YZ-3381-ORCHID"
+      },
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "cooking",
+        "startups",
+        "crypto",
+        "tennis",
+        "climbing",
+        "rock_music"
+      ],
+      "statedSkills": [
+        "guitar"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "statedAt": 1788004800000
+        }
+      ],
+      "claimedAge": 18,
+      "bio": "Lucia Pellovic is an 18-year-old Chelsea resident who works at a 45-person consumer app company in Flatiron, helping the product team turn user feedback into clearer features. She likes testing new recipes, keeping up with startup and crypto ideas, and playing guitar loud enough to suit her rock playlists.",
+      "voiceSample": "can you help me find a chill climbing session for tuesday?"
+    },
+    "personaTexture": {
+      "occupation": "Product support specialist",
+      "routine": "She’s usually up around 9am and in bed around 11pm, with a steady workweek in Flatiron. Monday, Tuesday, and Wednesday evenings are generally open, and she prefers plans to wrap by 9.",
+      "availability": "Monday–Wednesday evenings, before 9",
+      "voiceSamples": [
+        "can you help me find a chill climbing session for tuesday?",
+        "i have mushrooms and rice—what can i make without a big grocery run?",
+        "give me the quick version of what’s new in crypto product design"
+      ],
+      "offers": [
+        "i can swap easy weeknight recipes",
+        "i’m happy to share beginner-friendly guitar riffs",
+        "i can compare notes on climbing routes"
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 3,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0217",
+    "trueAge": 18,
+    "birth": {
+      "date": "2008-09-18",
+      "localTime": "19:24",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2008-09-18T23:24:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Aries",
+      "sunLongitude": 176.4015,
+      "ascendantLongitude": 9.0709
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0217/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 70629,
+      "sha256": "bc2be8bfb1d92263b9b77e577ac59f5cd3b02c49af7f6a830a1abcef9c484494"
+    },
+    {
+      "path": "../images/ny-0217/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 71249,
+      "sha256": "08d831a79632b106996747c45a5fec5db7bfb5dd8615e30ffc96040710269788"
+    }
+  ]
+}

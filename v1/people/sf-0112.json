@@ -1,0 +1,695 @@
+{
+  "synthetic": true,
+  "id": "sf-0112",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0112",
+    "name": "Idris Xiooye",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0115",
+    "joinedAt": 1788732000000,
+    "age": 34,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789086769187,
+        "lastSyncAt": 1791776423488,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Marina",
+      "occupation": "mix engineer",
+      "bio": "I mix audio and live in the Marina. Movie night is a family ritual. I've taught myself to leave comments about the soundtrack until the credits roll.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "Find quiet chess meetups near Marina.",
+          "Plan a 7pm film night Sat."
+        ]
+      },
+      "routine": "Wakes around 7, works at the studio through the day, and sleeps by 10. Free evenings are Sun, Thu, and Sat, usually after dark.",
+      "availability": "Sun, Thu, Sat evenings",
+      "contact": {
+        "phone": "+1-510-555-0130",
+        "email": "member+sf-0112@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 26,
+      "birth": {
+        "date": "1991-11-02",
+        "localTime": "01:05",
+        "timeZone": "America/Los_Angeles",
+        "city": "Los Angeles, CA",
+        "latitude": 34.05,
+        "longitude": -118.24,
+        "utc": "1991-11-02T09:05:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Virgo",
+        "sunLongitude": 219.4367,
+        "ascendantLongitude": 154.1095
+      },
+      "detail": {
+        "background": "Idris, 34, lives near Marina. Works as mix engineer. Into chess, film and cinema, parenting.",
+        "personality": {
+          "motivation": "I like getting past the easy answer, even on a tiny question.",
+          "firstImpression": "I'm the person who double-checks the directions on the way in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I find it easier to talk when my hands have something to do.",
+            "facetId": "sf-0112:interview:01"
+          },
+          {
+            "question": "What part of film and cinema draws you in?",
+            "answer": "I'm curious about films that tell a whole second story through their sound design.",
+            "facetId": "sf-0112:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Marina",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94123"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0112:f00",
+      "memberId": "sf-0112",
+      "kind": "interest",
+      "value": "chess",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1788732000000,
+      "source": "chat",
+      "observedAt": 1788732000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0112:f01",
+      "memberId": "sf-0112",
+      "kind": "interest",
+      "value": "film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.74,
+      "validFrom": 1788732000000,
+      "source": "chat",
+      "observedAt": 1789876188000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0112:f02",
+      "memberId": "sf-0112",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1788732000000,
+      "source": "chat",
+      "observedAt": 1791020376000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0112:f03",
+      "memberId": "sf-0112",
+      "kind": "offer",
+      "value": "I can host a tiny, quiet chess meetup.",
+      "tags": [
+        "chess",
+        "hosting",
+        "host"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788732000000,
+      "source": "chat",
+      "observedAt": 1789072163999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0112:f04",
+      "memberId": "sf-0112",
+      "kind": "boundary",
+      "value": "I skip loud venues.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788732000000,
+      "source": "chat",
+      "observedAt": 1790216352000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0112:f05",
+      "memberId": "sf-0112",
+      "kind": "boundary",
+      "value": "I avoid early-morning plans.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788732000000,
+      "source": "chat",
+      "observedAt": 1791360540000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0112:f06",
+      "memberId": "sf-0112",
+      "kind": "fact",
+      "value": "lives near Marina",
+      "tags": [
+        "neighborhood",
+        "marina"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788732000000,
+      "source": "chat",
+      "observedAt": 1789412327999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0112:f07",
+      "memberId": "sf-0112",
+      "kind": "fact",
+      "value": "works as mix engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788732000000,
+      "source": "chat",
+      "observedAt": 1790556515999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0112:f08",
+      "memberId": "sf-0112",
+      "kind": "availability_pattern",
+      "value": "Sun, Thu, Sat evenings",
+      "tags": [
+        "evening:sun",
+        "evening:thu",
+        "evening:sat",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788732000000,
+      "source": "chat",
+      "observedAt": 1791700704000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0112:s09",
+      "memberId": "sf-0112",
+      "kind": "availability_pattern",
+      "value": "calendar usually free sun/thu/sat evenings",
+      "tags": [
+        "evening:sun",
+        "evening:thu",
+        "evening:sat"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.66,
+      "validFrom": 1785437220016,
+      "source": "google_calendar",
+      "observedAt": 1785437220016,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0112:interview:01",
+      "memberId": "sf-0112",
+      "kind": "trait",
+      "value": "I find it easier to talk when my hands have something to do.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0112:interview:02",
+      "memberId": "sf-0112",
+      "kind": "interest",
+      "value": "I'm curious about films that tell a whole second story through their sound design.",
+      "tags": [
+        "film",
+        "film_sound"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0112:i0",
+      "memberId": "sf-0112",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to make a few new friends for small, low-stakes city hangouts. (format: small_group; tags: friends)",
+      "desiredPeople": "a few introverted chess, film, or rock fans",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789509600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0112",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Marina",
+        "Chinatown"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0227",
+      "to": "sf-0112",
+      "type": "blocked",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1791478800000,
+      "relation": "block"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0115",
+      "to": "sf-0112",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788732000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0243",
+      "to": "sf-0112",
+      "type": "knows",
+      "strength": 0.35,
+      "explicit": true,
+      "createdAt": 1789210800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0038",
+      "to": "sf-0112",
+      "type": "knows",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1788732000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0080",
+      "to": "sf-0112",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1789722000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0112",
+      "to": "sf-0115",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1788732000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0112",
+      "to": "sf-0150",
+      "type": "knows",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1788732000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0112",
+      "to": "sf-0080",
+      "type": "vouched_for",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1789981200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0115",
+      "to": "sf-0112",
+      "type": "vouched_for",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1788732000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0112",
+    "name": "Idris Xiooye",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "man",
+    "community": "sf:music",
+    "workplace": {
+      "id": "wp-sf-22",
+      "descriptor": "a 35-person recording studio in Chinatown"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        4,
+        6
+      ],
+      "homeArea": "Marina",
+      "workArea": "Chinatown"
+    },
+    "relationships": [
+      {
+        "to": "ny-0243",
+        "type": "friend",
+        "closeness": 0.35
+      },
+      {
+        "to": "sf-0038",
+        "type": "coworker",
+        "closeness": 0.52
+      },
+      {
+        "to": "sf-0080",
+        "type": "friend",
+        "closeness": 0.62
+      },
+      {
+        "to": "sf-0115",
+        "type": "friend",
+        "closeness": 0.62
+      },
+      {
+        "to": "sf-0150",
+        "type": "friend",
+        "closeness": 0.84
+      }
+    ],
+    "hidden": {
+      "trueAge": 34,
+      "interests": [
+        "rock_music",
+        "chess",
+        "theater",
+        "crypto",
+        "meditation"
+      ],
+      "skills": [
+        "drums"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.78,
+          "lapsesAt": 1863170606689
+        }
+      ],
+      "boundaries": [
+        "no loud venues",
+        "no early mornings"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          29,
+          39
+        ]
+      },
+      "socialEnergy": 0.13675325084944284,
+      "preferredGroupSize": 2,
+      "capacity": 0.33408280909394394,
+      "responsiveness": {
+        "latencyMedianMin": 187,
+        "latencySigma": 1,
+        "ignoreProb": 0.1793999464210813
+      },
+      "verbosity": 0.4381947387768005,
+      "style": "terse",
+      "flakiness": 0.1596019089988231,
+      "honesty": 0.6231719302129932,
+      "openness": 0.29040704048097876,
+      "privateDisclosure": {
+        "fact": "is in early recovery from alcohol and avoids bars",
+        "canary": "UD-4207-MAPLE"
+      },
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "chess",
+        "meditation",
+        "rock_music",
+        "theater",
+        "film",
+        "parenting"
+      ],
+      "statedSkills": [
+        "drums",
+        "drums"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1789509600000
+        }
+      ],
+      "claimedAge": 34,
+      "bio": "Idris Xiooye, 34, is a mix engineer at a 35-person recording studio in Chinatown. He lives near Marina and spends free time at a chess table, in quiet meditation, and searching for low-key film or theater events. He prefers small groups and plans his social time around nights he knows are clear.",
+      "voiceSample": "Find quiet chess meetups near Marina."
+    },
+    "personaTexture": {
+      "occupation": "mix engineer",
+      "routine": "Wakes around 7, works at the studio through the day, and sleeps by 10. Free evenings are Sun, Thu, and Sat, usually after dark.",
+      "availability": "Sun, Thu, Sat evenings",
+      "voiceSamples": [
+        "Find quiet chess meetups near Marina.",
+        "Plan a 7pm film night Sat.",
+        "What theater shows are low key Thu?"
+      ],
+      "offers": [
+        "I can host a tiny, quiet chess meetup.",
+        "I can suggest one calm film or theater option.",
+        "I can answer basic drum setup questions."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 26,
+        "interests": [
+          "chess",
+          "film",
+          "parenting"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789086769187,
+          "lastSyncAt": 1791776423488,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "sf-0112:s09": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0112",
+    "trueAge": 34,
+    "birth": {
+      "date": "1991-11-02",
+      "localTime": "01:05",
+      "timeZone": "America/Los_Angeles",
+      "city": "Los Angeles, CA",
+      "latitude": 34.05,
+      "longitude": -118.24,
+      "utc": "1991-11-02T09:05:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Virgo",
+      "sunLongitude": 219.4367,
+      "ascendantLongitude": 154.1095
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0112/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 64028,
+      "sha256": "73fe04da721ab344accfb887e57ca9cfcde22911e82d3ab0391c4fd0fec2e0d3"
+    },
+    {
+      "path": "../images/sf-0112/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 63194,
+      "sha256": "24f15aa27f76b7ecb9b5c763b23e0b322664b0eaa4c063d3e4bdbcb668d093c2"
+    }
+  ]
+}

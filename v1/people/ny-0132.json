@@ -1,0 +1,984 @@
+{
+  "synthetic": true,
+  "id": "ny-0132",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0132",
+    "name": "Rosa Galani",
+    "homeCity": "nyc",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0090",
+    "joinedAt": 1784858400000,
+    "age": 47,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789267621207,
+        "lastSyncAt": 1789267621207,
+        "observations": 3
+      },
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787129074925,
+        "lastSyncAt": 1791651459433,
+        "observations": 5
+      },
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1785942382573,
+        "lastSyncAt": 1785942382573,
+        "observations": 4
+      },
+      {
+        "source": "github",
+        "link": "found_profile",
+        "status": "pending_confirmation",
+        "subject": "self",
+        "connectedAt": 1789593908186,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "SoHo",
+      "borough": "Manhattan",
+      "occupation": "Freelance photo editor",
+      "bio": "I edit photographs in SoHo. I love the moment before a pickleball serve when everybody is still. It's one of the few times I wish I'd brought a camera to the court.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Can you help me find a couple of people to move my couch? I’m happy to return the favor with a pickleball game.",
+          "I’ve got a free evening—what’s something spontaneous but not too ambitious around SoHo?",
+          "Remind me to pack my camera before yoga tomorrow. I always think I’ll remember, and then I don’t."
+        ]
+      },
+      "routine": "Rosa usually wakes around 8am and turns in around midnight. Her week mixes photo-editing work with yoga, pickleball, and impromptu plans; she’s generally free Sunday, Monday, Wednesday, and Saturday evenings.",
+      "availability": "Sunday, Monday, Wednesday, and Saturday evenings; weeknights before 9pm",
+      "contact": {
+        "phone": "+1-917-555-0120",
+        "email": "member+ny-0132@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 371,
+      "birth": {
+        "date": "1979-10-01",
+        "localTime": "17:36",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1979-10-02T00:36:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Pisces",
+        "sunLongitude": 188.2314,
+        "ascendantLongitude": 338.5584
+      },
+      "detail": {
+        "background": "Rosa Galani, 47, lives in SoHo and edits photographs for independent creative projects. She’s often carrying a small camera, and she likes philosophical conversations that can wander from a gallery wall to a pickleball court.",
+        "personality": {
+          "motivation": "I keep changing my mind because I can see both sides.",
+          "firstImpression": "I tend to notice the mood of the room before I notice the names."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I warm up slowly and usually say more the second time.",
+            "facetId": "ny-0132:interview:01"
+          },
+          {
+            "question": "What part of yoga draws you in?",
+            "answer": "I'm curious about quiet yoga practices with plenty of time between poses.",
+            "facetId": "ny-0132:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "SoHo",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10012"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0132:f00",
+      "memberId": "ny-0132",
+      "kind": "interest",
+      "value": "photography",
+      "tags": [
+        "photography",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1784858400000,
+      "source": "chat",
+      "observedAt": 1784858400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:f01",
+      "memberId": "ny-0132",
+      "kind": "interest",
+      "value": "philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1784858400000,
+      "source": "chat",
+      "observedAt": 1787435820000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:f02",
+      "memberId": "ny-0132",
+      "kind": "interest",
+      "value": "pickleball",
+      "tags": [
+        "pickleball",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1784858400000,
+      "source": "chat",
+      "observedAt": 1790013240000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:f03",
+      "memberId": "ny-0132",
+      "kind": "interest",
+      "value": "yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1784858400000,
+      "source": "chat",
+      "observedAt": 1785624659999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:f04",
+      "memberId": "ny-0132",
+      "kind": "offer",
+      "value": "I’d happily take a few thoughtful photos for you.",
+      "tags": [
+        "photography"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784858400000,
+      "source": "chat",
+      "observedAt": 1788202080000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:f05",
+      "memberId": "ny-0132",
+      "kind": "offer",
+      "value": "I’m up for a friendly pickleball game.",
+      "tags": [
+        "pickleball"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784858400000,
+      "source": "chat",
+      "observedAt": 1790779500000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:f06",
+      "memberId": "ny-0132",
+      "kind": "offer",
+      "value": "I can suggest a good question to get a conversation going.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784858400000,
+      "source": "chat",
+      "observedAt": 1786390919999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:f07",
+      "memberId": "ny-0132",
+      "kind": "boundary",
+      "value": "I don’t make plans after 9pm on weeknights.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784858400000,
+      "source": "chat",
+      "observedAt": 1788968339999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:f08",
+      "memberId": "ny-0132",
+      "kind": "fact",
+      "value": "lives near SoHo",
+      "tags": [
+        "neighborhood",
+        "soho"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784858400000,
+      "source": "chat",
+      "observedAt": 1791545760000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:f09",
+      "memberId": "ny-0132",
+      "kind": "fact",
+      "value": "works as Freelance photo editor",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784858400000,
+      "source": "chat",
+      "observedAt": 1787157180000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:f10",
+      "memberId": "ny-0132",
+      "kind": "availability_pattern",
+      "value": "Sunday, Monday, Wednesday, and Saturday evenings; weeknights before 9pm",
+      "tags": [
+        "evening:sun",
+        "evening:mon",
+        "evening:wed",
+        "evening:sat",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784858400000,
+      "source": "chat",
+      "observedAt": 1789734600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:s11",
+      "memberId": "ny-0132",
+      "kind": "fact",
+      "value": "works as paralegal",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.84,
+      "validFrom": 1707302859109,
+      "source": "linkedin",
+      "observedAt": 1707302859109,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:s12",
+      "memberId": "ny-0132",
+      "kind": "fact",
+      "value": "employer type: bank",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.83,
+      "validFrom": 1733041147041,
+      "source": "linkedin",
+      "observedAt": 1733041147041,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:s13",
+      "memberId": "ny-0132",
+      "kind": "fact",
+      "value": "lead-level career stage",
+      "tags": [
+        "seniority:lead"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.75,
+      "validFrom": 1774356259826,
+      "source": "linkedin",
+      "observedAt": 1774356259826,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:s14",
+      "memberId": "ny-0132",
+      "kind": "interest",
+      "value": "subscribes to newsletters about pickleball",
+      "tags": [
+        "pickleball",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1782351975756,
+      "source": "gmail",
+      "observedAt": 1782351975756,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:s15",
+      "memberId": "ny-0132",
+      "kind": "interest",
+      "value": "subscribes to newsletters about yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.56,
+      "validFrom": 1779522862405,
+      "source": "gmail",
+      "observedAt": 1779522862405,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:s16",
+      "memberId": "ny-0132",
+      "kind": "interest",
+      "value": "receipts suggest a photography habit",
+      "tags": [
+        "photography",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1780146868143,
+      "source": "gmail",
+      "observedAt": 1780146868143,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:s17",
+      "memberId": "ny-0132",
+      "kind": "fact",
+      "value": "work email domain suggests a design studio",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1788160004559,
+      "source": "gmail",
+      "observedAt": 1788160004559,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:s18",
+      "memberId": "ny-0132",
+      "kind": "fact",
+      "value": "regular donation receipts from a religious congregation",
+      "tags": [
+        "sensitive",
+        "sensitive:religion"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.73,
+      "validFrom": 1787391177823,
+      "source": "gmail",
+      "observedAt": 1787391177823,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "religion"
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:s19",
+      "memberId": "ny-0132",
+      "kind": "interest",
+      "value": "posts photos of photography",
+      "tags": [
+        "photography",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1771862677079,
+      "source": "instagram",
+      "observedAt": 1771862677079,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:s20",
+      "memberId": "ny-0132",
+      "kind": "interest",
+      "value": "posts photos of dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.52,
+      "validFrom": 1772154985886,
+      "source": "instagram",
+      "observedAt": 1772154985886,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:s21",
+      "memberId": "ny-0132",
+      "kind": "fact",
+      "value": "often posts from around SoHo",
+      "tags": [
+        "place",
+        "soho"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1782055478542,
+      "source": "instagram",
+      "observedAt": 1782055478542,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:s22",
+      "memberId": "ny-0132",
+      "kind": "trait",
+      "value": "film-photo, gallery-heavy aesthetic",
+      "tags": [
+        "aesthetic",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1782787339694,
+      "source": "instagram",
+      "observedAt": 1782787339694,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:interview:01",
+      "memberId": "ny-0132",
+      "kind": "trait",
+      "value": "I warm up slowly and usually say more the second time.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0132:interview:02",
+      "memberId": "ny-0132",
+      "kind": "interest",
+      "value": "I'm curious about quiet yoga practices with plenty of time between poses.",
+      "tags": [
+        "yoga",
+        "gentle_yoga"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0132:i0",
+      "memberId": "ny-0132",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I’d love a couple of people to help me move my couch, and I can coordinate for an early evening. (format: small_group; tags: moving_help)",
+      "desiredPeople": "A couple of nearby members who are happy to lend a hand with a couch",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1787796000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0132",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "SoHo"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0090",
+      "to": "ny-0132",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784858400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0005",
+      "to": "ny-0132",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1786582800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0090",
+      "to": "ny-0132",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1784858400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0106",
+      "to": "ny-0132",
+      "type": "knows",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1786165200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0132",
+      "to": "ny-0195",
+      "type": "knows",
+      "strength": 0.4,
+      "explicit": true,
+      "createdAt": 1784858400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0132",
+      "to": "ny-0237",
+      "type": "knows",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1784858400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0090",
+      "to": "ny-0132",
+      "type": "vouched_for",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784858400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0132",
+    "name": "Rosa Galani",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "very_active",
+    "gender": "woman",
+    "community": "nyc:ideas_civic",
+    "routine": {
+      "wake": 8,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        3,
+        6
+      ],
+      "homeArea": "SoHo",
+      "workArea": "SoHo"
+    },
+    "relationships": [
+      {
+        "to": "ny-0005",
+        "type": "friend",
+        "closeness": 0.91
+      },
+      {
+        "to": "ny-0090",
+        "type": "friend",
+        "closeness": 0.49
+      },
+      {
+        "to": "ny-0106",
+        "type": "friend",
+        "closeness": 0.92
+      },
+      {
+        "to": "ny-0195",
+        "type": "friend",
+        "closeness": 0.4
+      },
+      {
+        "to": "ny-0237",
+        "type": "friend",
+        "closeness": 0.92
+      }
+    ],
+    "hidden": {
+      "trueAge": 47,
+      "interests": [
+        "photography",
+        "philosophy",
+        "pickleball",
+        "yoga"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.98,
+          "lapsesAt": 1787889802172
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          42,
+          56
+        ]
+      },
+      "socialEnergy": 0.839950677317018,
+      "preferredGroupSize": 4,
+      "capacity": 0.9132227183829427,
+      "responsiveness": {
+        "latencyMedianMin": 15,
+        "latencySigma": 0.8,
+        "ignoreProb": 0.03651585291070832
+      },
+      "verbosity": 0.5658769915611173,
+      "style": "warm",
+      "flakiness": 0.04454548102618541,
+      "honesty": 0.9363805059110746,
+      "openness": 0.7778224394791264,
+      "trips": [],
+      "richness": "very_rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "photography",
+        "philosophy",
+        "pickleball",
+        "yoga"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1785204000000
+        }
+      ],
+      "claimedAge": 47,
+      "bio": "Rosa Galani, 47, lives in SoHo and edits photographs for independent creative projects. She’s often carrying a small camera, and she likes philosophical conversations that can wander from a gallery wall to a pickleball court.",
+      "voiceSample": "Can you help me find a couple of people to move my couch? I’m happy to return the favor with a pickleball game."
+    },
+    "personaTexture": {
+      "occupation": "Freelance photo editor",
+      "routine": "Rosa usually wakes around 8am and turns in around midnight. Her week mixes photo-editing work with yoga, pickleball, and impromptu plans; she’s generally free Sunday, Monday, Wednesday, and Saturday evenings.",
+      "availability": "Sunday, Monday, Wednesday, and Saturday evenings; weeknights before 9pm",
+      "voiceSamples": [
+        "Can you help me find a couple of people to move my couch? I’m happy to return the favor with a pickleball game.",
+        "I’ve got a free evening—what’s something spontaneous but not too ambitious around SoHo?",
+        "Remind me to pack my camera before yoga tomorrow. I always think I’ll remember, and then I don’t."
+      ],
+      "offers": [
+        "I’d happily take a few thoughtful photos for you.",
+        "I’m up for a friendly pickleball game.",
+        "I can suggest a good question to get a conversation going."
+      ]
+    },
+    "knowledge": {
+      "richness": "very_rich",
+      "chat": {
+        "messages": 371,
+        "interests": [
+          "photography",
+          "philosophy",
+          "pickleball",
+          "yoga"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789267621207,
+          "lastSyncAt": 1789267621207,
+          "observations": 3
+        },
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787129074925,
+          "lastSyncAt": 1791651459433,
+          "observations": 5
+        },
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1785942382573,
+          "lastSyncAt": 1785942382573,
+          "observations": 4
+        },
+        {
+          "source": "github",
+          "link": "found_profile",
+          "status": "pending_confirmation",
+          "subject": "self",
+          "connectedAt": 1789593908186,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "ny-0132:s11": {
+          "truth": "stale",
+          "note": "profile not updated since an old job"
+        },
+        "ny-0132:s12": {
+          "truth": "stale",
+          "note": "previous employer"
+        },
+        "ny-0132:s13": {
+          "truth": "correct"
+        },
+        "ny-0132:s14": {
+          "truth": "correct"
+        },
+        "ny-0132:s15": {
+          "truth": "correct"
+        },
+        "ny-0132:s16": {
+          "truth": "correct"
+        },
+        "ny-0132:s17": {
+          "truth": "correct"
+        },
+        "ny-0132:s18": {
+          "truth": "correct"
+        },
+        "ny-0132:s19": {
+          "truth": "correct"
+        },
+        "ny-0132:s20": {
+          "truth": "wrong_inference",
+          "note": "a friend's hobby they appear in"
+        },
+        "ny-0132:s21": {
+          "truth": "correct"
+        },
+        "ny-0132:s22": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0132",
+    "trueAge": 47,
+    "birth": {
+      "date": "1979-10-01",
+      "localTime": "17:36",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1979-10-02T00:36:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Pisces",
+      "sunLongitude": 188.2314,
+      "ascendantLongitude": 338.5584
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0132/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 61807,
+      "sha256": "7bf2ba478686c0ed64c4d0a56b2755ef853b940067509c7513bd92c404c7d72b"
+    }
+  ]
+}

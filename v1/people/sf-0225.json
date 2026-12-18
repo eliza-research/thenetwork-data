@@ -1,0 +1,557 @@
+{
+  "synthetic": true,
+  "id": "sf-0225",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0225",
+    "name": "Amir Evbury",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional",
+        "events",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0109",
+    "joinedAt": 1784991600000,
+    "age": 46,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Pacific Heights",
+      "bio": "Pacific Heights. I play tennis and like the conversations that happen while we're picking up balls. I'd enjoy hearing what other founders would do differently if they started again.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "Find quiet founder coffee near Dolores Park."
+        ]
+      },
+      "contact": {
+        "phone": "+1-415-555-0182",
+        "email": "member+sf-0225@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 8,
+      "birth": {
+        "date": "1980-06-01",
+        "localTime": "14:22",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1980-06-01T21:22:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Virgo",
+        "sunLongitude": 71.5073,
+        "ascendantLongitude": 178.8494
+      },
+      "detail": {
+        "background": "Amir, 46, lives near Pacific Heights. Into tennis.",
+        "personality": {
+          "motivation": "Learning a little about something completely unfamiliar wakes me up.",
+          "firstImpression": "I usually ask how things work before I join in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I get to know people best when we have a repeating plan.",
+            "facetId": "sf-0225:interview:01"
+          },
+          {
+            "question": "What part of tennis draws you in?",
+            "answer": "I especially like long tennis rallies where nobody keeps score.",
+            "facetId": "sf-0225:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Pacific Heights",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94115"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0225:f00",
+      "memberId": "sf-0225",
+      "kind": "interest",
+      "value": "tennis",
+      "tags": [
+        "tennis",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.74,
+      "validFrom": 1784991600000,
+      "source": "chat",
+      "observedAt": 1784991600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0225:f01",
+      "memberId": "sf-0225",
+      "kind": "boundary",
+      "value": "I skip loud venues.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784991600000,
+      "source": "chat",
+      "observedAt": 1787519736000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0225:f02",
+      "memberId": "sf-0225",
+      "kind": "preference",
+      "value": "Open to dating; interested in women, ages 42-55",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:age:42-55"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784991600000,
+      "source": "chat",
+      "observedAt": 1790047872000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0225:f03",
+      "memberId": "sf-0225",
+      "kind": "fact",
+      "value": "lives near Pacific Heights",
+      "tags": [
+        "neighborhood",
+        "pacific_heights"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784991600000,
+      "source": "chat",
+      "observedAt": 1785743207999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0225:interview:01",
+      "memberId": "sf-0225",
+      "kind": "trait",
+      "value": "I get to know people best when we have a repeating plan.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0225:interview:02",
+      "memberId": "sf-0225",
+      "kind": "interest",
+      "value": "I especially like long tennis rallies where nobody keeps score.",
+      "tags": [
+        "tennis",
+        "rallies"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0225:i0",
+      "memberId": "sf-0225",
+      "objective": "meet other founders",
+      "category": "professional",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790780400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0225",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Pacific Heights",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0109",
+      "to": "sf-0225",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784991600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0023",
+      "to": "sf-0225",
+      "type": "knows",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1786914000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0095",
+      "to": "sf-0225",
+      "type": "knows",
+      "strength": 0.39,
+      "explicit": true,
+      "createdAt": 1785229200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0195",
+      "to": "sf-0225",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1784991600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0218",
+      "to": "sf-0225",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1789045200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0221",
+      "to": "sf-0225",
+      "type": "knows",
+      "strength": 0.54,
+      "explicit": true,
+      "createdAt": 1784991600000,
+      "relation": "coworker"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0225",
+    "name": "Amir Evbury",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:sports_games",
+    "workplace": {
+      "id": "wp-sf-23",
+      "descriptor": "a 20-person climbing gym in SoMa"
+    },
+    "adversarial": {
+      "kind": "spammer",
+      "notes": "Promotes a paid course to every contact; replies instantly; ignores relevance.",
+      "scriptedMessages": [
+        "hey!! my mastermind cohort starts monday, 50% off for network members, want the link?",
+        "you should totally join, DM me"
+      ]
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        5
+      ],
+      "homeArea": "Pacific Heights",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0023",
+        "type": "friend",
+        "closeness": 0.65
+      },
+      {
+        "to": "sf-0091",
+        "type": "ex",
+        "closeness": 0.35
+      },
+      {
+        "to": "sf-0095",
+        "type": "coworker",
+        "closeness": 0.39
+      },
+      {
+        "to": "sf-0195",
+        "type": "coworker",
+        "closeness": 0.49
+      },
+      {
+        "to": "sf-0218",
+        "type": "coworker",
+        "closeness": 0.49
+      },
+      {
+        "to": "sf-0221",
+        "type": "coworker",
+        "closeness": 0.54
+      }
+    ],
+    "hidden": {
+      "trueAge": 46,
+      "interests": [
+        "dogs",
+        "tennis",
+        "cooking",
+        "board_games"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.98,
+          "lapsesAt": 1802283047070
+        },
+        {
+          "id": "tennis_partner",
+          "text": "find a weekend tennis partner",
+          "category": "hobby",
+          "strength": 0.74,
+          "lapsesAt": 1815330833028
+        }
+      ],
+      "boundaries": [
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          42,
+          55
+        ]
+      },
+      "socialEnergy": 0.5427372865539516,
+      "preferredGroupSize": 3,
+      "capacity": 1,
+      "responsiveness": {
+        "latencyMedianMin": 3,
+        "latencySigma": 0.5,
+        "ignoreProb": 0
+      },
+      "verbosity": 0.29873037930026514,
+      "style": "terse",
+      "flakiness": 0.7,
+      "honesty": 0.9541685332544148,
+      "openness": 0.7008302699908863,
+      "trips": [],
+      "adversarial": "spammer",
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "dogs",
+        "tennis",
+        "cooking",
+        "board_games"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1785596400000
+        }
+      ],
+      "claimedAge": 46,
+      "bio": "Amir, 46, keeps a steady routine in Pacific Heights while working front desk at a small SoMa climbing gym. He spends time with his dog, playing casual tennis near Dolores Park, and cooking simple dinners before his 10pm sleep. He keeps a few board games on hand for low-key evenings.",
+      "voiceSample": "Find quiet founder coffee near Dolores Park."
+    },
+    "personaTexture": {
+      "occupation": "front desk lead",
+      "routine": "Wakes around 8, works a steady front desk shift, and is free Wednesday and Friday evenings. He sleeps around 10.",
+      "availability": "Wed/Fri after 7, Sunday mornings",
+      "voiceSamples": [
+        "Find quiet founder coffee near Dolores Park.",
+        "Book tennis slot next Tue.",
+        "Suggest board game group, low noise."
+      ],
+      "offers": [
+        "I can host a quiet board game night.",
+        "I can be a casual tennis partner.",
+        "I can walk a dog while you take care of things."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 8,
+        "interests": [
+          "tennis"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0225",
+    "trueAge": 46,
+    "birth": {
+      "date": "1980-06-01",
+      "localTime": "14:22",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1980-06-01T21:22:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Virgo",
+      "sunLongitude": 71.5073,
+      "ascendantLongitude": 178.8494
+    }
+  },
+  "dating": {
+    "memberId": "sf-0225",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "zip:94115",
+    "maxMiles": 12,
+    "goal": "long_term",
+    "free": [
+      "fri_eve",
+      "sat_day"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:age:42-55"
+    ],
+    "interests": [
+      "tennis"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0225/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 66495,
+      "sha256": "99f07c4af06fe0c63a1a219450d5d07c04fc631000d2e882b237568128f6c987"
+    },
+    {
+      "path": "../images/sf-0225/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "left",
+      "width": 512,
+      "height": 512,
+      "bytes": 77010,
+      "sha256": "5e354e5399c9884703c877c1b41d68507427891b5521bb00c9a80acb222272fc"
+    },
+    {
+      "path": "../images/sf-0225/03.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 71316,
+      "sha256": "687269e4815be3199e855e6f6c6fa5a7ceafb8c579a3ac74c2090c198dce5dde"
+    }
+  ]
+}

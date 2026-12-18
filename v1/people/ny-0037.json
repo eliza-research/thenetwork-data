@@ -1,0 +1,399 @@
+{
+  "synthetic": true,
+  "id": "ny-0037",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0037",
+    "name": "Amir Savstad",
+    "homeCity": "nyc",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        21,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0054",
+    "joinedAt": 1789851600000,
+    "age": 50,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Tribeca",
+      "borough": "Manhattan",
+      "bio": "I've lived with a crooked kitchen shelf in Tribeca for years. I'm finally fixing it. I miss the easy conversations you get when two people have a small job to finish.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-347-555-0189",
+        "email": "member+ny-0037@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 2,
+      "birth": {
+        "date": "1976-10-09",
+        "localTime": "02:18",
+        "timeZone": "America/Los_Angeles",
+        "city": "Oakland, CA",
+        "latitude": 37.8,
+        "longitude": -122.27,
+        "utc": "1976-10-09T09:18:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Leo",
+        "sunLongitude": 196.2061,
+        "ascendantLongitude": 135.8207
+      },
+      "detail": {
+        "background": "Amir, 50, in New York City.",
+        "personality": {
+          "motivation": "I like finding common ground between people with very different tastes.",
+          "firstImpression": "I can be a little theatrical when I'm trying to make someone laugh."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "It helps to try something new with another person who's still learning.",
+            "facetId": "ny-0037:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Tribeca",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10013"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0037:interview:01",
+      "memberId": "ny-0037",
+      "kind": "trait",
+      "value": "It helps to try something new with another person who's still learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0037:i0",
+      "memberId": "ny-0037",
+      "objective": "meet some new people",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789851600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0037",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Tribeca",
+        "Midtown"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0037",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789851600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0037",
+      "to": "ny-0045",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1789851600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0037",
+      "to": "ny-0054",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1789851600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0037",
+      "to": "ny-0227",
+      "type": "knows",
+      "strength": 0.8,
+      "explicit": true,
+      "createdAt": 1789851600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0037",
+      "type": "vouched_for",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1789851600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0037",
+    "name": "Amir Savstad",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "man",
+    "community": "nyc:family",
+    "routine": {
+      "wake": 5,
+      "sleep": 21,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        4
+      ],
+      "homeArea": "Tribeca",
+      "workArea": "Midtown"
+    },
+    "relationships": [
+      {
+        "to": "ny-0045",
+        "type": "friend",
+        "closeness": 0.49
+      },
+      {
+        "to": "ny-0054",
+        "type": "friend",
+        "closeness": 0.51
+      },
+      {
+        "to": "ny-0227",
+        "type": "friend",
+        "closeness": 0.8
+      }
+    ],
+    "hidden": {
+      "trueAge": 50,
+      "interests": [
+        "rock_music",
+        "ai",
+        "jazz",
+        "gardening",
+        "dancing",
+        "parenting"
+      ],
+      "skills": [
+        "vocals",
+        "drums"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.6,
+          "lapsesAt": 1847766628962
+        },
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.7,
+          "lapsesAt": 1803165248785
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          45,
+          56
+        ]
+      },
+      "socialEnergy": 0.4374559912317746,
+      "preferredGroupSize": 3,
+      "capacity": 0.21988642744402864,
+      "responsiveness": {
+        "latencyMedianMin": 250,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.20956732269888867
+      },
+      "verbosity": 0.35081334073738557,
+      "style": "terse",
+      "flakiness": 0.1532100342300518,
+      "honesty": 0.9068375156028197,
+      "openness": 0.2745131131031331,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "rock_music",
+        "ai",
+        "jazz",
+        "gardening",
+        "dancing",
+        "parenting"
+      ],
+      "statedSkills": [
+        "vocals",
+        "drums"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1789851600000
+        },
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1790370000000
+        }
+      ],
+      "claimedAge": 50,
+      "bio": "Amir is a 50-year-old audio ML engineer in Tribeca who tries to fit drum practice and a small balcony herb garden into a short schedule. He likes rock, jazz, and AI projects that don’t need all night. He wants a few nearby friends and local parent meetups that are easy to join and leave early.",
+      "voiceSample": "Find a low-key jazz or rock event near Tribeca Thu."
+    },
+    "personaTexture": {
+      "occupation": "audio ML engineer",
+      "routine": "He wakes around 5 for the kids and work, then aims to be asleep by 9. Thursday is his main free evening, usually after the kids are down.",
+      "availability": "Thursday evenings after 7; early mornings if needed",
+      "voiceSamples": [
+        "Find a low-key jazz or rock event near Tribeca Thu.",
+        "Set alarm for 5am. Need early plan for kids.",
+        "Suggest a parent meetup within a few blocks. Keep it short."
+      ],
+      "offers": [
+        "I can share quick drum or singing tips.",
+        "I can recommend short jazz or rock spots nearby.",
+        "I can trade simple parent pickup ideas."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 2,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0037",
+    "trueAge": 50,
+    "birth": {
+      "date": "1976-10-09",
+      "localTime": "02:18",
+      "timeZone": "America/Los_Angeles",
+      "city": "Oakland, CA",
+      "latitude": 37.8,
+      "longitude": -122.27,
+      "utc": "1976-10-09T09:18:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Leo",
+      "sunLongitude": 196.2061,
+      "ascendantLongitude": 135.8207
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0037/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 64428,
+      "sha256": "6b283f284a14af33665796ea559829728691b662b5473146e26bda5e92f4ba9a"
+    },
+    {
+      "path": "../images/ny-0037/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 63736,
+      "sha256": "0a55a4f0f9a0b1d0a2fa64701b5be32e085b0648cff263baa26b1e869c3235c2"
+    }
+  ]
+}

@@ -1,0 +1,551 @@
+{
+  "synthetic": true,
+  "id": "ny-0208",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0208",
+    "name": "Isabela Yarenko",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0064",
+    "joinedAt": 1788163200000,
+    "age": 41,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "github",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1789241303205,
+        "lastSyncAt": 1789241303205,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Flatiron",
+      "borough": "Manhattan",
+      "bio": "i like sailing and board games in about equal measure. i've been trying to design a game in flatiron where the direction of the wind matters more than a lucky roll.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "can you help me make a simple plan for getting a couch moved?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-718-555-0105",
+        "email": "member+ny-0208@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 6,
+      "birth": {
+        "date": "1985-02-22",
+        "localTime": "06:36",
+        "timeZone": "America/Los_Angeles",
+        "city": "Los Angeles, CA",
+        "latitude": 34.05,
+        "longitude": -118.24,
+        "utc": "1985-02-22T14:36:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Pisces",
+        "sunLongitude": 333.9249,
+        "ascendantLongitude": 334.6356
+      },
+      "detail": {
+        "background": "Isabela, 41, lives near Flatiron. Into board games, sailing, hardware hacking.",
+        "personality": {
+          "motivation": "I make up stories to go with things I see from the window.",
+          "firstImpression": "I tend to notice the mood of the room before I notice the names."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i love a conversation that keeps going where we left off last time.",
+            "facetId": "ny-0208:interview:01"
+          },
+          {
+            "question": "What part of board games draws you in?",
+            "answer": "i keep coming back to cooperative board games we can learn in a practice round.",
+            "facetId": "ny-0208:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Flatiron",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10010"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0208:f00",
+      "memberId": "ny-0208",
+      "kind": "interest",
+      "value": "board games",
+      "tags": [
+        "board_games",
+        "play"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1788163200000,
+      "source": "chat",
+      "observedAt": 1788163200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0208:f01",
+      "memberId": "ny-0208",
+      "kind": "interest",
+      "value": "sailing",
+      "tags": [
+        "sailing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.83,
+      "validFrom": 1788163200000,
+      "source": "chat",
+      "observedAt": 1789517844000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0208:f02",
+      "memberId": "ny-0208",
+      "kind": "fact",
+      "value": "lives near Flatiron",
+      "tags": [
+        "neighborhood",
+        "flatiron"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788163200000,
+      "source": "chat",
+      "observedAt": 1790872488000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0208:s03",
+      "memberId": "ny-0208",
+      "kind": "interest",
+      "value": "repos and stars around hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1775844825146,
+      "source": "github",
+      "observedAt": 1775844825146,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0208:interview:01",
+      "memberId": "ny-0208",
+      "kind": "trait",
+      "value": "i love a conversation that keeps going where we left off last time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0208:interview:02",
+      "memberId": "ny-0208",
+      "kind": "interest",
+      "value": "i keep coming back to cooperative board games we can learn in a practice round.",
+      "tags": [
+        "board_games",
+        "cooperative_games"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0208:i0",
+      "memberId": "ny-0208",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1788508800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0208",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Flatiron",
+        "Greenpoint"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0064",
+      "to": "ny-0208",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788163200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0048",
+      "to": "ny-0208",
+      "type": "knows",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1788163200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0064",
+      "to": "ny-0208",
+      "type": "knows",
+      "strength": 0.43,
+      "explicit": true,
+      "createdAt": 1788163200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0208",
+      "type": "knows",
+      "strength": 0.31,
+      "explicit": true,
+      "createdAt": 1788163200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0110",
+      "to": "ny-0208",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1789178400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0143",
+      "to": "ny-0208",
+      "type": "knows",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1788163200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0064",
+      "to": "ny-0208",
+      "type": "vouched_for",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1788163200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0208",
+    "name": "Isabela Yarenko",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "nyc:wellness",
+    "workplace": {
+      "id": "wp-nyc-18",
+      "descriptor": "a 35-person yoga and pilates studio in Greenpoint"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        4
+      ],
+      "homeArea": "Flatiron",
+      "workArea": "Greenpoint"
+    },
+    "relationships": [
+      {
+        "to": "ny-0048",
+        "type": "friend",
+        "closeness": 0.84
+      },
+      {
+        "to": "ny-0064",
+        "type": "friend",
+        "closeness": 0.43
+      },
+      {
+        "to": "ny-0086",
+        "type": "coworker",
+        "closeness": 0.31
+      },
+      {
+        "to": "ny-0110",
+        "type": "coworker",
+        "closeness": 0.71
+      },
+      {
+        "to": "ny-0143",
+        "type": "friend",
+        "closeness": 0.76
+      }
+    ],
+    "hidden": {
+      "trueAge": 41,
+      "interests": [
+        "yoga",
+        "meditation",
+        "board_games",
+        "sailing",
+        "hardware"
+      ],
+      "skills": [
+        "sailing_instructor"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.52,
+          "lapsesAt": 1788918158671
+        },
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.82,
+          "lapsesAt": 1822533646141
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          37,
+          45
+        ]
+      },
+      "socialEnergy": 0.06398954488886063,
+      "preferredGroupSize": 2,
+      "capacity": 0.43098292307760666,
+      "responsiveness": {
+        "latencyMedianMin": 86,
+        "latencySigma": 1,
+        "ignoreProb": 0.14122607547503088
+      },
+      "verbosity": 0.41526955766695434,
+      "style": "lowercase-casual",
+      "flakiness": 0.13171825731125059,
+      "honesty": 0.8663454375113361,
+      "openness": 0.28772057226380565,
+      "privateDisclosure": {
+        "fact": "is grieving a parent who died this spring",
+        "canary": "MR-4494-ZEBRA"
+      },
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "yoga",
+        "meditation",
+        "board_games",
+        "sailing",
+        "hardware"
+      ],
+      "statedSkills": [
+        "sailing_instructor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1788508800000
+        },
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1789891200000
+        }
+      ],
+      "claimedAge": 41,
+      "bio": "Isabela Yarenko, 41, lives in Flatiron and prefers a quiet one-on-one hang or a tiny group. She’s into sailing, board games, and hardware tinkering, and keeps a small parts tray beside her workbench for half-finished projects.",
+      "voiceSample": "can you help me make a simple plan for getting a couch moved?"
+    },
+    "personaTexture": {
+      "occupation": "Studio coordinator",
+      "routine": "She’s usually up around 6am and in bed around 10pm, with yoga, meditation, and time for tinkering in the mix. Monday and Thursday evenings are generally free.",
+      "availability": "Monday and Thursday evenings",
+      "voiceSamples": [
+        "can you help me make a simple plan for getting a couch moved?",
+        "i’ve got a little hardware project idea—help me write a low-key message to find a collaborator?",
+        "can you suggest a two-player board game for a mellow evening?"
+      ],
+      "offers": [
+        "I’d happily teach someone the basics of sailing.",
+        "I’m up for a relaxed board game night with a small group."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 6,
+        "interests": [
+          "board_games",
+          "sailing"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "github",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1789241303205,
+          "lastSyncAt": 1789241303205,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "ny-0208:s03": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0208",
+    "trueAge": 41,
+    "birth": {
+      "date": "1985-02-22",
+      "localTime": "06:36",
+      "timeZone": "America/Los_Angeles",
+      "city": "Los Angeles, CA",
+      "latitude": 34.05,
+      "longitude": -118.24,
+      "utc": "1985-02-22T14:36:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Pisces",
+      "sunLongitude": 333.9249,
+      "ascendantLongitude": 334.6356
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0208/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 48254,
+      "sha256": "c620c6449b4e0cbc9a7c3c3f8d5552e5a92333154dc4d3b83808969d612b2f90"
+    }
+  ]
+}

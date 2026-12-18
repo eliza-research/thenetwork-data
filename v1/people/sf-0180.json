@@ -1,0 +1,567 @@
+{
+  "synthetic": true,
+  "id": "sf-0180",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0180",
+    "name": "Hamza Dunbrook",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0238",
+    "joinedAt": 1790812800000,
+    "age": 34,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Mission Bay",
+      "bio": "Mission Bay. I like volunteer jobs where there's a visible pile at the beginning and a clear floor at the end. I'm surprisingly good at folding tables.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "Draft a short ask for couch-moving help this weekend. Keep it casual."
+        ]
+      },
+      "routine": "He wakes around 7 and sleeps around 11, with the heaviest work load on weeknights. He keeps Sunday and Saturday evenings open for tennis, yoga, or local errands.",
+      "availability": "weeknights after 7, Sun/Sat evenings",
+      "secondaryCity": "nyc",
+      "contact": {
+        "phone": "+1-415-555-0173",
+        "email": "member+sf-0180@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 10,
+      "birth": {
+        "date": "1992-09-15",
+        "localTime": "18:37",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1992-09-16T01:37:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Pisces",
+        "sunLongitude": 173.4393,
+        "ascendantLongitude": 339.1246
+      },
+      "detail": {
+        "background": "Hamza, 34, lives near Mission Bay. Into volunteering.",
+        "personality": {
+          "motivation": "Small improvements I can actually see keep me going.",
+          "firstImpression": "I tend to notice the mood of the room before I notice the names."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like doing a small task together while we talk.",
+            "facetId": "sf-0180:interview:01"
+          },
+          {
+            "question": "What part of volunteering draws you in?",
+            "answer": "Lately I've been into short volunteer projects with a clear neighborhood benefit.",
+            "facetId": "sf-0180:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Mission Bay",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94158"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0180:f00",
+      "memberId": "sf-0180",
+      "kind": "interest",
+      "value": "volunteering",
+      "tags": [
+        "volunteering",
+        "civic"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1790812800000,
+      "source": "chat",
+      "observedAt": 1790812800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0180:f01",
+      "memberId": "sf-0180",
+      "kind": "skill",
+      "value": "plays piano",
+      "tags": [
+        "piano",
+        "jazz"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790812800000,
+      "source": "chat",
+      "observedAt": 1791187092000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0180:f02",
+      "memberId": "sf-0180",
+      "kind": "fact",
+      "value": "lives near Mission Bay",
+      "tags": [
+        "neighborhood",
+        "mission_bay"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790812800000,
+      "source": "chat",
+      "observedAt": 1791561384000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0180:f03",
+      "memberId": "sf-0180",
+      "kind": "availability_pattern",
+      "value": "weeknights after 7, Sun/Sat evenings",
+      "tags": [
+        "evening:sun",
+        "evening:sat",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790812800000,
+      "source": "chat",
+      "observedAt": 1790924075999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0180:interview:01",
+      "memberId": "sf-0180",
+      "kind": "trait",
+      "value": "I like doing a small task together while we talk.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0180:interview:02",
+      "memberId": "sf-0180",
+      "kind": "interest",
+      "value": "Lately I've been into short volunteer projects with a clear neighborhood benefit.",
+      "tags": [
+        "volunteering",
+        "neighborhood_projects"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0180:i0",
+      "memberId": "sf-0180",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1791072000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0180",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Mission Bay"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "sf-0180",
+      "city": "nyc",
+      "type": "routine",
+      "areas": [
+        "Murray Hill"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "sf-0180",
+      "city": "nyc",
+      "type": "temporary",
+      "areas": [],
+      "from": 1792738800000,
+      "to": 1793170800000
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0238",
+      "to": "sf-0180",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790812800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0007",
+      "to": "sf-0180",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1790812800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0247",
+      "to": "sf-0180",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1790956800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0061",
+      "to": "sf-0180",
+      "type": "knows",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1790812800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0118",
+      "to": "sf-0180",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1790812800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0132",
+      "to": "sf-0180",
+      "type": "knows",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1790812800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0180",
+      "to": "sf-0193",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1790812800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0180",
+      "to": "sf-0238",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1790812800000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0180",
+    "name": "Hamza Dunbrook",
+    "homeCity": "sf",
+    "secondaryCity": "nyc",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "man",
+    "community": "sf:ideas_civic",
+    "workplace": {
+      "id": "wp-x-02",
+      "descriptor": "a 300-person AI infrastructure startup with offices in Mission Bay (SF) and Midtown (NYC)"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        6
+      ],
+      "homeArea": "Mission Bay",
+      "workArea": "Mission Bay"
+    },
+    "relationships": [
+      {
+        "to": "ny-0007",
+        "type": "coworker",
+        "closeness": 0.69
+      },
+      {
+        "to": "ny-0247",
+        "type": "friend",
+        "closeness": 0.64
+      },
+      {
+        "to": "sf-0061",
+        "type": "friend",
+        "closeness": 0.75
+      },
+      {
+        "to": "sf-0118",
+        "type": "friend",
+        "closeness": 0.41
+      },
+      {
+        "to": "sf-0132",
+        "type": "friend",
+        "closeness": 0.84
+      },
+      {
+        "to": "sf-0193",
+        "type": "friend",
+        "closeness": 0.41
+      },
+      {
+        "to": "sf-0238",
+        "type": "friend",
+        "closeness": 0.82
+      }
+    ],
+    "hidden": {
+      "trueAge": 34,
+      "interests": [
+        "volunteering",
+        "tennis",
+        "jazz",
+        "yoga"
+      ],
+      "skills": [
+        "tennis_coach",
+        "piano"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.88,
+          "lapsesAt": 1793868661083
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          27,
+          38
+        ]
+      },
+      "socialEnergy": 0.5993735674677905,
+      "preferredGroupSize": 3,
+      "capacity": 0.6006415786257069,
+      "responsiveness": {
+        "latencyMedianMin": 40,
+        "latencySigma": 1,
+        "ignoreProb": 0.09287101157700475
+      },
+      "verbosity": 0.4622392720578648,
+      "style": "terse",
+      "flakiness": 0.11849639801418799,
+      "honesty": 0.8628610094659962,
+      "openness": 0.6497907716289169,
+      "trips": [
+        {
+          "city": "nyc",
+          "fromDay": 11,
+          "toDay": 15
+        }
+      ],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "volunteering",
+        "tennis",
+        "jazz",
+        "yoga"
+      ],
+      "statedSkills": [
+        "tennis_coach",
+        "piano"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791072000000
+        }
+      ],
+      "claimedAge": 34,
+      "bio": "Hamza, 34, is a Staff Infrastructure Engineer at a 300-person AI infrastructure startup with offices in Mission Bay and Midtown. He splits months between SF and NYC, often staying around Murray Hill when east. He likes Saturday tennis, jazz listening, and early-yoga mornings near Dolores Park.",
+      "voiceSample": "Draft a short ask for couch-moving help this weekend. Keep it casual."
+    },
+    "personaTexture": {
+      "occupation": "Staff Infrastructure Engineer",
+      "routine": "He wakes around 7 and sleeps around 11, with the heaviest work load on weeknights. He keeps Sunday and Saturday evenings open for tennis, yoga, or local errands.",
+      "availability": "weeknights after 7, Sun/Sat evenings",
+      "voiceSamples": [
+        "Draft a short ask for couch-moving help this weekend. Keep it casual.",
+        "What’s a good time to text a tennis partner on Saturday?",
+        "Remind me to block Sunday evening for yoga and piano."
+      ],
+      "offers": [
+        "Can help move furniture if someone needs a second set of hands.",
+        "Can join a pick-up tennis match when the schedule lines up.",
+        "Can keep a quick weekday coffee meetup if the timing is easy."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 10,
+        "interests": [
+          "volunteering"
+        ],
+        "skills": [
+          "piano"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0180",
+    "trueAge": 34,
+    "birth": {
+      "date": "1992-09-15",
+      "localTime": "18:37",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1992-09-16T01:37:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Pisces",
+      "sunLongitude": 173.4393,
+      "ascendantLongitude": 339.1246
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0180/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 62658,
+      "sha256": "8923ee60787f68c05e9d16e84dec3088336c44fa7070e22bbbfa8212d7ded48b"
+    },
+    {
+      "path": "../images/sf-0180/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 87780,
+      "sha256": "721672fcfc430fb8105b4acdddbe1e511dd7e7c82a75df1fe808ca7ff3fea083"
+    }
+  ]
+}

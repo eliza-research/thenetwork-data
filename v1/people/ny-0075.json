@@ -1,0 +1,348 @@
+{
+  "synthetic": true,
+  "id": "ny-0075",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0075",
+    "name": "Gulnara Ishamba",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0028",
+    "joinedAt": 1789088400000,
+    "age": 26,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Carroll Gardens",
+      "borough": "Brooklyn",
+      "bio": "I have a habit of walking the long way home through Carroll Gardens. I keep a small notebook of architectural details that I hope to sketch more carefully later.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-718-555-0134",
+        "email": "member+ny-0075@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 1,
+      "birth": {
+        "date": "2000-01-30",
+        "localTime": "21:50",
+        "timeZone": "America/Denver",
+        "city": "Denver, CO",
+        "latitude": 39.74,
+        "longitude": -104.99,
+        "utc": "2000-01-31T04:50:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Libra",
+        "sunLongitude": 310.6137,
+        "ascendantLongitude": 185.8038
+      },
+      "detail": {
+        "background": "Gulnara, 26, in New York City. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "I like putting a familiar thing to an unexpected use.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Carroll Gardens",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11231"
+  },
+  "facets": [],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0075",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Carroll Gardens"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0028",
+      "to": "ny-0075",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789088400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0075",
+      "to": "ny-0065",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790215200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0047",
+      "to": "ny-0075",
+      "type": "knows",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1789088400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0065",
+      "to": "ny-0075",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1790215200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0075",
+      "to": "ny-0217",
+      "type": "knows",
+      "strength": 0.83,
+      "explicit": true,
+      "createdAt": 1789088400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0065",
+      "to": "ny-0075",
+      "type": "vouched_for",
+      "strength": 0.54,
+      "explicit": true,
+      "createdAt": 1790388000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0075",
+      "to": "ny-0065",
+      "type": "vouched_for",
+      "strength": 0.67,
+      "explicit": true,
+      "createdAt": 1790215200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0075",
+    "name": "Gulnara Ishamba",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "nyc:tech",
+    "routine": {
+      "wake": 8,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        3,
+        4
+      ],
+      "homeArea": "Carroll Gardens",
+      "workArea": "Carroll Gardens"
+    },
+    "relationships": [
+      {
+        "to": "ny-0047",
+        "type": "friend",
+        "closeness": 0.5
+      },
+      {
+        "to": "ny-0065",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "ny-0217",
+        "type": "friend",
+        "closeness": 0.83
+      }
+    ],
+    "hidden": {
+      "trueAge": 26,
+      "interests": [
+        "startups",
+        "coffee",
+        "parenting"
+      ],
+      "skills": [
+        "pitch_feedback"
+      ],
+      "desires": [
+        {
+          "id": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "strength": 0.5,
+          "lapsesAt": 1805014527249
+        }
+      ],
+      "boundaries": [
+        "prefers groups over one-on-one with strangers"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          33
+        ]
+      },
+      "socialEnergy": 0.13206415959290535,
+      "preferredGroupSize": 2,
+      "capacity": 0.313802998482128,
+      "responsiveness": {
+        "latencyMedianMin": 163,
+        "latencySigma": 1,
+        "ignoreProb": 0.15851417052679234
+      },
+      "verbosity": 0.3755443070450354,
+      "style": "formal",
+      "flakiness": 0.10004849847475307,
+      "honesty": 0.9858651250950061,
+      "openness": 0.44578356001019703,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "startups",
+        "coffee",
+        "parenting"
+      ],
+      "statedSkills": [
+        "pitch_feedback"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1790384400000
+        }
+      ],
+      "claimedAge": 26,
+      "bio": "Gulnara Ishamba is an introverted pitch-deck editor in Carroll Gardens who is especially good at spotting where a founder’s story loses focus. She likes carefully brewed coffee and keeps notes on thoughtful ideas in parenting products.",
+      "voiceSample": "Please help me make this introduction warmer without making it overly familiar."
+    },
+    "personaTexture": {
+      "occupation": "Startup pitch-deck editor",
+      "routine": "She usually wakes around 8am and turns in around 11pm. Her evenings are generally free Tuesday through Thursday, and she prefers plans with a little notice.",
+      "availability": "Tuesday–Thursday evenings",
+      "voiceSamples": [
+        "Please help me make this introduction warmer without making it overly familiar.",
+        "Could you suggest a few questions for a small founder gathering?",
+        "I have twenty minutes before dinner; help me prioritize these deck edits."
+      ],
+      "offers": [
+        "I’d be happy to give your pitch deck focused, candid feedback.",
+        "I can help you tighten a short founder introduction.",
+        "I’d gladly share notes on interesting parenting-product ideas."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 1,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0075",
+    "trueAge": 26,
+    "birth": {
+      "date": "2000-01-30",
+      "localTime": "21:50",
+      "timeZone": "America/Denver",
+      "city": "Denver, CO",
+      "latitude": 39.74,
+      "longitude": -104.99,
+      "utc": "2000-01-31T04:50:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Libra",
+      "sunLongitude": 310.6137,
+      "ascendantLongitude": 185.8038
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0075/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 56257,
+      "sha256": "9b3a6b5fedf6fd6868aef1b73694542aeb5ca4648df678477f060914124a627a"
+    }
+  ]
+}

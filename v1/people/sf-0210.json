@@ -1,0 +1,581 @@
+{
+  "synthetic": true,
+  "id": "sf-0210",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0210",
+    "name": "Esi Peradell",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0177",
+    "joinedAt": 1789560000000,
+    "age": 18,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Russian Hill",
+      "occupation": "portrait studio assistant",
+      "bio": "I assist at a portrait studio on Russian Hill. I want to spend a day photographing the neighborhood with the same care we put into lighting one face.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "find photo walks near Russian Hill wed eve",
+          "tiny group only. quiet route"
+        ]
+      },
+      "contact": {
+        "phone": "+1-510-555-0116",
+        "email": "member+sf-0210@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 12,
+      "birth": {
+        "date": "2008-06-05",
+        "localTime": "13:03",
+        "timeZone": "America/New_York",
+        "city": "Baltimore, MD",
+        "latitude": 39.29,
+        "longitude": -76.61,
+        "utc": "2008-06-05T17:03:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Virgo",
+        "sunLongitude": 75.3884,
+        "ascendantLongitude": 166.844
+      },
+      "detail": {
+        "background": "Esi, 18, lives near Russian Hill. Works as portrait studio assistant. Into board games, natural wine, photography.",
+        "personality": {
+          "motivation": "Learning a little about something completely unfamiliar wakes me up.",
+          "firstImpression": "I'm the person who double-checks the directions on the way in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I find it easier to talk when my hands have something to do.",
+            "facetId": "sf-0210:interview:01"
+          },
+          {
+            "question": "What part of theater draws you in?",
+            "answer": "I keep coming back to how small theaters use light to make one set feel like several places.",
+            "facetId": "sf-0210:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Russian Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0210:f00",
+      "memberId": "sf-0210",
+      "kind": "interest",
+      "value": "board games",
+      "tags": [
+        "board_games",
+        "play"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.71,
+      "validFrom": 1789560000000,
+      "source": "chat",
+      "observedAt": 1789560000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0210:f01",
+      "memberId": "sf-0210",
+      "kind": "interest",
+      "value": "natural wine",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1789560000000,
+      "source": "chat",
+      "observedAt": 1790397828000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0210:f02",
+      "memberId": "sf-0210",
+      "kind": "interest",
+      "value": "photography",
+      "tags": [
+        "photography",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1789560000000,
+      "source": "chat",
+      "observedAt": 1791235656000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0210:f03",
+      "memberId": "sf-0210",
+      "kind": "interest",
+      "value": "painting",
+      "tags": [
+        "painting",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1789560000000,
+      "source": "chat",
+      "observedAt": 1789809083999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0210:f04",
+      "memberId": "sf-0210",
+      "kind": "interest",
+      "value": "theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1789560000000,
+      "source": "chat",
+      "observedAt": 1790646912000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0210:f05",
+      "memberId": "sf-0210",
+      "kind": "offer",
+      "value": "I can shoot quick portraits on a walk.",
+      "tags": [
+        "photography"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789560000000,
+      "source": "chat",
+      "observedAt": 1791484740000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0210:f06",
+      "memberId": "sf-0210",
+      "kind": "fact",
+      "value": "lives near Russian Hill",
+      "tags": [
+        "neighborhood",
+        "russian_hill"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789560000000,
+      "source": "chat",
+      "observedAt": 1790058167999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0210:f07",
+      "memberId": "sf-0210",
+      "kind": "fact",
+      "value": "works as portrait studio assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789560000000,
+      "source": "chat",
+      "observedAt": 1790895995999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0210:interview:01",
+      "memberId": "sf-0210",
+      "kind": "trait",
+      "value": "I find it easier to talk when my hands have something to do.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0210:interview:02",
+      "memberId": "sf-0210",
+      "kind": "interest",
+      "value": "I keep coming back to how small theaters use light to make one set feel like several places.",
+      "tags": [
+        "theater",
+        "stagecraft"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0210:i0",
+      "memberId": "sf-0210",
+      "objective": "go on photo walks",
+      "category": "hobby",
+      "details": "I want to go on short evening photo walks around public parks, one-on-one or with a tiny group. (format: small_group; tags: photography,photography_pro,photo)",
+      "desiredPeople": "calm photographers who like quiet, small groups",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790596800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0210",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Russian Hill"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0177",
+      "to": "sf-0210",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789560000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0081",
+      "to": "sf-0210",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1789560000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0058",
+      "to": "sf-0210",
+      "type": "knows",
+      "strength": 0.43,
+      "explicit": true,
+      "createdAt": 1789560000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0140",
+      "to": "sf-0210",
+      "type": "knows",
+      "strength": 0.28,
+      "explicit": true,
+      "createdAt": 1789560000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0177",
+      "to": "sf-0210",
+      "type": "knows",
+      "strength": 0.67,
+      "explicit": true,
+      "createdAt": 1789560000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0177",
+      "to": "sf-0210",
+      "type": "vouched_for",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1789560000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0210",
+      "to": "sf-0058",
+      "type": "vouched_for",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1789732800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0210",
+    "name": "Esi Peradell",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "sf:arts",
+    "routine": {
+      "wake": 9,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        5,
+        6
+      ],
+      "homeArea": "Russian Hill",
+      "workArea": "Russian Hill"
+    },
+    "relationships": [
+      {
+        "to": "ny-0081",
+        "type": "friend",
+        "closeness": 0.59
+      },
+      {
+        "to": "sf-0058",
+        "type": "friend",
+        "closeness": 0.43
+      },
+      {
+        "to": "sf-0140",
+        "type": "friend",
+        "closeness": 0.28
+      },
+      {
+        "to": "sf-0177",
+        "type": "friend",
+        "closeness": 0.67
+      }
+    ],
+    "hidden": {
+      "trueAge": 18,
+      "interests": [
+        "jazz",
+        "board_games",
+        "wine",
+        "photography",
+        "painting",
+        "theater"
+      ],
+      "skills": [
+        "photography_pro"
+      ],
+      "desires": [
+        {
+          "id": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "strength": 0.62,
+          "lapsesAt": 1833045331488
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          18,
+          26
+        ]
+      },
+      "socialEnergy": 0.07619782381143779,
+      "preferredGroupSize": 2,
+      "capacity": 0.3502864107554593,
+      "responsiveness": {
+        "latencyMedianMin": 142,
+        "latencySigma": 1,
+        "ignoreProb": 0.15894350533604673
+      },
+      "verbosity": 0.2318228532789765,
+      "style": "terse",
+      "flakiness": 0.10225247022946012,
+      "honesty": 0.9279011835460551,
+      "openness": 0.4254322337439841,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "jazz",
+        "board_games",
+        "wine",
+        "photography",
+        "painting",
+        "theater"
+      ],
+      "statedSkills": [
+        "photography_pro"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "statedAt": 1790596800000
+        }
+      ],
+      "claimedAge": 18,
+      "bio": "Esi is an 18-year-old Russian Hill student who assists at a small portrait studio and shoots 50mm street portraits. She prefers one-on-one conversations or groups of two, and she keeps a sketchbook of fog, jazz windows, and quiet corners. Her free nights are usually short, but she moves fast on good light.",
+      "voiceSample": "find photo walks near Russian Hill wed eve"
+    },
+    "personaTexture": {
+      "occupation": "portrait studio assistant",
+      "routine": "Wakes around 9am and sleeps around 12am. Free evenings are Wed, Fri, and Sat; the rest of the week is mostly studio work and quiet time.",
+      "availability": "Wed/Fri/Sat evenings after 7",
+      "voiceSamples": [
+        "find photo walks near Russian Hill wed eve",
+        "tiny group only. quiet route",
+        "shortlist 2 options. no crowds"
+      ],
+      "offers": [
+        "I can shoot quick portraits on a walk.",
+        "I can plan a quiet route with good light.",
+        "I can bring a simple board game for a small meetup."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 12,
+        "interests": [
+          "board_games",
+          "wine",
+          "photography",
+          "painting",
+          "theater"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0210",
+    "trueAge": 18,
+    "birth": {
+      "date": "2008-06-05",
+      "localTime": "13:03",
+      "timeZone": "America/New_York",
+      "city": "Baltimore, MD",
+      "latitude": 39.29,
+      "longitude": -76.61,
+      "utc": "2008-06-05T17:03:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Virgo",
+      "sunLongitude": 75.3884,
+      "ascendantLongitude": 166.844
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0210/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 58576,
+      "sha256": "b6a0f2122936c963dcc2b3571bb7d177034faad46dea29c1c64f0e5aba554c85"
+    }
+  ]
+}

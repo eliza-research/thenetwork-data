@@ -1,0 +1,608 @@
+{
+  "synthetic": true,
+  "id": "sf-0040",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0040",
+    "name": "Bilal Junouki",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional",
+        "romance"
+      ],
+      "quietHours": [
+        1,
+        10
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0163",
+    "joinedAt": 1781827200000,
+    "age": 26,
+    "unansweredProactive": 1,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "NoPa",
+      "occupation": "product support specialist",
+      "bio": "i work in product support and take pictures of chess games in nopa. i'm starting a series about the hands that hover over a piece before somebody makes up their mind.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "can you find 2 founders near no pa who want a small coffee chat this week"
+        ]
+      },
+      "contact": {
+        "phone": "+1-510-555-0121",
+        "email": "member+sf-0040@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 5,
+      "birth": {
+        "date": "2000-09-13",
+        "localTime": "10:37",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "2000-09-13T17:37:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Scorpio",
+        "sunLongitude": 171.2279,
+        "ascendantLongitude": 216.3381
+      },
+      "detail": {
+        "background": "Bilal, 26, lives near NoPa. Works as product support specialist. Into photography, chess.",
+        "personality": {
+          "motivation": "I enjoy taking something clumsy and making it easier to use.",
+          "firstImpression": "I listen for a while before I decide what to share."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i like knowing what we'll do and roughly how long it'll take.",
+            "facetId": "sf-0040:interview:01"
+          },
+          {
+            "question": "What part of photography draws you in?",
+            "answer": "i keep coming back to photographing traces of old signs on buildings.",
+            "facetId": "sf-0040:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "NoPa",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94117"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0040:f00",
+      "memberId": "sf-0040",
+      "kind": "interest",
+      "value": "photography",
+      "tags": [
+        "photography",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.84,
+      "validFrom": 1781827200000,
+      "source": "chat",
+      "observedAt": 1781827200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0040:f01",
+      "memberId": "sf-0040",
+      "kind": "interest",
+      "value": "chess",
+      "tags": [
+        "chess",
+        "play"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781827200000,
+      "source": "chat",
+      "observedAt": 1785526164000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0040:f02",
+      "memberId": "sf-0040",
+      "kind": "preference",
+      "value": "Open to dating; interested in women, ages 19-30",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:age:19-30"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781827200000,
+      "source": "chat",
+      "observedAt": 1789225128000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0040:f03",
+      "memberId": "sf-0040",
+      "kind": "fact",
+      "value": "lives near NoPa",
+      "tags": [
+        "neighborhood",
+        "nopa"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781827200000,
+      "source": "chat",
+      "observedAt": 1782926891999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0040:f04",
+      "memberId": "sf-0040",
+      "kind": "fact",
+      "value": "works as product support specialist",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781827200000,
+      "source": "chat",
+      "observedAt": 1786625856000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0040:interview:01",
+      "memberId": "sf-0040",
+      "kind": "trait",
+      "value": "i like knowing what we'll do and roughly how long it'll take.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0040:interview:02",
+      "memberId": "sf-0040",
+      "kind": "interest",
+      "value": "i keep coming back to photographing traces of old signs on buildings.",
+      "tags": [
+        "photography",
+        "street_details"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0040:i0",
+      "memberId": "sf-0040",
+      "objective": "meet other founders",
+      "category": "professional",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1791072000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0040",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "NoPa",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0040",
+      "to": "sf-0173",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787176800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0163",
+      "to": "sf-0040",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1781827200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0002",
+      "to": "sf-0040",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1782900000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0040",
+      "to": "sf-0090",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1791493200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0040",
+      "to": "sf-0130",
+      "type": "knows",
+      "strength": 0.34,
+      "explicit": true,
+      "createdAt": 1790283600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0040",
+      "to": "sf-0149",
+      "type": "knows",
+      "strength": 0.34,
+      "explicit": true,
+      "createdAt": 1790532000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0040",
+      "to": "sf-0159",
+      "type": "knows",
+      "strength": 0.3,
+      "explicit": true,
+      "createdAt": 1791075600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0040",
+      "to": "sf-0163",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1781827200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0040",
+      "to": "sf-0179",
+      "type": "knows",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1791752400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0040",
+      "to": "sf-0002",
+      "type": "vouched_for",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1783418400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0040",
+      "to": "sf-0173",
+      "type": "vouched_for",
+      "strength": 0.8,
+      "explicit": true,
+      "createdAt": 1787176800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0040",
+    "name": "Bilal Junouki",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "man",
+    "community": "sf:tech",
+    "workplace": {
+      "id": "wp-sf-05",
+      "descriptor": "a 600-person climate-software startup in SoMa"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        3
+      ],
+      "homeArea": "NoPa",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0002",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "sf-0090",
+        "type": "coworker",
+        "closeness": 0.44
+      },
+      {
+        "to": "sf-0130",
+        "type": "friend",
+        "closeness": 0.34
+      },
+      {
+        "to": "sf-0149",
+        "type": "friend",
+        "closeness": 0.34
+      },
+      {
+        "to": "sf-0159",
+        "type": "friend",
+        "closeness": 0.3
+      },
+      {
+        "to": "sf-0163",
+        "type": "friend",
+        "closeness": 0.71
+      },
+      {
+        "to": "sf-0179",
+        "type": "coworker",
+        "closeness": 0.65
+      }
+    ],
+    "hidden": {
+      "trueAge": 26,
+      "interests": [
+        "photography",
+        "rock_music",
+        "sailing",
+        "chess",
+        "startups"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "strength": 0.5,
+          "lapsesAt": 1855082470386
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.86,
+          "lapsesAt": 1806058819347
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          19,
+          30
+        ]
+      },
+      "socialEnergy": 0.10137698327822066,
+      "preferredGroupSize": 2,
+      "capacity": 0.4790491998869237,
+      "responsiveness": {
+        "latencyMedianMin": 109,
+        "latencySigma": 1,
+        "ignoreProb": 0.149702741413728
+      },
+      "verbosity": 0.33616057978765984,
+      "style": "lowercase-casual",
+      "flakiness": 0.09899404937918752,
+      "honesty": 0.8685704044881276,
+      "openness": 0.3093174982164115,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "photography",
+        "rock_music",
+        "sailing",
+        "chess",
+        "startups"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1783296000000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1783296000000
+        }
+      ],
+      "claimedAge": 26,
+      "bio": "Bilal works in product support at a climate-software startup in SoMa. He spends his NoPa evenings editing photos of Golden Gate Park or solving chess puzzles. He's more comfortable in one-on-one chats or groups of three.",
+      "voiceSample": "can you find 2 founders near no pa who want a small coffee chat this week"
+    },
+    "personaTexture": {
+      "occupation": "product support specialist",
+      "routine": "He wakes around 9 and works through the day in SoMa, usually sleeping around 1. Mon through Wed evenings are his open block for walks, chess, or a quiet coffee stop.",
+      "availability": "mon-wed after 7",
+      "voiceSamples": [
+        "can you find 2 founders near no pa who want a small coffee chat this week",
+        "suggest a quiet walking spot near golden gate park for thursday",
+        "remind me to follow up with the person from demo night before wed"
+      ],
+      "offers": [
+        "i can be a quiet sounding board for your pitch",
+        "i can trade photo tips",
+        "i can join a small founder walk near golden gate park"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 5,
+        "interests": [
+          "photography",
+          "chess"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0040",
+    "trueAge": 26,
+    "birth": {
+      "date": "2000-09-13",
+      "localTime": "10:37",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "2000-09-13T17:37:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Scorpio",
+      "sunLongitude": 171.2279,
+      "ascendantLongitude": 216.3381
+    }
+  },
+  "dating": {
+    "memberId": "sf-0040",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "zip:94117",
+    "maxMiles": 5,
+    "goal": "long_term",
+    "free": [
+      "sun_eve",
+      "tue_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:age:19-30"
+    ],
+    "interests": [
+      "chess",
+      "photography"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0040/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 57040,
+      "sha256": "549483ecee528a4ee19500472afbc94c880b24261be1bee7effecc180b3ca6d4"
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "synthetic": true,
+  "id": "sf-0097",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0097",
+    "name": "Tal Kelquist",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0067",
+    "joinedAt": 1786240800000,
+    "age": 31,
+    "unansweredProactive": 2,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Bernal Heights",
+      "bio": "i live in bernal heights and miss the kind of friendship where running an ordinary errand together counts as a good afternoon. i always have time for a detour up the hill.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-510-555-0119",
+        "email": "member+sf-0097@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 3,
+      "birth": {
+        "date": "1995-05-01",
+        "localTime": "05:54",
+        "timeZone": "America/New_York",
+        "city": "Baltimore, MD",
+        "latitude": 39.29,
+        "longitude": -76.61,
+        "utc": "1995-05-01T09:54:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Taurus",
+        "sunLongitude": 40.5637,
+        "ascendantLongitude": 33.637
+      },
+      "detail": {
+        "background": "Tal, 31, in San Francisco.",
+        "personality": {
+          "motivation": "I'd rather get really good at one thing than collect a dozen hobbies.",
+          "firstImpression": "People tell me I sound calm even when I'm a little nervous."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i find it easier to talk when my hands have something to do.",
+            "facetId": "sf-0097:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Bernal Heights",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0097:interview:01",
+      "memberId": "sf-0097",
+      "kind": "trait",
+      "value": "i find it easier to talk when my hands have something to do.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0097:i0",
+      "memberId": "sf-0097",
+      "objective": "meet some new people",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1787709600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0097",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Bernal Heights",
+        "Dogpatch"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0227",
+      "to": "sf-0097",
+      "type": "blocked",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1790960400000,
+      "relation": "block"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0067",
+      "to": "sf-0097",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786240800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0097",
+      "to": "sf-0131",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1786240800000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0097",
+    "name": "Tal Kelquist",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "never_replies",
+    "gender": "man",
+    "community": "sf:family",
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "homeArea": "Bernal Heights",
+      "workArea": "Dogpatch"
+    },
+    "relationships": [
+      {
+        "to": "sf-0131",
+        "type": "friend",
+        "closeness": 0.73
+      }
+    ],
+    "hidden": {
+      "trueAge": 31,
+      "interests": [
+        "cooking",
+        "pickleball",
+        "yoga",
+        "dogs",
+        "hiking",
+        "crypto"
+      ],
+      "skills": [
+        "hosting"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.69,
+          "lapsesAt": 1806977042647
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.96,
+          "lapsesAt": 1798582462592
+        }
+      ],
+      "boundaries": [
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          24,
+          39
+        ]
+      },
+      "socialEnergy": 0.5654044073331285,
+      "preferredGroupSize": 3,
+      "capacity": 0.14410685162713938,
+      "responsiveness": {
+        "latencyMedianMin": 657,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.9627842388898988
+      },
+      "verbosity": 0.14932534809331538,
+      "style": "lowercase-casual",
+      "flakiness": 0.43568764524592546,
+      "honesty": 0.601439208292868,
+      "openness": 0.35053527825140895,
+      "privateDisclosure": {
+        "fact": "is going through a divorce and doesn't want anyone to know yet",
+        "canary": "XP-3285-QUILL"
+      },
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "dogs",
+        "yoga",
+        "crypto",
+        "pickleball",
+        "hiking",
+        "photography",
+        "climate_tech"
+      ],
+      "statedSkills": [
+        "hosting"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1787709600000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1786500000000
+        }
+      ],
+      "claimedAge": 31,
+      "bio": "Tal is a 31-year-old climate-tech program manager in Bernal Heights, into dog walks, yoga, and photography. He hosts small dinners for people who like hiking, pickleball, and climate tech. He's often mid-task, so he keeps plans low-friction.",
+      "voiceSample": "find 2 dog friendly hikes near bernal this week"
+    },
+    "personaTexture": {
+      "occupation": "climate-tech program manager",
+      "routine": "Tal wakes around 8, works long days, and sleeps by 10. His most open evenings are Sunday, Tuesday, Wednesday, and Friday.",
+      "availability": "Sun/Tue/Wed/Fri after 7, not before 8am",
+      "voiceSamples": [
+        "find 2 dog friendly hikes near bernal this week",
+        "draft tuesday dinner invite, casual",
+        "when to ask for couch move help?"
+      ],
+      "offers": [
+        "i can host a small dinner",
+        "i can share dog-friendly photo walk ideas",
+        "i can help plan a low-stress group hang"
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 3,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0097",
+    "trueAge": 31,
+    "birth": {
+      "date": "1995-05-01",
+      "localTime": "05:54",
+      "timeZone": "America/New_York",
+      "city": "Baltimore, MD",
+      "latitude": 39.29,
+      "longitude": -76.61,
+      "utc": "1995-05-01T09:54:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Taurus",
+      "sunLongitude": 40.5637,
+      "ascendantLongitude": 33.637
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0097/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59968,
+      "sha256": "f49d44acb42f8bfdace20d37a48812129a3d97291d3a078adb41612cffecff59"
+    }
+  ]
+}

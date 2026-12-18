@@ -1,0 +1,618 @@
+{
+  "synthetic": true,
+  "id": "sf-0030",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0030",
+    "name": "Isabela Solond",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0246",
+    "joinedAt": 1791518400000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791649764446,
+        "lastSyncAt": 1791695802810,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Bernal Heights",
+      "occupation": "Community events assistant",
+      "bio": "I assist with community events in Bernal Heights. I enjoy small concerts and am interested in how musicians manage ticket sales when they put on a show themselves.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Please remind me at 6:30 p.m. tomorrow to message the couch moving group and confirm the parking spot."
+        ]
+      },
+      "contact": {
+        "phone": "+1-628-555-0118",
+        "email": "member+sf-0030@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 10,
+      "birth": {
+        "date": "1997-09-12",
+        "localTime": "09:15",
+        "timeZone": "America/Chicago",
+        "city": "Chicago, IL",
+        "latitude": 41.88,
+        "longitude": -87.63,
+        "utc": "1997-09-12T14:15:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Libra",
+        "sunLongitude": 169.8509,
+        "ascendantLongitude": 201.719
+      },
+      "detail": {
+        "background": "Isabela, 29, lives near Bernal Heights. Works as Community events assistant. Into going to shows, crypto.",
+        "personality": {
+          "motivation": "Small improvements I can actually see keep me going.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like knowing what we'll do and roughly how long it'll take.",
+            "facetId": "sf-0030:interview:01"
+          },
+          {
+            "question": "What part of crypto draws you in?",
+            "answer": "Lately I've been into how wallet interfaces explain transaction fees.",
+            "facetId": "sf-0030:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Bernal Heights",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0030:f00",
+      "memberId": "sf-0030",
+      "kind": "interest",
+      "value": "going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.76,
+      "validFrom": 1791518400000,
+      "source": "chat",
+      "observedAt": 1791518400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0030:f01",
+      "memberId": "sf-0030",
+      "kind": "interest",
+      "value": "crypto",
+      "tags": [
+        "crypto",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1791518400000,
+      "source": "chat",
+      "observedAt": 1791631620000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0030:f02",
+      "memberId": "sf-0030",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 25-37",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:25-37"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791518400000,
+      "source": "chat",
+      "observedAt": 1791744840000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0030:f03",
+      "memberId": "sf-0030",
+      "kind": "fact",
+      "value": "lives near Bernal Heights",
+      "tags": [
+        "neighborhood",
+        "bernal_heights"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791518400000,
+      "source": "chat",
+      "observedAt": 1791552059999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0030:f04",
+      "memberId": "sf-0030",
+      "kind": "fact",
+      "value": "works as Community events assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791518400000,
+      "source": "chat",
+      "observedAt": 1791665280000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0030:s05",
+      "memberId": "sf-0030",
+      "kind": "availability_pattern",
+      "value": "calendar usually free tue/fri/sat evenings",
+      "tags": [
+        "evening:tue",
+        "evening:fri",
+        "evening:sat"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1781904756879,
+      "source": "google_calendar",
+      "observedAt": 1781904756879,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0030:s06",
+      "memberId": "sf-0030",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:9"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.75,
+      "validFrom": 1784421143584,
+      "source": "google_calendar",
+      "observedAt": 1784421143584,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0030:interview:01",
+      "memberId": "sf-0030",
+      "kind": "trait",
+      "value": "I like knowing what we'll do and roughly how long it'll take.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0030:interview:02",
+      "memberId": "sf-0030",
+      "kind": "interest",
+      "value": "Lately I've been into how wallet interfaces explain transaction fees.",
+      "tags": [
+        "crypto",
+        "wallet_design"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0030:i0",
+      "memberId": "sf-0030",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0030",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Bernal Heights"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0246",
+      "to": "sf-0030",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791518400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0019",
+      "to": "sf-0030",
+      "type": "knows",
+      "strength": 0.26,
+      "explicit": true,
+      "createdAt": 1791518400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0030",
+      "to": "sf-0246",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1791518400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0246",
+      "to": "sf-0030",
+      "type": "vouched_for",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1791518400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0030",
+    "name": "Isabela Solond",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "sf:tech",
+    "routine": {
+      "wake": 9,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        5,
+        6
+      ],
+      "homeArea": "Bernal Heights",
+      "workArea": "Bernal Heights"
+    },
+    "relationships": [
+      {
+        "to": "sf-0019",
+        "type": "friend",
+        "closeness": 0.26
+      },
+      {
+        "to": "sf-0246",
+        "type": "friend",
+        "closeness": 0.74
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "live_music",
+        "hardware",
+        "hiking",
+        "crypto"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.74,
+          "lapsesAt": 1826178466767
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.71,
+          "lapsesAt": 1797508201444
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1795458843153
+        },
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.59,
+          "lapsesAt": 1816269401120
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          25,
+          37
+        ]
+      },
+      "socialEnergy": 0.42196166312834693,
+      "preferredGroupSize": 4,
+      "capacity": 0.821122291123089,
+      "responsiveness": {
+        "latencyMedianMin": 45,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.03603681559117973
+      },
+      "verbosity": 0.42999589596110305,
+      "style": "formal",
+      "flakiness": 0.08683640526053926,
+      "honesty": 0.9322489338577725,
+      "openness": 0.38256652009549974,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "live_music",
+        "hardware",
+        "hiking",
+        "crypto"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Isabela recently moved to Bernal Heights and is still learning which local shows are worth attending. She spends free evenings sketching plans for a small hardware side project and taking short walks near Divisadero Boulevard. She hopes to build a small circle of friends and find a nearby person to date.",
+      "voiceSample": "Please remind me at 6:30 p.m. tomorrow to message the couch moving group and confirm the parking spot."
+    },
+    "personaTexture": {
+      "occupation": "Community events assistant",
+      "routine": "She wakes around 9 a.m., works through the day, and keeps Tuesday, Friday, and Saturday evenings open for shows or errands. She usually goes to bed near 11 p.m.",
+      "availability": "Tuesday, Friday, and Saturday evenings after 7",
+      "voiceSamples": [
+        "Please remind me at 6:30 p.m. tomorrow to message the couch moving group and confirm the parking spot.",
+        "Could you compile a short list of nearby evening shows this month and note which ones start after 7 p.m.?",
+        "Please draft a polite message to a possible hardware collaborator, mentioning my interest in a small sensor project."
+      ],
+      "offers": [
+        "I can help carry small items to a nearby meeting spot.",
+        "I can recommend local shows and quiet streets for short evening walks.",
+        "I can walk partway during a Saturday morning hike."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 10,
+        "interests": [
+          "live_music",
+          "crypto"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791649764446,
+          "lastSyncAt": 1791695802810,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "sf-0030:s05": {
+          "truth": "correct"
+        },
+        "sf-0030:s06": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0030",
+    "trueAge": 29,
+    "birth": {
+      "date": "1997-09-12",
+      "localTime": "09:15",
+      "timeZone": "America/Chicago",
+      "city": "Chicago, IL",
+      "latitude": 41.88,
+      "longitude": -87.63,
+      "utc": "1997-09-12T14:15:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Libra",
+      "sunLongitude": 169.8509,
+      "ascendantLongitude": 201.719
+    }
+  },
+  "dating": {
+    "memberId": "sf-0030",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:bernal_heights",
+    "maxMiles": 5,
+    "goal": "unsure",
+    "free": [
+      "thu_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:25-37"
+    ],
+    "interests": [
+      "crypto",
+      "live_music"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0030/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65450,
+      "sha256": "b68b3c3d1b510262408f28edd4643b6e295a0f8fb8902757b7cc08883dcf6619"
+    },
+    {
+      "path": "../images/sf-0030/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 86858,
+      "sha256": "a094e3e75c3dad07199bfbc288410f39b25e980c1f8ff1217da81016d30591e7"
+    },
+    {
+      "path": "../images/sf-0030/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 93833,
+      "sha256": "f4e9199eaa317426b8bbb9e8c0d8d5120debcd4d96bfa535d9fd35a8e63be97c"
+    }
+  ]
+}

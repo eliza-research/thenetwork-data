@@ -1,0 +1,453 @@
+{
+  "synthetic": true,
+  "id": "ny-0110",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0110",
+    "name": "Ari Rosesco",
+    "homeCity": "nyc",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional",
+        "events"
+      ],
+      "quietHours": [
+        21,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0196",
+    "joinedAt": 1789178400000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "they/them",
+      "neighborhood": "Tribeca",
+      "borough": "Manhattan",
+      "bio": "I'm trying to get to know people outside my usual circle in Tribeca. I like hearing how someone ended up doing what they do, especially the odd jobs along the way.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-917-555-0182",
+        "email": "member+ny-0110@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 2,
+      "birth": {
+        "date": "1996-12-11",
+        "localTime": "19:16",
+        "timeZone": "America/Los_Angeles",
+        "city": "Los Angeles, CA",
+        "latitude": 34.05,
+        "longitude": -118.24,
+        "utc": "1996-12-12T03:16:00Z",
+        "sunSign": "Sagittarius",
+        "risingSign": "Cancer",
+        "sunLongitude": 260.3794,
+        "ascendantLongitude": 115.0533
+      },
+      "detail": {
+        "background": "Ari, 29, in New York City.",
+        "personality": {
+          "motivation": "I like a plan that leaves room for a detour.",
+          "firstImpression": "I tend to offer someone a seat before I do anything else."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Tribeca",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10013"
+  },
+  "facets": [],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0110:i0",
+      "memberId": "ny-0110",
+      "objective": "grow my network a bit",
+      "category": "professional",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790042400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0110",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Tribeca",
+        "Greenpoint"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0196",
+      "to": "ny-0110",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789178400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0086",
+      "to": "ny-0110",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1789178400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0110",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789178400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0101",
+      "to": "ny-0110",
+      "type": "knows",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1791615600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0110",
+      "to": "ny-0196",
+      "type": "knows",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1789178400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0110",
+      "to": "ny-0208",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1789178400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0110",
+      "to": "ny-0227",
+      "type": "knows",
+      "strength": 0.27,
+      "explicit": true,
+      "createdAt": 1789178400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0110",
+      "to": "ny-0232",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1789178400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0196",
+      "to": "ny-0110",
+      "type": "vouched_for",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1789178400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0110",
+    "name": "Ari Rosesco",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "nonbinary",
+    "community": "nyc:family",
+    "workplace": {
+      "id": "wp-nyc-18",
+      "descriptor": "a 35-person yoga and pilates studio in Greenpoint"
+    },
+    "routine": {
+      "wake": 5,
+      "sleep": 21,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        6
+      ],
+      "homeArea": "Tribeca",
+      "workArea": "Greenpoint"
+    },
+    "relationships": [
+      {
+        "to": "ny-0086",
+        "type": "coworker",
+        "closeness": 0.68
+      },
+      {
+        "to": "ny-0100",
+        "type": "friend",
+        "closeness": 0.7
+      },
+      {
+        "to": "ny-0101",
+        "type": "friend",
+        "closeness": 0.95
+      },
+      {
+        "to": "ny-0196",
+        "type": "friend",
+        "closeness": 0.85
+      },
+      {
+        "to": "ny-0208",
+        "type": "coworker",
+        "closeness": 0.71
+      },
+      {
+        "to": "ny-0227",
+        "type": "friend",
+        "closeness": 0.27
+      },
+      {
+        "to": "ny-0232",
+        "type": "friend",
+        "closeness": 0.45
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "hardware",
+        "dogs",
+        "rock_music",
+        "basketball",
+        "parenting"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.58,
+          "lapsesAt": 1842618071749
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.46,
+          "lapsesAt": 1828539168940
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man",
+          "woman"
+        ],
+        "ageRange": [
+          23,
+          38
+        ]
+      },
+      "socialEnergy": 0.41583074227802674,
+      "preferredGroupSize": 3,
+      "capacity": 0.08227182689217741,
+      "responsiveness": {
+        "latencyMedianMin": 137,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.2695588152272738
+      },
+      "verbosity": 0.28039646088914166,
+      "style": "warm",
+      "flakiness": 0.116904587301358,
+      "honesty": 0.8597766215796582,
+      "openness": 0.31527026389300555,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hardware",
+        "dogs",
+        "rock_music",
+        "basketball",
+        "parenting"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1790042400000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1789869600000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Ari works at a 35-person yoga and pilates studio in Greenpoint, usually handling check-ins and class reminders. They juggle two young kids in Tribeca and keep a hardware idea in a shoebox on the fire escape. On the best days, a Saturday evening ends with a quick pickup game near Gantry Plaza.",
+      "voiceSample": "Hey, could you help me pick a calm Saturday plan?"
+    },
+    "personaTexture": {
+      "occupation": "Front-of-house assistant",
+      "routine": "Wakes around 5, gets the kids moving, works studio mornings, and lights out by 9. Saturday evening is the main free block.",
+      "availability": "Saturday evenings",
+      "voiceSamples": [
+        "Hey, could you help me pick a calm Saturday plan?",
+        "Remind me to sketch the tiny tracker before bed, please.",
+        "Can you find a friendly pickup ball night nearby?"
+      ],
+      "offers": [
+        "I can listen to a quick parenting vent.",
+        "I’ll walk your dog if you need a break.",
+        "I can cheer you on at pickup ball."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 2,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0110",
+    "trueAge": 29,
+    "birth": {
+      "date": "1996-12-11",
+      "localTime": "19:16",
+      "timeZone": "America/Los_Angeles",
+      "city": "Los Angeles, CA",
+      "latitude": 34.05,
+      "longitude": -118.24,
+      "utc": "1996-12-12T03:16:00Z",
+      "sunSign": "Sagittarius",
+      "risingSign": "Cancer",
+      "sunLongitude": 260.3794,
+      "ascendantLongitude": 115.0533
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0110/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 63352,
+      "sha256": "9564e6808ab109a6df8d6d0dff30f20724dc6f2d2eab37680b1120506e8b341c"
+    },
+    {
+      "path": "../images/ny-0110/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 74782,
+      "sha256": "48c3caec7ab8a57e84360b3415aae466777f3edfc012b063d7faee16ddc11ddf"
+    },
+    {
+      "path": "../images/ny-0110/03.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 82590,
+      "sha256": "bcb76398d945df428cd644d022d3f2cb9538ef28e65f22ab76782dd0d495408e"
+    },
+    {
+      "path": "../images/ny-0110/04.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 74755,
+      "sha256": "949fb262e50a50a1d3ce40ad66ee086f647849eb9af705e64afd66d0c565e715"
+    }
+  ]
+}

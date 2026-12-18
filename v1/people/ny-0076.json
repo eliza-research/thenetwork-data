@@ -1,0 +1,880 @@
+{
+  "synthetic": true,
+  "id": "ny-0076",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0076",
+    "name": "Mauricio Iloith",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0112",
+    "joinedAt": 1775811600000,
+    "age": 19,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1783526469836,
+        "lastSyncAt": 1791735131959,
+        "observations": 2
+      },
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790371932141,
+        "lastSyncAt": 1791769132247,
+        "observations": 2
+      },
+      {
+        "source": "eventbrite",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1777490331161,
+        "lastSyncAt": 1791718157617,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Hell's Kitchen",
+      "borough": "Manhattan",
+      "occupation": "music library assistant",
+      "bio": "I live in Hell's Kitchen and love digging through old records. Every week I choose a jazz recording from a year I don't know well and look for a live version.",
+      "bioSource": "member",
+      "voice": {
+        "style": "non-native English",
+        "samples": [
+          "Can you help me choose a jazz album for a quiet evening? Piano is good, but not too sleepy.",
+          "I have Wednesday free. Maybe suggest an easy walk where I can see some dogs?",
+          "Can you help me write a friendly message to someone who also likes live music?"
+        ]
+      },
+      "routine": "He is usually up around 6 in the morning and goes to sleep near 10. He keeps a regular week and is generally free on Wednesday, Thursday, and Saturday evenings.",
+      "availability": "Wednesday, Thursday, and Saturday evenings",
+      "contact": {
+        "phone": "+1-646-555-0174",
+        "email": "member+ny-0076@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 94,
+      "birth": {
+        "date": "2007-05-29",
+        "localTime": "22:49",
+        "timeZone": "America/Los_Angeles",
+        "city": "Los Angeles, CA",
+        "latitude": 34.05,
+        "longitude": -118.24,
+        "utc": "2007-05-30T05:49:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Capricorn",
+        "sunLongitude": 68.4651,
+        "ascendantLongitude": 288.8828
+      },
+      "detail": {
+        "background": "Mauricio Iloith is 19 and lives in Hell’s Kitchen, where he likes having familiar streets and a steady routine. He plays piano, enjoys jazz and live shows, and often pauses to say hello to dogs on his walks.",
+        "personality": {
+          "motivation": "Every new subject sends me down two or three side paths.",
+          "firstImpression": "I can sound quite serious at first, especially when I'm sorting out the details."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I get to know people best when we have a repeating plan.",
+            "facetId": "ny-0076:interview:01"
+          },
+          {
+            "question": "What part of jazz draws you in?",
+            "answer": "Lately I've been into jazz trios that trade the melody between instruments.",
+            "facetId": "ny-0076:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Hell's Kitchen",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10019"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0076:f00",
+      "memberId": "ny-0076",
+      "kind": "interest",
+      "value": "going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1775811600000,
+      "source": "chat",
+      "observedAt": 1775811600000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0076:f01",
+      "memberId": "ny-0076",
+      "kind": "interest",
+      "value": "jazz",
+      "tags": [
+        "jazz",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1775811600000,
+      "source": "chat",
+      "observedAt": 1781736336000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0076:f02",
+      "memberId": "ny-0076",
+      "kind": "interest",
+      "value": "dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.94,
+      "validFrom": 1775811600000,
+      "source": "chat",
+      "observedAt": 1787661072000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0076:f03",
+      "memberId": "ny-0076",
+      "kind": "skill",
+      "value": "plays piano",
+      "tags": [
+        "piano",
+        "jazz"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775811600000,
+      "source": "chat",
+      "observedAt": 1777573007999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0076:f04",
+      "memberId": "ny-0076",
+      "kind": "offer",
+      "value": "I can show you a few piano basics.",
+      "tags": [
+        "piano"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775811600000,
+      "source": "chat",
+      "observedAt": 1783497744000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0076:f05",
+      "memberId": "ny-0076",
+      "kind": "offer",
+      "value": "I’d happily go for a walk and look out for dogs.",
+      "tags": [
+        "dogs"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775811600000,
+      "source": "chat",
+      "observedAt": 1789422480000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0076:f06",
+      "memberId": "ny-0076",
+      "kind": "offer",
+      "value": "I can join you for a live show that isn’t at a bar.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775811600000,
+      "source": "chat",
+      "observedAt": 1779334415999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0076:f07",
+      "memberId": "ny-0076",
+      "kind": "boundary",
+      "value": "I prefer not to talk about work.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775811600000,
+      "source": "chat",
+      "observedAt": 1785259151999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0076:f08",
+      "memberId": "ny-0076",
+      "kind": "boundary",
+      "value": "I’d rather meet somewhere that isn’t a bar, and I’m not into heavy drinking.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775811600000,
+      "source": "chat",
+      "observedAt": 1791183888000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0076:f09",
+      "memberId": "ny-0076",
+      "kind": "fact",
+      "value": "lives near Hell's Kitchen",
+      "tags": [
+        "neighborhood",
+        "hell_s_kitchen"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775811600000,
+      "source": "chat",
+      "observedAt": 1781095824000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0076:f10",
+      "memberId": "ny-0076",
+      "kind": "fact",
+      "value": "works as music library assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775811600000,
+      "source": "chat",
+      "observedAt": 1787020560000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0076:f11",
+      "memberId": "ny-0076",
+      "kind": "availability_pattern",
+      "value": "Wednesday, Thursday, and Saturday evenings",
+      "tags": [
+        "evening:wed",
+        "evening:thu",
+        "evening:sat",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775811600000,
+      "source": "chat",
+      "observedAt": 1776932496000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0076:s12",
+      "memberId": "ny-0076",
+      "kind": "interest",
+      "value": "listens to a lot of going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1787485105619,
+      "source": "spotify",
+      "observedAt": 1787485105619,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0076:s13",
+      "memberId": "ny-0076",
+      "kind": "interest",
+      "value": "listens to a lot of jazz",
+      "tags": [
+        "jazz",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1781186174283,
+      "source": "spotify",
+      "observedAt": 1781186174283,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0076:s14",
+      "memberId": "ny-0076",
+      "kind": "availability_pattern",
+      "value": "calendar usually free wed/thu/sat evenings",
+      "tags": [
+        "evening:wed",
+        "evening:thu",
+        "evening:sat"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1789204833477,
+      "source": "google_calendar",
+      "observedAt": 1789204833477,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0076:s15",
+      "memberId": "ny-0076",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:6"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.69,
+      "validFrom": 1780253031305,
+      "source": "google_calendar",
+      "observedAt": 1780253031305,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0076:interview:01",
+      "memberId": "ny-0076",
+      "kind": "trait",
+      "value": "I get to know people best when we have a repeating plan.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0076:interview:02",
+      "memberId": "ny-0076",
+      "kind": "interest",
+      "value": "Lately I've been into jazz trios that trade the melody between instruments.",
+      "tags": [
+        "jazz",
+        "small_ensembles"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0076:i0",
+      "memberId": "ny-0076",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to make a few new friends in the city, ideally by sharing music or exploring a neighborhood together. (format: small_group; tags: friends)",
+      "desiredPeople": "People who enjoy live music, jazz, or relaxed walks",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791536400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0076",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Hell's Kitchen"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0076",
+      "to": "ny-0048",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1779400800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0076",
+      "to": "ny-0178",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0076",
+      "to": "ny-0226",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1778680800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0076",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775811600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0048",
+      "to": "ny-0076",
+      "type": "knows",
+      "strength": 0.97,
+      "explicit": true,
+      "createdAt": 1779400800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0076",
+      "to": "ny-0112",
+      "type": "knows",
+      "strength": 0.67,
+      "explicit": true,
+      "createdAt": 1775811600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0076",
+      "to": "ny-0178",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0076",
+      "to": "ny-0226",
+      "type": "knows",
+      "strength": 0.97,
+      "explicit": true,
+      "createdAt": 1778680800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0076",
+      "to": "ny-0242",
+      "type": "knows",
+      "strength": 0.37,
+      "explicit": true,
+      "createdAt": 1778025600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0076",
+      "to": "ny-0048",
+      "type": "vouched_for",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1779400800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0076",
+      "to": "ny-0178",
+      "type": "vouched_for",
+      "strength": 0.94,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0076",
+      "to": "ny-0226",
+      "type": "vouched_for",
+      "strength": 0.88,
+      "explicit": true,
+      "createdAt": 1778680800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0076",
+      "type": "vouched_for",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1775811600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0076",
+    "name": "Mauricio Iloith",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "nyc:music",
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        4,
+        6
+      ],
+      "homeArea": "Hell's Kitchen",
+      "workArea": "Hell's Kitchen"
+    },
+    "relationships": [
+      {
+        "to": "ny-0048",
+        "type": "friend",
+        "closeness": 0.97
+      },
+      {
+        "to": "ny-0112",
+        "type": "friend",
+        "closeness": 0.67
+      },
+      {
+        "to": "ny-0178",
+        "type": "friend",
+        "closeness": 0.71
+      },
+      {
+        "to": "ny-0226",
+        "type": "friend",
+        "closeness": 0.97
+      },
+      {
+        "to": "ny-0242",
+        "type": "friend",
+        "closeness": 0.37
+      }
+    ],
+    "hidden": {
+      "trueAge": 19,
+      "interests": [
+        "live_music",
+        "jazz",
+        "dogs"
+      ],
+      "skills": [
+        "piano"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.6,
+          "lapsesAt": 1830976662755
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work",
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          18,
+          24
+        ]
+      },
+      "socialEnergy": 0.3932816849147157,
+      "preferredGroupSize": 3,
+      "capacity": 0.6056749655661742,
+      "responsiveness": {
+        "latencyMedianMin": 33,
+        "latencySigma": 1,
+        "ignoreProb": 0.11413913413336109
+      },
+      "verbosity": 0.41581476085897173,
+      "style": "non-native English",
+      "flakiness": 0.06487032102241148,
+      "honesty": 0.904809114348609,
+      "openness": 0.344343621083008,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "live_music",
+        "jazz",
+        "dogs"
+      ],
+      "statedSkills": [
+        "piano"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1775984400000
+        }
+      ],
+      "claimedAge": 19,
+      "bio": "Mauricio Iloith is 19 and lives in Hell’s Kitchen, where he likes having familiar streets and a steady routine. He plays piano, enjoys jazz and live shows, and often pauses to say hello to dogs on his walks.",
+      "voiceSample": "Can you help me choose a jazz album for a quiet evening? Piano is good, but not too sleepy."
+    },
+    "personaTexture": {
+      "occupation": "music library assistant",
+      "routine": "He is usually up around 6 in the morning and goes to sleep near 10. He keeps a regular week and is generally free on Wednesday, Thursday, and Saturday evenings.",
+      "availability": "Wednesday, Thursday, and Saturday evenings",
+      "voiceSamples": [
+        "Can you help me choose a jazz album for a quiet evening? Piano is good, but not too sleepy.",
+        "I have Wednesday free. Maybe suggest an easy walk where I can see some dogs?",
+        "Can you help me write a friendly message to someone who also likes live music?"
+      ],
+      "offers": [
+        "I can show you a few piano basics.",
+        "I’d happily go for a walk and look out for dogs.",
+        "I can join you for a live show that isn’t at a bar."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 94,
+        "interests": [
+          "live_music",
+          "jazz",
+          "dogs"
+        ],
+        "skills": [
+          "piano"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1783526469836,
+          "lastSyncAt": 1791735131959,
+          "observations": 2
+        },
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790371932141,
+          "lastSyncAt": 1791769132247,
+          "observations": 2
+        },
+        {
+          "source": "eventbrite",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1777490331161,
+          "lastSyncAt": 1791718157617,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "ny-0076:s12": {
+          "truth": "correct"
+        },
+        "ny-0076:s13": {
+          "truth": "correct"
+        },
+        "ny-0076:s14": {
+          "truth": "correct"
+        },
+        "ny-0076:s15": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0076",
+    "trueAge": 19,
+    "birth": {
+      "date": "2007-05-29",
+      "localTime": "22:49",
+      "timeZone": "America/Los_Angeles",
+      "city": "Los Angeles, CA",
+      "latitude": 34.05,
+      "longitude": -118.24,
+      "utc": "2007-05-30T05:49:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Capricorn",
+      "sunLongitude": 68.4651,
+      "ascendantLongitude": 288.8828
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0076/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65702,
+      "sha256": "c35bb62fb4d0130227d33006c783da416932982a423332e6b15d3e7f853c1a73"
+    },
+    {
+      "path": "../images/ny-0076/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 62478,
+      "sha256": "03624557c02fb108be148190974163e8a46ee8f1ee43bb5575d48bffbb54fbb6"
+    }
+  ]
+}

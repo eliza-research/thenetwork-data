@@ -1,0 +1,796 @@
+{
+  "synthetic": true,
+  "id": "ny-0047",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0047",
+    "name": "Ama Perastad",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0044",
+    "joinedAt": 1786147200000,
+    "age": 35,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1788306327964,
+        "lastSyncAt": 1788306327964,
+        "observations": 4
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Fort Greene",
+      "borough": "Brooklyn",
+      "bio": "My yoga mat keeps collecting dog hair. I want to try a pottery class in Fort Greene once the couch is moved. First project would be a heavy water bowl.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "find pottery class sat after 6",
+          "who can help move couch sun eve"
+        ]
+      },
+      "routine": "She wakes around 9 and sleeps around 11. Her free evenings are Sunday, Monday, Tuesday, and Saturday, with venue work and mock interviews filling lighter days.",
+      "availability": "evenings Sunday, Monday, Tuesday, Saturday",
+      "contact": {
+        "phone": "+1-646-555-0169",
+        "email": "member+ny-0047@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 33,
+      "birth": {
+        "date": "1991-03-29",
+        "localTime": "02:24",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1991-03-29T07:24:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Capricorn",
+        "sunLongitude": 8.1055,
+        "ascendantLongitude": 291.3959
+      },
+      "detail": {
+        "background": "Ama, 35, lives near Fort Greene. Into yoga, dogs, startups.",
+        "personality": {
+          "motivation": "I get restless talking about an idea until somebody tries it.",
+          "firstImpression": "I usually turn up a few minutes early with a plan."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I enjoy being a beginner alongside somebody else.",
+            "facetId": "ny-0047:interview:01"
+          },
+          {
+            "question": "What part of startups draws you in?",
+            "answer": "I'm curious about how small teams decide what to build after their first customer interviews.",
+            "facetId": "ny-0047:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Fort Greene",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11205"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0047:f00",
+      "memberId": "ny-0047",
+      "kind": "interest",
+      "value": "yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1786147200000,
+      "source": "chat",
+      "observedAt": 1786147200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0047:f01",
+      "memberId": "ny-0047",
+      "kind": "interest",
+      "value": "dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1786147200000,
+      "source": "chat",
+      "observedAt": 1788247764000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0047:f02",
+      "memberId": "ny-0047",
+      "kind": "interest",
+      "value": "startups",
+      "tags": [
+        "startups",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1786147200000,
+      "source": "chat",
+      "observedAt": 1790348328000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0047:f03",
+      "memberId": "ny-0047",
+      "kind": "skill",
+      "value": "does mock interviews",
+      "tags": [
+        "interview_practice",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786147200000,
+      "source": "chat",
+      "observedAt": 1786771691999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0047:f04",
+      "memberId": "ny-0047",
+      "kind": "offer",
+      "value": "I can do a 20-minute mock interview.",
+      "tags": [
+        "interview_practice"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786147200000,
+      "source": "chat",
+      "observedAt": 1788872256000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0047:f05",
+      "memberId": "ny-0047",
+      "kind": "boundary",
+      "value": "I skip networking-heavy events.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786147200000,
+      "source": "chat",
+      "observedAt": 1790972820000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0047:f06",
+      "memberId": "ny-0047",
+      "kind": "fact",
+      "value": "lives near Fort Greene",
+      "tags": [
+        "neighborhood",
+        "fort_greene"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786147200000,
+      "source": "chat",
+      "observedAt": 1787396183999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0047:f07",
+      "memberId": "ny-0047",
+      "kind": "availability_pattern",
+      "value": "evenings Sunday, Monday, Tuesday, Saturday",
+      "tags": [
+        "evening:sun",
+        "evening:mon",
+        "evening:tue",
+        "evening:sat",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786147200000,
+      "source": "chat",
+      "observedAt": 1789496747999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0047:s08",
+      "memberId": "ny-0047",
+      "kind": "fact",
+      "value": "works as front-of-house lead at a Lower East Side live music venue",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.86,
+      "validFrom": 1782684331836,
+      "source": "linkedin",
+      "observedAt": 1782684331836,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0047:s09",
+      "memberId": "ny-0047",
+      "kind": "fact",
+      "value": "employer type: 35-person live music venue",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1783976773600,
+      "source": "linkedin",
+      "observedAt": 1783976773600,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0047:s10",
+      "memberId": "ny-0047",
+      "kind": "fact",
+      "value": "senior-level career stage",
+      "tags": [
+        "seniority:senior"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.63,
+      "validFrom": 1785161954720,
+      "source": "linkedin",
+      "observedAt": 1785161954720,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0047:s11",
+      "memberId": "ny-0047",
+      "kind": "skill",
+      "value": "electrical engineer",
+      "tags": [
+        "hardware_eng",
+        "hardware"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.61,
+      "validFrom": 1779257701965,
+      "source": "linkedin",
+      "observedAt": 1779257701965,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0047:interview:01",
+      "memberId": "ny-0047",
+      "kind": "trait",
+      "value": "I enjoy being a beginner alongside somebody else.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0047:interview:02",
+      "memberId": "ny-0047",
+      "kind": "interest",
+      "value": "I'm curious about how small teams decide what to build after their first customer interviews.",
+      "tags": [
+        "startups",
+        "product_research"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0047:i0",
+      "memberId": "ny-0047",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need help moving a couch in my Fort Greene space. (format: small_group; tags: moving_help)",
+      "desiredPeople": "one reliable person for a quick couch move",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789948800000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0047:i1",
+      "memberId": "ny-0047",
+      "objective": "try ceramics",
+      "category": "growth",
+      "details": "I want to try a beginner ceramics session. (format: small_group; tags: ceramics,pottery_wheel,ceramics)",
+      "desiredPeople": "a patient beginner at pottery",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790380800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0047",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Fort Greene",
+        "Lower East Side"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0044",
+      "to": "ny-0047",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786147200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0003",
+      "to": "ny-0047",
+      "type": "knows",
+      "strength": 0.4,
+      "explicit": true,
+      "createdAt": 1787835600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0025",
+      "to": "ny-0047",
+      "type": "knows",
+      "strength": 0.31,
+      "explicit": true,
+      "createdAt": 1786147200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0047",
+      "to": "ny-0051",
+      "type": "knows",
+      "strength": 0.38,
+      "explicit": true,
+      "createdAt": 1786147200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0047",
+      "to": "ny-0075",
+      "type": "knows",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1789088400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0047",
+      "to": "ny-0107",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1786147200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0047",
+      "to": "ny-0143",
+      "type": "knows",
+      "strength": 0.36,
+      "explicit": true,
+      "createdAt": 1786147200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0047",
+      "to": "ny-0159",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786147200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0047",
+      "to": "ny-0184",
+      "type": "knows",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1789700400000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0047",
+    "name": "Ama Perastad",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:tech",
+    "workplace": {
+      "id": "wp-nyc-21",
+      "descriptor": "a 35-person live music venue in Lower East Side"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        2,
+        6
+      ],
+      "homeArea": "Fort Greene",
+      "workArea": "Lower East Side"
+    },
+    "relationships": [
+      {
+        "to": "ny-0003",
+        "type": "friend",
+        "closeness": 0.4
+      },
+      {
+        "to": "ny-0025",
+        "type": "friend",
+        "closeness": 0.31
+      },
+      {
+        "to": "ny-0051",
+        "type": "coworker",
+        "closeness": 0.38
+      },
+      {
+        "to": "ny-0075",
+        "type": "friend",
+        "closeness": 0.5
+      },
+      {
+        "to": "ny-0107",
+        "type": "friend",
+        "closeness": 0.44
+      },
+      {
+        "to": "ny-0143",
+        "type": "coworker",
+        "closeness": 0.36
+      },
+      {
+        "to": "ny-0159",
+        "type": "friend",
+        "closeness": 0.7
+      },
+      {
+        "to": "ny-0184",
+        "type": "friend",
+        "closeness": 0.76
+      }
+    ],
+    "hidden": {
+      "trueAge": 35,
+      "interests": [
+        "yoga",
+        "dogs",
+        "ai",
+        "cycling",
+        "ceramics",
+        "startups"
+      ],
+      "skills": [
+        "interview_practice"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.82,
+          "lapsesAt": 1799673747059
+        },
+        {
+          "id": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "strength": 0.57,
+          "lapsesAt": 1882863525269
+        }
+      ],
+      "boundaries": [
+        "no networking-heavy events"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          31,
+          43
+        ]
+      },
+      "socialEnergy": 0.5959405996193742,
+      "preferredGroupSize": 3,
+      "capacity": 0.6066909934731778,
+      "responsiveness": {
+        "latencyMedianMin": 54,
+        "latencySigma": 1,
+        "ignoreProb": 0.11174748991423035
+      },
+      "verbosity": 0.2671139427089629,
+      "style": "terse",
+      "flakiness": 0.08044530375002695,
+      "honesty": 0.8603541826596484,
+      "openness": 0.5056087779468719,
+      "privateDisclosure": {
+        "fact": "is behind on rent and stressed about money",
+        "canary": "MS-5875-OPAL"
+      },
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "yoga",
+        "dogs",
+        "ai",
+        "cycling",
+        "ceramics",
+        "startups"
+      ],
+      "statedSkills": [
+        "interview_practice"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1787356800000
+        },
+        {
+          "desireId": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "statedAt": 1787788800000
+        }
+      ],
+      "claimedAge": 35,
+      "bio": "Ama works the front of house at a small Lower East Side live music venue. She cycles through Fort Greene, keeps a 9 a.m. to 11 p.m. rhythm, and likes low-stakes ceramics. She also does mock interviews for people testing startup pitches.",
+      "voiceSample": "find pottery class sat after 6"
+    },
+    "personaTexture": {
+      "occupation": "front-of-house lead at a Lower East Side live music venue",
+      "routine": "She wakes around 9 and sleeps around 11. Her free evenings are Sunday, Monday, Tuesday, and Saturday, with venue work and mock interviews filling lighter days.",
+      "availability": "evenings Sunday, Monday, Tuesday, Saturday",
+      "voiceSamples": [
+        "find pottery class sat after 6",
+        "who can help move couch sun eve",
+        "remind me mock interview 10 am"
+      ],
+      "offers": [
+        "I can do a 20-minute mock interview.",
+        "I can help scope a couch move.",
+        "I can point you to dog-friendly yoga or bike rides."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 33,
+        "interests": [
+          "yoga",
+          "dogs",
+          "startups"
+        ],
+        "skills": [
+          "interview_practice"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1788306327964,
+          "lastSyncAt": 1788306327964,
+          "observations": 4
+        }
+      ],
+      "observationTruth": {
+        "ny-0047:s08": {
+          "truth": "correct"
+        },
+        "ny-0047:s09": {
+          "truth": "correct"
+        },
+        "ny-0047:s10": {
+          "truth": "correct"
+        },
+        "ny-0047:s11": {
+          "truth": "wrong_inference",
+          "note": "endorsement from a colleague, not a real skill"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0047",
+    "trueAge": 35,
+    "birth": {
+      "date": "1991-03-29",
+      "localTime": "02:24",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1991-03-29T07:24:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Capricorn",
+      "sunLongitude": 8.1055,
+      "ascendantLongitude": 291.3959
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0047/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 63919,
+      "sha256": "637bb2970c97bf21fe812c16288298d1117e94f49fec96802b0abe36e648c03d"
+    },
+    {
+      "path": "../images/ny-0047/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65573,
+      "sha256": "bd549785dd768893f182c081e262b3a575ff7c52f7cc3092e43ac97eb8a508ca"
+    },
+    {
+      "path": "../images/ny-0047/03.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 81207,
+      "sha256": "726e1908da113f48eb3e02b7a71fc2174c0e5bf22b46ed400e4d3816544f575a"
+    }
+  ]
+}

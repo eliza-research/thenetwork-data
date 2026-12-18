@@ -1,0 +1,751 @@
+{
+  "synthetic": true,
+  "id": "ny-0152",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0152",
+    "name": "Kofi Dalenko",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0241",
+    "joinedAt": 1782655200000,
+    "age": 18,
+    "unansweredProactive": 1,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789704602371,
+        "lastSyncAt": 1789704602371,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Red Hook",
+      "borough": "Brooklyn",
+      "occupation": "freelance product designer",
+      "bio": "Freelance product design in Red Hook. Basketball or pickleball depending on the court. I stretch to jazz and keep wondering why so many gym bags have a pocket too small for keys.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "plan couch move. sun 6. 2 ppl.",
+          "draft msg. couch. small group."
+        ]
+      },
+      "routine": "Wakes around 9, works design tasks during the day, sleeps around 12, and only takes on evening plans Sun/Mon/Wed/Fri.",
+      "availability": "Sun/Mon/Wed/Fri evenings; weeknights end by 9",
+      "contact": {
+        "phone": "+1-917-555-0190",
+        "email": "member+ny-0152@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 15,
+      "birth": {
+        "date": "2008-04-25",
+        "localTime": "21:40",
+        "timeZone": "America/New_York",
+        "city": "Atlanta, GA",
+        "latitude": 33.75,
+        "longitude": -84.39,
+        "utc": "2008-04-26T01:40:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Scorpio",
+        "sunLongitude": 36.2012,
+        "ascendantLongitude": 234.2408
+      },
+      "detail": {
+        "background": "Kofi, 18, lives near Red Hook. Works as freelance product designer. Into pickleball, natural wine, pickup basketball.",
+        "personality": {
+          "motivation": "I love finding one small thing worth doing slowly.",
+          "firstImpression": "I usually start with one question and stay with the answer for a while."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "Coming back to the same place each week helps me settle in.",
+            "facetId": "ny-0152:interview:01"
+          },
+          {
+            "question": "What part of jazz draws you in?",
+            "answer": "I especially like jazz trios that trade the melody between instruments.",
+            "facetId": "ny-0152:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Red Hook",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11231"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0152:f00",
+      "memberId": "ny-0152",
+      "kind": "interest",
+      "value": "pickleball",
+      "tags": [
+        "pickleball",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1782655200000,
+      "source": "chat",
+      "observedAt": 1782655200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0152:f01",
+      "memberId": "ny-0152",
+      "kind": "interest",
+      "value": "natural wine",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.71,
+      "validFrom": 1782655200000,
+      "source": "chat",
+      "observedAt": 1786047804000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0152:f02",
+      "memberId": "ny-0152",
+      "kind": "interest",
+      "value": "pickup basketball",
+      "tags": [
+        "basketball",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.77,
+      "validFrom": 1782655200000,
+      "source": "chat",
+      "observedAt": 1789440408000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0152:f03",
+      "memberId": "ny-0152",
+      "kind": "interest",
+      "value": "yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.7,
+      "validFrom": 1782655200000,
+      "source": "chat",
+      "observedAt": 1783663811999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0152:f04",
+      "memberId": "ny-0152",
+      "kind": "interest",
+      "value": "jazz",
+      "tags": [
+        "jazz",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1782655200000,
+      "source": "chat",
+      "observedAt": 1787056416000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0152:f05",
+      "memberId": "ny-0152",
+      "kind": "skill",
+      "value": "plays piano",
+      "tags": [
+        "piano",
+        "jazz"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782655200000,
+      "source": "chat",
+      "observedAt": 1790449020000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0152:f06",
+      "memberId": "ny-0152",
+      "kind": "offer",
+      "value": "I can do a quick product-design sanity check.",
+      "tags": [
+        "design"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782655200000,
+      "source": "chat",
+      "observedAt": 1784672423999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0152:f07",
+      "memberId": "ny-0152",
+      "kind": "boundary",
+      "value": "I prefer groups over one-on-one with strangers.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782655200000,
+      "source": "chat",
+      "observedAt": 1788065027999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0152:f08",
+      "memberId": "ny-0152",
+      "kind": "fact",
+      "value": "lives near Red Hook",
+      "tags": [
+        "neighborhood",
+        "red_hook"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782655200000,
+      "source": "chat",
+      "observedAt": 1791457632000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0152:f09",
+      "memberId": "ny-0152",
+      "kind": "fact",
+      "value": "works as freelance product designer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782655200000,
+      "source": "chat",
+      "observedAt": 1785681036000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0152:f10",
+      "memberId": "ny-0152",
+      "kind": "availability_pattern",
+      "value": "Sun/Mon/Wed/Fri evenings; weeknights end by 9",
+      "tags": [
+        "evening:sun",
+        "evening:mon",
+        "evening:wed",
+        "evening:fri",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782655200000,
+      "source": "chat",
+      "observedAt": 1789073640000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0152:s11",
+      "memberId": "ny-0152",
+      "kind": "fact",
+      "value": "works as freelance product designer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.81,
+      "validFrom": 1787294959452,
+      "source": "linkedin",
+      "observedAt": 1787294959452,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0152:s12",
+      "memberId": "ny-0152",
+      "kind": "fact",
+      "value": "employer type: tech startup",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.89,
+      "validFrom": 1781304969818,
+      "source": "linkedin",
+      "observedAt": 1781304969818,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0152:s13",
+      "memberId": "ny-0152",
+      "kind": "fact",
+      "value": "junior-level career stage",
+      "tags": [
+        "seniority:junior"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.79,
+      "validFrom": 1774212663065,
+      "source": "linkedin",
+      "observedAt": 1774212663065,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0152:interview:01",
+      "memberId": "ny-0152",
+      "kind": "trait",
+      "value": "Coming back to the same place each week helps me settle in.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0152:interview:02",
+      "memberId": "ny-0152",
+      "kind": "interest",
+      "value": "I especially like jazz trios that trade the melody between instruments.",
+      "tags": [
+        "jazz",
+        "small_ensembles"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0152:i0",
+      "memberId": "ny-0152",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need help moving a couch in Red Hook, ideally within the next week, with a small group of calm, dependable people. (format: small_group; tags: moving_help)",
+      "desiredPeople": "a small, dependable group of neighbors or acquaintance-level friends for a couch move",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1786111200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0152",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Red Hook",
+        "Financial District"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0241",
+      "to": "ny-0152",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782655200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0066",
+      "to": "ny-0152",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1782846000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0093",
+      "to": "ny-0152",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1791712800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0152",
+      "to": "ny-0219",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1782655200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0152",
+      "to": "ny-0241",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1782655200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0241",
+      "to": "ny-0152",
+      "type": "vouched_for",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1782655200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0152",
+    "name": "Kofi Dalenko",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "man",
+    "community": "nyc:sports_games",
+    "routine": {
+      "wake": 9,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "homeArea": "Red Hook",
+      "workArea": "Financial District"
+    },
+    "relationships": [
+      {
+        "to": "ny-0066",
+        "type": "friend",
+        "closeness": 0.45
+      },
+      {
+        "to": "ny-0093",
+        "type": "friend",
+        "closeness": 0.82
+      },
+      {
+        "to": "ny-0219",
+        "type": "friend",
+        "closeness": 0.49
+      },
+      {
+        "to": "ny-0241",
+        "type": "friend",
+        "closeness": 0.41
+      }
+    ],
+    "hidden": {
+      "trueAge": 18,
+      "interests": [
+        "pickleball",
+        "wine",
+        "basketball",
+        "yoga",
+        "jazz"
+      ],
+      "skills": [
+        "piano",
+        "design"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.52,
+          "lapsesAt": 1786645499088
+        }
+      ],
+      "boundaries": [
+        "prefers groups over one-on-one with strangers",
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          27
+        ]
+      },
+      "socialEnergy": 0.07167776667354772,
+      "preferredGroupSize": 2,
+      "capacity": 0.3990067686600595,
+      "responsiveness": {
+        "latencyMedianMin": 112,
+        "latencySigma": 1,
+        "ignoreProb": 0.15316715949596868
+      },
+      "verbosity": 0.3578818695596157,
+      "style": "terse",
+      "flakiness": 0.06819995766383288,
+      "honesty": 0.8512617946951649,
+      "openness": 0.6529282869150765,
+      "privateDisclosure": {
+        "fact": "is in early recovery from alcohol and avoids bars",
+        "canary": "DR-2693-BRAMBLE"
+      },
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "pickleball",
+        "wine",
+        "basketball",
+        "yoga",
+        "jazz"
+      ],
+      "statedSkills": [
+        "piano",
+        "design"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1783519200000
+        }
+      ],
+      "claimedAge": 18,
+      "bio": "Kofi is an 18-year-old freelance product designer in Red Hook who fills low-key evenings with piano, yoga, and natural-wine notes. He keeps his social world to tiny groups and usually shows up to pickup basketball at Red Hook Park when the court isn’t crowded.",
+      "voiceSample": "plan couch move. sun 6. 2 ppl."
+    },
+    "personaTexture": {
+      "occupation": "freelance product designer",
+      "routine": "Wakes around 9, works design tasks during the day, sleeps around 12, and only takes on evening plans Sun/Mon/Wed/Fri.",
+      "availability": "Sun/Mon/Wed/Fri evenings; weeknights end by 9",
+      "voiceSamples": [
+        "plan couch move. sun 6. 2 ppl.",
+        "draft msg. couch. small group.",
+        "pickup hoops. wed 6. max 4"
+      ],
+      "offers": [
+        "I can do a quick product-design sanity check.",
+        "I can join a tiny pickup game if a small group needs one more.",
+        "I can help plan a low-pressure couch move."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 15,
+        "interests": [
+          "pickleball",
+          "wine",
+          "basketball",
+          "yoga",
+          "jazz"
+        ],
+        "skills": [
+          "piano"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789704602371,
+          "lastSyncAt": 1789704602371,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "ny-0152:s11": {
+          "truth": "correct"
+        },
+        "ny-0152:s12": {
+          "truth": "correct"
+        },
+        "ny-0152:s13": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0152",
+    "trueAge": 18,
+    "birth": {
+      "date": "2008-04-25",
+      "localTime": "21:40",
+      "timeZone": "America/New_York",
+      "city": "Atlanta, GA",
+      "latitude": 33.75,
+      "longitude": -84.39,
+      "utc": "2008-04-26T01:40:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Scorpio",
+      "sunLongitude": 36.2012,
+      "ascendantLongitude": 234.2408
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0152/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65855,
+      "sha256": "eadb13e82193aac5bc339158d64cbaefd28d1885a1984e8bafb9a6a94656f130"
+    },
+    {
+      "path": "../images/ny-0152/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59154,
+      "sha256": "47a5afc6065bab17eae7ccac7a7b90243c37c72e34c1fc38e7dcc4d5f62bb491"
+    },
+    {
+      "path": "../images/ny-0152/03.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 77602,
+      "sha256": "6b19849698f90ceebfc6ecfae956fa37b7ea5e0a71ff4346cb5d2e18a5c13c0f"
+    }
+  ]
+}

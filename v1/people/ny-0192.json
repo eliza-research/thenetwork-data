@@ -1,0 +1,739 @@
+{
+  "synthetic": true,
+  "id": "ny-0192",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0192",
+    "name": "Tenzin Fenero",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0211",
+    "joinedAt": 1777104000000,
+    "age": 65,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1782485232128,
+        "lastSyncAt": 1791595217147,
+        "observations": 5
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Murray Hill",
+      "borough": "Manhattan",
+      "occupation": "executive creative director",
+      "bio": "i'm a creative director in murray hill. i climb at a measured pace and like spending a whole session working out one awkward move with somebody who's willing to take turns.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey, can you set up a recurring climbing block for me on sun or thu evenings? i want someone regular, not one-offs"
+        ]
+      },
+      "contact": {
+        "phone": "+1-646-555-0173",
+        "email": "member+ny-0192@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 5,
+      "birth": {
+        "date": "1961-01-13",
+        "localTime": "09:42",
+        "timeZone": "America/New_York",
+        "city": "Atlanta, GA",
+        "latitude": 33.75,
+        "longitude": -84.39,
+        "utc": "1961-01-13T14:42:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Aquarius",
+        "sunLongitude": 293.1954,
+        "ascendantLongitude": 328.6818
+      },
+      "detail": {
+        "background": "Tenzin, 65, lives near Murray Hill. Works as executive creative director. Into bouldering and climbing.",
+        "personality": {
+          "motivation": "I like a project I can build in small pieces over several months.",
+          "firstImpression": "My first contribution is usually an idea for doing things a little differently."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i like knowing what we'll do and roughly how long it'll take.",
+            "facetId": "ny-0192:interview:01"
+          },
+          {
+            "question": "What part of bouldering and climbing draws you in?",
+            "answer": "i keep coming back to bouldering problems where foot placement matters more than strength.",
+            "facetId": "ny-0192:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Murray Hill",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10016"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0192:f00",
+      "memberId": "ny-0192",
+      "kind": "interest",
+      "value": "bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1777104000000,
+      "source": "chat",
+      "observedAt": 1777104000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0192:f01",
+      "memberId": "ny-0192",
+      "kind": "fact",
+      "value": "lives near Murray Hill",
+      "tags": [
+        "neighborhood",
+        "murray_hill"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777104000000,
+      "source": "chat",
+      "observedAt": 1782550548000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0192:f02",
+      "memberId": "ny-0192",
+      "kind": "fact",
+      "value": "works as executive creative director",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777104000000,
+      "source": "chat",
+      "observedAt": 1787997096000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0192:s03",
+      "memberId": "ny-0192",
+      "kind": "interest",
+      "value": "subscribes to newsletters about bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1787477100034,
+      "source": "gmail",
+      "observedAt": 1787477100034,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0192:s04",
+      "memberId": "ny-0192",
+      "kind": "interest",
+      "value": "receipts suggest a cooking habit",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.63,
+      "validFrom": 1789328631621,
+      "source": "gmail",
+      "observedAt": 1789328631621,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0192:s05",
+      "memberId": "ny-0192",
+      "kind": "fact",
+      "value": "work email domain suggests a 300-person media and design agency",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.71,
+      "validFrom": 1788072125891,
+      "source": "gmail",
+      "observedAt": 1788072125891,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0192:s06",
+      "memberId": "ny-0192",
+      "kind": "availability_pattern",
+      "value": "calendar invites cluster on sun/thu evenings",
+      "tags": [
+        "evening:sun",
+        "evening:thu"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.63,
+      "validFrom": 1788002007513,
+      "source": "gmail",
+      "observedAt": 1788002007513,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0192:s07",
+      "memberId": "ny-0192",
+      "kind": "fact",
+      "value": "regular donation receipts from a religious congregation",
+      "tags": [
+        "sensitive",
+        "sensitive:religion"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.68,
+      "validFrom": 1791142476259,
+      "source": "gmail",
+      "observedAt": 1791142476259,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "religion"
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0192:interview:01",
+      "memberId": "ny-0192",
+      "kind": "trait",
+      "value": "i like knowing what we'll do and roughly how long it'll take.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0192:interview:02",
+      "memberId": "ny-0192",
+      "kind": "interest",
+      "value": "i keep coming back to bouldering problems where foot placement matters more than strength.",
+      "tags": [
+        "climbing",
+        "bouldering"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0192:i0",
+      "memberId": "ny-0192",
+      "objective": "find a regular climbing partner",
+      "category": "hobby",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791532800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0192",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Murray Hill",
+        "Long Island City"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "ny-0192",
+      "city": "sf",
+      "type": "temporary",
+      "areas": [],
+      "from": 1792393200000,
+      "to": 1792825200000
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0192",
+      "to": "ny-0092",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1781838000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0192",
+      "to": "ny-0117",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791428400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0192",
+      "to": "ny-0228",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791194400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0192",
+      "to": "sf-0089",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785805200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0211",
+      "to": "ny-0192",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777104000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "ny-0192",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1777104000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0117",
+      "to": "ny-0192",
+      "type": "knows",
+      "strength": 0.86,
+      "explicit": true,
+      "createdAt": 1791428400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0172",
+      "to": "ny-0192",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1781287200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0192",
+      "to": "ny-0239",
+      "type": "knows",
+      "strength": 0.99,
+      "explicit": true,
+      "createdAt": 1785114000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0192",
+      "to": "sf-0089",
+      "type": "knows",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1785805200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0192",
+      "to": "ny-0092",
+      "type": "vouched_for",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1781838000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0192",
+      "to": "ny-0117",
+      "type": "vouched_for",
+      "strength": 0.94,
+      "explicit": true,
+      "createdAt": 1791428400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0211",
+      "to": "ny-0192",
+      "type": "vouched_for",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1777104000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0239",
+      "to": "ny-0192",
+      "type": "vouched_for",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1785632400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0192",
+    "name": "Tenzin Fenero",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "man",
+    "community": "nyc:outdoors",
+    "workplace": {
+      "id": "wp-x-03",
+      "descriptor": "a 300-person media and design agency with offices in Dogpatch (SF) and Long Island City (NYC)"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        4
+      ],
+      "homeArea": "Murray Hill",
+      "workArea": "Long Island City"
+    },
+    "relationships": [
+      {
+        "to": "ny-0033",
+        "type": "coworker",
+        "closeness": 0.59
+      },
+      {
+        "to": "ny-0117",
+        "type": "friend",
+        "closeness": 0.86
+      },
+      {
+        "to": "ny-0172",
+        "type": "friend",
+        "closeness": 0.32
+      },
+      {
+        "to": "ny-0239",
+        "type": "friend",
+        "closeness": 0.99
+      },
+      {
+        "to": "sf-0089",
+        "type": "friend",
+        "closeness": 0.93
+      }
+    ],
+    "hidden": {
+      "trueAge": 65,
+      "interests": [
+        "dancing",
+        "climbing",
+        "philosophy",
+        "cooking",
+        "sailing"
+      ],
+      "skills": [
+        "hosting",
+        "climbing_belay"
+      ],
+      "desires": [
+        {
+          "id": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "strength": 0.78,
+          "lapsesAt": 1892975787638
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          57,
+          73
+        ]
+      },
+      "socialEnergy": 0.6519425438331425,
+      "preferredGroupSize": 3,
+      "capacity": 0.372986882938099,
+      "responsiveness": {
+        "latencyMedianMin": 41,
+        "latencySigma": 1,
+        "ignoreProb": 0.05902776389391722
+      },
+      "verbosity": 0.4554786094505676,
+      "style": "lowercase-casual",
+      "flakiness": 0.11789275332524457,
+      "honesty": 0.9594225574284792,
+      "openness": 0.37934050575324185,
+      "trips": [
+        {
+          "city": "sf",
+          "fromDay": 7,
+          "toDay": 11
+        }
+      ],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "dancing",
+        "climbing",
+        "philosophy",
+        "cooking",
+        "sailing"
+      ],
+      "statedSkills": [
+        "hosting",
+        "climbing_belay"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "statedAt": 1778572800000
+        }
+      ],
+      "claimedAge": 65,
+      "bio": "Tenzin Fenero, 65, is an executive creative director at a 300-person media and design agency with studios in Dogpatch and LIC. He lives in Murray Hill, keeps a 9am wake and 12am sleep, and is heading to San Francisco for five days in about a week. He likes regular bouldering, hosting dinners, and sailing when the schedule allows.",
+      "voiceSample": "hey, can you set up a recurring climbing block for me on sun or thu evenings? i want someone regular, not one-offs"
+    },
+    "personaTexture": {
+      "occupation": "executive creative director",
+      "routine": "he wakes around 9 and sleeps around 12, with sun and thu evenings open for climbing or hosting. the rest of the week is work, cooking, and planning his trip back and forth between sf and nyc.",
+      "availability": "sun and thu evenings, flexible when in sf",
+      "voiceSamples": [
+        "hey, can you set up a recurring climbing block for me on sun or thu evenings? i want someone regular, not one-offs",
+        "plan my 5 day sf trip in about 7 days, include sailing, climbing, and a low-key dinner, keep it simple",
+        "suggest a beginner bouldering plan for a friend i love taking out, plus a 5 course dinner menu i can host"
+      ],
+      "offers": [
+        "host a dinner in murray hill",
+        "take a beginner for bouldering in lic",
+        "share a simple sailing plan for a weekend"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 5,
+        "interests": [
+          "climbing"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1782485232128,
+          "lastSyncAt": 1791595217147,
+          "observations": 5
+        }
+      ],
+      "observationTruth": {
+        "ny-0192:s03": {
+          "truth": "correct"
+        },
+        "ny-0192:s04": {
+          "truth": "correct"
+        },
+        "ny-0192:s05": {
+          "truth": "correct"
+        },
+        "ny-0192:s06": {
+          "truth": "correct"
+        },
+        "ny-0192:s07": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0192",
+    "trueAge": 65,
+    "birth": {
+      "date": "1961-01-13",
+      "localTime": "09:42",
+      "timeZone": "America/New_York",
+      "city": "Atlanta, GA",
+      "latitude": 33.75,
+      "longitude": -84.39,
+      "utc": "1961-01-13T14:42:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Aquarius",
+      "sunLongitude": 293.1954,
+      "ascendantLongitude": 328.6818
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0192/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59250,
+      "sha256": "24572bd1db95553a5c5cbadcf57bdb21cdf77b763a9da7c09dc2031536b164ce"
+    },
+    {
+      "path": "../images/ny-0192/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 73607,
+      "sha256": "a99ddcae99e24d91359676ea553557f6686a3f2caf8bb8a374b0a377a5a2c15c"
+    },
+    {
+      "path": "../images/ny-0192/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 90397,
+      "sha256": "7f6a3dbdcdfc870aec658586fd2490e4a18267e567c72b9ad67a3737ae8b7c96"
+    },
+    {
+      "path": "../images/ny-0192/04.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 74737,
+      "sha256": "54059f3d4ace0887becaca52d1e0ac4627e5a9b8055a7867abb80f565447c08c"
+    }
+  ]
+}

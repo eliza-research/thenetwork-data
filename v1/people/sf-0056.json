@@ -1,0 +1,405 @@
+{
+  "synthetic": true,
+  "id": "sf-0056",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0056",
+    "name": "Tariq Uzoford",
+    "homeCity": "sf",
+    "state": "paused",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0084",
+    "joinedAt": 1791061200000,
+    "age": 34,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Mission",
+      "bio": "I collect the little scraps of patterned paper that come wrapped around things in the Mission ✂️ I'm turning them into a patchwork cover for an old notebook.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-415-555-0137",
+        "email": "member+sf-0056@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 4,
+      "birth": {
+        "date": "1991-10-16",
+        "localTime": "10:44",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1991-10-16T17:44:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Sagittarius",
+        "sunLongitude": 202.8564,
+        "ascendantLongitude": 243.233
+      },
+      "detail": {
+        "background": "Tariq, 34, in San Francisco. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "I keep changing my mind because I can see both sides.",
+          "firstImpression": "I'm apt to ask about the most interesting thing you saw on the way over."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "Coming back to the same place each week helps me settle in.",
+            "facetId": "sf-0056:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Mission",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0056:interview:01",
+      "memberId": "sf-0056",
+      "kind": "trait",
+      "value": "Coming back to the same place each week helps me settle in.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0056",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Mission",
+        "Financial District"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0084",
+      "to": "sf-0056",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791061200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0056",
+      "to": "sf-0058",
+      "type": "knows",
+      "strength": 0.36,
+      "explicit": true,
+      "createdAt": 1791061200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0056",
+      "to": "sf-0068",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1791061200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0056",
+      "to": "sf-0104",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1791061200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0056",
+      "to": "sf-0140",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1791061200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0056",
+      "to": "sf-0168",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1791061200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0084",
+      "to": "sf-0056",
+      "type": "vouched_for",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1791061200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0056",
+    "name": "Tariq Uzoford",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "sf:arts",
+    "workplace": {
+      "id": "wp-sf-09",
+      "descriptor": "a 120-person architecture firm in Financial District"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        5
+      ],
+      "homeArea": "Mission",
+      "workArea": "Financial District"
+    },
+    "relationships": [
+      {
+        "to": "sf-0058",
+        "type": "friend",
+        "closeness": 0.36
+      },
+      {
+        "to": "sf-0068",
+        "type": "coworker",
+        "closeness": 0.45
+      },
+      {
+        "to": "sf-0104",
+        "type": "coworker",
+        "closeness": 0.45
+      },
+      {
+        "to": "sf-0140",
+        "type": "coworker",
+        "closeness": 0.51
+      },
+      {
+        "to": "sf-0168",
+        "type": "coworker",
+        "closeness": 0.49
+      }
+    ],
+    "hidden": {
+      "trueAge": 34,
+      "interests": [
+        "photography",
+        "dogs",
+        "board_games",
+        "dancing"
+      ],
+      "skills": [
+        "photography_pro"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.43,
+          "lapsesAt": 1797354725580
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1817680058483
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          29,
+          40
+        ]
+      },
+      "socialEnergy": 0.6057258801237612,
+      "preferredGroupSize": 4,
+      "capacity": 0.8046947427387625,
+      "responsiveness": {
+        "latencyMedianMin": 28,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.052713771475993355
+      },
+      "verbosity": 0.5638784851938431,
+      "style": "emoji-heavy",
+      "flakiness": 0.027481449891349236,
+      "honesty": 0.9572995924158022,
+      "openness": 0.3669015576416673,
+      "privateDisclosure": {
+        "fact": "is recovering from a burnout leave from work",
+        "canary": "PK-7308-QUILL"
+      },
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "photography",
+        "dogs",
+        "board_games",
+        "dancing"
+      ],
+      "statedSkills": [
+        "photography_pro"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 34,
+      "bio": "Tariq, 34, is a project architect at a 120-person studio who recently moved to the Mission. He likes shooting portraits, wandering dog-friendly corners near Dolores Park, and finding nearby board-game tables. He’s building a small circle of people for couch moves, casual games, and dancing.",
+      "voiceSample": "hey hey!! can you help me plan a couch move for this weekend? 🛋️ I need 2-3 people and a route that won’t stress the hallway 🙏"
+    },
+    "personaTexture": {
+      "occupation": "project architect",
+      "routine": "He usually wakes around 7am, works in the Financial District, and stays up close to 1am. His best free evenings are Monday, Tuesday, and Friday, when he’s out shooting portraits, meeting dogs, or exploring dance and board-game scenes.",
+      "availability": "Mon/Tue/Fri after 7, weekend mornings",
+      "voiceSamples": [
+        "hey hey!! can you help me plan a couch move for this weekend? 🛋️ I need 2-3 people and a route that won’t stress the hallway 🙏",
+        "also!! I want to find low-key board game people near the Mission 🎲 like 3-5 max, not a giant meetup, and maybe one dog-friendly spot too 🐶",
+        "and one more: I’m trying to get into square dancing 💃 can you point me to a beginner-friendly social night or class somewhere nearby? 📸✨"
+      ],
+      "offers": [
+        "I can help carry a couch or big box up/down a short flight of stairs 🛋️",
+        "I can shoot relaxed casual portraits for your profile or small event 📸",
+        "I can bring a board game to a low-key get-together and help keep it friendly 🎲"
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 4,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0056",
+    "trueAge": 34,
+    "birth": {
+      "date": "1991-10-16",
+      "localTime": "10:44",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1991-10-16T17:44:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Sagittarius",
+      "sunLongitude": 202.8564,
+      "ascendantLongitude": 243.233
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0056/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 72687,
+      "sha256": "a1c2ddcc0905409080e6b7411ccd09ff5b1d0abc81cb4e148a116ed5cf9fb328"
+    }
+  ]
+}

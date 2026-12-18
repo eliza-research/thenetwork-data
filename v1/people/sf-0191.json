@@ -1,0 +1,1069 @@
+{
+  "synthetic": true,
+  "id": "sf-0191",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0191",
+    "name": "Thabo Fenford",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0109",
+    "joinedAt": 1784559600000,
+    "age": 32,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788708237280,
+        "lastSyncAt": 1791777276134,
+        "observations": 2
+      },
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790138910101,
+        "lastSyncAt": 1791672864996,
+        "observations": 0
+      },
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787039095998,
+        "lastSyncAt": 1787039095998,
+        "observations": 3
+      },
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1786452015333,
+        "lastSyncAt": 1791774764131,
+        "observations": 5
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Duboce Triangle",
+      "occupation": "After-school coordinator",
+      "bio": "I coordinate an after-school program in Duboce Triangle. I collect stories about dogs for our little reading shelf and spend my breaks checking on the garden beside the basketball court.",
+      "bioSource": "member",
+      "voice": {
+        "style": "non-native English",
+        "samples": [
+          "Can you check if there is small pickup basketball group near Duboce this month? I want new friends, not only same people.",
+          "Please say two easy ways to move a couch from the building. I need one or two helpers, not a big crew.",
+          "Make short plan for Tuesday evening: walk to Cortland Avenue, read one chapter, and finish by 11 p.m."
+        ]
+      },
+      "routine": "Thabo wakes around 6 a.m., works at the Marina school, and tries to leave Sunday, Monday, Tuesday, and Thursday evenings free for basketball, gardening, or reading. He sleeps around 12 a.m. and does not start new conversations after 9 on weeknights.",
+      "availability": "Sun, Mon, Tue, and Thu evenings; no weeknight contact after 9",
+      "contact": {
+        "phone": "+1-415-555-0180",
+        "email": "member+sf-0191@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 147,
+      "birth": {
+        "date": "1994-08-29",
+        "localTime": "06:03",
+        "timeZone": "America/New_York",
+        "city": "Boston, MA",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "utc": "1994-08-29T10:03:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Virgo",
+        "sunLongitude": 155.84,
+        "ascendantLongitude": 154.3661
+      },
+      "detail": {
+        "background": "Thabo, 32, lives in Duboce Triangle and works as an after-school coordinator at a small 15-person public elementary school in Marina. He wakes around 6 a.m., tends a balcony herb container, and likes reading fiction after work. He is trying to make a few new city friends and needs a hand moving a couch.",
+        "personality": {
+          "motivation": "Small improvements I can actually see keep me going.",
+          "firstImpression": "I usually ask how things work before I join in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I tend to get into the details of one topic at a time.",
+            "facetId": "sf-0191:interview:01"
+          },
+          {
+            "question": "What part of gardening draws you in?",
+            "answer": "I'm curious about growing herbs in small containers.",
+            "facetId": "sf-0191:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Duboce Triangle",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94114"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0191:f00",
+      "memberId": "sf-0191",
+      "kind": "interest",
+      "value": "pickup basketball",
+      "tags": [
+        "basketball",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.94,
+      "validFrom": 1784559600000,
+      "source": "chat",
+      "observedAt": 1784559600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:f01",
+      "memberId": "sf-0191",
+      "kind": "interest",
+      "value": "gardening",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.85,
+      "validFrom": 1784559600000,
+      "source": "chat",
+      "observedAt": 1787247576000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:f02",
+      "memberId": "sf-0191",
+      "kind": "interest",
+      "value": "dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1784559600000,
+      "source": "chat",
+      "observedAt": 1789935552000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:f03",
+      "memberId": "sf-0191",
+      "kind": "interest",
+      "value": "reading fiction",
+      "tags": [
+        "books",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1784559600000,
+      "source": "chat",
+      "observedAt": 1785358727999,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:f04",
+      "memberId": "sf-0191",
+      "kind": "offer",
+      "value": "I can come help carry a couch if it is near Duboce.",
+      "tags": [
+        "moving_help"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784559600000,
+      "source": "chat",
+      "observedAt": 1788046704000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:f05",
+      "memberId": "sf-0191",
+      "kind": "offer",
+      "value": "I can join a casual pickup basketball group and bring a spare ball.",
+      "tags": [
+        "basketball"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784559600000,
+      "source": "chat",
+      "observedAt": 1790734680000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:f06",
+      "memberId": "sf-0191",
+      "kind": "offer",
+      "value": "I can walk with someone along Cortland Avenue for 30 minutes.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784559600000,
+      "source": "chat",
+      "observedAt": 1786157855999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:f07",
+      "memberId": "sf-0191",
+      "kind": "boundary",
+      "value": "I do not start new chats after 9 p.m. on weeknights.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784559600000,
+      "source": "chat",
+      "observedAt": 1788845831999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:f08",
+      "memberId": "sf-0191",
+      "kind": "preference",
+      "value": "Open to dating; interested in women and men and nonbinary people, ages 26-37",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:seeks:man",
+        "romance:seeks:nonbinary",
+        "romance:age:26-37"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784559600000,
+      "source": "chat",
+      "observedAt": 1791533808000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:f09",
+      "memberId": "sf-0191",
+      "kind": "fact",
+      "value": "lives near Duboce Triangle",
+      "tags": [
+        "neighborhood",
+        "duboce_triangle"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784559600000,
+      "source": "chat",
+      "observedAt": 1786956984000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:f10",
+      "memberId": "sf-0191",
+      "kind": "fact",
+      "value": "works as After-school coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784559600000,
+      "source": "chat",
+      "observedAt": 1789644960000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:f11",
+      "memberId": "sf-0191",
+      "kind": "availability_pattern",
+      "value": "Sun, Mon, Tue, and Thu evenings; no weeknight contact after 9",
+      "tags": [
+        "evening:sun",
+        "evening:mon",
+        "evening:tue",
+        "evening:thu",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784559600000,
+      "source": "chat",
+      "observedAt": 1785068136000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:s12",
+      "memberId": "sf-0191",
+      "kind": "availability_pattern",
+      "value": "calendar usually free sun/tue evenings",
+      "tags": [
+        "evening:sun",
+        "evening:tue"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1786345446961,
+      "source": "google_calendar",
+      "observedAt": 1786345446961,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:s13",
+      "memberId": "sf-0191",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:6"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1779923044989,
+      "source": "google_calendar",
+      "observedAt": 1779923044989,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:s14",
+      "memberId": "sf-0191",
+      "kind": "fact",
+      "value": "works as sales associate",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.79,
+      "validFrom": 1727995596446,
+      "source": "linkedin",
+      "observedAt": 1727995596446,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:s15",
+      "memberId": "sf-0191",
+      "kind": "fact",
+      "value": "employer type: university lab",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.77,
+      "validFrom": 1698371929557,
+      "source": "linkedin",
+      "observedAt": 1698371929557,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:s16",
+      "memberId": "sf-0191",
+      "kind": "fact",
+      "value": "mid-level career stage",
+      "tags": [
+        "seniority:mid"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1774804080068,
+      "source": "linkedin",
+      "observedAt": 1774804080068,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:s17",
+      "memberId": "sf-0191",
+      "kind": "interest",
+      "value": "subscribes to newsletters about dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1787650082308,
+      "source": "gmail",
+      "observedAt": 1787650082308,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:s18",
+      "memberId": "sf-0191",
+      "kind": "interest",
+      "value": "subscribes to newsletters about reading fiction",
+      "tags": [
+        "books",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.76,
+      "validFrom": 1783933322031,
+      "source": "gmail",
+      "observedAt": 1783933322031,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:s19",
+      "memberId": "sf-0191",
+      "kind": "interest",
+      "value": "receipts suggest a dogs habit",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.63,
+      "validFrom": 1790999761605,
+      "source": "gmail",
+      "observedAt": 1790999761605,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:s20",
+      "memberId": "sf-0191",
+      "kind": "fact",
+      "value": "work email domain suggests a 15-person public elementary school",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1791136489546,
+      "source": "gmail",
+      "observedAt": 1791136489546,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:s21",
+      "memberId": "sf-0191",
+      "kind": "fact",
+      "value": "newsletters from LGBTQ+ community organizations",
+      "tags": [
+        "sensitive",
+        "sensitive:sexuality"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.67,
+      "validFrom": 1787674531876,
+      "source": "gmail",
+      "observedAt": 1787674531876,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "sexuality"
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:interview:01",
+      "memberId": "sf-0191",
+      "kind": "trait",
+      "value": "I tend to get into the details of one topic at a time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:interview:02",
+      "memberId": "sf-0191",
+      "kind": "interest",
+      "value": "I'm curious about growing herbs in small containers.",
+      "tags": [
+        "gardening",
+        "container_gardening"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0191:i0",
+      "memberId": "sf-0191",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to meet a few new friends in San Francisco through low-pressure pickup basketball or fiction reading groups. (format: small_group; tags: friends)",
+      "desiredPeople": "friendly SF adults who like pickup basketball and reading",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790262000000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0191:i1",
+      "memberId": "sf-0191",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I want two people to help me move a couch from the building to the loading area, ideally on a Thursday evening. (format: small_group; tags: moving_help)",
+      "desiredPeople": "neighbors who can help move a couch for one evening",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1785337200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0191",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Duboce Triangle",
+        "Marina"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0109",
+      "to": "sf-0191",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784559600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0191",
+      "to": "sf-0202",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786114800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0009",
+      "to": "sf-0191",
+      "type": "knows",
+      "strength": 0.48,
+      "explicit": true,
+      "createdAt": 1790514000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0014",
+      "to": "sf-0191",
+      "type": "knows",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1785780000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0033",
+      "to": "sf-0191",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1784559600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0065",
+      "to": "sf-0191",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1786395600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0147",
+      "to": "sf-0191",
+      "type": "knows",
+      "strength": 0.4,
+      "explicit": true,
+      "createdAt": 1791691200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0176",
+      "to": "sf-0191",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1788080400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0191",
+      "to": "sf-0202",
+      "type": "knows",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1786114800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0191",
+      "to": "sf-0202",
+      "type": "vouched_for",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1786114800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0191",
+    "name": "Thabo Fenford",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:family",
+    "workplace": {
+      "id": "wp-sf-19",
+      "descriptor": "a 15-person public elementary school in Marina"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "homeArea": "Duboce Triangle",
+      "workArea": "Marina"
+    },
+    "relationships": [
+      {
+        "to": "sf-0009",
+        "type": "friend",
+        "closeness": 0.48
+      },
+      {
+        "to": "sf-0014",
+        "type": "coworker",
+        "closeness": 0.5
+      },
+      {
+        "to": "sf-0033",
+        "type": "friend",
+        "closeness": 0.42
+      },
+      {
+        "to": "sf-0065",
+        "type": "friend",
+        "closeness": 0.61
+      },
+      {
+        "to": "sf-0147",
+        "type": "coworker",
+        "closeness": 0.4
+      },
+      {
+        "to": "sf-0176",
+        "type": "friend",
+        "closeness": 0.45
+      },
+      {
+        "to": "sf-0202",
+        "type": "friend",
+        "closeness": 0.66
+      }
+    ],
+    "hidden": {
+      "trueAge": 32,
+      "interests": [
+        "basketball",
+        "gardening",
+        "dogs",
+        "books"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.56,
+          "lapsesAt": 1799730182770
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.73,
+          "lapsesAt": 1787468613409
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          26,
+          37
+        ]
+      },
+      "socialEnergy": 0.33206253845028744,
+      "preferredGroupSize": 3,
+      "capacity": 0.2056929583809592,
+      "responsiveness": {
+        "latencyMedianMin": 30,
+        "latencySigma": 1,
+        "ignoreProb": 0.08242289847116183
+      },
+      "verbosity": 0.524008019853239,
+      "style": "non-native English",
+      "flakiness": 0.13083455653941284,
+      "honesty": 0.8784393437555991,
+      "openness": 0.5359159655435346,
+      "trips": [],
+      "richness": "very_rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "basketball",
+        "gardening",
+        "dogs",
+        "books"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1785078000000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1785337200000
+        }
+      ],
+      "claimedAge": 32,
+      "bio": "Thabo, 32, lives in Duboce Triangle and works as an after-school coordinator at a small 15-person public elementary school in Marina. He wakes around 6 a.m., tends a balcony herb container, and likes reading fiction after work. He is trying to make a few new city friends and needs a hand moving a couch.",
+      "voiceSample": "Can you check if there is small pickup basketball group near Duboce this month? I want new friends, not only same people."
+    },
+    "personaTexture": {
+      "occupation": "After-school coordinator",
+      "routine": "Thabo wakes around 6 a.m., works at the Marina school, and tries to leave Sunday, Monday, Tuesday, and Thursday evenings free for basketball, gardening, or reading. He sleeps around 12 a.m. and does not start new conversations after 9 on weeknights.",
+      "availability": "Sun, Mon, Tue, and Thu evenings; no weeknight contact after 9",
+      "voiceSamples": [
+        "Can you check if there is small pickup basketball group near Duboce this month? I want new friends, not only same people.",
+        "Please say two easy ways to move a couch from the building. I need one or two helpers, not a big crew.",
+        "Make short plan for Tuesday evening: walk to Cortland Avenue, read one chapter, and finish by 11 p.m."
+      ],
+      "offers": [
+        "I can come help carry a couch if it is near Duboce.",
+        "I can join a casual pickup basketball group and bring a spare ball.",
+        "I can walk with someone along Cortland Avenue for 30 minutes."
+      ]
+    },
+    "knowledge": {
+      "richness": "very_rich",
+      "chat": {
+        "messages": 147,
+        "interests": [
+          "basketball",
+          "gardening",
+          "dogs",
+          "books"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788708237280,
+          "lastSyncAt": 1791777276134,
+          "observations": 2
+        },
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790138910101,
+          "lastSyncAt": 1791672864996,
+          "observations": 0
+        },
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787039095998,
+          "lastSyncAt": 1787039095998,
+          "observations": 3
+        },
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1786452015333,
+          "lastSyncAt": 1791774764131,
+          "observations": 5
+        }
+      ],
+      "observationTruth": {
+        "sf-0191:s12": {
+          "truth": "correct"
+        },
+        "sf-0191:s13": {
+          "truth": "correct"
+        },
+        "sf-0191:s14": {
+          "truth": "stale",
+          "note": "profile not updated since an old job"
+        },
+        "sf-0191:s15": {
+          "truth": "stale",
+          "note": "previous employer"
+        },
+        "sf-0191:s16": {
+          "truth": "correct"
+        },
+        "sf-0191:s17": {
+          "truth": "correct"
+        },
+        "sf-0191:s18": {
+          "truth": "correct"
+        },
+        "sf-0191:s19": {
+          "truth": "correct"
+        },
+        "sf-0191:s20": {
+          "truth": "correct"
+        },
+        "sf-0191:s21": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0191",
+    "trueAge": 32,
+    "birth": {
+      "date": "1994-08-29",
+      "localTime": "06:03",
+      "timeZone": "America/New_York",
+      "city": "Boston, MA",
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "utc": "1994-08-29T10:03:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Virgo",
+      "sunLongitude": 155.84,
+      "ascendantLongitude": 154.3661
+    }
+  },
+  "dating": {
+    "memberId": "sf-0191",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "zip:94114",
+    "maxMiles": 25,
+    "goal": "unsure",
+    "free": [
+      "mon_eve",
+      "sun_eve",
+      "thu_eve",
+      "tue_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:seeks:man",
+      "romance:seeks:nonbinary",
+      "romance:age:26-37"
+    ],
+    "interests": [
+      "basketball",
+      "dogs",
+      "gardening"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0191/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 63282,
+      "sha256": "684313073e5b0a3f28a7e0119e10a46519e23469aa8b3aad01cfc5878532deea"
+    },
+    {
+      "path": "../images/sf-0191/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 92236,
+      "sha256": "681d4ba5b2d2c69880445d522c0484ab622ac7fcb1d39835dcccdb751bf7ae08"
+    }
+  ]
+}

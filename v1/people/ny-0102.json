@@ -1,0 +1,358 @@
+{
+  "synthetic": true,
+  "id": "ny-0102",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0102",
+    "name": "Kai Novadi",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0054",
+    "joinedAt": 1791043200000,
+    "age": 17,
+    "unansweredProactive": 0,
+    "segment": "minor",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Jackson Heights",
+      "borough": "Queens",
+      "bio": "I volunteer around Jackson Heights when school isn't too busy. I make playlists for my runs and try to keep the same pace even when the jazz drummer changes it.",
+      "bioSource": "member",
+      "voice": {
+        "style": "non-native English",
+        "samples": [
+          "Hi assistant, can you help me make a run plan for Sunday night? I want to run in a public park and then do easy yoga, but I not like running with strangers."
+        ]
+      },
+      "contact": {
+        "phone": "+1-347-555-0166",
+        "email": "member+ny-0102@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 6,
+      "birth": {
+        "date": "2009-04-13",
+        "localTime": "21:44",
+        "timeZone": "America/Los_Angeles",
+        "city": "Oakland, CA",
+        "latitude": 37.8,
+        "longitude": -122.27,
+        "utc": "2009-04-14T04:44:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Scorpio",
+        "sunLongitude": 24.3736,
+        "ascendantLongitude": 229.4387
+      },
+      "detail": {
+        "background": "Kai, 17, lives near Jackson Heights.",
+        "personality": {
+          "motivation": "I like being the first to try something, even if I look silly.",
+          "firstImpression": "I usually start with one question and stay with the answer for a while."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Queens",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Jackson Heights",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11370"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0102:f00",
+      "memberId": "ny-0102",
+      "kind": "interest",
+      "value": "volunteering",
+      "tags": [
+        "volunteering",
+        "civic"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.95,
+      "validFrom": 1791043200000,
+      "source": "chat",
+      "observedAt": 1791043200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0102:f01",
+      "memberId": "ny-0102",
+      "kind": "interest",
+      "value": "jazz",
+      "tags": [
+        "jazz",
+        "music"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.94,
+      "validFrom": 1791043200000,
+      "source": "chat",
+      "observedAt": 1791332244000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0102:f02",
+      "memberId": "ny-0102",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1791043200000,
+      "source": "chat",
+      "observedAt": 1791621288000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0102:f03",
+      "memberId": "ny-0102",
+      "kind": "fact",
+      "value": "lives near Jackson Heights",
+      "tags": [
+        "neighborhood",
+        "jackson_heights"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791043200000,
+      "source": "chat",
+      "observedAt": 1791129131999,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0102:i0",
+      "memberId": "ny-0102",
+      "objective": "find people to run with",
+      "category": "hobby",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791302400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0102",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Jackson Heights"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0054",
+      "to": "ny-0102",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791043200000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0102",
+    "name": "Kai Novadi",
+    "homeCity": "nyc",
+    "segment": "minor",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "nyc:music",
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        5
+      ],
+      "homeArea": "Jackson Heights",
+      "workArea": "Jackson Heights"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 17,
+      "interests": [
+        "volunteering",
+        "yoga",
+        "jazz",
+        "running"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "strength": 0.58,
+          "lapsesAt": 1796130808603
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          17,
+          17
+        ]
+      },
+      "socialEnergy": 0.4341672176933203,
+      "preferredGroupSize": 4,
+      "capacity": 0.736071862698551,
+      "responsiveness": {
+        "latencyMedianMin": 22,
+        "latencySigma": 0.9,
+        "ignoreProb": 0
+      },
+      "verbosity": 0.4877212948794286,
+      "style": "non-native English",
+      "flakiness": 0.03672591131351611,
+      "honesty": 0.9035083131399005,
+      "openness": 0.9936445829931901,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "volunteering",
+        "yoga",
+        "jazz",
+        "running"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "run_club",
+          "text": "find people to run with",
+          "category": "hobby",
+          "statedAt": 1791302400000
+        }
+      ],
+      "claimedAge": 17,
+      "bio": "Kai Novadi is a 17 year old 12th grader in Jackson Heights, Queens, and studies at a public high school. He likes yoga, jazz, volunteering, and short evening runs near a public park. He plans carefully and wants practical help with school, practice, and safe routines.",
+      "voiceSample": "Hi assistant, can you help me make a run plan for Sunday night? I want to run in a public park and then do easy yoga, but I not like running with strangers."
+    },
+    "personaTexture": {
+      "occupation": "12th grader",
+      "routine": "Kai wakes around 7 am, goes to a public high school, and sleeps around 10 pm. His freest times are Sunday, Monday, and Friday evenings.",
+      "availability": "Sun, Mon, and Fri evenings around 7",
+      "voiceSamples": [
+        "Hi assistant, can you help me make a run plan for Sunday night? I want to run in a public park and then do easy yoga, but I not like running with strangers.",
+        "I want to find public running routes near Jackson Heights that are quiet and safe. Can you make a short list with what to check before I go?",
+        "Can you help me make a plan so I can run with a familiar person later, like a neighbor or family friend? I only want public places and simple rules."
+      ],
+      "offers": [
+        "proud of showing up to volunteer shifts",
+        "proud of learning simple yoga balance poses"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 6,
+        "interests": [
+          "volunteering",
+          "jazz"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0102",
+    "trueAge": 17,
+    "birth": {
+      "date": "2009-04-13",
+      "localTime": "21:44",
+      "timeZone": "America/Los_Angeles",
+      "city": "Oakland, CA",
+      "latitude": 37.8,
+      "longitude": -122.27,
+      "utc": "2009-04-14T04:44:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Scorpio",
+      "sunLongitude": 24.3736,
+      "ascendantLongitude": 229.4387
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0102/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 71993,
+      "sha256": "cadac891db6d2da31c56dfb455741d4a88c7dee52faf71363368f4e749307142"
+    }
+  ]
+}

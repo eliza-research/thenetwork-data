@@ -1,0 +1,357 @@
+{
+  "synthetic": true,
+  "id": "sf-0228",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0228",
+    "name": "Alma Evini",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0158",
+    "joinedAt": 1791590400000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Russian Hill",
+      "bio": "I save the ends of ribbons and bits of wrapping paper in a little tin on Russian Hill. I love finding exactly the right scrap for a present months later.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-415-555-0184",
+        "email": "member+sf-0228@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 4,
+      "birth": {
+        "date": "1996-11-05",
+        "localTime": "09:34",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1996-11-05T17:34:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Sagittarius",
+        "sunLongitude": 223.5859,
+        "ascendantLongitude": 258.2092
+      },
+      "detail": {
+        "background": "Alma, 29, in San Francisco. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "I like getting past the easy answer, even on a tiny question.",
+          "firstImpression": "I'm apt to ask about the most interesting thing you saw on the way over."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like to agree on a time and a place before I commit.",
+            "facetId": "sf-0228:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Russian Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0228:interview:01",
+      "memberId": "sf-0228",
+      "kind": "trait",
+      "value": "I like to agree on a time and a place before I commit.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0228",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Russian Hill",
+        "Mission"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0158",
+      "to": "sf-0228",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791590400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0228",
+      "to": "sf-0241",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1791590400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0158",
+      "to": "sf-0228",
+      "type": "vouched_for",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1791590400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0228",
+    "name": "Alma Evini",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "sf:tech",
+    "workplace": {
+      "id": "wp-sf-06",
+      "descriptor": "a 15-person consumer app company in Mission"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        6
+      ],
+      "homeArea": "Russian Hill",
+      "workArea": "Mission"
+    },
+    "relationships": [
+      {
+        "to": "sf-0241",
+        "type": "coworker",
+        "closeness": 0.74
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "climate_tech",
+        "painting",
+        "cycling",
+        "rock_music"
+      ],
+      "skills": [
+        "guitar",
+        "bass"
+      ],
+      "desires": [
+        {
+          "id": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "strength": 0.54,
+          "lapsesAt": 1810297562840
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.49,
+          "lapsesAt": 1795885782574
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1955509386597
+        }
+      ],
+      "boundaries": [
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          21,
+          33
+        ]
+      },
+      "socialEnergy": 0.6789553074881209,
+      "preferredGroupSize": 4,
+      "capacity": 0.6810378534011039,
+      "responsiveness": {
+        "latencyMedianMin": 32,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.032042145456275116
+      },
+      "verbosity": 0.558258458267528,
+      "style": "warm",
+      "flakiness": 0.06716890903046874,
+      "honesty": 0.8880599087919109,
+      "openness": 0.5221819949122065,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "climate_tech",
+        "painting",
+        "cycling",
+        "rock_music"
+      ],
+      "statedSkills": [
+        "guitar",
+        "bass"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Alma is a 29-year-old community operations lead at a small Mission-based consumer app team, where she plans beta feedback sessions and writes short onboarding notes. She recently moved to Russian Hill, rides through Alamo Square when the weather lets, and spends spare evenings painting or warming up her guitar.",
+      "voiceSample": "Can you look for a low-key way to meet climate-tech people near Russian Hill this spring? I’d like a short conversation, not a full networking event."
+    },
+    "personaTexture": {
+      "occupation": "community operations lead",
+      "routine": "She wakes around 6am, works through the day, and keeps Monday, Tuesday, and Saturday evenings open for painting, cycling, or music before bed at about 10pm.",
+      "availability": "Mon/Tue/Sat evenings after 6",
+      "voiceSamples": [
+        "Can you look for a low-key way to meet climate-tech people near Russian Hill this spring? I’d like a short conversation, not a full networking event.",
+        "I need to move a couch from my doorway into the living room. What are a couple of safe two-person ways to do it without scraping the wall?",
+        "Help me plan a quiet Saturday evening with someone: a small painting setup, a short cycling loop, and some rock music. Keep it easy to change."
+      ],
+      "offers": [
+        "I can help draft a warm, no-pressure intro for climate-tech conversations.",
+        "I can share a simple couch-moving checklist and help plan the route.",
+        "I can host a quiet paint-and-guitar evening for a few people."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 4,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0228",
+    "trueAge": 29,
+    "birth": {
+      "date": "1996-11-05",
+      "localTime": "09:34",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1996-11-05T17:34:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Sagittarius",
+      "sunLongitude": 223.5859,
+      "ascendantLongitude": 258.2092
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0228/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 63444,
+      "sha256": "3247d42f0de8de4451b9c3c37feaf89112210cb399d9cad8e40eacd0ea06a46f"
+    }
+  ]
+}

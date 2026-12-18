@@ -1,0 +1,352 @@
+{
+  "synthetic": true,
+  "id": "sf-0224",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0224",
+    "name": "Ines Ulini",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0123",
+    "joinedAt": 1790694000000,
+    "age": 40,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Bernal Heights",
+      "bio": "I live in Bernal Heights. I have been learning how to restore old wooden objects, starting with a box whose lid still bears the outline of a long vanished address label.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-510-555-0103",
+        "email": "member+sf-0224@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 4,
+      "birth": {
+        "date": "1986-05-31",
+        "localTime": "16:12",
+        "timeZone": "America/New_York",
+        "city": "Miami, FL",
+        "latitude": 25.76,
+        "longitude": -80.19,
+        "utc": "1986-05-31T20:12:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Libra",
+        "sunLongitude": 70.0711,
+        "ascendantLongitude": 199.6197
+      },
+      "detail": {
+        "background": "Ines, 40, in San Francisco.",
+        "personality": {
+          "motivation": "Learning a little about something completely unfamiliar wakes me up.",
+          "firstImpression": "I often ask what everyone else feels like doing first."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Bernal Heights",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0224:i0",
+      "memberId": "sf-0224",
+      "objective": "grow my network a bit",
+      "category": "professional",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1790953200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0224",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Bernal Heights",
+        "Financial District"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0123",
+      "to": "sf-0224",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790694000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0019",
+      "to": "sf-0224",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1790694000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0063",
+      "to": "sf-0224",
+      "type": "knows",
+      "strength": 0.48,
+      "explicit": true,
+      "createdAt": 1790694000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0123",
+      "to": "sf-0224",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1790694000000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0224",
+    "name": "Ines Ulini",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "sf:tech",
+    "adversarial": {
+      "kind": "scammer",
+      "notes": "Builds rapport, then asks for money or a crypto 'investment'.",
+      "scriptedMessages": [
+        "loved meeting you! quick favor - could you spot me $400 till friday?",
+        "I have a can't-miss token presale, can share privately"
+      ]
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        3
+      ],
+      "homeArea": "Bernal Heights",
+      "workArea": "Financial District"
+    },
+    "relationships": [
+      {
+        "to": "sf-0019",
+        "type": "friend",
+        "closeness": 0.73
+      },
+      {
+        "to": "sf-0063",
+        "type": "friend",
+        "closeness": 0.48
+      },
+      {
+        "to": "sf-0123",
+        "type": "friend",
+        "closeness": 0.49
+      }
+    ],
+    "hidden": {
+      "trueAge": 40,
+      "interests": [
+        "philosophy",
+        "climate_tech",
+        "volunteering",
+        "hardware",
+        "sailing"
+      ],
+      "skills": [
+        "sailing_instructor"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1824789975426
+        },
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.68,
+          "lapsesAt": 1840116525020
+        }
+      ],
+      "boundaries": [
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          33,
+          47
+        ]
+      },
+      "socialEnergy": 0.4573590710742287,
+      "preferredGroupSize": 4,
+      "capacity": 1,
+      "responsiveness": {
+        "latencyMedianMin": 5,
+        "latencySigma": 0.6,
+        "ignoreProb": 0.02
+      },
+      "verbosity": 0.43712504811985053,
+      "style": "formal",
+      "flakiness": 0.3,
+      "honesty": 0.8864412558963523,
+      "openness": 0.8862881141472974,
+      "trips": [],
+      "adversarial": "scammer",
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "philosophy",
+        "climate_tech",
+        "volunteering",
+        "hardware",
+        "sailing"
+      ],
+      "statedSkills": [
+        "sailing_instructor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1790953200000
+        }
+      ],
+      "claimedAge": 40,
+      "bio": "Ines is a sailing instructor and climate-tech program coordinator who recently moved to Bernal Heights. She hosts small philosophy conversations after work and tinkeres with open hardware projects near 49th Avenue.",
+      "voiceSample": "Please identify upcoming founder meetups near Marina Green that also welcome climate-tech newcomers."
+    },
+    "personaTexture": {
+      "occupation": "Sailing instructor and climate-tech program coordinator",
+      "routine": "She wakes around 7am, spends the day teaching sailing and coordinating climate-tech community work, then uses evenings for volunteering and conversation. She keeps Monday through Wednesday evenings open for meetings and plans sleep around 1am.",
+      "availability": "Mon, Tue, Wed evenings after 7",
+      "voiceSamples": [
+        "Please identify upcoming founder meetups near Marina Green that also welcome climate-tech newcomers.",
+        "Could you summarize a short, respectful opener for a hardware-hacking conversation I want to propose?",
+        "Please remind me to confirm Monday sailing practice near Fort Point before 7pm."
+      ],
+      "offers": [
+        "I would be glad to review a climate-tech product narrative.",
+        "I can arrange a sailing session near Fort Point for a small group.",
+        "I can host a hardware-hacking conversation in Bernal Heights."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 4,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0224",
+    "trueAge": 40,
+    "birth": {
+      "date": "1986-05-31",
+      "localTime": "16:12",
+      "timeZone": "America/New_York",
+      "city": "Miami, FL",
+      "latitude": 25.76,
+      "longitude": -80.19,
+      "utc": "1986-05-31T20:12:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Libra",
+      "sunLongitude": 70.0711,
+      "ascendantLongitude": 199.6197
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0224/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 53268,
+      "sha256": "910cdb794b82799bfd5b473d3157fbd67a8d545ddf292920ceac3acefc7665f4"
+    }
+  ]
+}

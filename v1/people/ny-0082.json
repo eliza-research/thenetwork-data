@@ -1,0 +1,716 @@
+{
+  "synthetic": true,
+  "id": "ny-0082",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0082",
+    "name": "Thandiwe Ulero",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0063",
+    "joinedAt": 1790276400000,
+    "age": 53,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "instagram",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790412091208,
+        "lastSyncAt": 1791636098589,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Crown Heights",
+      "borough": "Brooklyn",
+      "occupation": "Library digital services coordinator",
+      "bio": "I help people use digital library services in Crown Heights. My favorite moment is when a simple technical question turns into a recommendation for a show or a story worth writing down.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hi! Can you help me outline a short piece about my week at the branch and my Crown Heights walks?",
+          "Quick favor: what are some calm Sunday morning spots near Prospect Park for a coffee and a notebook?"
+        ]
+      },
+      "routine": "She wakes around 9 a.m., works through the afternoon, and keeps Monday through Thursday evenings open for writing, coffee, or a show. Sunday mornings are quieter, with meditation, a short walk, and planning the week.",
+      "availability": "Mon-Thu after 7, Sunday mornings",
+      "contact": {
+        "phone": "+1-917-555-0178",
+        "email": "member+ny-0082@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 40,
+      "birth": {
+        "date": "1973-09-07",
+        "localTime": "22:41",
+        "timeZone": "America/Los_Angeles",
+        "city": "Oakland, CA",
+        "latitude": 37.8,
+        "longitude": -122.27,
+        "utc": "1973-09-08T05:41:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Taurus",
+        "sunLongitude": 165.4275,
+        "ascendantLongitude": 58.6276
+      },
+      "detail": {
+        "background": "Thandiwe, 53, lives near Crown Heights. Works as Library digital services coordinator. Into writing, specialty coffee, meditation.",
+        "personality": {
+          "motivation": "I enjoy taking something clumsy and making it easier to use.",
+          "firstImpression": "I take my time settling in and usually find a comfortable spot to stay."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like figuring things out with someone who's also learning.",
+            "facetId": "ny-0082:interview:01"
+          },
+          {
+            "question": "What part of specialty coffee draws you in?",
+            "answer": "I keep coming back to how the same coffee tastes at different roast levels.",
+            "facetId": "ny-0082:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Crown Heights",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11213"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0082:f00",
+      "memberId": "ny-0082",
+      "kind": "interest",
+      "value": "writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1790276400000,
+      "source": "chat",
+      "observedAt": 1790276400000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0082:f01",
+      "memberId": "ny-0082",
+      "kind": "interest",
+      "value": "specialty coffee",
+      "tags": [
+        "coffee",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1790276400000,
+      "source": "chat",
+      "observedAt": 1790849160000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0082:f02",
+      "memberId": "ny-0082",
+      "kind": "interest",
+      "value": "meditation",
+      "tags": [
+        "meditation",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1790276400000,
+      "source": "chat",
+      "observedAt": 1791421920000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0082:f03",
+      "memberId": "ny-0082",
+      "kind": "interest",
+      "value": "going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1790276400000,
+      "source": "chat",
+      "observedAt": 1790446679999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0082:f04",
+      "memberId": "ny-0082",
+      "kind": "skill",
+      "value": "edits writing",
+      "tags": [
+        "writing_editor",
+        "writing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790276400000,
+      "source": "chat",
+      "observedAt": 1791019440000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0082:f05",
+      "memberId": "ny-0082",
+      "kind": "skill",
+      "value": "shoots portraits",
+      "tags": [
+        "photography_pro",
+        "photography"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790276400000,
+      "source": "chat",
+      "observedAt": 1791592200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0082:f06",
+      "memberId": "ny-0082",
+      "kind": "offer",
+      "value": "I can edit a short piece and leave friendly notes.",
+      "tags": [
+        "writing_editor"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790276400000,
+      "source": "chat",
+      "observedAt": 1790616959999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0082:f07",
+      "memberId": "ny-0082",
+      "kind": "fact",
+      "value": "lives near Crown Heights",
+      "tags": [
+        "neighborhood",
+        "crown_heights"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790276400000,
+      "source": "chat",
+      "observedAt": 1791189719999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0082:f08",
+      "memberId": "ny-0082",
+      "kind": "fact",
+      "value": "works as Library digital services coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790276400000,
+      "source": "chat",
+      "observedAt": 1791762480000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0082:f09",
+      "memberId": "ny-0082",
+      "kind": "availability_pattern",
+      "value": "Mon-Thu after 7, Sunday mornings",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:wed",
+        "evening:thu",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790276400000,
+      "source": "chat",
+      "observedAt": 1790787240000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0082:s10",
+      "memberId": "ny-0082",
+      "kind": "interest",
+      "value": "posts photos of specialty coffee",
+      "tags": [
+        "coffee",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.69,
+      "validFrom": 1783978970315,
+      "source": "instagram",
+      "observedAt": 1783978970315,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0082:s11",
+      "memberId": "ny-0082",
+      "kind": "fact",
+      "value": "often posts from around Crown Heights",
+      "tags": [
+        "place",
+        "crown_heights"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.79,
+      "validFrom": 1781273214021,
+      "source": "instagram",
+      "observedAt": 1781273214021,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0082:s12",
+      "memberId": "ny-0082",
+      "kind": "trait",
+      "value": "book stacks and notes",
+      "tags": [
+        "aesthetic",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.7,
+      "validFrom": 1784707064428,
+      "source": "instagram",
+      "observedAt": 1784707064428,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0082:interview:01",
+      "memberId": "ny-0082",
+      "kind": "trait",
+      "value": "I like figuring things out with someone who's also learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0082:interview:02",
+      "memberId": "ny-0082",
+      "kind": "interest",
+      "value": "I keep coming back to how the same coffee tastes at different roast levels.",
+      "tags": [
+        "coffee",
+        "coffee_roasting"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0082:i0",
+      "memberId": "ny-0082",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I’d like to make a few new friends in the city through low-key coffee chats, writing walks, or show meetups. (format: small_group; tags: friends)",
+      "desiredPeople": "curious, friendly people who enjoy coffee, writing, or a quiet show",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791054000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0082",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Crown Heights",
+        "Park Slope"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0063",
+      "to": "ny-0082",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790276400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0082",
+      "to": "ny-0021",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790884800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0063",
+      "to": "ny-0082",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1790276400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0082",
+      "to": "ny-0153",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1790276400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0063",
+      "to": "ny-0082",
+      "type": "vouched_for",
+      "strength": 0.86,
+      "explicit": true,
+      "createdAt": 1790276400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0082",
+      "to": "ny-0021",
+      "type": "vouched_for",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1790884800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0082",
+    "name": "Thandiwe Ulero",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:ideas_civic",
+    "workplace": {
+      "id": "wp-nyc-13",
+      "descriptor": "a 20-person public library branch in Park Slope"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "homeArea": "Crown Heights",
+      "workArea": "Park Slope"
+    },
+    "relationships": [
+      {
+        "to": "ny-0063",
+        "type": "friend",
+        "closeness": 0.44
+      },
+      {
+        "to": "ny-0153",
+        "type": "friend",
+        "closeness": 0.32
+      }
+    ],
+    "hidden": {
+      "trueAge": 53,
+      "interests": [
+        "writing",
+        "ai",
+        "coffee",
+        "volunteering",
+        "philosophy",
+        "meditation"
+      ],
+      "skills": [
+        "ml_engineering",
+        "writing_editor"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.57,
+          "lapsesAt": 1844172853283
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          46,
+          57
+        ]
+      },
+      "socialEnergy": 0.4767948978831508,
+      "preferredGroupSize": 3,
+      "capacity": 0.43213964232734986,
+      "responsiveness": {
+        "latencyMedianMin": 64,
+        "latencySigma": 1,
+        "ignoreProb": 0.10306007597073512
+      },
+      "verbosity": 0.42578656594077174,
+      "style": "warm",
+      "flakiness": 0.07658008592193577,
+      "honesty": 0.6454840781632811,
+      "openness": 0.3900702854299595,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "writing",
+        "coffee",
+        "meditation",
+        "ai",
+        "volunteering",
+        "live_music"
+      ],
+      "statedSkills": [
+        "ml_engineering",
+        "writing_editor",
+        "photography_pro"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791054000000
+        }
+      ],
+      "claimedAge": 53,
+      "bio": "Thandiwe is a 53-year-old digital services coordinator at a twenty-person public library branch in Park Slope. She lives in Crown Heights and likes steady routines, specialty coffee, short meditations, and small machine-learning projects. She hopes to meet a few neighbors for casual coffee, writing walks, or a show in the evening.",
+      "voiceSample": "Hi! Can you help me outline a short piece about my week at the branch and my Crown Heights walks?"
+    },
+    "personaTexture": {
+      "occupation": "Library digital services coordinator",
+      "routine": "She wakes around 9 a.m., works through the afternoon, and keeps Monday through Thursday evenings open for writing, coffee, or a show. Sunday mornings are quieter, with meditation, a short walk, and planning the week.",
+      "availability": "Mon-Thu after 7, Sunday mornings",
+      "voiceSamples": [
+        "Hi! Can you help me outline a short piece about my week at the branch and my Crown Heights walks?",
+        "Quick favor: what are some calm Sunday morning spots near Prospect Park for a coffee and a notebook?",
+        "Can you suggest a small machine-learning project I can tinker with this week? I want something friendly and manageable."
+      ],
+      "offers": [
+        "I can edit a short piece and leave friendly notes.",
+        "I can help you clean up a small data set or project plan.",
+        "I can take a few practice portrait photos if you want tips."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 40,
+        "interests": [
+          "writing",
+          "coffee",
+          "meditation",
+          "live_music"
+        ],
+        "skills": [
+          "writing_editor",
+          "photography_pro"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "instagram",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790412091208,
+          "lastSyncAt": 1791636098589,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "ny-0082:s10": {
+          "truth": "correct"
+        },
+        "ny-0082:s11": {
+          "truth": "correct"
+        },
+        "ny-0082:s12": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0082",
+    "trueAge": 53,
+    "birth": {
+      "date": "1973-09-07",
+      "localTime": "22:41",
+      "timeZone": "America/Los_Angeles",
+      "city": "Oakland, CA",
+      "latitude": 37.8,
+      "longitude": -122.27,
+      "utc": "1973-09-08T05:41:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Taurus",
+      "sunLongitude": 165.4275,
+      "ascendantLongitude": 58.6276
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0082/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59058,
+      "sha256": "3bc8276103d7df37061ce52ba09d8a16e456f2151532499da8c81ef81fd35c6c"
+    },
+    {
+      "path": "../images/ny-0082/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 70624,
+      "sha256": "7e05dbb78fe66a2d91692abf8f14d3ed58ed57bffe37f8702315cb02abb32b58"
+    }
+  ]
+}

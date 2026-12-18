@@ -1,0 +1,560 @@
+{
+  "synthetic": true,
+  "id": "sf-0087",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0087",
+    "name": "Aiko Wensen",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0150",
+    "joinedAt": 1791482400000,
+    "age": 20,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Marina",
+      "occupation": "ML engineer",
+      "bio": "I work on machine learning and live in the Marina. I love a hike after seeing a play because the quiet gives me time to hear the lines again.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hey! Could you help me find a low-key board-game night in Marina or the Mission this Sunday? I'm free after 6, and I'd love a small group that's friendly but not too noisy."
+        ]
+      },
+      "contact": {
+        "phone": "+1-415-555-0159",
+        "email": "member+sf-0087@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 5,
+      "birth": {
+        "date": "2006-07-29",
+        "localTime": "15:47",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "2006-07-29T22:47:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Sagittarius",
+        "sunLongitude": 126.6652,
+        "ascendantLongitude": 241.9757
+      },
+      "detail": {
+        "background": "Aiko, 20, lives near Marina. Works as ML engineer. Into theater, hiking.",
+        "personality": {
+          "motivation": "I get a lot of joy out of making an ordinary occasion feel special.",
+          "firstImpression": "I start a lot of conversations by admitting I've never tried something."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I get to know people best when we have a repeating plan.",
+            "facetId": "sf-0087:interview:01"
+          },
+          {
+            "question": "What part of hiking draws you in?",
+            "answer": "Lately I've been into short day hikes where there's time to stop and identify trees.",
+            "facetId": "sf-0087:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Marina",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94123"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0087:f00",
+      "memberId": "sf-0087",
+      "kind": "interest",
+      "value": "theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1791482400000,
+      "source": "chat",
+      "observedAt": 1791482400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0087:f01",
+      "memberId": "sf-0087",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791482400000,
+      "source": "chat",
+      "observedAt": 1791608940000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0087:f02",
+      "memberId": "sf-0087",
+      "kind": "boundary",
+      "value": "Please don’t set me up romantically unless you ask me first.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791482400000,
+      "source": "chat",
+      "observedAt": 1791735480000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0087:f03",
+      "memberId": "sf-0087",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 18-27",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:18-27"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791482400000,
+      "source": "chat",
+      "observedAt": 1791520019999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0087:f04",
+      "memberId": "sf-0087",
+      "kind": "fact",
+      "value": "lives near Marina",
+      "tags": [
+        "neighborhood",
+        "marina"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791482400000,
+      "source": "chat",
+      "observedAt": 1791646560000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0087:f05",
+      "memberId": "sf-0087",
+      "kind": "fact",
+      "value": "works as ML engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791482400000,
+      "source": "chat",
+      "observedAt": 1791773100000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0087:interview:01",
+      "memberId": "sf-0087",
+      "kind": "trait",
+      "value": "I get to know people best when we have a repeating plan.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0087:interview:02",
+      "memberId": "sf-0087",
+      "kind": "interest",
+      "value": "Lately I've been into short day hikes where there's time to stop and identify trees.",
+      "tags": [
+        "hiking",
+        "day_hikes"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0087:i0",
+      "memberId": "sf-0087",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0087",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Marina"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0150",
+      "to": "sf-0087",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791482400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0055",
+      "to": "sf-0087",
+      "type": "knows",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1791799200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0087",
+      "to": "sf-0150",
+      "type": "knows",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1791482400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0087",
+      "to": "sf-0168",
+      "type": "knows",
+      "strength": 0.83,
+      "explicit": true,
+      "createdAt": 1791482400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0150",
+      "to": "sf-0087",
+      "type": "vouched_for",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1791482400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0087",
+    "name": "Aiko Wensen",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "sf:music",
+    "routine": {
+      "wake": 6,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2
+      ],
+      "homeArea": "Marina",
+      "workArea": "Marina"
+    },
+    "relationships": [
+      {
+        "to": "sf-0055",
+        "type": "friend",
+        "closeness": 0.63
+      },
+      {
+        "to": "sf-0150",
+        "type": "friend",
+        "closeness": 0.75
+      },
+      {
+        "to": "sf-0168",
+        "type": "friend",
+        "closeness": 0.83
+      }
+    ],
+    "hidden": {
+      "trueAge": 20,
+      "interests": [
+        "ai",
+        "theater",
+        "live_music",
+        "board_games",
+        "meditation"
+      ],
+      "skills": [
+        "ml_engineering"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.67,
+          "lapsesAt": 1806274721564
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.51,
+          "lapsesAt": 1802846541657
+        }
+      ],
+      "boundaries": [
+        "no early mornings",
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          27
+        ]
+      },
+      "socialEnergy": 0.5262102746167981,
+      "preferredGroupSize": 4,
+      "capacity": 0.8204216726584428,
+      "responsiveness": {
+        "latencyMedianMin": 27,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.08679977625583599
+      },
+      "verbosity": 0.5561860988801766,
+      "style": "warm",
+      "flakiness": 0.09562215524261089,
+      "honesty": 0.5394781110808253,
+      "openness": 0.6987501576195185,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "ai",
+        "theater",
+        "board_games",
+        "meditation",
+        "hiking"
+      ],
+      "statedSkills": [
+        "ml_engineering",
+        "pitch_feedback"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 20,
+      "bio": "Aiko is a 20-year-old ML engineer in Marina who recently moved to the city and still leans on locals for small, low-pressure hangouts. She likes theater, board games, meditation, and hikes near Twin Peaks or the Presidio. She gives sharp pitch-deck feedback when asked.",
+      "voiceSample": "Hey! Could you help me find a low-key board-game night in Marina or the Mission this Sunday? I'm free after 6, and I'd love a small group that's friendly but not too noisy."
+    },
+    "personaTexture": {
+      "occupation": "ML engineer",
+      "routine": "Aiko wakes around 6, works on ML tasks through the day, and tries to leave the screen by early evening. She keeps Sunday and Tuesday evenings open for board games, theater, hiking, or meditation, and usually sleeps around 1.",
+      "availability": "evenings after 7, with Sunday and Tuesday as the loosest",
+      "voiceSamples": [
+        "Hey! Could you help me find a low-key board-game night in Marina or the Mission this Sunday? I'm free after 6, and I'd love a small group that's friendly but not too noisy.",
+        "Can you set a gentle reminder for me to do a ten-minute meditation on Tuesday at 7:30? I want to finish the evening with a quieter headspace before bed.",
+        "I'm thinking of a sunset walk around Twin Peaks this week — can you suggest a calm route and add a note to pack extra water? I'd like it to feel easy and a little scenic."
+      ],
+      "offers": [
+        "I can give sharp, friendly pitch-deck feedback before a demo or meetup.",
+        "I can help plan a low-key board-game night in a public space.",
+        "I can pair with someone on a quick ML debugging or modeling question."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 5,
+        "interests": [
+          "theater",
+          "hiking"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0087",
+    "trueAge": 20,
+    "birth": {
+      "date": "2006-07-29",
+      "localTime": "15:47",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "2006-07-29T22:47:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Sagittarius",
+      "sunLongitude": 126.6652,
+      "ascendantLongitude": 241.9757
+    }
+  },
+  "dating": {
+    "memberId": "sf-0087",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:marina",
+    "maxMiles": 25,
+    "goal": "long_term",
+    "free": [
+      "mon_eve",
+      "sat_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:18-27"
+    ],
+    "interests": [
+      "hiking",
+      "theater"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0087/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 49887,
+      "sha256": "ae0933ad2db23878aa7ae12281ad7415bdbf2d0b765e967fe0ed217221e6c58f"
+    },
+    {
+      "path": "../images/sf-0087/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 63426,
+      "sha256": "99adaa23cac8142be3c6f8494cecd14230cc4ba978917d69948a840f2e541a6e"
+    }
+  ]
+}

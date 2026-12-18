@@ -1,0 +1,634 @@
+{
+  "synthetic": true,
+  "id": "ny-0105",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0105",
+    "name": "Freya Yaramba",
+    "homeCity": "nyc",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth",
+        "events"
+      ],
+      "quietHours": [
+        21,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0100",
+    "joinedAt": 1786323600000,
+    "age": 32,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "ai_memory",
+        "link": "paste",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789457636177,
+        "lastSyncAt": 1789457636177,
+        "observations": 4
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Riverdale",
+      "borough": "Bronx",
+      "occupation": "Customer support specialist",
+      "bio": "I answer customer questions all day. On a quiet trail I like to stop and notice the different textures of bark. I'd love to try pressing those patterns into clay.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Please find a beginner ceramics intro in the Bronx for a Thursday night."
+        ]
+      },
+      "contact": {
+        "phone": "+1-718-555-0141",
+        "email": "member+ny-0105@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 8,
+      "birth": {
+        "date": "1993-12-19",
+        "localTime": "00:09",
+        "timeZone": "America/Chicago",
+        "city": "Chicago, IL",
+        "latitude": 41.88,
+        "longitude": -87.63,
+        "utc": "1993-12-19T06:09:00Z",
+        "sunSign": "Sagittarius",
+        "risingSign": "Libra",
+        "sunLongitude": 267.3472,
+        "ascendantLongitude": 181.9413
+      },
+      "detail": {
+        "background": "Freya, 32, lives near Riverdale. Works as Customer support specialist. Into meditation, hiking, ceramics.",
+        "personality": {
+          "motivation": "I like a plan that leaves room for a detour.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like figuring things out with someone who's also learning.",
+            "facetId": "ny-0105:interview:01"
+          },
+          {
+            "question": "What part of ceramics draws you in?",
+            "answer": "I'm curious about hand-built cups with thumb rests instead of handles.",
+            "facetId": "ny-0105:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Bronx",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Riverdale",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10471"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0105:f00",
+      "memberId": "ny-0105",
+      "kind": "interest",
+      "value": "meditation",
+      "tags": [
+        "meditation",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1786323600000,
+      "source": "chat",
+      "observedAt": 1786323600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0105:f01",
+      "memberId": "ny-0105",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.71,
+      "validFrom": 1786323600000,
+      "source": "chat",
+      "observedAt": 1788358896000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0105:f02",
+      "memberId": "ny-0105",
+      "kind": "interest",
+      "value": "ceramics",
+      "tags": [
+        "ceramics",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.74,
+      "validFrom": 1786323600000,
+      "source": "chat",
+      "observedAt": 1790394192000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0105:f03",
+      "memberId": "ny-0105",
+      "kind": "fact",
+      "value": "lives near Riverdale",
+      "tags": [
+        "neighborhood",
+        "riverdale"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786323600000,
+      "source": "chat",
+      "observedAt": 1786928687999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0105:f04",
+      "memberId": "ny-0105",
+      "kind": "fact",
+      "value": "works as Customer support specialist",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786323600000,
+      "source": "chat",
+      "observedAt": 1788963984000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0105:s05",
+      "memberId": "ny-0105",
+      "kind": "interest",
+      "value": "assistant memory mentions meditation",
+      "tags": [
+        "meditation",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.67,
+      "validFrom": 1776550190191,
+      "source": "ai_memory",
+      "observedAt": 1776550190191,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0105:s06",
+      "memberId": "ny-0105",
+      "kind": "interest",
+      "value": "assistant memory mentions AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.62,
+      "validFrom": 1787248763197,
+      "source": "ai_memory",
+      "observedAt": 1787248763197,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0105:s07",
+      "memberId": "ny-0105",
+      "kind": "interest",
+      "value": "assistant memory mentions hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.72,
+      "validFrom": 1776409602110,
+      "source": "ai_memory",
+      "observedAt": 1776409602110,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0105:s08",
+      "memberId": "ny-0105",
+      "kind": "interest",
+      "value": "assistant memory mentions ceramics",
+      "tags": [
+        "ceramics",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1778308436506,
+      "source": "ai_memory",
+      "observedAt": 1778308436506,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0105:interview:01",
+      "memberId": "ny-0105",
+      "kind": "trait",
+      "value": "I like figuring things out with someone who's also learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0105:interview:02",
+      "memberId": "ny-0105",
+      "kind": "interest",
+      "value": "I'm curious about hand-built cups with thumb rests instead of handles.",
+      "tags": [
+        "ceramics",
+        "handbuilding"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0105:i0",
+      "memberId": "ny-0105",
+      "objective": "try ceramics",
+      "category": "growth",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789434000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0105",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Riverdale"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0105",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786323600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0105",
+      "to": "ny-0135",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791010800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0042",
+      "to": "ny-0105",
+      "type": "knows",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1788274800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0074",
+      "to": "ny-0105",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1786323600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0100",
+      "to": "ny-0105",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1786323600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0105",
+      "to": "ny-0233",
+      "type": "knows",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1786323600000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0105",
+    "name": "Freya Yaramba",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "woman",
+    "community": "nyc:family",
+    "routine": {
+      "wake": 6,
+      "sleep": 21,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        4
+      ],
+      "homeArea": "Riverdale",
+      "workArea": "Riverdale"
+    },
+    "relationships": [
+      {
+        "to": "ny-0042",
+        "type": "friend",
+        "closeness": 0.81
+      },
+      {
+        "to": "ny-0074",
+        "type": "friend",
+        "closeness": 0.41
+      },
+      {
+        "to": "ny-0100",
+        "type": "friend",
+        "closeness": 0.51
+      },
+      {
+        "to": "ny-0233",
+        "type": "friend",
+        "closeness": 0.79
+      }
+    ],
+    "hidden": {
+      "trueAge": 32,
+      "interests": [
+        "meditation",
+        "board_games",
+        "ai",
+        "hiking",
+        "ceramics",
+        "parenting"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "strength": 0.86,
+          "lapsesAt": 1790522124841
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.61,
+          "lapsesAt": 1796146525075
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          25,
+          38
+        ]
+      },
+      "socialEnergy": 0.32603444712947416,
+      "preferredGroupSize": 3,
+      "capacity": 0.32274070364768814,
+      "responsiveness": {
+        "latencyMedianMin": 145,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.15734174354396163
+      },
+      "verbosity": 0.3388569291049846,
+      "style": "warm",
+      "flakiness": 0.12911542242478033,
+      "honesty": 0.9573488128720783,
+      "openness": 0.5552706003588033,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "meditation",
+        "board_games",
+        "ai",
+        "hiking",
+        "ceramics",
+        "parenting"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "statedAt": 1786842000000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1787187600000
+        }
+      ],
+      "claimedAge": 32,
+      "bio": "Freya (32, she/her) works in customer support while parenting young kids in Riverdale, Bronx. She likes short hikes, simple board games, and small meditative pauses, and is hoping to try ceramics and meet a few low-pressure new people.",
+      "voiceSample": "Please find a beginner ceramics intro in the Bronx for a Thursday night."
+    },
+    "personaTexture": {
+      "occupation": "Customer support specialist",
+      "routine": "Her week starts around 6am and ends around 9pm, with most nights filled by bedtime, admin, and resetting the apartment. She protects Thursday evenings as her main free time.",
+      "availability": "Thu evenings after 8, sometimes Sunday mornings",
+      "voiceSamples": [
+        "Please find a beginner ceramics intro in the Bronx for a Thursday night.",
+        "Can you suggest a small hiking group for casual city folks?",
+        "What quick board game works for four people without a big table?"
+      ],
+      "offers": [
+        "I can help pick a short board game that fits a small space.",
+        "I can suggest a quick, flat walking route before the kids are up.",
+        "I can share a simple 3-minute meditation reset between calls."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 8,
+        "interests": [
+          "meditation",
+          "hiking",
+          "ceramics"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "ai_memory",
+          "link": "paste",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789457636177,
+          "lastSyncAt": 1789457636177,
+          "observations": 4
+        }
+      ],
+      "observationTruth": {
+        "ny-0105:s05": {
+          "truth": "correct"
+        },
+        "ny-0105:s06": {
+          "truth": "correct"
+        },
+        "ny-0105:s07": {
+          "truth": "correct"
+        },
+        "ny-0105:s08": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0105",
+    "trueAge": 32,
+    "birth": {
+      "date": "1993-12-19",
+      "localTime": "00:09",
+      "timeZone": "America/Chicago",
+      "city": "Chicago, IL",
+      "latitude": 41.88,
+      "longitude": -87.63,
+      "utc": "1993-12-19T06:09:00Z",
+      "sunSign": "Sagittarius",
+      "risingSign": "Libra",
+      "sunLongitude": 267.3472,
+      "ascendantLongitude": 181.9413
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0105/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65430,
+      "sha256": "ae8ec40518676fe87c6ac4fe7f34a6f4ca2a9a2a8a2413df5bba4a75d63a3365"
+    }
+  ]
+}

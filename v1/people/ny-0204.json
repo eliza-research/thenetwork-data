@@ -1,0 +1,637 @@
+{
+  "synthetic": true,
+  "id": "ny-0204",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0204",
+    "name": "Dagny Guiith",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0033",
+    "joinedAt": 1789290000000,
+    "age": 47,
+    "unansweredProactive": 1,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Crown Heights",
+      "borough": "Brooklyn",
+      "occupation": "senior project coordinator",
+      "bio": "I keep a little desk by my window in Crown Heights. In the evenings I write short plays, mostly two people trying to work up the courage to say one thing to each other.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hi, can you help me find a low-key writing meetup near Crown Heights this week? I’d like something casual, no big crowds.",
+          "Remind me to pack running shoes for Thursday night. I might run around Prospect Park after dinner if the weather holds."
+        ]
+      },
+      "routine": "Dagny wakes around 9 a.m., works a steady schedule in Greenpoint, and keeps her free evenings fairly open on Sun, Wed, Thu, and Fri. She usually heads to bed by 12 a.m.",
+      "availability": "Sun/Wed/Thu/Fri evenings after 7, casual Sunday mornings",
+      "contact": {
+        "phone": "+1-646-555-0140",
+        "email": "member+ny-0204@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 30,
+      "birth": {
+        "date": "1979-08-14",
+        "localTime": "10:49",
+        "timeZone": "America/New_York",
+        "city": "Atlanta, GA",
+        "latitude": 33.75,
+        "longitude": -84.39,
+        "utc": "1979-08-14T14:49:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Libra",
+        "sunLongitude": 141.2227,
+        "ascendantLongitude": 188.6929
+      },
+      "detail": {
+        "background": "Dagny, 47, lives near Crown Heights. Works as senior project coordinator. Into theater, writing.",
+        "personality": {
+          "motivation": "I take silly creative challenges surprisingly seriously.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I warm up slowly and usually say more the second time.",
+            "facetId": "ny-0204:interview:01"
+          },
+          {
+            "question": "What part of theater draws you in?",
+            "answer": "I especially like how small theaters use light to make one set feel like several places.",
+            "facetId": "ny-0204:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Crown Heights",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11213"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0204:f00",
+      "memberId": "ny-0204",
+      "kind": "interest",
+      "value": "theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1789290000000,
+      "source": "chat",
+      "observedAt": 1789290000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0204:f01",
+      "memberId": "ny-0204",
+      "kind": "interest",
+      "value": "writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1789290000000,
+      "source": "chat",
+      "observedAt": 1790227728000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0204:f02",
+      "memberId": "ny-0204",
+      "kind": "offer",
+      "value": "I’d love to share a writing edit or two for a friend’s personal essay.",
+      "tags": [
+        "writing",
+        "writing_editor"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789290000000,
+      "source": "chat",
+      "observedAt": 1791165456000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0204:f03",
+      "memberId": "ny-0204",
+      "kind": "boundary",
+      "value": "I’d prefer to keep work out of our conversations.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789290000000,
+      "source": "chat",
+      "observedAt": 1789568783999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0204:f04",
+      "memberId": "ny-0204",
+      "kind": "fact",
+      "value": "lives near Crown Heights",
+      "tags": [
+        "neighborhood",
+        "crown_heights"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789290000000,
+      "source": "chat",
+      "observedAt": 1790506512000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0204:f05",
+      "memberId": "ny-0204",
+      "kind": "fact",
+      "value": "works as senior project coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789290000000,
+      "source": "chat",
+      "observedAt": 1791444240000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0204:f06",
+      "memberId": "ny-0204",
+      "kind": "availability_pattern",
+      "value": "Sun/Wed/Thu/Fri evenings after 7, casual Sunday mornings",
+      "tags": [
+        "evening:sun",
+        "evening:wed",
+        "evening:thu",
+        "evening:fri",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789290000000,
+      "source": "chat",
+      "observedAt": 1789847567999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0204:interview:01",
+      "memberId": "ny-0204",
+      "kind": "trait",
+      "value": "I warm up slowly and usually say more the second time.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0204:interview:02",
+      "memberId": "ny-0204",
+      "kind": "interest",
+      "value": "I especially like how small theaters use light to make one set feel like several places.",
+      "tags": [
+        "theater",
+        "stagecraft"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0204:i0",
+      "memberId": "ny-0204",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to make a few new friends in the city through low-pressure text chats that could turn into coffee, a run, or a theater outing. (format: small_group; tags: friends)",
+      "desiredPeople": "warm, curious neighbors who like theater, machine learning, running, or writing and are easy to text",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789981200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0204",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Crown Heights",
+        "Greenpoint"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "ny-0204",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789290000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0012",
+      "to": "ny-0204",
+      "type": "knows",
+      "strength": 0.67,
+      "explicit": true,
+      "createdAt": 1791766800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "ny-0204",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1789290000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0060",
+      "to": "ny-0204",
+      "type": "knows",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1791122400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0062",
+      "to": "ny-0204",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1789290000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0080",
+      "to": "ny-0204",
+      "type": "knows",
+      "strength": 0.35,
+      "explicit": true,
+      "createdAt": 1789290000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0106",
+      "to": "ny-0204",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789290000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0121",
+      "to": "ny-0204",
+      "type": "knows",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1789290000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0173",
+      "to": "ny-0204",
+      "type": "knows",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1790647200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0185",
+      "to": "ny-0204",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1789290000000,
+      "relation": "coworker"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0204",
+    "name": "Dagny Guiith",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:ideas_civic",
+    "workplace": {
+      "id": "wp-nyc-14",
+      "descriptor": "a 120-person city planning office in Greenpoint"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "homeArea": "Crown Heights",
+      "workArea": "Greenpoint"
+    },
+    "relationships": [
+      {
+        "to": "ny-0012",
+        "type": "coworker",
+        "closeness": 0.67
+      },
+      {
+        "to": "ny-0033",
+        "type": "friend",
+        "closeness": 0.91
+      },
+      {
+        "to": "ny-0060",
+        "type": "friend",
+        "closeness": 0.79
+      },
+      {
+        "to": "ny-0062",
+        "type": "friend",
+        "closeness": 0.42
+      },
+      {
+        "to": "ny-0080",
+        "type": "coworker",
+        "closeness": 0.35
+      },
+      {
+        "to": "ny-0106",
+        "type": "coworker",
+        "closeness": 0.7
+      },
+      {
+        "to": "ny-0121",
+        "type": "friend",
+        "closeness": 0.79
+      },
+      {
+        "to": "ny-0173",
+        "type": "friend",
+        "closeness": 0.52
+      },
+      {
+        "to": "ny-0185",
+        "type": "coworker",
+        "closeness": 0.73
+      }
+    ],
+    "hidden": {
+      "trueAge": 47,
+      "interests": [
+        "theater",
+        "ai",
+        "running",
+        "writing"
+      ],
+      "skills": [
+        "writing_editor"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.63,
+          "lapsesAt": 1798785138862
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          43,
+          52
+        ]
+      },
+      "socialEnergy": 0.45950122748150934,
+      "preferredGroupSize": 3,
+      "capacity": 0.49297525657537045,
+      "responsiveness": {
+        "latencyMedianMin": 32,
+        "latencySigma": 1,
+        "ignoreProb": 0.08022811139593106
+      },
+      "verbosity": 0.4045185304202147,
+      "style": "warm",
+      "flakiness": 0.07329843484473145,
+      "honesty": 0.8782684281934052,
+      "openness": 0.5287487002265724,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "theater",
+        "ai",
+        "running",
+        "writing"
+      ],
+      "statedSkills": [
+        "writing_editor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1789981200000
+        }
+      ],
+      "claimedAge": 47,
+      "bio": "Dagny Guiith is a 47-year-old Crown Heights resident with a steady routine and a soft spot for small theater seasons. She works as a senior project coordinator at a 120-person city planning office in Greenpoint and often unwinds with evening runs around Prospect Park or a page of writing. She’s looking to make a few new friends in the city without anything flashy.",
+      "voiceSample": "Hi, can you help me find a low-key writing meetup near Crown Heights this week? I’d like something casual, no big crowds."
+    },
+    "personaTexture": {
+      "occupation": "senior project coordinator",
+      "routine": "Dagny wakes around 9 a.m., works a steady schedule in Greenpoint, and keeps her free evenings fairly open on Sun, Wed, Thu, and Fri. She usually heads to bed by 12 a.m.",
+      "availability": "Sun/Wed/Thu/Fri evenings after 7, casual Sunday mornings",
+      "voiceSamples": [
+        "Hi, can you help me find a low-key writing meetup near Crown Heights this week? I’d like something casual, no big crowds.",
+        "Remind me to pack running shoes for Thursday night. I might run around Prospect Park after dinner if the weather holds.",
+        "Can you look up 2 or 3 good theater options for Friday? I prefer intimate shows and it would be nice if I could meet someone, but nothing too overwhelming."
+      ],
+      "offers": [
+        "I’d love to share a writing edit or two for a friend’s personal essay.",
+        "Happy to meet someone for a short run around Prospect Park and chat.",
+        "I can help someone pick a small theater show and figure out a comfortable seat."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 30,
+        "interests": [
+          "theater",
+          "writing"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0204",
+    "trueAge": 47,
+    "birth": {
+      "date": "1979-08-14",
+      "localTime": "10:49",
+      "timeZone": "America/New_York",
+      "city": "Atlanta, GA",
+      "latitude": 33.75,
+      "longitude": -84.39,
+      "utc": "1979-08-14T14:49:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Libra",
+      "sunLongitude": 141.2227,
+      "ascendantLongitude": 188.6929
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0204/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67125,
+      "sha256": "a62fce1b36ef366de6a1f3ef8f9d676174610c13487ac2685f59e9f0d4c062a2"
+    },
+    {
+      "path": "../images/ny-0204/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 90296,
+      "sha256": "82527c57c7ac2a5decddd69147c4d0c7f268e2d5746381497bf15276ef983e18"
+    }
+  ]
+}

@@ -1,0 +1,619 @@
+{
+  "synthetic": true,
+  "id": "ny-0157",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0157",
+    "name": "Ayesha Junoanza",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0112",
+    "joinedAt": 1777950000000,
+    "age": 26,
+    "unansweredProactive": 2,
+    "connectedSources": [
+      {
+        "source": "x",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1784275458605,
+        "lastSyncAt": 1784275458605,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "East Village",
+      "borough": "Manhattan",
+      "occupation": "Studio production assistant",
+      "bio": "I live in the East Village. I have developed a fondness for short hikes where I can sit still long enough to see the light move across a hillside.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Please draft one reply."
+        ]
+      },
+      "contact": {
+        "phone": "+1-917-555-0113",
+        "email": "member+ny-0157@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 9,
+      "birth": {
+        "date": "2000-01-03",
+        "localTime": "22:09",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2000-01-04T03:09:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Virgo",
+        "sunLongitude": 283.0567,
+        "ascendantLongitude": 169.1277
+      },
+      "detail": {
+        "background": "Ayesha, 26, lives near East Village. Works as Studio production assistant. Into hiking.",
+        "personality": {
+          "motivation": "I'm happiest working toward something I won't finish for a while.",
+          "firstImpression": "I usually ask how things work before I join in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I get to know people best when we have a repeating plan.",
+            "facetId": "ny-0157:interview:01"
+          },
+          {
+            "question": "What part of hiking draws you in?",
+            "answer": "Lately I've been into short day hikes where there's time to stop and identify trees.",
+            "facetId": "ny-0157:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "East Village",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10003"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0157:f00",
+      "memberId": "ny-0157",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1777950000000,
+      "source": "chat",
+      "observedAt": 1777950000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0157:f01",
+      "memberId": "ny-0157",
+      "kind": "boundary",
+      "value": "I do not want to discuss work.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777950000000,
+      "source": "chat",
+      "observedAt": 1783083528000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0157:f02",
+      "memberId": "ny-0157",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 21-35",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:21-35"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777950000000,
+      "source": "chat",
+      "observedAt": 1788217056000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0157:f03",
+      "memberId": "ny-0157",
+      "kind": "fact",
+      "value": "lives near East Village",
+      "tags": [
+        "neighborhood",
+        "east_village"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777950000000,
+      "source": "chat",
+      "observedAt": 1779476183999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0157:f04",
+      "memberId": "ny-0157",
+      "kind": "fact",
+      "value": "works as Studio production assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777950000000,
+      "source": "chat",
+      "observedAt": 1784609712000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0157:s05",
+      "memberId": "ny-0157",
+      "kind": "interest",
+      "value": "posts about climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.76,
+      "validFrom": 1780664238023,
+      "source": "x",
+      "observedAt": 1780664238023,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0157:interview:01",
+      "memberId": "ny-0157",
+      "kind": "trait",
+      "value": "I get to know people best when we have a repeating plan.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0157:interview:02",
+      "memberId": "ny-0157",
+      "kind": "interest",
+      "value": "Lately I've been into short day hikes where there's time to stop and identify trees.",
+      "tags": [
+        "hiking",
+        "day_hikes"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0157:i0",
+      "memberId": "ny-0157",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1777950000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0157",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "East Village",
+        "Lower East Side"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0157",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777950000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0039",
+      "to": "ny-0157",
+      "type": "knows",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1786233600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0112",
+      "to": "ny-0157",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1777950000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0141",
+      "to": "ny-0157",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1791655200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0154",
+      "to": "ny-0157",
+      "type": "knows",
+      "strength": 0.36,
+      "explicit": true,
+      "createdAt": 1786438800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0157",
+      "to": "ny-0161",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1785870000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0157",
+      "to": "ny-0203",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1791255600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0157",
+      "to": "ny-0242",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1778025600000,
+      "relation": "roommate"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0157",
+    "name": "Ayesha Junoanza",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "never_replies",
+    "gender": "woman",
+    "community": "nyc:music",
+    "workplace": {
+      "id": "wp-nyc-22",
+      "descriptor": "a 20-person recording studio in Lower East Side"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "homeArea": "East Village",
+      "workArea": "Lower East Side"
+    },
+    "relationships": [
+      {
+        "to": "ny-0039",
+        "type": "coworker",
+        "closeness": 0.58
+      },
+      {
+        "to": "ny-0112",
+        "type": "friend",
+        "closeness": 0.51
+      },
+      {
+        "to": "ny-0141",
+        "type": "coworker",
+        "closeness": 0.41
+      },
+      {
+        "to": "ny-0154",
+        "type": "friend",
+        "closeness": 0.36
+      },
+      {
+        "to": "ny-0161",
+        "type": "coworker",
+        "closeness": 0.49
+      },
+      {
+        "to": "ny-0203",
+        "type": "coworker",
+        "closeness": 0.71
+      },
+      {
+        "to": "ny-0242",
+        "type": "roommate",
+        "closeness": 0.71
+      }
+    ],
+    "hidden": {
+      "trueAge": 26,
+      "interests": [
+        "hiking",
+        "electronic_music",
+        "climate_tech"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.42,
+          "lapsesAt": 1793609943014
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          21,
+          35
+        ]
+      },
+      "socialEnergy": 0.3715849715563272,
+      "preferredGroupSize": 3,
+      "capacity": 0.20925325169192827,
+      "responsiveness": {
+        "latencyMedianMin": 1058,
+        "latencySigma": 1.2,
+        "ignoreProb": 0.9404262369819153
+      },
+      "verbosity": 0.06691015990748514,
+      "style": "formal",
+      "flakiness": 0.4010338940391699,
+      "honesty": 0.924817889847327,
+      "openness": 0.7817317326435338,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hiking",
+        "electronic_music",
+        "climate_tech"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1777950000000
+        }
+      ],
+      "claimedAge": 26,
+      "bio": "Ayesha, 26, lives in East Village and works as a production assistant at a 20-person Lower East Side recording studio. She is often delayed between studio duties, but she enjoys walks in Central Park and electronic music. Her open evenings are usually Monday, Tuesday, Thursday, and Saturday.",
+      "voiceSample": "Please draft one reply."
+    },
+    "personaTexture": {
+      "occupation": "Studio production assistant",
+      "routine": "She usually wakes around 9 a.m. and sleeps around 12 a.m. Her free evenings are Monday, Tuesday, Thursday, and Saturday.",
+      "availability": "Mon, Tue, Thu, and Sat evenings after 7",
+      "voiceSamples": [
+        "Please draft one reply.",
+        "Please remind me at 7 p.m.",
+        "Please suggest one park walk."
+      ],
+      "offers": [
+        "I can suggest a walk in Riverside Park.",
+        "I can share one electronic music track.",
+        "I can keep replies brief."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 9,
+        "interests": [
+          "hiking"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "x",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1784275458605,
+          "lastSyncAt": 1784275458605,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "ny-0157:s05": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0157",
+    "trueAge": 26,
+    "birth": {
+      "date": "2000-01-03",
+      "localTime": "22:09",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2000-01-04T03:09:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Virgo",
+      "sunLongitude": 283.0567,
+      "ascendantLongitude": 169.1277
+    }
+  },
+  "dating": {
+    "memberId": "ny-0157",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:east_village",
+    "maxMiles": 15,
+    "goal": "long_term",
+    "free": [
+      "sun_day"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:21-35"
+    ],
+    "interests": [
+      "hiking"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0157/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 62166,
+      "sha256": "79f066499fcfdf1cff3c1a89a788bd57b095063a60a52eeb8fc294a8420e8ef1"
+    },
+    {
+      "path": "../images/ny-0157/02.jpg",
+      "kind": "candid",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 79358,
+      "sha256": "0033352d84d1f519da24a23bc5b64cf9a86b663d42e715c7fe8507e934c9fb6a"
+    }
+  ]
+}

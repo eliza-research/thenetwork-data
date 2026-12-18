@@ -1,0 +1,410 @@
+{
+  "synthetic": true,
+  "id": "ny-0144",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0144",
+    "name": "Kit Kazeenko",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0026",
+    "joinedAt": 1788498000000,
+    "age": 15,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788880237076,
+        "lastSyncAt": 1791611364947,
+        "observations": 2
+      }
+    ],
+    "segment": "minor",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Crown Heights",
+      "borough": "Brooklyn",
+      "bio": "I keep a list of every instrument I can pick out at school concerts in Crown Heights 🎶 I finally spotted who was making the little wooden clicking sound.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": [
+          "hey!! can u make me a tiny 3-day writing plan? 📝✨ I’m stuck on dialogue for my short scene"
+        ]
+      },
+      "routine": "He wakes around 7, goes to school, and keeps Friday and Sunday evenings free for creative stuff. He usually finishes writing and gets to sleep by 11.",
+      "availability": "Friday and Sunday evenings, 6:30-10:30",
+      "contact": {
+        "phone": "+1-347-555-0164",
+        "email": "member+ny-0144@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 7,
+      "birth": {
+        "date": "2011-02-23",
+        "localTime": "08:49",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2011-02-23T13:49:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Aries",
+        "sunLongitude": 334.5903,
+        "ascendantLongitude": 27.6069
+      },
+      "detail": {
+        "background": "Kit, 15, in New York City.",
+        "personality": {
+          "motivation": "I make up stories to go with things I see from the window.",
+          "firstImpression": "I'll usually get things started with a suggestion."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Crown Heights",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11213"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0144:f00",
+      "memberId": "ny-0144",
+      "kind": "interest",
+      "value": "going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "agent_private",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1788498000000,
+      "source": "chat",
+      "observedAt": 1788498000000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0144:f01",
+      "memberId": "ny-0144",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1788498000000,
+      "source": "chat",
+      "observedAt": 1789728768000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0144:f02",
+      "memberId": "ny-0144",
+      "kind": "availability_pattern",
+      "value": "Friday and Sunday evenings, 6:30-10:30",
+      "tags": [
+        "evening:sun",
+        "evening:fri",
+        "wake:7"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788498000000,
+      "source": "chat",
+      "observedAt": 1790959536000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0144:s03",
+      "memberId": "ny-0144",
+      "kind": "availability_pattern",
+      "value": "calendar usually free sun/fri evenings",
+      "tags": [
+        "evening:sun",
+        "evening:fri"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.74,
+      "validFrom": 1784984811660,
+      "source": "google_calendar",
+      "observedAt": 1784984811660,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0144:s04",
+      "memberId": "ny-0144",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 7:30am-3:30pm",
+      "tags": [
+        "routine",
+        "wake:7"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.84,
+      "validFrom": 1786639434902,
+      "source": "google_calendar",
+      "observedAt": 1786639434902,
+      "inferred": true,
+      "confirmedByMember": false
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0144:i0",
+      "memberId": "ny-0144",
+      "objective": "join a writing group",
+      "category": "growth",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1788670800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0144",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Crown Heights"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0026",
+      "to": "ny-0144",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788498000000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0144",
+    "name": "Kit Kazeenko",
+    "homeCity": "nyc",
+    "segment": "minor",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "nyc:music",
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        5
+      ],
+      "homeArea": "Crown Heights",
+      "workArea": "Crown Heights"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 15,
+      "interests": [
+        "live_music",
+        "theater",
+        "basketball",
+        "cooking",
+        "jazz",
+        "writing"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "strength": 0.84,
+          "lapsesAt": 1790095735546
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          15,
+          15
+        ]
+      },
+      "socialEnergy": 0.42915014215055813,
+      "preferredGroupSize": 3,
+      "capacity": 0.6881872525245668,
+      "responsiveness": {
+        "latencyMedianMin": 29,
+        "latencySigma": 1,
+        "ignoreProb": 0.11247377008696796
+      },
+      "verbosity": 0.3817646439197225,
+      "style": "emoji-heavy",
+      "flakiness": 0.04934424094014772,
+      "honesty": 0.85,
+      "openness": 0.4592285582746762,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "live_music",
+        "theater",
+        "basketball",
+        "cooking",
+        "jazz",
+        "writing"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "statedAt": 1788670800000
+        }
+      ],
+      "claimedAge": 15,
+      "bio": "Kit is a 15-year-old 10th grader at a public high school in Crown Heights, Brooklyn. He writes short scenes in a spiral notebook, listens to jazz on his phone during walks, and tries to get to pickup basketball when his schedule allows.",
+      "voiceSample": "hey!! can u make me a tiny 3-day writing plan? 📝✨ I’m stuck on dialogue for my short scene"
+    },
+    "personaTexture": {
+      "occupation": "10th grader",
+      "routine": "He wakes around 7, goes to school, and keeps Friday and Sunday evenings free for creative stuff. He usually finishes writing and gets to sleep by 11.",
+      "availability": "Friday and Sunday evenings, 6:30-10:30",
+      "voiceSamples": [
+        "hey!! can u make me a tiny 3-day writing plan? 📝✨ I’m stuck on dialogue for my short scene",
+        "what jazz should I listen to after school? 🎷🖤 maybe something calm but fun?",
+        "need a super easy one-pan meal for Fri after basketball 🏀🍝"
+      ],
+      "offers": [
+        "writes short, character-focused play scenes",
+        "makes a simple one-pan pasta dish"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 7,
+        "interests": [
+          "live_music"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788880237076,
+          "lastSyncAt": 1791611364947,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "ny-0144:s03": {
+          "truth": "correct"
+        },
+        "ny-0144:s04": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0144",
+    "trueAge": 15,
+    "birth": {
+      "date": "2011-02-23",
+      "localTime": "08:49",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2011-02-23T13:49:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Aries",
+      "sunLongitude": 334.5903,
+      "ascendantLongitude": 27.6069
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0144/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 76557,
+      "sha256": "f3c46fbb34ae92aa327ef6450a82abd1be34718fb50680b3a47e83aeb1912bc9"
+    }
+  ]
+}

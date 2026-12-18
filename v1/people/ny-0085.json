@@ -1,0 +1,644 @@
+{
+  "synthetic": true,
+  "id": "ny-0085",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0085",
+    "name": "Priya Corola",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "ny-0090",
+    "joinedAt": 1782561600000,
+    "age": 27,
+    "unansweredProactive": 2,
+    "connectedSources": [
+      {
+        "source": "instagram",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1783545120731,
+        "lastSyncAt": 1791587937255,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Chinatown",
+      "borough": "Manhattan",
+      "bio": "I'm painting the view from my window in Chinatown in three kinds of light. To get the right angle I've had to sit on the back of a couch I'm about to move.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "sorry slow, couch still stuck, can you draft a quick neighbor ask? i’m buried in cuts"
+        ]
+      },
+      "routine": "Wakes around 6am, works long film production days in Prospect Heights, and sleeps near 1am. She’s often too busy to reply quickly, but keeps Sunday, Tuesday, Thursday, and Saturday evenings open for painting, gardening, or short texts.",
+      "availability": "Sun/Tue/Thu/Sat evenings, early mornings before work",
+      "contact": {
+        "phone": "+1-347-555-0195",
+        "email": "member+ny-0085@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 7,
+      "birth": {
+        "date": "1999-10-01",
+        "localTime": "06:35",
+        "timeZone": "America/Chicago",
+        "city": "Chicago, IL",
+        "latitude": 41.88,
+        "longitude": -87.63,
+        "utc": "1999-10-01T11:35:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Libra",
+        "sunLongitude": 187.8525,
+        "ascendantLongitude": 184.6174
+      },
+      "detail": {
+        "background": "Priya, 27, lives near Chinatown. Into painting.",
+        "personality": {
+          "motivation": "I want everyone to have a say, even if it takes a little longer.",
+          "firstImpression": "I often ask what everyone else feels like doing first."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I warm up slowly and usually say more the second time.",
+            "facetId": "ny-0085:interview:01"
+          },
+          {
+            "question": "What part of painting draws you in?",
+            "answer": "I'm curious about painting with just three colors and a little white.",
+            "facetId": "ny-0085:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Chinatown",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10013"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0085:f00",
+      "memberId": "ny-0085",
+      "kind": "interest",
+      "value": "painting",
+      "tags": [
+        "painting",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1782561600000,
+      "source": "chat",
+      "observedAt": 1782561600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0085:f01",
+      "memberId": "ny-0085",
+      "kind": "fact",
+      "value": "lives near Chinatown",
+      "tags": [
+        "neighborhood",
+        "chinatown"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782561600000,
+      "source": "chat",
+      "observedAt": 1785988836000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0085:f02",
+      "memberId": "ny-0085",
+      "kind": "availability_pattern",
+      "value": "Sun/Tue/Thu/Sat evenings, early mornings before work",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:thu",
+        "evening:sat",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782561600000,
+      "source": "chat",
+      "observedAt": 1789416072000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0085:s03",
+      "memberId": "ny-0085",
+      "kind": "interest",
+      "value": "posts photos of gardening",
+      "tags": [
+        "gardening",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.77,
+      "validFrom": 1778946823895,
+      "source": "instagram",
+      "observedAt": 1778946823895,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0085:s04",
+      "memberId": "ny-0085",
+      "kind": "fact",
+      "value": "often posts from around Chinatown",
+      "tags": [
+        "place",
+        "chinatown"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.71,
+      "validFrom": 1782228672757,
+      "source": "instagram",
+      "observedAt": 1782228672757,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0085:s05",
+      "memberId": "ny-0085",
+      "kind": "trait",
+      "value": "film-photo, gallery-heavy aesthetic",
+      "tags": [
+        "aesthetic",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.67,
+      "validFrom": 1788833277846,
+      "source": "instagram",
+      "observedAt": 1788833277846,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0085:interview:01",
+      "memberId": "ny-0085",
+      "kind": "trait",
+      "value": "I warm up slowly and usually say more the second time.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0085:interview:02",
+      "memberId": "ny-0085",
+      "kind": "interest",
+      "value": "I'm curious about painting with just three colors and a little white.",
+      "tags": [
+        "painting",
+        "limited_palette"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0085:i0",
+      "memberId": "ny-0085",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1782648000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0085",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Chinatown",
+        "Prospect Heights"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0090",
+      "to": "ny-0085",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782561600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0041",
+      "to": "ny-0085",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1782561600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0052",
+      "to": "ny-0085",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1789722000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0085",
+      "to": "ny-0090",
+      "type": "knows",
+      "strength": 0.9,
+      "explicit": true,
+      "createdAt": 1782561600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0085",
+      "to": "ny-0097",
+      "type": "knows",
+      "strength": 0.27,
+      "explicit": true,
+      "createdAt": 1790895600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0085",
+      "to": "ny-0177",
+      "type": "knows",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1789718400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0085",
+      "to": "ny-0211",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1782561600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0085",
+      "to": "ny-0229",
+      "type": "knows",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1785150000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0090",
+      "to": "ny-0085",
+      "type": "vouched_for",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1782561600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0085",
+    "name": "Priya Corola",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "never_replies",
+    "gender": "woman",
+    "community": "nyc:arts",
+    "workplace": {
+      "id": "wp-nyc-08",
+      "descriptor": "a 120-person independent film production company in Prospect Heights"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "homeArea": "Chinatown",
+      "workArea": "Prospect Heights"
+    },
+    "relationships": [
+      {
+        "to": "ny-0041",
+        "type": "coworker",
+        "closeness": 0.62
+      },
+      {
+        "to": "ny-0052",
+        "type": "friend",
+        "closeness": 0.33
+      },
+      {
+        "to": "ny-0090",
+        "type": "friend",
+        "closeness": 0.9
+      },
+      {
+        "to": "ny-0097",
+        "type": "friend",
+        "closeness": 0.27
+      },
+      {
+        "to": "ny-0177",
+        "type": "friend",
+        "closeness": 0.58
+      },
+      {
+        "to": "ny-0211",
+        "type": "coworker",
+        "closeness": 0.49
+      },
+      {
+        "to": "ny-0229",
+        "type": "coworker",
+        "closeness": 0.66
+      }
+    ],
+    "hidden": {
+      "trueAge": 27,
+      "interests": [
+        "painting",
+        "volunteering",
+        "startups",
+        "gardening"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.96,
+          "lapsesAt": 1784206428658
+        },
+        {
+          "id": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "strength": 0.65,
+          "lapsesAt": 1822694274107
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          19,
+          35
+        ]
+      },
+      "socialEnergy": 0.3955598808129617,
+      "preferredGroupSize": 3,
+      "capacity": 0.1290380553969348,
+      "responsiveness": {
+        "latencyMedianMin": 1163,
+        "latencySigma": 1.2,
+        "ignoreProb": 1
+      },
+      "verbosity": 0.17001645080276556,
+      "style": "chatty",
+      "flakiness": 0.38164275086333344,
+      "honesty": 0.9360619162325747,
+      "openness": 0.45237548460658533,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "painting",
+        "volunteering",
+        "startups",
+        "gardening"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1782648000000
+        },
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1782648000000
+        }
+      ],
+      "claimedAge": 27,
+      "bio": "Priya is a 27-year-old post-production coordinator at a 120-person independent film shop in Prospect Heights. She keeps a small herb planter by her Chinatown window and replies in quick, friendly bursts when the edit bay lets her. Painting, volunteering, and startup chats are her go-to ways to reset.",
+      "voiceSample": "sorry slow, couch still stuck, can you draft a quick neighbor ask? i’m buried in cuts"
+    },
+    "personaTexture": {
+      "occupation": "Post-Production Coordinator",
+      "routine": "Wakes around 6am, works long film production days in Prospect Heights, and sleeps near 1am. She’s often too busy to reply quickly, but keeps Sunday, Tuesday, Thursday, and Saturday evenings open for painting, gardening, or short texts.",
+      "availability": "Sun/Tue/Thu/Sat evenings, early mornings before work",
+      "voiceSamples": [
+        "sorry slow, couch still stuck, can you draft a quick neighbor ask? i’m buried in cuts",
+        "remind me at 5pm to find founder coffee meetups that end by 8, no bars",
+        "add a note to ask the volunteer garden group about seedlings before i leave prospect heights"
+      ],
+      "offers": [
+        "I can swap a quick text with someone who needs a second pair of eyes on a startup pitch.",
+        "I can help plan a couch move around tight apartment stairs.",
+        "I can suggest a low-key volunteer gardening task at a public park."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 7,
+        "interests": [
+          "painting"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "instagram",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1783545120731,
+          "lastSyncAt": 1791587937255,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "ny-0085:s03": {
+          "truth": "correct"
+        },
+        "ny-0085:s04": {
+          "truth": "correct"
+        },
+        "ny-0085:s05": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0085",
+    "trueAge": 27,
+    "birth": {
+      "date": "1999-10-01",
+      "localTime": "06:35",
+      "timeZone": "America/Chicago",
+      "city": "Chicago, IL",
+      "latitude": 41.88,
+      "longitude": -87.63,
+      "utc": "1999-10-01T11:35:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Libra",
+      "sunLongitude": 187.8525,
+      "ascendantLongitude": 184.6174
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0085/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 66270,
+      "sha256": "108e96afdb3c2c7bc394098fc84af511c7417dcb8ebff8da533dd3a6f66c301c"
+    },
+    {
+      "path": "../images/ny-0085/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 80818,
+      "sha256": "12c554d9e5ee5b8e2b1a6ae7641c22e6181037d4974b13b3039369b7f43e3747"
+    },
+    {
+      "path": "../images/ny-0085/03.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 62591,
+      "sha256": "63ebe737aa6f3b372bab1435101adaf936c27fe8e0171737551c6a3cd35ec62c"
+    }
+  ]
+}

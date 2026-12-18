@@ -1,0 +1,397 @@
+{
+  "synthetic": true,
+  "id": "sf-0020",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0020",
+    "name": "Saoirse Savoye",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        1,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0242",
+    "joinedAt": 1791252000000,
+    "age": 45,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Nob Hill",
+      "bio": "I live on Nob Hill and am teaching myself to fold a fitted sheet. Apparently there are people who do this for relaxation. I'd like to see their evidence.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-415-555-0138",
+        "email": "member+sf-0020@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 2,
+      "birth": {
+        "date": "1981-10-03",
+        "localTime": "10:41",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1981-10-03T17:41:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Scorpio",
+        "sunLongitude": 190.4236,
+        "ascendantLongitude": 232.6147
+      },
+      "detail": {
+        "background": "Saoirse, 45, in San Francisco. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "I like finding common ground between people with very different tastes.",
+          "firstImpression": "I listen for a while before I decide what to share."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "A concrete plan with a clear end time works best for me.",
+            "facetId": "sf-0020:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Nob Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0020:interview:01",
+      "memberId": "sf-0020",
+      "kind": "trait",
+      "value": "A concrete plan with a clear end time works best for me.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0020",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Nob Hill",
+        "Mission Bay"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0242",
+      "to": "sf-0020",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791252000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0020",
+      "to": "sf-0025",
+      "type": "knows",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1791252000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0020",
+      "to": "sf-0145",
+      "type": "knows",
+      "strength": 0.39,
+      "explicit": true,
+      "createdAt": 1791252000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0020",
+      "to": "sf-0189",
+      "type": "knows",
+      "strength": 0.54,
+      "explicit": true,
+      "createdAt": 1791252000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0020",
+      "to": "sf-0242",
+      "type": "knows",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1791252000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0145",
+      "to": "sf-0020",
+      "type": "vouched_for",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1791770400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0242",
+      "to": "sf-0020",
+      "type": "vouched_for",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1791252000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0020",
+    "name": "Saoirse Savoye",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "sf:sports_games",
+    "routine": {
+      "wake": 9,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        4
+      ],
+      "homeArea": "Nob Hill",
+      "workArea": "Mission Bay"
+    },
+    "relationships": [
+      {
+        "to": "sf-0025",
+        "type": "friend",
+        "closeness": 0.93
+      },
+      {
+        "to": "sf-0145",
+        "type": "friend",
+        "closeness": 0.39
+      },
+      {
+        "to": "sf-0189",
+        "type": "friend",
+        "closeness": 0.54
+      },
+      {
+        "to": "sf-0242",
+        "type": "friend",
+        "closeness": 0.71
+      }
+    ],
+    "hidden": {
+      "trueAge": 45,
+      "interests": [
+        "tennis",
+        "philosophy",
+        "climbing"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.95,
+          "lapsesAt": 1809429809857
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.74,
+          "lapsesAt": 1792300642338
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights",
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          41,
+          52
+        ]
+      },
+      "socialEnergy": 0.5937893034428235,
+      "preferredGroupSize": 4,
+      "capacity": 0.8727234186149152,
+      "responsiveness": {
+        "latencyMedianMin": 34,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.050209411630876825
+      },
+      "verbosity": 0.6812974555472072,
+      "style": "sarcastic",
+      "flakiness": 0.0826254169771317,
+      "honesty": 0.9947464417549782,
+      "openness": 0.7129574424856749,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "tennis",
+        "philosophy",
+        "climbing"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 45,
+      "bio": "Saoirse Savoye, 45, recently moved to Nob Hill and is still deciding whether the city is a charming labyrinth or a bad joke. She plays tennis at Golden Gate Park, boulders when her legs cooperate, and reads philosophy on benches near the Panhandle.",
+      "voiceSample": "Draft a warm reply to the neighbor about the couch. Warm, not syrupy, and definitely not corporate."
+    },
+    "personaTexture": {
+      "occupation": "community programs coordinator",
+      "routine": "She wakes around 9, works through the day, and treats Tuesday and Thursday evenings like protected thinking time. Most nights end around 1, usually under a blanket because Nob Hill has opinions.",
+      "availability": "Tue/Thu after 7, before 9",
+      "voiceSamples": [
+        "Draft a warm reply to the neighbor about the couch. Warm, not syrupy, and definitely not corporate.",
+        "Remind me Tuesday at 5 that I have actual plans, which are currently just two chairs and a book.",
+        "Give me a low-effort excuse to leave a group event before 9. Make it sound thoughtful, not haunted."
+      ],
+      "offers": [
+        "I can hit tennis with you and pretend your drop shots are intentional.",
+        "I can be a bouldering spotter for easy problems and offer dramatic encouragement.",
+        "I can walk you around Nob Hill and translate which hills are scenic and which are traps."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 2,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0020",
+    "trueAge": 45,
+    "birth": {
+      "date": "1981-10-03",
+      "localTime": "10:41",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1981-10-03T17:41:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Scorpio",
+      "sunLongitude": 190.4236,
+      "ascendantLongitude": 232.6147
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0020/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 70167,
+      "sha256": "9eca5e0ee2129b4ec56371cc936dfe7ffed3c1b2b310513e599ffbdeb6c0f589"
+    },
+    {
+      "path": "../images/sf-0020/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 97701,
+      "sha256": "a60b0cb7e46a14f74f8227b47d3abcc5a302a162cbb974f19776659974b1de55"
+    }
+  ]
+}

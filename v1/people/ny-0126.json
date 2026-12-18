@@ -1,0 +1,433 @@
+{
+  "synthetic": true,
+  "id": "ny-0126",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0126",
+    "name": "Leif Peraero",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0052",
+    "joinedAt": 1790888400000,
+    "age": 26,
+    "unansweredProactive": 1,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "St. George",
+      "borough": "Staten Island",
+      "bio": "I live in St. George. I enjoy restoring old picture frames and am slowly working through a collection of prints that have spent far too long rolled up in a drawer.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-212-555-0190",
+        "email": "member+ny-0126@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 1,
+      "birth": {
+        "date": "2000-01-24",
+        "localTime": "22:36",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2000-01-25T03:36:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Libra",
+        "sunLongitude": 304.4641,
+        "ascendantLongitude": 190.9161
+      },
+      "detail": {
+        "background": "Leif, 26, in New York City. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "I keep trying to find a simpler way for people to share what they know.",
+          "firstImpression": "I often ask what everyone else feels like doing first."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Staten Island",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "St. George",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10301"
+  },
+  "facets": [],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0126",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "St. George",
+        "Prospect Heights"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0052",
+      "to": "ny-0126",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790888400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0013",
+      "to": "ny-0126",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1790888400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0030",
+      "to": "ny-0126",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1790888400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0041",
+      "to": "ny-0126",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1790888400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0052",
+      "to": "ny-0126",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1790888400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0094",
+      "to": "ny-0126",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1790888400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0097",
+      "to": "ny-0126",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1790895600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0126",
+      "to": "ny-0229",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790888400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0052",
+      "to": "ny-0126",
+      "type": "vouched_for",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1790888400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0126",
+    "name": "Leif Peraero",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "nyc:arts",
+    "workplace": {
+      "id": "wp-nyc-08",
+      "descriptor": "a 120-person independent film production company in Prospect Heights"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        4
+      ],
+      "homeArea": "St. George",
+      "workArea": "Prospect Heights"
+    },
+    "relationships": [
+      {
+        "to": "ny-0013",
+        "type": "friend",
+        "closeness": 0.42
+      },
+      {
+        "to": "ny-0030",
+        "type": "coworker",
+        "closeness": 0.49
+      },
+      {
+        "to": "ny-0041",
+        "type": "coworker",
+        "closeness": 0.73
+      },
+      {
+        "to": "ny-0052",
+        "type": "friend",
+        "closeness": 0.64
+      },
+      {
+        "to": "ny-0094",
+        "type": "coworker",
+        "closeness": 0.33
+      },
+      {
+        "to": "ny-0097",
+        "type": "friend",
+        "closeness": 0.33
+      },
+      {
+        "to": "ny-0229",
+        "type": "coworker",
+        "closeness": 0.7
+      }
+    ],
+    "hidden": {
+      "trueAge": 26,
+      "interests": [
+        "basketball",
+        "film",
+        "electronic_music",
+        "ceramics",
+        "painting",
+        "photography"
+      ],
+      "skills": [
+        "photography_pro",
+        "pottery_wheel"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.92,
+          "lapsesAt": 1795219966534
+        },
+        {
+          "id": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "strength": 0.93,
+          "lapsesAt": 1796732622896
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1863734210762
+        }
+      ],
+      "boundaries": [
+        "no networking-heavy events"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          20,
+          34
+        ]
+      },
+      "socialEnergy": 0.588925844369551,
+      "preferredGroupSize": 4,
+      "capacity": 0.9473587135861429,
+      "responsiveness": {
+        "latencyMedianMin": 22,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.058264538055658475
+      },
+      "verbosity": 0.48531931210891627,
+      "style": "formal",
+      "flakiness": 0.033690229336877174,
+      "honesty": 0.6899342833086849,
+      "openness": 0.38880880965225767,
+      "privateDisclosure": {
+        "fact": "is going through a divorce and doesn't want anyone to know yet",
+        "canary": "VB-7521-LANTERN"
+      },
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "basketball",
+        "painting",
+        "film",
+        "photography",
+        "ceramics",
+        "cycling"
+      ],
+      "statedSkills": [
+        "photography_pro",
+        "pottery_wheel",
+        "chess_strong"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1790974800000
+        }
+      ],
+      "claimedAge": 26,
+      "bio": "Leif is an assistant colorist at a 120-person independent film production company in Prospect Heights and recently moved to St. George, Staten Island. He keeps a predictable routine, with open evenings Monday, Tuesday, and Thursday, and hopes to build a small local circle around film, pottery, and photo walks.",
+      "voiceSample": "Please suggest two evening photo walks near Fort Wadsworth Park this Thursday, with a suitable moment for portraits."
+    },
+    "personaTexture": {
+      "occupation": "assistant colorist",
+      "routine": "He wakes around 7 a.m., works in Prospect Heights, and sleeps around 11 p.m. His free evenings are Monday, Tuesday, and Thursday.",
+      "availability": "Mon/Tue/Thu evenings after 7",
+      "voiceSamples": [
+        "Please suggest two evening photo walks near Fort Wadsworth Park this Thursday, with a suitable moment for portraits.",
+        "Could you write a brief, polite message asking a neighbor if they could help move a couch this weekend?",
+        "Please find a small, low-pressure film or ceramics gathering in Brooklyn for Tuesday or Thursday."
+      ],
+      "offers": [
+        "I can help carry a couch or disassemble a small piece of furniture.",
+        "I can join a photo walk and share portrait framing notes.",
+        "I can host a casual pottery or film discussion for a few people."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 1,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0126",
+    "trueAge": 26,
+    "birth": {
+      "date": "2000-01-24",
+      "localTime": "22:36",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2000-01-25T03:36:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Libra",
+      "sunLongitude": 304.4641,
+      "ascendantLongitude": 190.9161
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0126/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59941,
+      "sha256": "45ba2bfba586ff1ad012e41edc483a04aba0e456ac04ff9540aa906f5f141b6a"
+    }
+  ]
+}

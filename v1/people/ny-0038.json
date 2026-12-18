@@ -1,0 +1,777 @@
+{
+  "synthetic": true,
+  "id": "ny-0038",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0038",
+    "name": "Tariq Vasasen",
+    "homeCity": "nyc",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional",
+        "events",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0036",
+    "joinedAt": 1787151600000,
+    "age": 49,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789940456091,
+        "lastSyncAt": 1791707391315,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Tribeca",
+      "borough": "Manhattan",
+      "bio": "my favorite sound in tribeca is a basketball hitting the backboard before the street gets busy. i'm tinkering with an old counter to keep track of free throws.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "find hardware person near chinatown for sensor build?"
+        ]
+      },
+      "routine": "he wakes around 7am and sleeps around 10pm, with most weekday evenings spent on kids and work. saturday evening is the main window for social things.",
+      "availability": "saturday evenings after 7",
+      "contact": {
+        "phone": "+1-646-555-0145",
+        "email": "member+ny-0038@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 8,
+      "birth": {
+        "date": "1977-01-02",
+        "localTime": "10:39",
+        "timeZone": "America/Los_Angeles",
+        "city": "Portland, OR",
+        "latitude": 45.52,
+        "longitude": -122.68,
+        "utc": "1977-01-02T18:39:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Pisces",
+        "sunLongitude": 282.2712,
+        "ascendantLongitude": 339.5882
+      },
+      "detail": {
+        "background": "Tariq, 49, lives near Tribeca. Into pickup basketball, hardware hacking, parenting.",
+        "personality": {
+          "motivation": "A promise on the calendar works much better for me than a burst of inspiration.",
+          "firstImpression": "I tend to notice the mood of the room before I notice the names."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i like figuring things out with someone who's also learning.",
+            "facetId": "ny-0038:interview:01"
+          },
+          {
+            "question": "What part of pickup basketball draws you in?",
+            "answer": "i keep coming back to quick half-court pickup games.",
+            "facetId": "ny-0038:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Tribeca",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10013"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0038:f00",
+      "memberId": "ny-0038",
+      "kind": "interest",
+      "value": "pickup basketball",
+      "tags": [
+        "basketball",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1787151600000,
+      "source": "chat",
+      "observedAt": 1787151600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0038:f01",
+      "memberId": "ny-0038",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787151600000,
+      "source": "chat",
+      "observedAt": 1788880536000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0038:f02",
+      "memberId": "ny-0038",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1787151600000,
+      "source": "chat",
+      "observedAt": 1790609472000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0038:f03",
+      "memberId": "ny-0038",
+      "kind": "skill",
+      "value": "electrical engineer",
+      "tags": [
+        "hardware_eng",
+        "hardware"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787151600000,
+      "source": "chat",
+      "observedAt": 1787665607999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0038:f04",
+      "memberId": "ny-0038",
+      "kind": "preference",
+      "value": "Open to dating; interested in women, ages 42-54",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:age:42-54"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787151600000,
+      "source": "chat",
+      "observedAt": 1789394544000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0038:f05",
+      "memberId": "ny-0038",
+      "kind": "fact",
+      "value": "lives near Tribeca",
+      "tags": [
+        "neighborhood",
+        "tribeca"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787151600000,
+      "source": "chat",
+      "observedAt": 1791123480000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0038:f06",
+      "memberId": "ny-0038",
+      "kind": "availability_pattern",
+      "value": "saturday evenings after 7",
+      "tags": [
+        "evening:sat",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787151600000,
+      "source": "chat",
+      "observedAt": 1788179615999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0038:s07",
+      "memberId": "ny-0038",
+      "kind": "interest",
+      "value": "receipts suggest a cycling habit",
+      "tags": [
+        "cycling",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.49,
+      "validFrom": 1789469713201,
+      "source": "gmail",
+      "observedAt": 1789469713201,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0038:s08",
+      "memberId": "ny-0038",
+      "kind": "fact",
+      "value": "work email domain suggests a 12-person pediatric dental practice",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.79,
+      "validFrom": 1787383332358,
+      "source": "gmail",
+      "observedAt": 1787383332358,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0038:s09",
+      "memberId": "ny-0038",
+      "kind": "fact",
+      "value": "receives a child's school newsletters (school withheld)",
+      "tags": [
+        "sensitive",
+        "sensitive:children"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.63,
+      "validFrom": 1787124656728,
+      "source": "gmail",
+      "observedAt": 1787124656728,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "children"
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0038:interview:01",
+      "memberId": "ny-0038",
+      "kind": "trait",
+      "value": "i like figuring things out with someone who's also learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0038:interview:02",
+      "memberId": "ny-0038",
+      "kind": "interest",
+      "value": "i keep coming back to quick half-court pickup games.",
+      "tags": [
+        "basketball",
+        "pickup_games"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0038:i0",
+      "memberId": "ny-0038",
+      "objective": "find a hardware collaborator for a side project",
+      "category": "professional",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1788361200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0038",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Tribeca",
+        "Chinatown"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0036",
+      "to": "ny-0038",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787151600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0038",
+      "to": "ny-0042",
+      "type": "knows",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1788274800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0038",
+      "to": "ny-0100",
+      "type": "knows",
+      "strength": 0.38,
+      "explicit": true,
+      "createdAt": 1787151600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0038",
+      "to": "ny-0147",
+      "type": "knows",
+      "strength": 0.38,
+      "explicit": true,
+      "createdAt": 1788418800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0038",
+      "to": "ny-0180",
+      "type": "knows",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1787151600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0038",
+      "to": "ny-0189",
+      "type": "knows",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1787151600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0038",
+      "to": "ny-0209",
+      "type": "knows",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1787151600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0038",
+      "to": "ny-0210",
+      "type": "knows",
+      "strength": 0.31,
+      "explicit": true,
+      "createdAt": 1790776800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0036",
+      "to": "ny-0038",
+      "type": "vouched_for",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1787151600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0038",
+      "to": "ny-0180",
+      "type": "vouched_for",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1787756400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0189",
+      "to": "ny-0038",
+      "type": "vouched_for",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1787842800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0209",
+      "to": "ny-0038",
+      "type": "vouched_for",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1787670000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0038",
+    "name": "Tariq Vasasen",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "man",
+    "community": "nyc:family",
+    "workplace": {
+      "id": "wp-nyc-20",
+      "descriptor": "a 12-person pediatric dental practice in Chinatown"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        6
+      ],
+      "homeArea": "Tribeca",
+      "workArea": "Chinatown"
+    },
+    "relationships": [
+      {
+        "to": "ny-0042",
+        "type": "coworker",
+        "closeness": 0.52
+      },
+      {
+        "to": "ny-0100",
+        "type": "coworker",
+        "closeness": 0.38
+      },
+      {
+        "to": "ny-0147",
+        "type": "friend",
+        "closeness": 0.38
+      },
+      {
+        "to": "ny-0180",
+        "type": "friend",
+        "closeness": 0.85
+      },
+      {
+        "to": "ny-0189",
+        "type": "friend",
+        "closeness": 0.5
+      },
+      {
+        "to": "ny-0209",
+        "type": "friend",
+        "closeness": 0.95
+      },
+      {
+        "to": "ny-0210",
+        "type": "coworker",
+        "closeness": 0.31
+      }
+    ],
+    "hidden": {
+      "trueAge": 49,
+      "interests": [
+        "yoga",
+        "basketball",
+        "wine",
+        "meditation",
+        "hardware",
+        "dogs",
+        "parenting"
+      ],
+      "skills": [
+        "hardware_eng"
+      ],
+      "desires": [
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.53,
+          "lapsesAt": 1788676151105
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.56,
+          "lapsesAt": 1810764265204
+        },
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.7,
+          "lapsesAt": 1801274388573
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          42,
+          54
+        ]
+      },
+      "socialEnergy": 0.5256762144028904,
+      "preferredGroupSize": 3,
+      "capacity": 0.2568814329817918,
+      "responsiveness": {
+        "latencyMedianMin": 273,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.3001634604656225
+      },
+      "verbosity": 0.24461068957886375,
+      "style": "lowercase-casual",
+      "flakiness": 0.19526274292578577,
+      "honesty": 0.9382682208321057,
+      "openness": 0.4126422698527545,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "yoga",
+        "basketball",
+        "wine",
+        "meditation",
+        "hardware",
+        "dogs",
+        "parenting"
+      ],
+      "statedSkills": [
+        "hardware_eng"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1788361200000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1788793200000
+        },
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1787583600000
+        }
+      ],
+      "claimedAge": 49,
+      "bio": "Tariq is a 49-year-old electrical engineer in Tribeca who keeps the tech running at a 12-person pediatric dental practice in Chinatown. He squeezes in yoga, pickup basketball, and natural wine on his one open evening a week.",
+      "voiceSample": "find hardware person near chinatown for sensor build?"
+    },
+    "personaTexture": {
+      "occupation": "practice equipment engineer",
+      "routine": "he wakes around 7am and sleeps around 10pm, with most weekday evenings spent on kids and work. saturday evening is the main window for social things.",
+      "availability": "saturday evenings after 7",
+      "voiceSamples": [
+        "find hardware person near chinatown for sensor build?",
+        "any ideas for sat 45 min?",
+        "remind me yoga mat tribeca park sat night?"
+      ],
+      "offers": [
+        "i can help debug small pcb or arduino projects",
+        "i can share quick toddler logistics tips",
+        "i can suggest natural wine spots without a long wait"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 8,
+        "interests": [
+          "basketball",
+          "hardware",
+          "parenting"
+        ],
+        "skills": [
+          "hardware_eng"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789940456091,
+          "lastSyncAt": 1791707391315,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "ny-0038:s07": {
+          "truth": "wrong_inference",
+          "note": "gift purchase read as their own hobby"
+        },
+        "ny-0038:s08": {
+          "truth": "correct"
+        },
+        "ny-0038:s09": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0038",
+    "trueAge": 49,
+    "birth": {
+      "date": "1977-01-02",
+      "localTime": "10:39",
+      "timeZone": "America/Los_Angeles",
+      "city": "Portland, OR",
+      "latitude": 45.52,
+      "longitude": -122.68,
+      "utc": "1977-01-02T18:39:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Pisces",
+      "sunLongitude": 282.2712,
+      "ascendantLongitude": 339.5882
+    }
+  },
+  "dating": {
+    "memberId": "ny-0038",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:tribeca",
+    "maxMiles": 3,
+    "goal": "casual",
+    "free": [
+      "sat_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:age:42-54"
+    ],
+    "interests": [
+      "basketball",
+      "hardware"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0038/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 64758,
+      "sha256": "f562b953beb0c027c2edf05fc6a83446bb11841b57b75b8c598a77b3bc3718e6"
+    }
+  ]
+}

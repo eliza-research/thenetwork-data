@@ -1,0 +1,608 @@
+{
+  "synthetic": true,
+  "id": "sf-0160",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0160",
+    "name": "Selin Xiostad",
+    "homeCity": "sf",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0109",
+    "joinedAt": 1785661200000,
+    "age": 42,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Lower Haight",
+      "bio": "Lower Haight. I collect ticket stubs from live shows. Lately I've been sorting them into a little family history of who went where and which songs everyone still remembers.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "set a Tuesday reminder for 7:15: show near Hayes Valley, kids to bed by 8:30"
+        ]
+      },
+      "routine": "She’s up around 7 and tired by 10, with most weekdays spent on school routines and short errands. Tuesday evening is the one slot she tries to protect for a show, yoga, or a quick conversation.",
+      "availability": "Tuesday evenings after 7",
+      "contact": {
+        "phone": "+1-510-555-0152",
+        "email": "member+sf-0160@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 9,
+      "birth": {
+        "date": "1983-12-06",
+        "localTime": "06:29",
+        "timeZone": "America/Los_Angeles",
+        "city": "Seattle, WA",
+        "latitude": 47.61,
+        "longitude": -122.33,
+        "utc": "1983-12-06T14:29:00Z",
+        "sunSign": "Sagittarius",
+        "risingSign": "Scorpio",
+        "sunLongitude": 253.9001,
+        "ascendantLongitude": 238.6547
+      },
+      "detail": {
+        "background": "Selin, 42, lives near Lower Haight. Into going to shows, parenting.",
+        "personality": {
+          "motivation": "My favorite way to learn a place is to take a different route back.",
+          "firstImpression": "I listen for a while before I decide what to share."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like to agree on a time and a place before I commit.",
+            "facetId": "sf-0160:interview:01"
+          },
+          {
+            "question": "What part of parenting draws you in?",
+            "answer": "Lately I've been into free local activities that work for families with kids of different ages.",
+            "facetId": "sf-0160:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Lower Haight",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94117"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0160:f00",
+      "memberId": "sf-0160",
+      "kind": "interest",
+      "value": "going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785661200000,
+      "source": "chat",
+      "observedAt": 1785661200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0160:f01",
+      "memberId": "sf-0160",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.79,
+      "validFrom": 1785661200000,
+      "source": "chat",
+      "observedAt": 1787941584000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0160:f02",
+      "memberId": "sf-0160",
+      "kind": "skill",
+      "value": "does mock interviews",
+      "tags": [
+        "interview_practice",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785661200000,
+      "source": "chat",
+      "observedAt": 1790221968000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0160:f03",
+      "memberId": "sf-0160",
+      "kind": "skill",
+      "value": "ML engineer",
+      "tags": [
+        "ml_engineering",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785661200000,
+      "source": "chat",
+      "observedAt": 1786339151999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0160:f04",
+      "memberId": "sf-0160",
+      "kind": "boundary",
+      "value": "I’d rather not talk about work.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785661200000,
+      "source": "chat",
+      "observedAt": 1788619536000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0160:f05",
+      "memberId": "sf-0160",
+      "kind": "fact",
+      "value": "lives near Lower Haight",
+      "tags": [
+        "neighborhood",
+        "lower_haight"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785661200000,
+      "source": "chat",
+      "observedAt": 1790899920000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0160:f06",
+      "memberId": "sf-0160",
+      "kind": "availability_pattern",
+      "value": "Tuesday evenings after 7",
+      "tags": [
+        "evening:tue",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785661200000,
+      "source": "chat",
+      "observedAt": 1787017103999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0160:interview:01",
+      "memberId": "sf-0160",
+      "kind": "trait",
+      "value": "I like to agree on a time and a place before I commit.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0160:interview:02",
+      "memberId": "sf-0160",
+      "kind": "interest",
+      "value": "Lately I've been into free local activities that work for families with kids of different ages.",
+      "tags": [
+        "parenting",
+        "family_activities"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0160:i0",
+      "memberId": "sf-0160",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1785920400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0160",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Lower Haight"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0109",
+      "to": "sf-0160",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785661200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0160",
+      "to": "sf-0009",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790514000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0109",
+      "to": "sf-0160",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1785661200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0160",
+      "to": "sf-0190",
+      "type": "knows",
+      "strength": 0.48,
+      "explicit": true,
+      "createdAt": 1785661200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0160",
+      "to": "sf-0196",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1788080400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0160",
+      "to": "sf-0202",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1786114800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0109",
+      "to": "sf-0160",
+      "type": "vouched_for",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1785661200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0160",
+      "to": "sf-0009",
+      "type": "vouched_for",
+      "strength": 0.71,
+      "explicit": true,
+      "createdAt": 1790514000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0202",
+      "to": "sf-0160",
+      "type": "vouched_for",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1786546800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0160",
+    "name": "Selin Xiostad",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "woman",
+    "community": "sf:family",
+    "routine": {
+      "wake": 7,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        2
+      ],
+      "homeArea": "Lower Haight",
+      "workArea": "Lower Haight"
+    },
+    "relationships": [
+      {
+        "to": "sf-0109",
+        "type": "friend",
+        "closeness": 0.73
+      },
+      {
+        "to": "sf-0190",
+        "type": "friend",
+        "closeness": 0.48
+      },
+      {
+        "to": "sf-0196",
+        "type": "friend",
+        "closeness": 0.59
+      },
+      {
+        "to": "sf-0202",
+        "type": "friend",
+        "closeness": 0.69
+      }
+    ],
+    "hidden": {
+      "trueAge": 42,
+      "interests": [
+        "live_music",
+        "yoga",
+        "ai",
+        "parenting"
+      ],
+      "skills": [
+        "interview_practice",
+        "ml_engineering"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.46,
+          "lapsesAt": 1787383129381
+        },
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.7,
+          "lapsesAt": 1803991166895
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          38,
+          47
+        ]
+      },
+      "socialEnergy": 0.3476369395555265,
+      "preferredGroupSize": 3,
+      "capacity": 0.30584224415239564,
+      "responsiveness": {
+        "latencyMedianMin": 179,
+        "latencySigma": 1.1,
+        "ignoreProb": 0.26408752399815144
+      },
+      "verbosity": 0.4632686812620851,
+      "style": "terse",
+      "flakiness": 0.17499752302722701,
+      "honesty": 0.9554640880902298,
+      "openness": 0.33126923336881653,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "live_music",
+        "yoga",
+        "ai",
+        "parenting"
+      ],
+      "statedSkills": [
+        "interview_practice",
+        "ml_engineering"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1785920400000
+        },
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1786525200000
+        }
+      ],
+      "claimedAge": 42,
+      "bio": "Selin lives in Lower Haight and builds her week around kids, short walks, and a few show dates. She prefers quick, useful plans and keeps most things close to home.",
+      "voiceSample": "set a Tuesday reminder for 7:15: show near Hayes Valley, kids to bed by 8:30"
+    },
+    "personaTexture": {
+      "occupation": "Machine learning engineer",
+      "routine": "She’s up around 7 and tired by 10, with most weekdays spent on school routines and short errands. Tuesday evening is the one slot she tries to protect for a show, yoga, or a quick conversation.",
+      "availability": "Tuesday evenings after 7",
+      "voiceSamples": [
+        "set a Tuesday reminder for 7:15: show near Hayes Valley, kids to bed by 8:30",
+        "find low-key yoga options near Lower Haight for a 45-minute slot after five",
+        "what’s a quick Saturday morning plan at Buena Vista with young kids?"
+      ],
+      "offers": [
+        "I can share simple after-school walk routes near Lower Haight.",
+        "I can suggest quick local show or yoga options that fit a tight evening.",
+        "I can help another parent plan a low-effort nearby meetup."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 9,
+        "interests": [
+          "live_music",
+          "parenting"
+        ],
+        "skills": [
+          "interview_practice",
+          "ml_engineering"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0160",
+    "trueAge": 42,
+    "birth": {
+      "date": "1983-12-06",
+      "localTime": "06:29",
+      "timeZone": "America/Los_Angeles",
+      "city": "Seattle, WA",
+      "latitude": 47.61,
+      "longitude": -122.33,
+      "utc": "1983-12-06T14:29:00Z",
+      "sunSign": "Sagittarius",
+      "risingSign": "Scorpio",
+      "sunLongitude": 253.9001,
+      "ascendantLongitude": 238.6547
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0160/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 61974,
+      "sha256": "28a1d3a21ae88f4f0658463ea387ae58d545875f94431c416d34acd65f8d296a"
+    },
+    {
+      "path": "../images/sf-0160/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 64024,
+      "sha256": "2e14553b06bebecc1f89df5f1ae5476f9fc2565392a09c1b10e70f0b66a3ff83"
+    }
+  ]
+}

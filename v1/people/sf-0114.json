@@ -1,0 +1,690 @@
+{
+  "synthetic": true,
+  "id": "sf-0114",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0114",
+    "name": "Tenzin Ostadi",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0033",
+    "joinedAt": 1785358800000,
+    "age": 46,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789236379404,
+        "lastSyncAt": 1789236379404,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Mission Dolores",
+      "occupation": "production supervisor",
+      "bio": "I supervise production near Mission Dolores. I cycle with groceries and cook for the family. I'm working on a removable bike rack that can carry dinner without bruising the fruit.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "Draft a 3-line intro for my hardware project.",
+          "Find quiet hardware collaborators near Mission Dolores."
+        ]
+      },
+      "routine": "He wakes around 7 am, works a bakery shift in Mission Bay, and usually stays up until about 1 am. Mon and Thu evenings are open for short, one-on-one chats.",
+      "availability": "Mon and Thu after 7, until late",
+      "contact": {
+        "phone": "+1-628-555-0129",
+        "email": "member+sf-0114@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 14,
+      "birth": {
+        "date": "1979-11-25",
+        "localTime": "18:03",
+        "timeZone": "America/Chicago",
+        "city": "Austin, TX",
+        "latitude": 30.27,
+        "longitude": -97.74,
+        "utc": "1979-11-26T00:03:00Z",
+        "sunSign": "Sagittarius",
+        "risingSign": "Gemini",
+        "sunLongitude": 243.1259,
+        "ascendantLongitude": 72.6586
+      },
+      "detail": {
+        "background": "Tenzin, 46, lives near Mission Dolores. Works as production supervisor. Into cooking, parenting, cycling.",
+        "personality": {
+          "motivation": "I learn a lot when I get a little outside my usual routine.",
+          "firstImpression": "I'll happily follow a conversation through three changes of subject."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I prefer a little time to listen before I tell my own story.",
+            "facetId": "sf-0114:interview:01"
+          },
+          {
+            "question": "What part of cycling draws you in?",
+            "answer": "I keep coming back to bike routes that stay on quieter streets.",
+            "facetId": "sf-0114:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Mission Dolores",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0114:f00",
+      "memberId": "sf-0114",
+      "kind": "interest",
+      "value": "cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1785358800000,
+      "source": "chat",
+      "observedAt": 1785358800000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0114:f01",
+      "memberId": "sf-0114",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1785358800000,
+      "source": "chat",
+      "observedAt": 1787751072000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0114:f02",
+      "memberId": "sf-0114",
+      "kind": "interest",
+      "value": "cycling",
+      "tags": [
+        "cycling",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1785358800000,
+      "source": "chat",
+      "observedAt": 1790143344000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0114:f03",
+      "memberId": "sf-0114",
+      "kind": "offer",
+      "value": "I can edit a short project brief.",
+      "tags": [
+        "writing_editor"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785358800000,
+      "source": "chat",
+      "observedAt": 1786070015999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0114:f04",
+      "memberId": "sf-0114",
+      "kind": "boundary",
+      "value": "I avoid loud venues.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785358800000,
+      "source": "chat",
+      "observedAt": 1788462288000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0114:f05",
+      "memberId": "sf-0114",
+      "kind": "boundary",
+      "value": "I skip bars and heavy drinking.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785358800000,
+      "source": "chat",
+      "observedAt": 1790854560000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0114:f06",
+      "memberId": "sf-0114",
+      "kind": "fact",
+      "value": "lives near Mission Dolores",
+      "tags": [
+        "neighborhood",
+        "mission_dolores"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785358800000,
+      "source": "chat",
+      "observedAt": 1786781231999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0114:f07",
+      "memberId": "sf-0114",
+      "kind": "fact",
+      "value": "works as production supervisor",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785358800000,
+      "source": "chat",
+      "observedAt": 1789173503999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0114:f08",
+      "memberId": "sf-0114",
+      "kind": "availability_pattern",
+      "value": "Mon and Thu after 7, until late",
+      "tags": [
+        "evening:mon",
+        "evening:thu",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785358800000,
+      "source": "chat",
+      "observedAt": 1791565776000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0114:s09",
+      "memberId": "sf-0114",
+      "kind": "fact",
+      "value": "works as production supervisor",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.83,
+      "validFrom": 1772134464988,
+      "source": "linkedin",
+      "observedAt": 1772134464988,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0114:s10",
+      "memberId": "sf-0114",
+      "kind": "fact",
+      "value": "employer type: 35-person neighborhood bakery",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.89,
+      "validFrom": 1784956278117,
+      "source": "linkedin",
+      "observedAt": 1784956278117,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0114:s11",
+      "memberId": "sf-0114",
+      "kind": "fact",
+      "value": "lead-level career stage",
+      "tags": [
+        "seniority:lead"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.75,
+      "validFrom": 1778901237872,
+      "source": "linkedin",
+      "observedAt": 1778901237872,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0114:interview:01",
+      "memberId": "sf-0114",
+      "kind": "trait",
+      "value": "I prefer a little time to listen before I tell my own story.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0114:interview:02",
+      "memberId": "sf-0114",
+      "kind": "interest",
+      "value": "I keep coming back to bike routes that stay on quieter streets.",
+      "tags": [
+        "cycling",
+        "bike_routes"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0114:i0",
+      "memberId": "sf-0114",
+      "objective": "find a hardware collaborator for a side project",
+      "category": "professional",
+      "details": "I'm looking for a hardware collaborator to help me build a compact, battery-powered proofing timer with a simple local alert. (format: one_to_one; tags: hardware,hardware_eng)",
+      "desiredPeople": "a calm hardware maker who prefers quiet, one-on-one sessions",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791752400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0114",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Mission Dolores",
+        "Mission Bay"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0033",
+      "to": "sf-0114",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785358800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0001",
+      "to": "sf-0114",
+      "type": "knows",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1785358800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0002",
+      "to": "sf-0114",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1785358800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0023",
+      "to": "sf-0114",
+      "type": "knows",
+      "strength": 0.4,
+      "explicit": true,
+      "createdAt": 1786914000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0028",
+      "to": "sf-0114",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1787302800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0108",
+      "to": "sf-0114",
+      "type": "knows",
+      "strength": 0.36,
+      "explicit": true,
+      "createdAt": 1785358800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0033",
+      "to": "sf-0114",
+      "type": "vouched_for",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1785358800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0114",
+    "name": "Tenzin Ostadi",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "man",
+    "community": "sf:food",
+    "workplace": {
+      "id": "wp-sf-11",
+      "descriptor": "a 35-person neighborhood bakery in Mission Bay"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        4
+      ],
+      "homeArea": "Mission Dolores",
+      "workArea": "Mission Bay"
+    },
+    "relationships": [
+      {
+        "to": "sf-0001",
+        "type": "coworker",
+        "closeness": 0.63
+      },
+      {
+        "to": "sf-0002",
+        "type": "coworker",
+        "closeness": 0.32
+      },
+      {
+        "to": "sf-0023",
+        "type": "friend",
+        "closeness": 0.4
+      },
+      {
+        "to": "sf-0028",
+        "type": "friend",
+        "closeness": 0.53
+      },
+      {
+        "to": "sf-0108",
+        "type": "friend",
+        "closeness": 0.36
+      }
+    ],
+    "hidden": {
+      "trueAge": 46,
+      "interests": [
+        "hardware",
+        "cooking",
+        "parenting"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.57,
+          "lapsesAt": 1835389877848
+        }
+      ],
+      "boundaries": [
+        "no loud venues",
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          38,
+          52
+        ]
+      },
+      "socialEnergy": 0.13675837871588886,
+      "preferredGroupSize": 2,
+      "capacity": 0.4076993569209916,
+      "responsiveness": {
+        "latencyMedianMin": 120,
+        "latencySigma": 1,
+        "ignoreProb": 0.13552753017760408
+      },
+      "verbosity": 0.3144128110886428,
+      "style": "terse",
+      "flakiness": 0.10809690788436434,
+      "honesty": 0.7406390549032948,
+      "openness": 0.4132217177520533,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "cooking",
+        "parenting",
+        "cycling"
+      ],
+      "statedSkills": [
+        "writing_editor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1786568400000
+        }
+      ],
+      "claimedAge": 46,
+      "bio": "Tenzin Ostadi, 46, lives in Mission Dolores and works as a production supervisor at a 35-person bakery in Mission Bay. He prefers one-on-one chats, edits other people’s writing, and cycles near Dolores Park when the weather is dry. He keeps a small hardware bench in a spare room for a slow side project.",
+      "voiceSample": "Draft a 3-line intro for my hardware project."
+    },
+    "personaTexture": {
+      "occupation": "production supervisor",
+      "routine": "He wakes around 7 am, works a bakery shift in Mission Bay, and usually stays up until about 1 am. Mon and Thu evenings are open for short, one-on-one chats.",
+      "availability": "Mon and Thu after 7, until late",
+      "voiceSamples": [
+        "Draft a 3-line intro for my hardware project.",
+        "Find quiet hardware collaborators near Mission Dolores.",
+        "Turn my bake schedule into a simple text."
+      ],
+      "offers": [
+        "I can edit a short project brief.",
+        "I can meet for a quiet one-on-one walk near Dolores Park.",
+        "I can share a simple weeknight meal plan."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 14,
+        "interests": [
+          "cooking",
+          "parenting",
+          "cycling"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789236379404,
+          "lastSyncAt": 1789236379404,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "sf-0114:s09": {
+          "truth": "correct"
+        },
+        "sf-0114:s10": {
+          "truth": "correct"
+        },
+        "sf-0114:s11": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0114",
+    "trueAge": 46,
+    "birth": {
+      "date": "1979-11-25",
+      "localTime": "18:03",
+      "timeZone": "America/Chicago",
+      "city": "Austin, TX",
+      "latitude": 30.27,
+      "longitude": -97.74,
+      "utc": "1979-11-26T00:03:00Z",
+      "sunSign": "Sagittarius",
+      "risingSign": "Gemini",
+      "sunLongitude": 243.1259,
+      "ascendantLongitude": 72.6586
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0114/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67737,
+      "sha256": "61ab2af03a934bb4e1ad8d4add99694425b13d24fc7e682f29a0b6effa6ef49a"
+    }
+  ]
+}

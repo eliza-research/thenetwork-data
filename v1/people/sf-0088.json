@@ -1,0 +1,580 @@
+{
+  "synthetic": true,
+  "id": "sf-0088",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0088",
+    "name": "Yael Savamba",
+    "homeCity": "sf",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0124",
+    "joinedAt": 1788033600000,
+    "age": 34,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "personal_website",
+        "link": "found_profile",
+        "status": "pending_confirmation",
+        "subject": "self",
+        "connectedAt": 1789679988377,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "they/them",
+      "neighborhood": "NoPa",
+      "bio": "I'm into startups and live shows in NoPa 🚴 I've started keeping a map of venues where I can lock my bike and still get inside before the first song.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": [
+          "hey can you sketch 3 low-key group ideas for this week, like a short ride to the Embarcadero, a tiny live-music spot, or a hardware-hack table somewhere in SoMa? i say yes too fast so pls keep it chill + easy to leave 😅🚲🔧✨"
+        ]
+      },
+      "contact": {
+        "phone": "+1-628-555-0121",
+        "email": "member+sf-0088@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 5,
+      "birth": {
+        "date": "1992-08-14",
+        "localTime": "04:45",
+        "timeZone": "America/New_York",
+        "city": "Baltimore, MD",
+        "latitude": 39.29,
+        "longitude": -76.61,
+        "utc": "1992-08-14T08:45:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Leo",
+        "sunLongitude": 141.8035,
+        "ascendantLongitude": 122.3625
+      },
+      "detail": {
+        "background": "Yael, 34, in San Francisco. Into startups, cycling, going to shows.",
+        "personality": {
+          "motivation": "I take silly creative challenges surprisingly seriously.",
+          "firstImpression": "I can be a little theatrical when I'm trying to make someone laugh."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like having a regular time on the calendar.",
+            "facetId": "sf-0088:interview:01"
+          },
+          {
+            "question": "What part of going to shows draws you in?",
+            "answer": "I'm curious about catching the opening set when I go to a show.",
+            "facetId": "sf-0088:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "NoPa",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94115"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0088:f00",
+      "memberId": "sf-0088",
+      "kind": "interest",
+      "value": "startups",
+      "tags": [
+        "startups",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1788033600000,
+      "source": "chat",
+      "observedAt": 1788033600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0088:f01",
+      "memberId": "sf-0088",
+      "kind": "interest",
+      "value": "cycling",
+      "tags": [
+        "cycling",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.74,
+      "validFrom": 1788033600000,
+      "source": "chat",
+      "observedAt": 1789436196000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0088:f02",
+      "memberId": "sf-0088",
+      "kind": "interest",
+      "value": "going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788033600000,
+      "source": "chat",
+      "observedAt": 1790838792000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0088:interview:01",
+      "memberId": "sf-0088",
+      "kind": "trait",
+      "value": "I like having a regular time on the calendar.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0088:interview:02",
+      "memberId": "sf-0088",
+      "kind": "interest",
+      "value": "I'm curious about catching the opening set when I go to a show.",
+      "tags": [
+        "live_music",
+        "opening_acts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0088:i0",
+      "memberId": "sf-0088",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791662400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0088",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "NoPa",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0124",
+      "to": "sf-0088",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788033600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0019",
+      "to": "sf-0088",
+      "type": "knows",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1788033600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0035",
+      "to": "sf-0088",
+      "type": "knows",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1788033600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0088",
+      "to": "sf-0093",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1788033600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0088",
+      "to": "sf-0124",
+      "type": "knows",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1788033600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0088",
+      "to": "sf-0130",
+      "type": "knows",
+      "strength": 0.3,
+      "explicit": true,
+      "createdAt": 1790283600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0088",
+      "to": "sf-0133",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1788033600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0088",
+      "to": "sf-0142",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1788033600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0088",
+      "to": "sf-0173",
+      "type": "knows",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1788033600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0088",
+      "to": "sf-0246",
+      "type": "knows",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1788033600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0124",
+      "to": "sf-0088",
+      "type": "vouched_for",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1788033600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0088",
+    "name": "Yael Savamba",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "very_active",
+    "gender": "nonbinary",
+    "community": "sf:tech",
+    "workplace": {
+      "id": "wp-sf-04",
+      "descriptor": "a 45-person robotics hardware startup in SoMa"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "homeArea": "NoPa",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0019",
+        "type": "coworker",
+        "closeness": 0.5
+      },
+      {
+        "to": "sf-0035",
+        "type": "friend",
+        "closeness": 0.84
+      },
+      {
+        "to": "sf-0093",
+        "type": "friend",
+        "closeness": 0.33
+      },
+      {
+        "to": "sf-0124",
+        "type": "friend",
+        "closeness": 0.95
+      },
+      {
+        "to": "sf-0130",
+        "type": "friend",
+        "closeness": 0.3
+      },
+      {
+        "to": "sf-0133",
+        "type": "coworker",
+        "closeness": 0.64
+      },
+      {
+        "to": "sf-0142",
+        "type": "coworker",
+        "closeness": 0.51
+      },
+      {
+        "to": "sf-0173",
+        "type": "friend",
+        "closeness": 0.5
+      },
+      {
+        "to": "sf-0246",
+        "type": "friend",
+        "closeness": 0.65
+      }
+    ],
+    "hidden": {
+      "trueAge": 34,
+      "interests": [
+        "hardware",
+        "startups",
+        "parenting",
+        "film",
+        "cycling",
+        "live_music"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.42,
+          "lapsesAt": 1799435665177
+        }
+      ],
+      "boundaries": [
+        "prefers groups over one-on-one with strangers"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          28,
+          40
+        ]
+      },
+      "socialEnergy": 0.6926917735976683,
+      "preferredGroupSize": 4,
+      "capacity": 0.8556144639630917,
+      "responsiveness": {
+        "latencyMedianMin": 9,
+        "latencySigma": 0.8,
+        "ignoreProb": 0.03837418075872627
+      },
+      "verbosity": 0.8681565430991338,
+      "style": "emoji-heavy",
+      "flakiness": 0.019083147018567302,
+      "honesty": 0.9427118157967925,
+      "openness": 0.7540774066554106,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hardware",
+        "startups",
+        "parenting",
+        "film",
+        "cycling",
+        "live_music"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1789070400000
+        }
+      ],
+      "claimedAge": 34,
+      "bio": "Yael is a 34-year-old hardware integration engineer at a 45-person robotics hardware startup in SoMa, where they debug sensor prototypes by day and ride through Golden Gate Park when the evening opens up. From NoPa, they live for spontaneous group plans — indie film nights, quick bike loops, and last-minute shows with friends. They’re looking for a few low-pressure city friendships that can become regulars.",
+      "voiceSample": "hey can you sketch 3 low-key group ideas for this week, like a short ride to the Embarcadero, a tiny live-music spot, or a hardware-hack table somewhere in SoMa? i say yes too fast so pls keep it chill + easy to leave 😅🚲🔧✨"
+    },
+    "personaTexture": {
+      "occupation": "hardware integration engineer",
+      "routine": "Yael wakes around 9 a.m. and sleeps around 1 a.m., with a SoMa workday in between and the best social windows on Sun/Mon/Tue/Fri evenings for rides, shows, hardware tinkering, or group dinners.",
+      "availability": "Sun, Mon, Tue, and Fri evenings, usually after 7",
+      "voiceSamples": [
+        "hey can you sketch 3 low-key group ideas for this week, like a short ride to the Embarcadero, a tiny live-music spot, or a hardware-hack table somewhere in SoMa? i say yes too fast so pls keep it chill + easy to leave 😅🚲🔧✨",
+        "ok brain dump: i’m free sun mon tue fri evenings, want to meet a few humans in a group, not 1:1 stranger chat, and i’d love something around films, cycling, or nerdy robotics stories 🍿🎥🛠️ can u rank by vibe + how spontaneous it feels?",
+        "help me not overcommit lol—make a loose plan for tonight: start around 7, maybe a quick bike to Crissy Field, then a small show, then a group dinner if it feels right, and text me a backup if the weather turns 🌙🚴‍♀️🪩"
+      ],
+      "offers": [
+        "I can organize a short after-work group ride to the Embarcadero.",
+        "I can bring snacks and help set up a tiny film-club screening in a living room or park picnic spot.",
+        "I can plan a low-pressure group night between SoMa and NoPa with a simple show or hangout backup."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 5,
+        "interests": [
+          "startups",
+          "cycling",
+          "live_music"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "personal_website",
+          "link": "found_profile",
+          "status": "pending_confirmation",
+          "subject": "self",
+          "connectedAt": 1789679988377,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0088",
+    "trueAge": 34,
+    "birth": {
+      "date": "1992-08-14",
+      "localTime": "04:45",
+      "timeZone": "America/New_York",
+      "city": "Baltimore, MD",
+      "latitude": 39.29,
+      "longitude": -76.61,
+      "utc": "1992-08-14T08:45:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Leo",
+      "sunLongitude": 141.8035,
+      "ascendantLongitude": 122.3625
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0088/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 55352,
+      "sha256": "7cea27e3ca76ca8a3712f71a09ab79907623dfb0dffd6b50ea81be2541d31fe2"
+    },
+    {
+      "path": "../images/sf-0088/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 87279,
+      "sha256": "b61379043e68affe8a2d3ee8b67cc94b1f665da39697cc32afa080ad12c072a7"
+    }
+  ]
+}

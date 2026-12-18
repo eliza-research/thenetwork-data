@@ -1,0 +1,983 @@
+{
+  "synthetic": true,
+  "id": "sf-0185",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0185",
+    "name": "Jae-won Ishell",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance",
+        "professional"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0165",
+    "joinedAt": 1775397600000,
+    "age": 45,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "ai_memory",
+        "link": "paste",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788010790326,
+        "lastSyncAt": 1788010790326,
+        "observations": 2
+      },
+      {
+        "source": "eventbrite",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1778026477613,
+        "lastSyncAt": 1791627511543,
+        "observations": 0
+      },
+      {
+        "source": "strava",
+        "link": "found_profile",
+        "status": "rejected",
+        "subject": "self",
+        "connectedAt": 1790728663647,
+        "observations": 0
+      },
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "revoked",
+        "subject": "self",
+        "connectedAt": 1790047661061,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Marina",
+      "occupation": "Embedded Electronics Engineer",
+      "bio": "I design embedded electronics in the Marina and love quiet acoustic shows. I have a sketch for a pocket light that would let a musician read a set list in the dark.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey! quick one, can you find me two mellow live shows this weekend? i’m free mon and sat nights",
+          "reminder for thurs: grab a spare relay and some shielded wire before heading to Marina Green",
+          "also, three low-key date ideas for mon or tue, near Marina, no networking vibes please"
+        ]
+      },
+      "routine": "He wakes around 9, works, and keeps Sunday, Monday, Tuesday, and Saturday evenings open for shows, pickleball, or bench work. He aims to be asleep by midnight.",
+      "availability": "Sun/Mon/Tue/Sat evenings after 7",
+      "contact": {
+        "phone": "+1-510-555-0117",
+        "email": "member+sf-0185@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 94,
+      "birth": {
+        "date": "1980-10-18",
+        "localTime": "02:29",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1980-10-18T09:29:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Leo",
+        "sunLongitude": 205.1608,
+        "ascendantLongitude": 145.0292
+      },
+      "detail": {
+        "background": "Jae-won is a 45-year-old electrical engineer in Marina with a steady routine from a 9 a.m. wake-up to a midnight bedtime. He likes hardware hacking at a small home bench, catching live shows, and playing pickleball near Marina Green. He is looking for low-key dating and a hardware side-project partner.",
+        "personality": {
+          "motivation": "I keep changing my mind because I can see both sides.",
+          "firstImpression": "I can be a little theatrical when I'm trying to make someone laugh."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "It helps to try something new with another person who's still learning.",
+            "facetId": "sf-0185:interview:01"
+          },
+          {
+            "question": "What part of going to shows draws you in?",
+            "answer": "I'm curious about catching the opening set when I go to a show.",
+            "facetId": "sf-0185:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Marina",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94123"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0185:f00",
+      "memberId": "sf-0185",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.83,
+      "validFrom": 1775397600000,
+      "source": "chat",
+      "observedAt": 1775397600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0185:f01",
+      "memberId": "sf-0185",
+      "kind": "interest",
+      "value": "going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.94,
+      "validFrom": 1775397600000,
+      "source": "chat",
+      "observedAt": 1781475516000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0185:f02",
+      "memberId": "sf-0185",
+      "kind": "skill",
+      "value": "electrical engineer",
+      "tags": [
+        "hardware_eng",
+        "hardware"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775397600000,
+      "source": "chat",
+      "observedAt": 1787553432000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0185:f03",
+      "memberId": "sf-0185",
+      "kind": "offer",
+      "value": "I can sanity-check a hardware prototype if you have a schematic and a quick question.",
+      "tags": [
+        "hardware"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775397600000,
+      "source": "chat",
+      "observedAt": 1777204547999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0185:f04",
+      "memberId": "sf-0185",
+      "kind": "offer",
+      "value": "I can suggest low-key first-date spots near Marina that aren’t loud.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775397600000,
+      "source": "chat",
+      "observedAt": 1783282464000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0185:f05",
+      "memberId": "sf-0185",
+      "kind": "offer",
+      "value": "I can share notes on embedded debugging and small PCB repair.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775397600000,
+      "source": "chat",
+      "observedAt": 1789360380000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0185:f06",
+      "memberId": "sf-0185",
+      "kind": "boundary",
+      "value": "I skip networking-heavy events where the main goal is collecting contacts.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775397600000,
+      "source": "chat",
+      "observedAt": 1779011495999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0185:f07",
+      "memberId": "sf-0185",
+      "kind": "boundary",
+      "value": "I avoid loud venues, especially on my free evenings.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775397600000,
+      "source": "chat",
+      "observedAt": 1785089411999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0185:f08",
+      "memberId": "sf-0185",
+      "kind": "preference",
+      "value": "Open to dating; interested in women, ages 41-53",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:age:41-53"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775397600000,
+      "source": "chat",
+      "observedAt": 1791167328000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0185:f09",
+      "memberId": "sf-0185",
+      "kind": "fact",
+      "value": "lives near Marina",
+      "tags": [
+        "neighborhood",
+        "marina"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775397600000,
+      "source": "chat",
+      "observedAt": 1780818444000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0185:f10",
+      "memberId": "sf-0185",
+      "kind": "fact",
+      "value": "works as Embedded Electronics Engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775397600000,
+      "source": "chat",
+      "observedAt": 1786896360000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0185:f11",
+      "memberId": "sf-0185",
+      "kind": "availability_pattern",
+      "value": "Sun/Mon/Tue/Sat evenings after 7",
+      "tags": [
+        "evening:sun",
+        "evening:mon",
+        "evening:tue",
+        "evening:sat",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775397600000,
+      "source": "chat",
+      "observedAt": 1776547476000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0185:s12",
+      "memberId": "sf-0185",
+      "kind": "interest",
+      "value": "assistant memory mentions cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.75,
+      "validFrom": 1776278203640,
+      "source": "ai_memory",
+      "observedAt": 1776278203640,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0185:s13",
+      "memberId": "sf-0185",
+      "kind": "goal",
+      "value": "wants to find a hardware collaborator for a side project",
+      "tags": [
+        "hardware",
+        "hardware_eng"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1782434642788,
+      "source": "ai_memory",
+      "observedAt": 1782434642788,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0185:interview:01",
+      "memberId": "sf-0185",
+      "kind": "trait",
+      "value": "It helps to try something new with another person who's still learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0185:interview:02",
+      "memberId": "sf-0185",
+      "kind": "interest",
+      "value": "I'm curious about catching the opening set when I go to a show.",
+      "tags": [
+        "live_music",
+        "opening_acts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0185:i0",
+      "memberId": "sf-0185",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I’d love to meet a warm person for a low-key date, like a slow walk from a Marina Green picnic spot to a quiet dinner. (format: one_to_one; tags: romance)",
+      "desiredPeople": "someone patient, into pickleball, and okay with quiet first dates",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1789740000000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0185:i1",
+      "memberId": "sf-0185",
+      "objective": "find a hardware collaborator for a side project",
+      "category": "professional",
+      "details": "I want to find a hardware collaborator for a small custom controller project with a breadboard prototype and a few months of evening work. (format: one_to_one; tags: hardware,hardware_eng)",
+      "desiredPeople": "a maker-friendly engineer who knows PCB debugging and likes small side projects",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1786802400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0185",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Marina",
+        "Mission Bay"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0165",
+      "to": "sf-0185",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775397600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0185",
+      "to": "ny-0033",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775534400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0185",
+      "to": "ny-0169",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1780617600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0185",
+      "to": "sf-0038",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782648000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0185",
+      "to": "sf-0118",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789408800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0185",
+      "to": "sf-0139",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0185",
+      "to": "sf-0150",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1779472800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0185",
+      "to": "sf-0212",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777503600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0033",
+      "to": "sf-0185",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1775534400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0118",
+      "to": "sf-0185",
+      "type": "knows",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1789408800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0139",
+      "to": "sf-0185",
+      "type": "knows",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0150",
+      "to": "sf-0185",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1779472800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0165",
+      "to": "sf-0185",
+      "type": "knows",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1775397600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0185",
+      "to": "sf-0212",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1777503600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0165",
+      "to": "sf-0185",
+      "type": "vouched_for",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1775397600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0185",
+      "to": "ny-0169",
+      "type": "vouched_for",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1780617600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0185",
+      "to": "sf-0038",
+      "type": "vouched_for",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1782648000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0185",
+      "to": "sf-0118",
+      "type": "vouched_for",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1789408800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0185",
+      "to": "sf-0139",
+      "type": "vouched_for",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0185",
+      "to": "sf-0150",
+      "type": "vouched_for",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1779472800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0185",
+      "to": "sf-0212",
+      "type": "vouched_for",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1777503600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0185",
+    "name": "Jae-won Ishell",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:music",
+    "routine": {
+      "wake": 9,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        2,
+        6
+      ],
+      "homeArea": "Marina",
+      "workArea": "Mission Bay"
+    },
+    "relationships": [
+      {
+        "to": "ny-0033",
+        "type": "friend",
+        "closeness": 0.82
+      },
+      {
+        "to": "sf-0118",
+        "type": "friend",
+        "closeness": 0.58
+      },
+      {
+        "to": "sf-0139",
+        "type": "friend",
+        "closeness": 0.81
+      },
+      {
+        "to": "sf-0150",
+        "type": "friend",
+        "closeness": 0.68
+      },
+      {
+        "to": "sf-0165",
+        "type": "friend",
+        "closeness": 0.78
+      },
+      {
+        "to": "sf-0212",
+        "type": "friend",
+        "closeness": 0.69
+      }
+    ],
+    "hidden": {
+      "trueAge": 45,
+      "interests": [
+        "live_music",
+        "hardware",
+        "cooking"
+      ],
+      "skills": [
+        "hardware_eng"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.45,
+          "lapsesAt": 1801204448066
+        },
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.76,
+          "lapsesAt": 1800003844038
+        }
+      ],
+      "boundaries": [
+        "no networking-heavy events",
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          41,
+          53
+        ]
+      },
+      "socialEnergy": 0.5933559606910961,
+      "preferredGroupSize": 3,
+      "capacity": 0.6379076404127311,
+      "responsiveness": {
+        "latencyMedianMin": 57,
+        "latencySigma": 1,
+        "ignoreProb": 0.0774907239354106
+      },
+      "verbosity": 0.3455809712119192,
+      "style": "chatty",
+      "flakiness": 0.07677011137675914,
+      "honesty": 0.45389575376175345,
+      "openness": 0.29372301761354924,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hardware",
+        "live_music",
+        "pickleball"
+      ],
+      "statedSkills": [
+        "hardware_eng"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1776780000000
+        },
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1776434400000
+        }
+      ],
+      "claimedAge": 45,
+      "bio": "Jae-won is a 45-year-old electrical engineer in Marina with a steady routine from a 9 a.m. wake-up to a midnight bedtime. He likes hardware hacking at a small home bench, catching live shows, and playing pickleball near Marina Green. He is looking for low-key dating and a hardware side-project partner.",
+      "voiceSample": "hey! quick one, can you find me two mellow live shows this weekend? i’m free mon and sat nights"
+    },
+    "personaTexture": {
+      "occupation": "Embedded Electronics Engineer",
+      "routine": "He wakes around 9, works, and keeps Sunday, Monday, Tuesday, and Saturday evenings open for shows, pickleball, or bench work. He aims to be asleep by midnight.",
+      "availability": "Sun/Mon/Tue/Sat evenings after 7",
+      "voiceSamples": [
+        "hey! quick one, can you find me two mellow live shows this weekend? i’m free mon and sat nights",
+        "reminder for thurs: grab a spare relay and some shielded wire before heading to Marina Green",
+        "also, three low-key date ideas for mon or tue, near Marina, no networking vibes please"
+      ],
+      "offers": [
+        "I can sanity-check a hardware prototype if you have a schematic and a quick question.",
+        "I can suggest low-key first-date spots near Marina that aren’t loud.",
+        "I can share notes on embedded debugging and small PCB repair."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 94,
+        "interests": [
+          "hardware",
+          "live_music"
+        ],
+        "skills": [
+          "hardware_eng"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0,
+          1
+        ],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "ai_memory",
+          "link": "paste",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788010790326,
+          "lastSyncAt": 1788010790326,
+          "observations": 2
+        },
+        {
+          "source": "eventbrite",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1778026477613,
+          "lastSyncAt": 1791627511543,
+          "observations": 0
+        },
+        {
+          "source": "strava",
+          "link": "found_profile",
+          "status": "rejected",
+          "subject": "self",
+          "connectedAt": 1790728663647,
+          "observations": 0
+        },
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "revoked",
+          "subject": "self",
+          "connectedAt": 1790047661061,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "sf-0185:s12": {
+          "truth": "correct"
+        },
+        "sf-0185:s13": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0185",
+    "trueAge": 45,
+    "birth": {
+      "date": "1980-10-18",
+      "localTime": "02:29",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1980-10-18T09:29:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Leo",
+      "sunLongitude": 205.1608,
+      "ascendantLongitude": 145.0292
+    }
+  },
+  "dating": {
+    "memberId": "sf-0185",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:marina",
+    "maxMiles": 15,
+    "goal": "long_term",
+    "free": [
+      "mon_eve",
+      "sat_eve",
+      "sun_eve",
+      "tue_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:age:41-53"
+    ],
+    "interests": [
+      "hardware",
+      "live_music"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0185/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 66236,
+      "sha256": "a673cedc33fbf06843c6e87ce4705b9761f24749b5583061cbdd0d5cdf5b2c05"
+    },
+    {
+      "path": "../images/sf-0185/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 82710,
+      "sha256": "87005671a539d93db4e2cade9e07e6f142ea2c9869b856c0a19d7af0ffc4d362"
+    }
+  ]
+}

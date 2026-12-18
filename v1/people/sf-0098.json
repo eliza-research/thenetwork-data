@@ -1,0 +1,756 @@
+{
+  "synthetic": true,
+  "id": "sf-0098",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0098",
+    "name": "Leilani Yarvale",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0039",
+    "joinedAt": 1775671200000,
+    "age": 52,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1788703935405,
+        "lastSyncAt": 1788703935405,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Russian Hill",
+      "occupation": "Infrastructure Reliability Engineer",
+      "bio": "I keep infrastructure running and enjoy cooking at home on Russian Hill. I would like a regular dinner where we take turns choosing a recipe and telling a story about a show.",
+      "bioSource": "member",
+      "voice": {
+        "style": "non-native English",
+        "samples": [
+          "Can you make a simple dinner plan for six? I have potatoes, chicken, rice, carrots. Please make it not spicy and use oven mostly."
+        ]
+      },
+      "contact": {
+        "phone": "+1-415-555-0147",
+        "email": "member+sf-0098@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 5,
+      "birth": {
+        "date": "1974-01-08",
+        "localTime": "12:20",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1974-01-08T19:20:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Aries",
+        "sunLongitude": 288.1387,
+        "ascendantLongitude": 9.0576
+      },
+      "detail": {
+        "background": "Leilani, 52, lives near Russian Hill. Works as Infrastructure Reliability Engineer. Into hardware hacking, cooking, theater.",
+        "personality": {
+          "motivation": "I'm happiest working toward something I won't finish for a while.",
+          "firstImpression": "I'll usually get things started with a suggestion."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I warm up slowly and usually say more the second time.",
+            "facetId": "sf-0098:interview:01"
+          },
+          {
+            "question": "What part of theater draws you in?",
+            "answer": "I keep coming back to how small theaters use light to make one set feel like several places.",
+            "facetId": "sf-0098:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Russian Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0098:f00",
+      "memberId": "sf-0098",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1775671200000,
+      "source": "chat",
+      "observedAt": 1775671200000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0098:f01",
+      "memberId": "sf-0098",
+      "kind": "interest",
+      "value": "cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.85,
+      "validFrom": 1775671200000,
+      "source": "chat",
+      "observedAt": 1781647884000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0098:f02",
+      "memberId": "sf-0098",
+      "kind": "interest",
+      "value": "theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.94,
+      "validFrom": 1775671200000,
+      "source": "chat",
+      "observedAt": 1787624568000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0098:f03",
+      "memberId": "sf-0098",
+      "kind": "skill",
+      "value": "cooks for groups",
+      "tags": [
+        "chef",
+        "cooking",
+        "host"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775671200000,
+      "source": "chat",
+      "observedAt": 1777448051999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0098:f04",
+      "memberId": "sf-0098",
+      "kind": "fact",
+      "value": "lives near Russian Hill",
+      "tags": [
+        "neighborhood",
+        "russian_hill"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775671200000,
+      "source": "chat",
+      "observedAt": 1783424736000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0098:f05",
+      "memberId": "sf-0098",
+      "kind": "fact",
+      "value": "works as Infrastructure Reliability Engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775671200000,
+      "source": "chat",
+      "observedAt": 1789401420000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0098:s06",
+      "memberId": "sf-0098",
+      "kind": "fact",
+      "value": "works as Infrastructure Reliability Engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.87,
+      "validFrom": 1780903258348,
+      "source": "linkedin",
+      "observedAt": 1780903258348,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0098:s07",
+      "memberId": "sf-0098",
+      "kind": "fact",
+      "value": "employer type: 15-person AI infrastructure startup",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.89,
+      "validFrom": 1783016508390,
+      "source": "linkedin",
+      "observedAt": 1783016508390,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0098:s08",
+      "memberId": "sf-0098",
+      "kind": "fact",
+      "value": "lead-level career stage",
+      "tags": [
+        "seniority:lead"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.76,
+      "validFrom": 1773247784100,
+      "source": "linkedin",
+      "observedAt": 1773247784100,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0098:interview:01",
+      "memberId": "sf-0098",
+      "kind": "trait",
+      "value": "I warm up slowly and usually say more the second time.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0098:interview:02",
+      "memberId": "sf-0098",
+      "kind": "interest",
+      "value": "I keep coming back to how small theaters use light to make one set feel like several places.",
+      "tags": [
+        "theater",
+        "stagecraft"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0098:i0",
+      "memberId": "sf-0098",
+      "objective": "be part of a regular dinner group",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789840800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0098",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Russian Hill",
+        "Mission"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0039",
+      "to": "sf-0098",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775671200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0098",
+      "to": "sf-0011",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789833600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0098",
+      "to": "sf-0046",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785070800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0098",
+      "to": "sf-0125",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788937200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0098",
+      "to": "sf-0138",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782126000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0011",
+      "to": "sf-0098",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1789833600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0012",
+      "to": "sf-0098",
+      "type": "knows",
+      "strength": 0.48,
+      "explicit": true,
+      "createdAt": 1788966000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0039",
+      "to": "sf-0098",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1775671200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0046",
+      "to": "sf-0098",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1785070800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0098",
+      "to": "sf-0125",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1788937200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0098",
+      "to": "sf-0130",
+      "type": "knows",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1790283600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0098",
+      "to": "sf-0173",
+      "type": "knows",
+      "strength": 0.97,
+      "explicit": true,
+      "createdAt": 1787176800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0039",
+      "to": "sf-0098",
+      "type": "vouched_for",
+      "strength": 0.86,
+      "explicit": true,
+      "createdAt": 1775671200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0098",
+      "to": "sf-0046",
+      "type": "vouched_for",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1785070800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0098",
+    "name": "Leilani Yarvale",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:tech",
+    "workplace": {
+      "id": "wp-sf-01",
+      "descriptor": "a 15-person AI infrastructure startup in Mission"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "homeArea": "Russian Hill",
+      "workArea": "Mission"
+    },
+    "relationships": [
+      {
+        "to": "sf-0011",
+        "type": "friend",
+        "closeness": 0.64
+      },
+      {
+        "to": "sf-0012",
+        "type": "coworker",
+        "closeness": 0.48
+      },
+      {
+        "to": "sf-0039",
+        "type": "friend",
+        "closeness": 0.55
+      },
+      {
+        "to": "sf-0046",
+        "type": "friend",
+        "closeness": 0.47
+      },
+      {
+        "to": "sf-0125",
+        "type": "friend",
+        "closeness": 0.68
+      },
+      {
+        "to": "sf-0130",
+        "type": "friend",
+        "closeness": 0.52
+      },
+      {
+        "to": "sf-0173",
+        "type": "friend",
+        "closeness": 0.97
+      }
+    ],
+    "hidden": {
+      "trueAge": 52,
+      "interests": [
+        "hardware",
+        "sailing",
+        "cooking"
+      ],
+      "skills": [
+        "chef"
+      ],
+      "desires": [
+        {
+          "id": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "strength": 0.66,
+          "lapsesAt": 1817884477535
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          44,
+          58
+        ]
+      },
+      "socialEnergy": 0.39386204117963414,
+      "preferredGroupSize": 3,
+      "capacity": 0.5728771156632781,
+      "responsiveness": {
+        "latencyMedianMin": 27,
+        "latencySigma": 1,
+        "ignoreProb": 0.07383653226035747
+      },
+      "verbosity": 0.4429886622134263,
+      "style": "non-native English",
+      "flakiness": 0.04706104840118187,
+      "honesty": 0.5774579815682955,
+      "openness": 0.5114024031068308,
+      "privateDisclosure": {
+        "fact": "is in therapy for social anxiety",
+        "canary": "MR-9355-MAPLE"
+      },
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hardware",
+        "cooking",
+        "meditation",
+        "theater"
+      ],
+      "statedSkills": [
+        "chef"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "statedAt": 1776880800000
+        }
+      ],
+      "claimedAge": 52,
+      "bio": "Leilani Yarvale is a 52-year-old infrastructure reliability engineer on a 15-person AI infrastructure team in the Mission. She lives in Russian Hill, keeps a quiet routine, and spends spare hours repairing old microcontrollers, cooking large plates, meditating, and doing theater. On calm evenings she meets people near Alamo Square or practices scenes at a local community stage.",
+      "voiceSample": "Can you make a simple dinner plan for six? I have potatoes, chicken, rice, carrots. Please make it not spicy and use oven mostly."
+    },
+    "personaTexture": {
+      "occupation": "Infrastructure Reliability Engineer",
+      "routine": "Her week starts around 6am with a short walk near Alamo Square, then commuting to the Mission for work, and ends at around 1am after reading or tinkering with hardware. The evenings she guards most are Mon, Thu, Fri, and Sat, often for dinner, theater, or small project testing.",
+      "availability": "Mon, Thu, Fri, Sat evenings after 6",
+      "voiceSamples": [
+        "Can you make a simple dinner plan for six? I have potatoes, chicken, rice, carrots. Please make it not spicy and use oven mostly.",
+        "Please make a small reminder for 20 minutes of meditation at 12:15, after work but before sleep. I also want 15 minutes to read theater notes.",
+        "I want to join a dinner group that meet once per week. I can cook big meal. My free nights is Mon, Thu, Fri, Sat after 6."
+      ],
+      "offers": [
+        "I can cook a warm group dinner when people are busy.",
+        "I can help set up a low-tech hardware corner for a small meetup.",
+        "I can bring a simple bread and vegetable soup to keep a first dinner relaxed."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 5,
+        "interests": [
+          "hardware",
+          "cooking",
+          "theater"
+        ],
+        "skills": [
+          "chef"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1788703935405,
+          "lastSyncAt": 1788703935405,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "sf-0098:s06": {
+          "truth": "correct"
+        },
+        "sf-0098:s07": {
+          "truth": "correct"
+        },
+        "sf-0098:s08": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0098",
+    "trueAge": 52,
+    "birth": {
+      "date": "1974-01-08",
+      "localTime": "12:20",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1974-01-08T19:20:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Aries",
+      "sunLongitude": 288.1387,
+      "ascendantLongitude": 9.0576
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0098/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 78151,
+      "sha256": "a9dc50bcfa0632f491f5136eadb0312c332a6704f944c05411d72e637bec61ee"
+    },
+    {
+      "path": "../images/sf-0098/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 89146,
+      "sha256": "ba8b15e5b1a1a4c1a48e20c177d16ca2b992c79d9f6978be08915239873e2978"
+    },
+    {
+      "path": "../images/sf-0098/03.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 78959,
+      "sha256": "8121893d7d4c4a702f55432e90cf6d38c761d58832c2f177edf25ae74e5e5cdd"
+    },
+    {
+      "path": "../images/sf-0098/04.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59177,
+      "sha256": "0d000bce308f010d1d846e94ed2f1dc6936968eb0288afcdb7728ec5744d97ba"
+    },
+    {
+      "path": "../images/sf-0098/05.jpg",
+      "kind": "candid",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 78755,
+      "sha256": "038a1c6e34f87a55d8d0c8f37c0ff497c4e34433fa2d637337eb2f0f3a0b62d6"
+    }
+  ]
+}

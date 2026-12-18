@@ -1,0 +1,528 @@
+{
+  "synthetic": true,
+  "id": "ny-0193",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0193",
+    "name": "Ines Solarez",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0120",
+    "joinedAt": 1789963200000,
+    "age": 18,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Chelsea",
+      "borough": "Manhattan",
+      "bio": "i love theater and cooking. while i'm waiting to move a couch out of my chelsea kitchen i've been asking an ai to imagine how it got there in the first place.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "help me write a chill text asking two people if they can help move a couch tuesday evening"
+        ]
+      },
+      "contact": {
+        "phone": "+1-212-555-0105",
+        "email": "member+ny-0193@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 7,
+      "birth": {
+        "date": "2008-01-04",
+        "localTime": "11:16",
+        "timeZone": "America/New_York",
+        "city": "Newark, NJ",
+        "latitude": 40.74,
+        "longitude": -74.17,
+        "utc": "2008-01-04T16:16:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Aries",
+        "sunLongitude": 283.6727,
+        "ascendantLongitude": 6.0526
+      },
+      "detail": {
+        "background": "Ines, 18, lives near Chelsea. Into theater, cooking, AI and machine learning.",
+        "personality": {
+          "motivation": "I'm happiest working toward something I won't finish for a while.",
+          "firstImpression": "I'll usually get things started with a suggestion."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i like having a regular time on the calendar.",
+            "facetId": "ny-0193:interview:01"
+          },
+          {
+            "question": "What part of theater draws you in?",
+            "answer": "lately i've been into how small theaters use light to make one set feel like several places.",
+            "facetId": "ny-0193:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Chelsea",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10011"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0193:f00",
+      "memberId": "ny-0193",
+      "kind": "interest",
+      "value": "theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.95,
+      "validFrom": 1789963200000,
+      "source": "chat",
+      "observedAt": 1789963200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0193:f01",
+      "memberId": "ny-0193",
+      "kind": "interest",
+      "value": "cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1789963200000,
+      "source": "chat",
+      "observedAt": 1790651844000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0193:f02",
+      "memberId": "ny-0193",
+      "kind": "interest",
+      "value": "AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1789963200000,
+      "source": "chat",
+      "observedAt": 1791340488000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0193:f03",
+      "memberId": "ny-0193",
+      "kind": "fact",
+      "value": "lives near Chelsea",
+      "tags": [
+        "neighborhood",
+        "chelsea"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789963200000,
+      "source": "chat",
+      "observedAt": 1790167931999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0193:interview:01",
+      "memberId": "ny-0193",
+      "kind": "trait",
+      "value": "i like having a regular time on the calendar.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0193:interview:02",
+      "memberId": "ny-0193",
+      "kind": "interest",
+      "value": "lately i've been into how small theaters use light to make one set feel like several places.",
+      "tags": [
+        "theater",
+        "stagecraft"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0193:i0",
+      "memberId": "ny-0193",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790222400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0193",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Chelsea",
+        "Long Island City"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0120",
+      "to": "ny-0193",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789963200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0034",
+      "to": "ny-0193",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1789963200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0088",
+      "to": "ny-0193",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1791561600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0155",
+      "to": "ny-0193",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1791014400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0193",
+      "to": "ny-0217",
+      "type": "knows",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1789963200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0120",
+      "to": "ny-0193",
+      "type": "vouched_for",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1789963200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0193",
+      "to": "ny-0034",
+      "type": "vouched_for",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1790136000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0193",
+    "name": "Ines Solarez",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "nyc:tech",
+    "workplace": {
+      "id": "wp-nyc-03",
+      "descriptor": "a 15-person developer-tools startup in Long Island City"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        3,
+        6
+      ],
+      "homeArea": "Chelsea",
+      "workArea": "Long Island City"
+    },
+    "relationships": [
+      {
+        "to": "ny-0034",
+        "type": "friend",
+        "closeness": 0.69
+      },
+      {
+        "to": "ny-0088",
+        "type": "coworker",
+        "closeness": 0.61
+      },
+      {
+        "to": "ny-0155",
+        "type": "coworker",
+        "closeness": 0.53
+      },
+      {
+        "to": "ny-0217",
+        "type": "friend",
+        "closeness": 0.76
+      }
+    ],
+    "hidden": {
+      "trueAge": 18,
+      "interests": [
+        "sailing",
+        "theater",
+        "cooking",
+        "ai"
+      ],
+      "skills": [
+        "sailing_instructor"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.47,
+          "lapsesAt": 1814370189826
+        },
+        {
+          "id": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "strength": 0.68,
+          "lapsesAt": 1797008468328
+        }
+      ],
+      "boundaries": [
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          22
+        ]
+      },
+      "socialEnergy": 0.24689409209118107,
+      "preferredGroupSize": 2,
+      "capacity": 0.27270804598149884,
+      "responsiveness": {
+        "latencyMedianMin": 167,
+        "latencySigma": 1,
+        "ignoreProb": 0.1853796743124396
+      },
+      "verbosity": 0.3708689999921605,
+      "style": "lowercase-casual",
+      "flakiness": 0.08258066030971861,
+      "honesty": 0.9293741816305555,
+      "openness": 0.1935885842795591,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "sailing",
+        "theater",
+        "cooking",
+        "ai"
+      ],
+      "statedSkills": [
+        "sailing_instructor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1790222400000
+        },
+        {
+          "desireId": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "statedAt": 1791432000000
+        }
+      ],
+      "claimedAge": 18,
+      "bio": "Ines Solarez is 18 and lives in Chelsea, where she prefers one-on-one hangs or tiny groups. She works at a 15-person developer-tools startup in Long Island City, teaches sailing, and likes testing recipes after small-theater nights.",
+      "voiceSample": "help me write a chill text asking two people if they can help move a couch tuesday evening"
+    },
+    "personaTexture": {
+      "occupation": "Junior QA engineer",
+      "routine": "She usually wakes around 9 and turns in around midnight, with workdays in Long Island City. Her evenings are generally free on Sunday, Tuesday, Wednesday, and Saturday.",
+      "availability": "Sunday, Tuesday, Wednesday, and Saturday evenings",
+      "voiceSamples": [
+        "help me write a chill text asking two people if they can help move a couch tuesday evening",
+        "got a small-theater night coming up—what’s an easy dinner i can make before i go?",
+        "can you help me come up with a few thoughtful questions for someone senior in ai?"
+      ],
+      "offers": [
+        "i’d happily teach you the basics of sailing",
+        "i can swap easy weeknight cooking ideas"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 7,
+        "interests": [
+          "theater",
+          "cooking",
+          "ai"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0193",
+    "trueAge": 18,
+    "birth": {
+      "date": "2008-01-04",
+      "localTime": "11:16",
+      "timeZone": "America/New_York",
+      "city": "Newark, NJ",
+      "latitude": 40.74,
+      "longitude": -74.17,
+      "utc": "2008-01-04T16:16:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Aries",
+      "sunLongitude": 283.6727,
+      "ascendantLongitude": 6.0526
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0193/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 58798,
+      "sha256": "609937a663be0eaacc2b273236e5d1640e448a6c8d9cf70d4e006f9a2571d0e2"
+    },
+    {
+      "path": "../images/ny-0193/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 79071,
+      "sha256": "9f175c6a89f196bf2f0ce853cd652b0151f24aabceca3fd9eb049b110f853705"
+    }
+  ]
+}

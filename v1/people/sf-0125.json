@@ -1,0 +1,354 @@
+{
+  "synthetic": true,
+  "id": "sf-0125",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0125",
+    "name": "Amara Jasadi",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0098",
+    "joinedAt": 1788937200000,
+    "age": 40,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Western Addition",
+      "bio": "i live in the western addition and want to get better at using the little gaps in a weekend. my favorite discoveries so far have been made one block from home.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-415-555-0146",
+        "email": "member+sf-0125@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 2,
+      "birth": {
+        "date": "1986-02-12",
+        "localTime": "07:53",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1986-02-12T15:53:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Pisces",
+        "sunLongitude": 323.6439,
+        "ascendantLongitude": 340.93
+      },
+      "detail": {
+        "background": "Amara, 40, in San Francisco.",
+        "personality": {
+          "motivation": "I like putting a familiar thing to an unexpected use.",
+          "firstImpression": "I'm a bit of a daydreamer until someone starts telling a story."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i tend to get into the details of one topic at a time.",
+            "facetId": "sf-0125:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Western Addition",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94115"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0125:interview:01",
+      "memberId": "sf-0125",
+      "kind": "trait",
+      "value": "i tend to get into the details of one topic at a time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0125:i0",
+      "memberId": "sf-0125",
+      "objective": "find something fun to do on weekends",
+      "category": "hobby",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790665200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0125",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Western Addition"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0098",
+      "to": "sf-0125",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788937200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0011",
+      "to": "sf-0125",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1789833600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0098",
+      "to": "sf-0125",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1788937200000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0125",
+    "name": "Amara Jasadi",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:sports_games",
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "homeArea": "Western Addition",
+      "workArea": "Western Addition"
+    },
+    "relationships": [
+      {
+        "to": "sf-0011",
+        "type": "friend",
+        "closeness": 0.44
+      },
+      {
+        "to": "sf-0098",
+        "type": "friend",
+        "closeness": 0.68
+      }
+    ],
+    "hidden": {
+      "trueAge": 40,
+      "interests": [
+        "crypto",
+        "board_games",
+        "chess"
+      ],
+      "skills": [
+        "chess_strong",
+        "vocals"
+      ],
+      "desires": [
+        {
+          "id": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "strength": 0.42,
+          "lapsesAt": 1829316653948
+        }
+      ],
+      "boundaries": [
+        "no networking-heavy events"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          33,
+          48
+        ]
+      },
+      "socialEnergy": 0.5236609065752981,
+      "preferredGroupSize": 3,
+      "capacity": 0.5253508911758352,
+      "responsiveness": {
+        "latencyMedianMin": 69,
+        "latencySigma": 1,
+        "ignoreProb": 0.12711305090803965
+      },
+      "verbosity": 0.4307773383041531,
+      "style": "lowercase-casual",
+      "flakiness": 0.03387025774525378,
+      "honesty": 0.9746163572766818,
+      "openness": 0.26839968721413476,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "crypto",
+        "board_games",
+        "chess"
+      ],
+      "statedSkills": [
+        "chess_strong",
+        "vocals"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "chess_games",
+          "text": "play chess over the board",
+          "category": "hobby",
+          "statedAt": 1790665200000
+        }
+      ],
+      "claimedAge": 40,
+      "bio": "Amara is a freelance board-game designer in the Western Addition who keeps a well-worn chess clock on her desk. She texts in relaxed lowercase, sings in the kitchen while workshopping rules, and still plays rated chess every chance she gets.",
+      "voiceSample": "hey, list otb chess tables near parkside park before friday"
+    },
+    "personaTexture": {
+      "occupation": "freelance board-game designer",
+      "routine": "She wakes around 7, spends the day testing rules, and saves Sun, Tue, Wed, and Fri evenings for chess, board games, or a walk in Parkside Park. Bedtime is about 11.",
+      "availability": "Sun/Tue/Wed/Fri evenings after 7",
+      "voiceSamples": [
+        "hey, list otb chess tables near parkside park before friday",
+        "find a quiet board game night this week, no pitchy stuff",
+        "remind me to bring my chess clock for tuesday"
+      ],
+      "offers": [
+        "I'll host a small over-the-board chess table if the spot is calm.",
+        "I can run a low-pressure board game rotation for a few people.",
+        "I'm happy to share a simple opening drill between games."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 2,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0125",
+    "trueAge": 40,
+    "birth": {
+      "date": "1986-02-12",
+      "localTime": "07:53",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1986-02-12T15:53:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Pisces",
+      "sunLongitude": 323.6439,
+      "ascendantLongitude": 340.93
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0125/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67247,
+      "sha256": "dbf3bf82826a55d751e69e1140a262749b169017beafe9ddf9c4224628ba4606"
+    },
+    {
+      "path": "../images/sf-0125/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 75028,
+      "sha256": "c86f13b2afcdd4e9bdf201623495683e55671fa84e3a128ee4c46619a9f21a3d"
+    }
+  ]
+}

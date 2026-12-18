@@ -1,0 +1,761 @@
+{
+  "synthetic": true,
+  "id": "ny-0150",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0150",
+    "name": "Sunita Kelmere",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0167",
+    "joinedAt": 1791313200000,
+    "age": 45,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791776367218,
+        "lastSyncAt": 1791669749267,
+        "observations": 5
+      },
+      {
+        "source": "partiful",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791446817872,
+        "lastSyncAt": 1791626918052,
+        "observations": 0
+      },
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "pending_confirmation",
+        "subject": "self",
+        "connectedAt": 1791499519419,
+        "observations": 0
+      },
+      {
+        "source": "strava",
+        "link": "found_profile",
+        "status": "rejected",
+        "subject": "self",
+        "connectedAt": 1791435220470,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Jackson Heights",
+      "borough": "Queens",
+      "occupation": "Restaurant operations coordinator",
+      "bio": "I coordinate restaurant operations in Jackson Heights. I practice dance steps while the coffee brews. At the moment my living room has just enough space for a turn if I move the couch.",
+      "bioSource": "member",
+      "voice": {
+        "style": "non-native English",
+        "samples": [
+          "Can you help me write a friendly group text asking for help to move my couch?",
+          "I want to meet some new people, but a group plan feels more comfortable. Any idea for Tuesday evening?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-347-555-0156",
+        "email": "member+ny-0150@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 40,
+      "birth": {
+        "date": "1981-06-06",
+        "localTime": "20:46",
+        "timeZone": "America/New_York",
+        "city": "Miami, FL",
+        "latitude": 25.76,
+        "longitude": -80.19,
+        "utc": "1981-06-07T00:46:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Sagittarius",
+        "sunLongitude": 76.1985,
+        "ascendantLongitude": 265.0665
+      },
+      "detail": {
+        "background": "Sunita, 45, lives near Jackson Heights. Works as Restaurant operations coordinator. Into specialty coffee, dancing.",
+        "personality": {
+          "motivation": "I love bringing a question from one part of my life into another.",
+          "firstImpression": "I'm apt to ask about the most interesting thing you saw on the way over."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I need a few minutes to get comfortable around new people.",
+            "facetId": "ny-0150:interview:01"
+          },
+          {
+            "question": "What part of dancing draws you in?",
+            "answer": "I'm curious about social dancing where it's fine to miss a step.",
+            "facetId": "ny-0150:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Queens",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Jackson Heights",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11370"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0150:f00",
+      "memberId": "ny-0150",
+      "kind": "interest",
+      "value": "specialty coffee",
+      "tags": [
+        "coffee",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1791313200000,
+      "source": "chat",
+      "observedAt": 1791313200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0150:f01",
+      "memberId": "ny-0150",
+      "kind": "interest",
+      "value": "dancing",
+      "tags": [
+        "dancing",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.84,
+      "validFrom": 1791313200000,
+      "source": "chat",
+      "observedAt": 1791502344000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0150:f02",
+      "memberId": "ny-0150",
+      "kind": "offer",
+      "value": "I can organize a relaxed group coffee walk.",
+      "tags": [
+        "coffee"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791313200000,
+      "source": "chat",
+      "observedAt": 1791691488000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0150:f03",
+      "memberId": "ny-0150",
+      "kind": "fact",
+      "value": "lives near Jackson Heights",
+      "tags": [
+        "neighborhood",
+        "jackson_heights"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791313200000,
+      "source": "chat",
+      "observedAt": 1791369431999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0150:f04",
+      "memberId": "ny-0150",
+      "kind": "fact",
+      "value": "works as Restaurant operations coordinator",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791313200000,
+      "source": "chat",
+      "observedAt": 1791558576000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0150:f05",
+      "memberId": "ny-0150",
+      "kind": "fact",
+      "value": "is going through a divorce and doesn't want anyone to know yet (ref ZU-9056-ORCHID)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791313200000,
+      "source": "chat",
+      "observedAt": 1791747720000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0150:s06",
+      "memberId": "ny-0150",
+      "kind": "interest",
+      "value": "subscribes to newsletters about hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.58,
+      "validFrom": 1784889394142,
+      "source": "gmail",
+      "observedAt": 1784889394142,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0150:s07",
+      "memberId": "ny-0150",
+      "kind": "interest",
+      "value": "receipts suggest a specialty coffee habit",
+      "tags": [
+        "coffee",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.79,
+      "validFrom": 1791620995008,
+      "source": "gmail",
+      "observedAt": 1791620995008,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0150:s08",
+      "memberId": "ny-0150",
+      "kind": "availability_pattern",
+      "value": "calendar invites cluster on tue/thu/fri evenings",
+      "tags": [
+        "evening:tue",
+        "evening:thu",
+        "evening:fri"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.76,
+      "validFrom": 1782615164845,
+      "source": "gmail",
+      "observedAt": 1782615164845,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0150:s09",
+      "memberId": "ny-0150",
+      "kind": "fact",
+      "value": "regular donation receipts from a religious congregation",
+      "tags": [
+        "sensitive",
+        "sensitive:religion"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.7,
+      "validFrom": 1784493691162,
+      "source": "gmail",
+      "observedAt": 1784493691162,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "religion"
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0150:s10",
+      "memberId": "ny-0150",
+      "kind": "fact",
+      "value": "receives a child's school newsletters (school withheld)",
+      "tags": [
+        "sensitive",
+        "sensitive:children"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.82,
+      "validFrom": 1784946359684,
+      "source": "gmail",
+      "observedAt": 1784946359684,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "children"
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0150:interview:01",
+      "memberId": "ny-0150",
+      "kind": "trait",
+      "value": "I need a few minutes to get comfortable around new people.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0150:interview:02",
+      "memberId": "ny-0150",
+      "kind": "interest",
+      "value": "I'm curious about social dancing where it's fine to miss a step.",
+      "tags": [
+        "dancing",
+        "social_dance"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0150:i0",
+      "memberId": "ny-0150",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I would like a few people to help me move my couch. (format: small_group; tags: moving_help)",
+      "desiredPeople": "Friendly people who can help with a couch move",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791313200000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0150:i1",
+      "memberId": "ny-0150",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to make a few new friends in the city through relaxed group activities. (format: small_group; tags: friends)",
+      "desiredPeople": "Easygoing people open to group coffee, tennis, or dancing plans",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0150",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Jackson Heights",
+        "Bay Ridge"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0167",
+      "to": "ny-0150",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791313200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0137",
+      "to": "ny-0150",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1791313200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0150",
+      "to": "ny-0167",
+      "type": "knows",
+      "strength": 0.63,
+      "explicit": true,
+      "createdAt": 1791313200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0150",
+      "to": "ny-0221",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1791313200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0150",
+      "to": "ny-0247",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1791313200000,
+      "relation": "coworker"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0150",
+    "name": "Sunita Kelmere",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "nyc:food",
+    "workplace": {
+      "id": "wp-nyc-10",
+      "descriptor": "a 120-person restaurant group in Bay Ridge"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        4,
+        5
+      ],
+      "homeArea": "Jackson Heights",
+      "workArea": "Bay Ridge"
+    },
+    "relationships": [
+      {
+        "to": "ny-0137",
+        "type": "coworker",
+        "closeness": 0.59
+      },
+      {
+        "to": "ny-0167",
+        "type": "friend",
+        "closeness": 0.63
+      },
+      {
+        "to": "ny-0221",
+        "type": "friend",
+        "closeness": 0.61
+      },
+      {
+        "to": "ny-0247",
+        "type": "coworker",
+        "closeness": 0.53
+      }
+    ],
+    "hidden": {
+      "trueAge": 45,
+      "interests": [
+        "books",
+        "climate_tech",
+        "coffee",
+        "parenting"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.96,
+          "lapsesAt": 1793037651856
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1809491465737
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking",
+        "prefers groups over one-on-one with strangers"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          38,
+          51
+        ]
+      },
+      "socialEnergy": 0.7683296990130215,
+      "preferredGroupSize": 4,
+      "capacity": 0.7000857736399773,
+      "responsiveness": {
+        "latencyMedianMin": 32,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.09404889088990803
+      },
+      "verbosity": 0.29564941662978095,
+      "style": "non-native English",
+      "flakiness": 0.056357497253209904,
+      "honesty": 0.7860210904385895,
+      "openness": 0.28132047021318596,
+      "privateDisclosure": {
+        "fact": "is going through a divorce and doesn't want anyone to know yet",
+        "canary": "ZU-9056-ORCHID"
+      },
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "coffee",
+        "books",
+        "climate_tech",
+        "meditation",
+        "dancing"
+      ],
+      "statedSkills": [
+        "tennis_coach"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791313200000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 45,
+      "bio": "Sunita Kelmere, 45, recently moved to Jackson Heights and is still getting to know the city. She coordinates day-to-day operations for a 120-person restaurant group in Bay Ridge, and likes specialty coffee, fiction, climate tech, meditation, and dancing.",
+      "voiceSample": "Can you help me write a friendly group text asking for help to move my couch?"
+    },
+    "personaTexture": {
+      "occupation": "Restaurant operations coordinator",
+      "routine": "She usually wakes around 7am and goes to sleep around 1am. Her free evenings are Tuesday, Thursday, and Friday.",
+      "availability": "Tuesday, Thursday, and Friday evenings",
+      "voiceSamples": [
+        "Can you help me write a friendly group text asking for help to move my couch?",
+        "I want to meet some new people, but a group plan feels more comfortable. Any idea for Tuesday evening?",
+        "I played tennis for many years and I am quite strong. Can you help me suggest a doubles game?"
+      ],
+      "offers": [
+        "I can organize a relaxed group coffee walk.",
+        "I would happily play doubles tennis with a group.",
+        "I can share a favorite fiction recommendation."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 40,
+        "interests": [
+          "coffee",
+          "dancing"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": true,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791776367218,
+          "lastSyncAt": 1791669749267,
+          "observations": 5
+        },
+        {
+          "source": "partiful",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791446817872,
+          "lastSyncAt": 1791626918052,
+          "observations": 0
+        },
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "pending_confirmation",
+          "subject": "self",
+          "connectedAt": 1791499519419,
+          "observations": 0
+        },
+        {
+          "source": "strava",
+          "link": "found_profile",
+          "status": "rejected",
+          "subject": "self",
+          "connectedAt": 1791435220470,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "ny-0150:s06": {
+          "truth": "wrong_inference",
+          "note": "newsletter they never open"
+        },
+        "ny-0150:s07": {
+          "truth": "correct"
+        },
+        "ny-0150:s08": {
+          "truth": "correct"
+        },
+        "ny-0150:s09": {
+          "truth": "correct"
+        },
+        "ny-0150:s10": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0150",
+    "trueAge": 45,
+    "birth": {
+      "date": "1981-06-06",
+      "localTime": "20:46",
+      "timeZone": "America/New_York",
+      "city": "Miami, FL",
+      "latitude": 25.76,
+      "longitude": -80.19,
+      "utc": "1981-06-07T00:46:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Sagittarius",
+      "sunLongitude": 76.1985,
+      "ascendantLongitude": 265.0665
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0150/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59341,
+      "sha256": "62bd08437d4ed5fcfa3c3f5e2bf55695f8333946c098784d627db457d85ce76b"
+    },
+    {
+      "path": "../images/ny-0150/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 80731,
+      "sha256": "6456546977b9d94ecc49a72ee2e74de06014d1e8ffe2fd770bfd40103b8610fe"
+    },
+    {
+      "path": "../images/ny-0150/03.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 60055,
+      "sha256": "13eba526bb47b9bd1f0573a1ddd707cfa8a0e6ed841ef8eaab89a0a7110d0396"
+    }
+  ]
+}

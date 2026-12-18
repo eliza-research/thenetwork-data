@@ -1,0 +1,346 @@
+{
+  "synthetic": true,
+  "id": "sf-0245",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0245",
+    "name": "Yusuf Chiuki",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0070",
+    "joinedAt": 1791745200000,
+    "age": 43,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Hayes Valley",
+      "bio": "I live in Hayes Valley and have mastered the friendly nod. I'm ready for the advanced course where I learn a few names and possibly find out what everyone's reading.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-415-555-0118",
+        "email": "member+sf-0245@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 1,
+      "birth": {
+        "date": "1983-08-28",
+        "localTime": "17:52",
+        "timeZone": "America/Los_Angeles",
+        "city": "Los Angeles, CA",
+        "latitude": 34.05,
+        "longitude": -118.24,
+        "utc": "1983-08-29T00:52:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Aquarius",
+        "sunLongitude": 155.142,
+        "ascendantLongitude": 305.7343
+      },
+      "detail": {
+        "background": "Yusuf, 43, in San Francisco.",
+        "personality": {
+          "motivation": "Small improvements I can actually see keep me going.",
+          "firstImpression": "I'll often come in with a slightly odd question I've been saving up."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Hayes Valley",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94102"
+  },
+  "facets": [],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0245:i0",
+      "memberId": "sf-0245",
+      "objective": "meet some new people",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0245",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Hayes Valley",
+        "Mission Bay"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0070",
+      "to": "sf-0245",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791745200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0012",
+      "to": "sf-0245",
+      "type": "knows",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1791745200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0070",
+      "to": "sf-0245",
+      "type": "knows",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1791745200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0244",
+      "to": "sf-0245",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1791745200000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0245",
+    "name": "Yusuf Chiuki",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "sf:wellness",
+    "routine": {
+      "wake": 7,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        4,
+        5
+      ],
+      "homeArea": "Hayes Valley",
+      "workArea": "Mission Bay"
+    },
+    "relationships": [
+      {
+        "to": "sf-0012",
+        "type": "friend",
+        "closeness": 0.95
+      },
+      {
+        "to": "sf-0070",
+        "type": "friend",
+        "closeness": 0.85
+      },
+      {
+        "to": "sf-0244",
+        "type": "friend",
+        "closeness": 0.73
+      }
+    ],
+    "hidden": {
+      "trueAge": 43,
+      "interests": [
+        "yoga",
+        "board_games",
+        "startups",
+        "photography",
+        "meditation",
+        "climate_tech"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.64,
+          "lapsesAt": 1813837029656
+        },
+        {
+          "id": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "strength": 1,
+          "lapsesAt": 1862363397248
+        }
+      ],
+      "boundaries": [
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          35,
+          52
+        ]
+      },
+      "socialEnergy": 0.40595158133341946,
+      "preferredGroupSize": 4,
+      "capacity": 0.7213873280306182,
+      "responsiveness": {
+        "latencyMedianMin": 21,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.024509346451291027
+      },
+      "verbosity": 0.5437626514167244,
+      "style": "sarcastic",
+      "flakiness": 0.13522615442728209,
+      "honesty": 0.9216755323344842,
+      "openness": 0.5561852537624135,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "yoga",
+        "board_games",
+        "startups",
+        "photography",
+        "meditation",
+        "climate_tech"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 43,
+      "bio": "Yusuf is a 43-year-old Hayes Valley resident who is still learning which sidewalks are shortcuts and which ones lead to awkward dog-walker small talk. He fills his week with yoga, board-game nights, photography walks, and climate-tech conversations. He’s recently arrived in the city, so a few good conversations feel like a win.",
+      "voiceSample": "Sure, because nothing says \"I just moved to SF\" like a 9pm dinner with strangers. Keep it small, local, and not near any venture studio."
+    },
+    "personaTexture": {
+      "occupation": "community programs coordinator",
+      "routine": "He wakes around 7am, tries to be asleep by midnight, and keeps Mon, Thu, and Fri evenings clear for low-stakes social plans. Most other days are for work, photography walks, and figuring out the neighborhood.",
+      "availability": "weeknights after 7, especially Mon/Thu/Fri",
+      "voiceSamples": [
+        "Sure, because nothing says \"I just moved to SF\" like a 9pm dinner with strangers. Keep it small, local, and not near any venture studio.",
+        "Find me a board-game group that doesn’t sound like a corporate retreat. Bonus if nobody asks for a business card in the first sentence.",
+        "Give me climate-tech founder meetups that feel human, not like a keynote about the future before anyone has had coffee."
+      ],
+      "offers": [
+        "I can host a casual board game night at my apartment.",
+        "I’ll join an evening photography walk near a public park.",
+        "I can help people feel less awkward at first meetups by asking boring questions myself."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 1,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0245",
+    "trueAge": 43,
+    "birth": {
+      "date": "1983-08-28",
+      "localTime": "17:52",
+      "timeZone": "America/Los_Angeles",
+      "city": "Los Angeles, CA",
+      "latitude": 34.05,
+      "longitude": -118.24,
+      "utc": "1983-08-29T00:52:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Aquarius",
+      "sunLongitude": 155.142,
+      "ascendantLongitude": 305.7343
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0245/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 74453,
+      "sha256": "223c7b028fc2e1bdad79937558a30d826eb5ba0143a28346252e4f33cc8deb3b"
+    }
+  ]
+}

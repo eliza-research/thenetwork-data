@@ -1,0 +1,735 @@
+{
+  "synthetic": true,
+  "id": "sf-0130",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0130",
+    "name": "Hana Wenesco",
+    "homeCity": "sf",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0051",
+    "joinedAt": 1790283600000,
+    "age": 28,
+    "unansweredProactive": 1,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1791164025552,
+        "lastSyncAt": 1791164025552,
+        "observations": 4
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Bernal Heights",
+      "bio": "I'm in Bernal Heights and I follow crypto projects. My favorite conversations about traceability have actually been with people who can explain exactly which hillside a natural wine came from.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "omg can you help me quickly? i have a dinner thing at 7 but i also saw a natural wine tasting later and i have said yes to both, so i need an honest-but-not-honest schedule that still lets me be a good person",
+          "i need to sound super into a startup pitch deck in 10 sentences, and please also give me three crypto conversation starters that do not make me sound like i am trying too hard or bringing up anything too heavy"
+        ]
+      },
+      "routine": "She wakes around 9am, keeps her work days flexible, and fills the rest of the week with walks, dancing, and last-minute food plans. Her most open evenings are Sunday and Tuesday, and she usually winds down around 11pm.",
+      "availability": "Sunday and Tuesday evenings after 8, plus a few spontaneous weekday nights",
+      "contact": {
+        "phone": "+1-510-555-0131",
+        "email": "member+sf-0130@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 32,
+      "birth": {
+        "date": "1998-08-29",
+        "localTime": "04:50",
+        "timeZone": "America/New_York",
+        "city": "Miami, FL",
+        "latitude": 25.76,
+        "longitude": -80.19,
+        "utc": "1998-08-29T08:50:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Leo",
+        "sunLongitude": 155.8225,
+        "ascendantLongitude": 126.6374
+      },
+      "detail": {
+        "background": "Hana, 28, lives near Bernal Heights. Into crypto, natural wine.",
+        "personality": {
+          "motivation": "Small improvements I can actually see keep me going.",
+          "firstImpression": "I can be a little theatrical when I'm trying to make someone laugh."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I'd rather work on something side by side while we get acquainted.",
+            "facetId": "sf-0130:interview:01"
+          },
+          {
+            "question": "What part of crypto draws you in?",
+            "answer": "I keep coming back to how wallet interfaces explain transaction fees.",
+            "facetId": "sf-0130:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Bernal Heights",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0130:f00",
+      "memberId": "sf-0130",
+      "kind": "interest",
+      "value": "crypto",
+      "tags": [
+        "crypto",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1790283600000,
+      "source": "chat",
+      "observedAt": 1790283600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0130:f01",
+      "memberId": "sf-0130",
+      "kind": "interest",
+      "value": "natural wine",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.95,
+      "validFrom": 1790283600000,
+      "source": "chat",
+      "observedAt": 1790853696000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0130:f02",
+      "memberId": "sf-0130",
+      "kind": "offer",
+      "value": "I can give fast, blunt feedback on a pitch deck before it goes out.",
+      "tags": [
+        "pitch_feedback"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790283600000,
+      "source": "chat",
+      "observedAt": 1791423792000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0130:f03",
+      "memberId": "sf-0130",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 24-37",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:24-37"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790283600000,
+      "source": "chat",
+      "observedAt": 1790453087999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0130:f04",
+      "memberId": "sf-0130",
+      "kind": "fact",
+      "value": "lives near Bernal Heights",
+      "tags": [
+        "neighborhood",
+        "bernal_heights"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790283600000,
+      "source": "chat",
+      "observedAt": 1791023184000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0130:f05",
+      "memberId": "sf-0130",
+      "kind": "availability_pattern",
+      "value": "Sunday and Tuesday evenings after 8, plus a few spontaneous weekday nights",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790283600000,
+      "source": "chat",
+      "observedAt": 1791593280000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0130:s06",
+      "memberId": "sf-0130",
+      "kind": "fact",
+      "value": "works as Product designer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.82,
+      "validFrom": 1786599790683,
+      "source": "linkedin",
+      "observedAt": 1786599790683,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0130:s07",
+      "memberId": "sf-0130",
+      "kind": "fact",
+      "value": "employer type: tech startup",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1781354535512,
+      "source": "linkedin",
+      "observedAt": 1781354535512,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0130:s08",
+      "memberId": "sf-0130",
+      "kind": "fact",
+      "value": "mid-level career stage",
+      "tags": [
+        "seniority:mid"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1789238344418,
+      "source": "linkedin",
+      "observedAt": 1789238344418,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0130:s09",
+      "memberId": "sf-0130",
+      "kind": "skill",
+      "value": "gives sharp pitch-deck feedback",
+      "tags": [
+        "pitch_feedback",
+        "startups"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.92,
+      "validFrom": 1786770740482,
+      "source": "linkedin",
+      "observedAt": 1786770740482,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0130:interview:01",
+      "memberId": "sf-0130",
+      "kind": "trait",
+      "value": "I'd rather work on something side by side while we get acquainted.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0130:interview:02",
+      "memberId": "sf-0130",
+      "kind": "interest",
+      "value": "I keep coming back to how wallet interfaces explain transaction fees.",
+      "tags": [
+        "crypto",
+        "wallet_design"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0130:i0",
+      "memberId": "sf-0130",
+      "objective": "be part of a regular dinner group",
+      "category": "social",
+      "details": "I want to get into a regular dinner group that feels easy, recurring, and actually fun to keep on my calendar. (format: small_group; tags: cooking,wine,chef,hosting,dinner)",
+      "desiredPeople": "friendly people who like food, light debate, and showing up on time",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1791061200000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0130:i1",
+      "memberId": "sf-0130",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I want to meet someone I could date in a low-pressure social setting where both of us are present and playful. (format: one_to_one; tags: romance)",
+      "desiredPeople": "spontaneous, warm people who are easy to talk to and fun in person",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1790456400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0130",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Bernal Heights"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0051",
+      "to": "sf-0130",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790283600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0040",
+      "to": "sf-0130",
+      "type": "knows",
+      "strength": 0.34,
+      "explicit": true,
+      "createdAt": 1790283600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0051",
+      "to": "sf-0130",
+      "type": "knows",
+      "strength": 0.8,
+      "explicit": true,
+      "createdAt": 1790283600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0088",
+      "to": "sf-0130",
+      "type": "knows",
+      "strength": 0.3,
+      "explicit": true,
+      "createdAt": 1790283600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0090",
+      "to": "sf-0130",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1791493200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0093",
+      "to": "sf-0130",
+      "type": "knows",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1790283600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0098",
+      "to": "sf-0130",
+      "type": "knows",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1790283600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0130",
+      "to": "sf-0186",
+      "type": "knows",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1790283600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0051",
+      "to": "sf-0130",
+      "type": "vouched_for",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1790283600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0130",
+    "name": "Hana Wenesco",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "very_active",
+    "gender": "woman",
+    "community": "sf:tech",
+    "routine": {
+      "wake": 9,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2
+      ],
+      "homeArea": "Bernal Heights",
+      "workArea": "Bernal Heights"
+    },
+    "relationships": [
+      {
+        "to": "sf-0040",
+        "type": "friend",
+        "closeness": 0.34
+      },
+      {
+        "to": "sf-0051",
+        "type": "friend",
+        "closeness": 0.8
+      },
+      {
+        "to": "sf-0088",
+        "type": "friend",
+        "closeness": 0.3
+      },
+      {
+        "to": "sf-0090",
+        "type": "friend",
+        "closeness": 0.69
+      },
+      {
+        "to": "sf-0093",
+        "type": "friend",
+        "closeness": 0.78
+      },
+      {
+        "to": "sf-0098",
+        "type": "friend",
+        "closeness": 0.52
+      },
+      {
+        "to": "sf-0186",
+        "type": "friend",
+        "closeness": 0.65
+      },
+      {
+        "to": "sf-0202",
+        "type": "ex",
+        "closeness": 0.25
+      }
+    ],
+    "hidden": {
+      "trueAge": 28,
+      "interests": [
+        "crypto",
+        "wine",
+        "startups",
+        "dancing"
+      ],
+      "skills": [
+        "design",
+        "pitch_feedback"
+      ],
+      "desires": [
+        {
+          "id": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "strength": 0.51,
+          "lapsesAt": 1794386269054
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.86,
+          "lapsesAt": 1791978622116
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          24,
+          37
+        ]
+      },
+      "socialEnergy": 0.7809209281257323,
+      "preferredGroupSize": 4,
+      "capacity": 1,
+      "responsiveness": {
+        "latencyMedianMin": 11,
+        "latencySigma": 0.8,
+        "ignoreProb": 0.014763215294509168
+      },
+      "verbosity": 0.7272698031752881,
+      "style": "chatty",
+      "flakiness": 0.05669725075819104,
+      "honesty": 0.895007899182383,
+      "openness": 0.5874450751744923,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "crypto",
+        "wine",
+        "startups",
+        "dancing"
+      ],
+      "statedSkills": [
+        "design",
+        "pitch_feedback"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dinner_club",
+          "text": "be part of a regular dinner group",
+          "category": "social",
+          "statedAt": 1791061200000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1790456400000
+        }
+      ],
+      "claimedAge": 28,
+      "bio": "Hana Wenesco is a 28-year-old product designer in Bernal Heights who gives especially sharp pitch-deck feedback and loves being the person who says yes to a last-minute plan. She is into crypto, natural wine, startups, and dancing, and usually ends up near Mission Dolores Park or a new neighborhood wine bar.",
+      "voiceSample": "omg can you help me quickly? i have a dinner thing at 7 but i also saw a natural wine tasting later and i have said yes to both, so i need an honest-but-not-honest schedule that still lets me be a good person"
+    },
+    "personaTexture": {
+      "occupation": "Product designer",
+      "routine": "She wakes around 9am, keeps her work days flexible, and fills the rest of the week with walks, dancing, and last-minute food plans. Her most open evenings are Sunday and Tuesday, and she usually winds down around 11pm.",
+      "availability": "Sunday and Tuesday evenings after 8, plus a few spontaneous weekday nights",
+      "voiceSamples": [
+        "omg can you help me quickly? i have a dinner thing at 7 but i also saw a natural wine tasting later and i have said yes to both, so i need an honest-but-not-honest schedule that still lets me be a good person",
+        "i need to sound super into a startup pitch deck in 10 sentences, and please also give me three crypto conversation starters that do not make me sound like i am trying too hard or bringing up anything too heavy",
+        "okay be my planning brain: i want a regular-ish dinner group that feels spontaneous but not chaotic, and i also want a low-pressure way to meet someone who could be fun to date, so what should i text first?"
+      ],
+      "offers": [
+        "I can give fast, blunt feedback on a pitch deck before it goes out.",
+        "I can host a casual dinner with simple snacks, natural wine, and zero forced conversation.",
+        "I can drag you to a last-minute dance night or a walk around a nearby park."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 32,
+        "interests": [
+          "crypto",
+          "wine"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1791164025552,
+          "lastSyncAt": 1791164025552,
+          "observations": 4
+        }
+      ],
+      "observationTruth": {
+        "sf-0130:s06": {
+          "truth": "correct"
+        },
+        "sf-0130:s07": {
+          "truth": "correct"
+        },
+        "sf-0130:s08": {
+          "truth": "correct"
+        },
+        "sf-0130:s09": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0130",
+    "trueAge": 28,
+    "birth": {
+      "date": "1998-08-29",
+      "localTime": "04:50",
+      "timeZone": "America/New_York",
+      "city": "Miami, FL",
+      "latitude": 25.76,
+      "longitude": -80.19,
+      "utc": "1998-08-29T08:50:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Leo",
+      "sunLongitude": 155.8225,
+      "ascendantLongitude": 126.6374
+    }
+  },
+  "dating": {
+    "memberId": "sf-0130",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:bernal_heights",
+    "maxMiles": 8,
+    "goal": "long_term",
+    "free": [
+      "sun_eve",
+      "tue_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:24-37"
+    ],
+    "interests": [
+      "crypto",
+      "wine"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0130/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 52070,
+      "sha256": "00afbb272714fd5314bcee9e6dcb9246aceacbd2168c922e109492447184c5ef"
+    }
+  ]
+}

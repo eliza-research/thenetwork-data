@@ -1,0 +1,635 @@
+{
+  "synthetic": true,
+  "id": "sf-0083",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0083",
+    "name": "Mauricio Ostoto",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0067",
+    "joinedAt": 1784764800000,
+    "age": 51,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1788265122293,
+        "lastSyncAt": 1791735984792,
+        "observations": 1
+      },
+      {
+        "source": "personal_website",
+        "link": "found_profile",
+        "status": "pending_confirmation",
+        "subject": "self",
+        "connectedAt": 1785644888414,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Castro",
+      "occupation": "bookstore clerk",
+      "bio": "I work in a bookstore in the Castro. I love rock biographies, dogs that fall asleep by the shelves and the question of whether AI can recommend a book for a very specific mood.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey, can you help me phrase a short message to a senior ai person? i want 15 mins of advice, not a pitch",
+          "add a reminder to take the dog to dolores park this friday, and queue up a rock playlist while i walk"
+        ]
+      },
+      "routine": "He wakes around 9, works a slow bookstore schedule, and goes to bed near 10. Sundays, Tuesdays, and Fridays are his open evenings for walks, reading, and casual texts.",
+      "availability": "Sun/Tue/Fri evenings after 7",
+      "contact": {
+        "phone": "+1-510-555-0104",
+        "email": "member+sf-0083@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 28,
+      "birth": {
+        "date": "1975-07-31",
+        "localTime": "17:06",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1975-08-01T00:06:00Z",
+        "sunSign": "Leo",
+        "risingSign": "Sagittarius",
+        "sunLongitude": 128.1438,
+        "ascendantLongitude": 259.7207
+      },
+      "detail": {
+        "background": "Mauricio, 51, lives near Castro. Works as bookstore clerk. Into rock music, dogs.",
+        "personality": {
+          "motivation": "I take silly creative challenges surprisingly seriously.",
+          "firstImpression": "I start a lot of conversations by admitting I've never tried something."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I'd rather work on something side by side while we get acquainted.",
+            "facetId": "sf-0083:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Castro",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94114"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0083:f00",
+      "memberId": "sf-0083",
+      "kind": "interest",
+      "value": "rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1784764800000,
+      "source": "chat",
+      "observedAt": 1784764800000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0083:f01",
+      "memberId": "sf-0083",
+      "kind": "interest",
+      "value": "dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1784764800000,
+      "source": "chat",
+      "observedAt": 1787376852000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0083:f02",
+      "memberId": "sf-0083",
+      "kind": "offer",
+      "value": "I can send a short list of rock albums to match a new mood.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784764800000,
+      "source": "chat",
+      "observedAt": 1789988904000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0083:f03",
+      "memberId": "sf-0083",
+      "kind": "boundary",
+      "value": "I don't do networking-heavy events.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784764800000,
+      "source": "chat",
+      "observedAt": 1785541355999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0083:f04",
+      "memberId": "sf-0083",
+      "kind": "fact",
+      "value": "lives near Castro",
+      "tags": [
+        "neighborhood",
+        "castro"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784764800000,
+      "source": "chat",
+      "observedAt": 1788153408000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0083:f05",
+      "memberId": "sf-0083",
+      "kind": "fact",
+      "value": "works as bookstore clerk",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784764800000,
+      "source": "chat",
+      "observedAt": 1790765460000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0083:f06",
+      "memberId": "sf-0083",
+      "kind": "availability_pattern",
+      "value": "Sun/Tue/Fri evenings after 7",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:fri",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784764800000,
+      "source": "chat",
+      "observedAt": 1786317911999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0083:s07",
+      "memberId": "sf-0083",
+      "kind": "interest",
+      "value": "listens to a lot of rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1782054698252,
+      "source": "spotify",
+      "observedAt": 1782054698252,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0083:interview:01",
+      "memberId": "sf-0083",
+      "kind": "trait",
+      "value": "I'd rather work on something side by side while we get acquainted.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0083:i0",
+      "memberId": "sf-0083",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to make two or three new city friends through casual, low-commitment conversations over coffee or walks. (format: small_group; tags: friends)",
+      "desiredPeople": "locals who like fiction, dogs, and relaxed conversation",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791072000000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0083:i1",
+      "memberId": "sf-0083",
+      "objective": "get advice from someone senior in AI",
+      "category": "professional",
+      "details": "I want a senior AI person to give me one practical thing I should learn next. (format: one_to_one; tags: ai,ml_engineering,interview_practice)",
+      "desiredPeople": "a senior AI/ML person comfortable with informal advice",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790985600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0083",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Castro",
+        "Hayes Valley"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0067",
+      "to": "sf-0083",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784764800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0083",
+      "to": "sf-0235",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787277600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0067",
+      "to": "sf-0083",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1784764800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0081",
+      "to": "sf-0083",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1784764800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0083",
+      "to": "sf-0137",
+      "type": "knows",
+      "strength": 0.88,
+      "explicit": true,
+      "createdAt": 1785452400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0083",
+      "to": "sf-0148",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1785157200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0083",
+      "to": "sf-0235",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1787277600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0067",
+      "to": "sf-0083",
+      "type": "vouched_for",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1784764800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0083",
+    "name": "Mauricio Ostoto",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:family",
+    "routine": {
+      "wake": 9,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        5
+      ],
+      "homeArea": "Castro",
+      "workArea": "Hayes Valley"
+    },
+    "relationships": [
+      {
+        "to": "sf-0067",
+        "type": "friend",
+        "closeness": 0.44
+      },
+      {
+        "to": "sf-0081",
+        "type": "friend",
+        "closeness": 0.72
+      },
+      {
+        "to": "sf-0137",
+        "type": "friend",
+        "closeness": 0.88
+      },
+      {
+        "to": "sf-0148",
+        "type": "friend",
+        "closeness": 0.42
+      },
+      {
+        "to": "sf-0235",
+        "type": "friend",
+        "closeness": 0.69
+      }
+    ],
+    "hidden": {
+      "trueAge": 51,
+      "interests": [
+        "books",
+        "rock_music",
+        "dogs",
+        "ai"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.72,
+          "lapsesAt": 1795446637059
+        },
+        {
+          "id": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "strength": 0.93,
+          "lapsesAt": 1842763398319
+        }
+      ],
+      "boundaries": [
+        "no networking-heavy events",
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          45,
+          57
+        ]
+      },
+      "socialEnergy": 0.4308634482611945,
+      "preferredGroupSize": 3,
+      "capacity": 0.45476064265887967,
+      "responsiveness": {
+        "latencyMedianMin": 71,
+        "latencySigma": 1,
+        "ignoreProb": 0.11810696701273557
+      },
+      "verbosity": 0.3981038523740954,
+      "style": "chatty",
+      "flakiness": 0.0608361673261331,
+      "honesty": 0.9740381340263411,
+      "openness": 0.5203955261733652,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "books",
+        "rock_music",
+        "dogs",
+        "ai"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1785888000000
+        },
+        {
+          "desireId": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "statedAt": 1785801600000
+        }
+      ],
+      "claimedAge": 51,
+      "bio": "Mauricio is a 51-year-old bookstore clerk in the Castro with a steady, low-key routine. He keeps a phone note titled 'rock + ai' for songs and open questions, and he often walks his dog near Dolores Park on his free evenings.",
+      "voiceSample": "hey, can you help me phrase a short message to a senior ai person? i want 15 mins of advice, not a pitch"
+    },
+    "personaTexture": {
+      "occupation": "bookstore clerk",
+      "routine": "He wakes around 9, works a slow bookstore schedule, and goes to bed near 10. Sundays, Tuesdays, and Fridays are his open evenings for walks, reading, and casual texts.",
+      "availability": "Sun/Tue/Fri evenings after 7",
+      "voiceSamples": [
+        "hey, can you help me phrase a short message to a senior ai person? i want 15 mins of advice, not a pitch",
+        "add a reminder to take the dog to dolores park this friday, and queue up a rock playlist while i walk",
+        "what are two good fiction books about memory worth a read? keep it short, i'm not in a lot of time"
+      ],
+      "offers": [
+        "I can send a short list of rock albums to match a new mood.",
+        "I can offer a friendly dog walk near Dolores Park if someone wants company.",
+        "I can help word a low-pressure request for 15 minutes of AI advice."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 28,
+        "interests": [
+          "rock_music",
+          "dogs"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1788265122293,
+          "lastSyncAt": 1791735984792,
+          "observations": 1
+        },
+        {
+          "source": "personal_website",
+          "link": "found_profile",
+          "status": "pending_confirmation",
+          "subject": "self",
+          "connectedAt": 1785644888414,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "sf-0083:s07": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0083",
+    "trueAge": 51,
+    "birth": {
+      "date": "1975-07-31",
+      "localTime": "17:06",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1975-08-01T00:06:00Z",
+      "sunSign": "Leo",
+      "risingSign": "Sagittarius",
+      "sunLongitude": 128.1438,
+      "ascendantLongitude": 259.7207
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0083/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 70861,
+      "sha256": "4b22b65718999d20be6e2f15ce7aec6dc80793c458647ccbcfbb6b1ab6a3e03e"
+    }
+  ]
+}

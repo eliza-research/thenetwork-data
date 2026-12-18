@@ -1,0 +1,687 @@
+{
+  "synthetic": true,
+  "id": "sf-0036",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0036",
+    "name": "Ayesha Odaoto",
+    "homeCity": "sf",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0209",
+    "joinedAt": 1786863600000,
+    "age": 63,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789857207679,
+        "lastSyncAt": 1791589001800,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Russian Hill",
+      "occupation": "Marina office assistant",
+      "bio": "I work in a marina office and live on Russian Hill. I know which short hikes have a good shady spot for a dog and a bench with a view for me.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "Hey! If I want to stay spontaneous but low-key, can you find a quiet coffee stop near Russian Hill for a first date this Tuesday after 7?",
+          "Okay okay, I just got asked to swap a work shift for a sunset sail—does that mess up my Baker Beach hike? I want to say yes to both if possible."
+        ]
+      },
+      "routine": "Wakes around 9, takes her dogs for a slow morning walk, works flexible marina hours, and keeps Monday and Tuesday evenings open for easy meetups. Weekends often swing between sailing, hiking, and last-minute yeses that don't take her past midnight.",
+      "availability": "Monday and Tuesday evenings after 7; sometimes Sunday mornings",
+      "contact": {
+        "phone": "+1-628-555-0149",
+        "email": "member+sf-0036@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 25,
+      "birth": {
+        "date": "1963-01-02",
+        "localTime": "22:45",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1963-01-03T06:45:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Virgo",
+        "sunLongitude": 282.1722,
+        "ascendantLongitude": 172.6663
+      },
+      "detail": {
+        "background": "Ayesha, 63, lives near Russian Hill. Works as Marina office assistant. Into dogs, hiking.",
+        "personality": {
+          "motivation": "I like a project I can build in small pieces over several months.",
+          "firstImpression": "I usually ask how things work before I join in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "A concrete plan with a clear end time works best for me.",
+            "facetId": "sf-0036:interview:01"
+          },
+          {
+            "question": "What part of hiking draws you in?",
+            "answer": "I especially like short day hikes where there's time to stop and identify trees.",
+            "facetId": "sf-0036:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Russian Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0036:f00",
+      "memberId": "sf-0036",
+      "kind": "interest",
+      "value": "dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1786863600000,
+      "source": "chat",
+      "observedAt": 1786863600000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0036:f01",
+      "memberId": "sf-0036",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1786863600000,
+      "source": "chat",
+      "observedAt": 1788699096000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0036:f02",
+      "memberId": "sf-0036",
+      "kind": "offer",
+      "value": "I'll walk your dog on Marina Beach while you work the trail.",
+      "tags": [
+        "dogs"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786863600000,
+      "source": "chat",
+      "observedAt": 1790534592000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0036:f03",
+      "memberId": "sf-0036",
+      "kind": "boundary",
+      "value": "Please don't set up romantic contexts unless I've asked for that.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786863600000,
+      "source": "chat",
+      "observedAt": 1787409287999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0036:f04",
+      "memberId": "sf-0036",
+      "kind": "preference",
+      "value": "Open to dating; interested in women and men and nonbinary people, ages 59-68",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:woman",
+        "romance:seeks:man",
+        "romance:seeks:nonbinary",
+        "romance:age:59-68"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786863600000,
+      "source": "chat",
+      "observedAt": 1789244784000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0036:f05",
+      "memberId": "sf-0036",
+      "kind": "fact",
+      "value": "lives near Russian Hill",
+      "tags": [
+        "neighborhood",
+        "russian_hill"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786863600000,
+      "source": "chat",
+      "observedAt": 1791080280000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0036:f06",
+      "memberId": "sf-0036",
+      "kind": "fact",
+      "value": "works as Marina office assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786863600000,
+      "source": "chat",
+      "observedAt": 1787954975999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0036:f07",
+      "memberId": "sf-0036",
+      "kind": "availability_pattern",
+      "value": "Monday and Tuesday evenings after 7; sometimes Sunday mornings",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1786863600000,
+      "source": "chat",
+      "observedAt": 1789790471999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0036:s08",
+      "memberId": "sf-0036",
+      "kind": "availability_pattern",
+      "value": "calendar usually free tue evenings",
+      "tags": [
+        "evening:tue"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.63,
+      "validFrom": 1785033083786,
+      "source": "google_calendar",
+      "observedAt": 1785033083786,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0036:s09",
+      "memberId": "sf-0036",
+      "kind": "availability_pattern",
+      "value": "calendar looks free sat evenings",
+      "tags": [
+        "evening:sat"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.5,
+      "validFrom": 1784055223090,
+      "source": "google_calendar",
+      "observedAt": 1784055223090,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0036:interview:01",
+      "memberId": "sf-0036",
+      "kind": "trait",
+      "value": "A concrete plan with a clear end time works best for me.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0036:interview:02",
+      "memberId": "sf-0036",
+      "kind": "interest",
+      "value": "I especially like short day hikes where there's time to stop and identify trees.",
+      "tags": [
+        "hiking",
+        "day_hikes"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0036:i0",
+      "memberId": "sf-0036",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I would like to meet someone for a relaxed date that starts with a short walk and ends with easy conversation. (format: one_to_one; tags: romance)",
+      "desiredPeople": "An easygoing, curious person who likes outdoorsy dates",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1790406000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0036",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Russian Hill"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0036",
+      "to": "sf-0126",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788116400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0209",
+      "to": "sf-0036",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786863600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0036",
+      "to": "sf-0126",
+      "type": "knows",
+      "strength": 0.34,
+      "explicit": true,
+      "createdAt": 1788116400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0036",
+      "to": "sf-0135",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786863600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0036",
+      "to": "sf-0139",
+      "type": "knows",
+      "strength": 0.97,
+      "explicit": true,
+      "createdAt": 1791111600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0036",
+      "to": "sf-0161",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1789408800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0036",
+      "to": "sf-0204",
+      "type": "knows",
+      "strength": 0.31,
+      "explicit": true,
+      "createdAt": 1786863600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0036",
+      "to": "sf-0209",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1786863600000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0036",
+    "name": "Ayesha Odaoto",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "very_active",
+    "gender": "woman",
+    "community": "sf:outdoors",
+    "routine": {
+      "wake": 9,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2
+      ],
+      "homeArea": "Russian Hill",
+      "workArea": "Russian Hill"
+    },
+    "relationships": [
+      {
+        "to": "sf-0126",
+        "type": "friend",
+        "closeness": 0.34
+      },
+      {
+        "to": "sf-0135",
+        "type": "friend",
+        "closeness": 0.7
+      },
+      {
+        "to": "sf-0139",
+        "type": "friend",
+        "closeness": 0.97
+      },
+      {
+        "to": "sf-0161",
+        "type": "friend",
+        "closeness": 0.55
+      },
+      {
+        "to": "sf-0204",
+        "type": "friend",
+        "closeness": 0.31
+      },
+      {
+        "to": "sf-0209",
+        "type": "friend",
+        "closeness": 0.69
+      }
+    ],
+    "hidden": {
+      "trueAge": 63,
+      "interests": [
+        "dogs",
+        "sailing",
+        "hiking"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.97,
+          "lapsesAt": 1845941207044
+        }
+      ],
+      "boundaries": [
+        "no loud venues",
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          59,
+          68
+        ]
+      },
+      "socialEnergy": 0.7853821912932796,
+      "preferredGroupSize": 4,
+      "capacity": 0.9115038282235713,
+      "responsiveness": {
+        "latencyMedianMin": 7,
+        "latencySigma": 0.8,
+        "ignoreProb": 0
+      },
+      "verbosity": 0.7125609974666863,
+      "style": "chatty",
+      "flakiness": 0.06760608493292475,
+      "honesty": 0.984285479655955,
+      "openness": 0.4760397715275208,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "dogs",
+        "sailing",
+        "hiking"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1787814000000
+        }
+      ],
+      "claimedAge": 63,
+      "bio": "Ayesha lives on Russian Hill and starts many days with two energetic rescue dogs trotting down toward Fort Point. She works flexible hours at a small marina office and keeps room in her calendar for sudden tide pool stops, Presidio trail chats, and last-minute sailing invitations. Her favorite yes-sign is an easy morning that turns into a longer conversation.",
+      "voiceSample": "Hey! If I want to stay spontaneous but low-key, can you find a quiet coffee stop near Russian Hill for a first date this Tuesday after 7?"
+    },
+    "personaTexture": {
+      "occupation": "Marina office assistant",
+      "routine": "Wakes around 9, takes her dogs for a slow morning walk, works flexible marina hours, and keeps Monday and Tuesday evenings open for easy meetups. Weekends often swing between sailing, hiking, and last-minute yeses that don't take her past midnight.",
+      "availability": "Monday and Tuesday evenings after 7; sometimes Sunday mornings",
+      "voiceSamples": [
+        "Hey! If I want to stay spontaneous but low-key, can you find a quiet coffee stop near Russian Hill for a first date this Tuesday after 7?",
+        "Okay okay, I just got asked to swap a work shift for a sunset sail—does that mess up my Baker Beach hike? I want to say yes to both if possible.",
+        "What dog-friendly picnic should I pack for Crissy Field this Sunday, like the easy kind that doesn't turn into a full hiking expedition?"
+      ],
+      "offers": [
+        "I'll walk your dog on Marina Beach while you work the trail.",
+        "I can plan a gentle Baker Beach picnic for a small group.",
+        "I'll join a late Sunday hike near the Presidio and help carry the group's water."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 25,
+        "interests": [
+          "dogs",
+          "hiking"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789857207679,
+          "lastSyncAt": 1791589001800,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "sf-0036:s08": {
+          "truth": "correct"
+        },
+        "sf-0036:s09": {
+          "truth": "wrong_inference",
+          "note": "commitment never put on the calendar"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0036",
+    "trueAge": 63,
+    "birth": {
+      "date": "1963-01-02",
+      "localTime": "22:45",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1963-01-03T06:45:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Virgo",
+      "sunLongitude": 282.1722,
+      "ascendantLongitude": 172.6663
+    }
+  },
+  "dating": {
+    "memberId": "sf-0036",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "zip:94109",
+    "maxMiles": 25,
+    "goal": "casual",
+    "free": [
+      "mon_eve",
+      "tue_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:woman",
+      "romance:seeks:man",
+      "romance:seeks:nonbinary",
+      "romance:age:59-68"
+    ],
+    "interests": [
+      "hiking"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0036/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 57566,
+      "sha256": "5afa6fc6a8a238c915c2c570c319a60eaf3d92e897bc3d263ee444f20454aba6"
+    }
+  ]
+}

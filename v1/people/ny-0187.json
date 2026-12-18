@@ -1,0 +1,482 @@
+{
+  "synthetic": true,
+  "id": "ny-0187",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0187",
+    "name": "Farhan Jasanza",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0073",
+    "joinedAt": 1791601200000,
+    "age": 45,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Mott Haven",
+      "borough": "Bronx",
+      "occupation": "theater usher",
+      "bio": "I usher at a theater in Mott Haven. This week my favorite philosophical question is whether a couch still counts as furniture when it's wedged vertically in a doorway.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": [
+          "Draft a couch-help text. Make me sound desperate, but not ridiculous."
+        ]
+      },
+      "contact": {
+        "phone": "+1-212-555-0115",
+        "email": "member+ny-0187@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 6,
+      "birth": {
+        "date": "1980-12-23",
+        "localTime": "11:05",
+        "timeZone": "America/Los_Angeles",
+        "city": "Oakland, CA",
+        "latitude": 37.8,
+        "longitude": -122.27,
+        "utc": "1980-12-23T19:05:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Pisces",
+        "sunLongitude": 272.1283,
+        "ascendantLongitude": 338.1237
+      },
+      "detail": {
+        "background": "Farhan, 45, in New York City. Works as theater usher. Into philosophy.",
+        "personality": {
+          "motivation": "I like a project I can build in small pieces over several months.",
+          "firstImpression": "I'm a bit of a daydreamer until someone starts telling a story."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "A concrete plan with a clear end time works best for me.",
+            "facetId": "ny-0187:interview:01"
+          },
+          {
+            "question": "What part of philosophy draws you in?",
+            "answer": "Lately I've been into ethical puzzles that come up in ordinary life.",
+            "facetId": "ny-0187:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Bronx",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Mott Haven",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10454"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0187:f00",
+      "memberId": "ny-0187",
+      "kind": "interest",
+      "value": "philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1791601200000,
+      "source": "chat",
+      "observedAt": 1791601200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0187:f01",
+      "memberId": "ny-0187",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 38-50",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:man",
+        "romance:age:38-50"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791601200000,
+      "source": "chat",
+      "observedAt": 1791683784000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0187:f02",
+      "memberId": "ny-0187",
+      "kind": "fact",
+      "value": "works as theater usher",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791601200000,
+      "source": "chat",
+      "observedAt": 1791766368000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0187:interview:01",
+      "memberId": "ny-0187",
+      "kind": "trait",
+      "value": "A concrete plan with a clear end time works best for me.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0187:interview:02",
+      "memberId": "ny-0187",
+      "kind": "interest",
+      "value": "Lately I've been into ethical puzzles that come up in ordinary life.",
+      "tags": [
+        "philosophy",
+        "everyday_ethics"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0187:i0",
+      "memberId": "ny-0187",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791687600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0187",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Mott Haven",
+        "DUMBO"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0073",
+      "to": "ny-0187",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791601200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0187",
+      "to": "sf-0024",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1791601200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0187",
+      "to": "sf-0073",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1791601200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0073",
+      "to": "ny-0187",
+      "type": "vouched_for",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1791601200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0187",
+    "name": "Farhan Jasanza",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "nyc:wellness",
+    "routine": {
+      "wake": 9,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "homeArea": "Mott Haven",
+      "workArea": "DUMBO"
+    },
+    "relationships": [
+      {
+        "to": "sf-0024",
+        "type": "friend",
+        "closeness": 0.73
+      },
+      {
+        "to": "sf-0073",
+        "type": "friend",
+        "closeness": 0.56
+      }
+    ],
+    "hidden": {
+      "trueAge": 45,
+      "interests": [
+        "philosophy",
+        "meditation",
+        "live_music"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.79,
+          "lapsesAt": 1792589406964
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.59,
+          "lapsesAt": 1826483661021
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1798724358869
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          38,
+          50
+        ]
+      },
+      "socialEnergy": 0.6280075271359201,
+      "preferredGroupSize": 4,
+      "capacity": 0.8179990544640234,
+      "responsiveness": {
+        "latencyMedianMin": 42,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.10739403016962305
+      },
+      "verbosity": 0.39359261087827935,
+      "style": "sarcastic",
+      "flakiness": 0.06401087737658759,
+      "honesty": 0.8525192901026457,
+      "openness": 0.6581065938203696,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "philosophy",
+        "meditation",
+        "live_music"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791687600000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791774000000
+        }
+      ],
+      "claimedAge": 45,
+      "bio": "Farhan Jasanza, 45, is a recently arrived theater usher in Mott Haven who still has his couch wrapped in moving blankets. He spends quiet mornings meditating and free evenings wandering toward small shows near the Grand Concourse.",
+      "voiceSample": "Draft a couch-help text. Make me sound desperate, but not ridiculous."
+    },
+    "personaTexture": {
+      "occupation": "theater usher",
+      "routine": "He wakes around 9, meditates briefly, works irregular usher shifts, and usually heads to sleep by 11. His open evenings are Monday, Tuesday, Thursday, and Saturday, which he uses for texts, walks, and small shows.",
+      "availability": "Mon, Tue, Thu, and Sat evenings after 7",
+      "voiceSamples": [
+        "Draft a couch-help text. Make me sound desperate, but not ridiculous.",
+        "Find a small show within walking distance. If it’s bad, I’m blaming your algorithm.",
+        "Give me one calm fact about moving furniture. You have ten words."
+      ],
+      "offers": [
+        "I can be your two-minute vent target.",
+        "I can walk with you to a small show and keep the conversation mild.",
+        "I can text you a dry, sarcastic line when a reply seems impossible."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 6,
+        "interests": [
+          "philosophy"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0187",
+    "trueAge": 45,
+    "birth": {
+      "date": "1980-12-23",
+      "localTime": "11:05",
+      "timeZone": "America/Los_Angeles",
+      "city": "Oakland, CA",
+      "latitude": 37.8,
+      "longitude": -122.27,
+      "utc": "1980-12-23T19:05:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Pisces",
+      "sunLongitude": 272.1283,
+      "ascendantLongitude": 338.1237
+    }
+  },
+  "dating": {
+    "memberId": "ny-0187",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:mott_haven",
+    "maxMiles": 5,
+    "goal": "long_term",
+    "free": [
+      "mon_eve",
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:man",
+      "romance:age:38-50"
+    ],
+    "interests": [
+      "philosophy"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0187/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 69533,
+      "sha256": "e3a3e4c120276d78a57939245ad1d9b9cfa3eca4b72750c63c21917473b4bce3"
+    }
+  ]
+}

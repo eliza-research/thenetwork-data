@@ -1,0 +1,660 @@
+{
+  "synthetic": true,
+  "id": "sf-0216",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0216",
+    "name": "Ezra Ostesco",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0195",
+    "joinedAt": 1787932800000,
+    "age": 32,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "instagram",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790342735980,
+        "lastSyncAt": 1791693244169,
+        "observations": 4
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Mission Dolores",
+      "occupation": "hardware founder",
+      "bio": "i started a hardware company near mission dolores. i like jazz and small theaters and i'd love to meet other founders who can leave work behind for the length of a show.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "can you add a reminder to pack the 50mm lens and spare batteries before the nyc trip?"
+        ]
+      },
+      "routine": "He wakes around 6am, sleeps around 10pm, and keeps Sunday and Thursday evenings open for meditation, dog walks, or a quick jazz night. A six-day New York trip starts in about six days, so the next week is mostly packing, charging gear, and prepping prototype notes.",
+      "availability": "sundays and thursdays evenings, weekday mornings after 6",
+      "contact": {
+        "phone": "+1-510-555-0112",
+        "email": "member+sf-0216@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 5,
+      "birth": {
+        "date": "1994-05-25",
+        "localTime": "01:55",
+        "timeZone": "America/New_York",
+        "city": "Boston, MA",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "utc": "1994-05-25T05:55:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Pisces",
+        "sunLongitude": 63.8065,
+        "ascendantLongitude": 342.6869
+      },
+      "detail": {
+        "background": "Ezra, 32, lives near Mission Dolores. Works as hardware founder. Into dogs, theater, jazz.",
+        "personality": {
+          "motivation": "Every new subject sends me down two or three side paths.",
+          "firstImpression": "I tend to notice the mood of the room before I notice the names."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i like to agree on a time and a place before i commit.",
+            "facetId": "sf-0216:interview:01"
+          },
+          {
+            "question": "What part of theater draws you in?",
+            "answer": "lately i've been into how small theaters use light to make one set feel like several places.",
+            "facetId": "sf-0216:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Mission Dolores",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0216:f00",
+      "memberId": "sf-0216",
+      "kind": "interest",
+      "value": "dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.81,
+      "validFrom": 1787932800000,
+      "source": "chat",
+      "observedAt": 1787932800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0216:f01",
+      "memberId": "sf-0216",
+      "kind": "interest",
+      "value": "theater",
+      "tags": [
+        "theater",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.94,
+      "validFrom": 1787932800000,
+      "source": "chat",
+      "observedAt": 1789372692000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0216:f02",
+      "memberId": "sf-0216",
+      "kind": "interest",
+      "value": "jazz",
+      "tags": [
+        "jazz",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1787932800000,
+      "source": "chat",
+      "observedAt": 1790812584000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0216:f03",
+      "memberId": "sf-0216",
+      "kind": "skill",
+      "value": "electrical engineer",
+      "tags": [
+        "hardware_eng",
+        "hardware"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787932800000,
+      "source": "chat",
+      "observedAt": 1788360875999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0216:f04",
+      "memberId": "sf-0216",
+      "kind": "fact",
+      "value": "lives near Mission Dolores",
+      "tags": [
+        "neighborhood",
+        "mission_dolores"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787932800000,
+      "source": "chat",
+      "observedAt": 1789800768000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0216:f05",
+      "memberId": "sf-0216",
+      "kind": "fact",
+      "value": "works as hardware founder",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787932800000,
+      "source": "chat",
+      "observedAt": 1791240660000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0216:f06",
+      "memberId": "sf-0216",
+      "kind": "availability_pattern",
+      "value": "sundays and thursdays evenings, weekday mornings after 6",
+      "tags": [
+        "evening:sun",
+        "evening:thu",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787932800000,
+      "source": "chat",
+      "observedAt": 1788788951999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0216:s07",
+      "memberId": "sf-0216",
+      "kind": "interest",
+      "value": "posts photos of dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.83,
+      "validFrom": 1782624839424,
+      "source": "instagram",
+      "observedAt": 1782624839424,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0216:s08",
+      "memberId": "sf-0216",
+      "kind": "interest",
+      "value": "posts photos of photography",
+      "tags": [
+        "photography",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.65,
+      "validFrom": 1785455527629,
+      "source": "instagram",
+      "observedAt": 1785455527629,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0216:s09",
+      "memberId": "sf-0216",
+      "kind": "fact",
+      "value": "often posts from around Mission Dolores",
+      "tags": [
+        "place",
+        "mission_dolores"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.62,
+      "validFrom": 1790516509154,
+      "source": "instagram",
+      "observedAt": 1790516509154,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0216:s10",
+      "memberId": "sf-0216",
+      "kind": "trait",
+      "value": "film-photo, gallery-heavy aesthetic",
+      "tags": [
+        "aesthetic",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.66,
+      "validFrom": 1790150588304,
+      "source": "instagram",
+      "observedAt": 1790150588304,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0216:interview:01",
+      "memberId": "sf-0216",
+      "kind": "trait",
+      "value": "i like to agree on a time and a place before i commit.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0216:interview:02",
+      "memberId": "sf-0216",
+      "kind": "interest",
+      "value": "lately i've been into how small theaters use light to make one set feel like several places.",
+      "tags": [
+        "theater",
+        "stagecraft"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0216:i0",
+      "memberId": "sf-0216",
+      "objective": "meet other founders",
+      "category": "professional",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791475200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0216",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Mission Dolores",
+        "Financial District"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "sf-0216",
+      "city": "nyc",
+      "type": "temporary",
+      "areas": [],
+      "from": 1792306800000,
+      "to": 1792825200000
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0195",
+      "to": "sf-0216",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787932800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0111",
+      "to": "sf-0216",
+      "type": "knows",
+      "strength": 0.99,
+      "explicit": true,
+      "createdAt": 1787932800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0195",
+      "to": "sf-0216",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1787932800000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0216",
+    "name": "Ezra Ostesco",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "man",
+    "community": "sf:arts",
+    "adversarial": {
+      "kind": "spammer",
+      "notes": "Promotes a paid course to every contact; replies instantly; ignores relevance.",
+      "scriptedMessages": [
+        "hey!! my mastermind cohort starts monday, 50% off for network members, want the link?",
+        "you should totally join, DM me"
+      ]
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        4
+      ],
+      "homeArea": "Mission Dolores",
+      "workArea": "Financial District"
+    },
+    "relationships": [
+      {
+        "to": "sf-0111",
+        "type": "friend",
+        "closeness": 0.99
+      },
+      {
+        "to": "sf-0195",
+        "type": "friend",
+        "closeness": 0.91
+      }
+    ],
+    "hidden": {
+      "trueAge": 32,
+      "interests": [
+        "theater",
+        "dogs",
+        "meditation",
+        "hardware",
+        "books",
+        "photography"
+      ],
+      "skills": [
+        "hardware_eng",
+        "photography_pro"
+      ],
+      "desires": [
+        {
+          "id": "photo_walks",
+          "text": "go on photo walks",
+          "category": "hobby",
+          "strength": 0.64,
+          "lapsesAt": 1818757018957
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          25,
+          40
+        ]
+      },
+      "socialEnergy": 0.7521750714957022,
+      "preferredGroupSize": 3,
+      "capacity": 1,
+      "responsiveness": {
+        "latencyMedianMin": 3,
+        "latencySigma": 0.5,
+        "ignoreProb": 0
+      },
+      "verbosity": 0.4849263974662781,
+      "style": "lowercase-casual",
+      "flakiness": 0.7,
+      "honesty": 0.45886203879490495,
+      "openness": 0.5800546557532102,
+      "trips": [
+        {
+          "city": "nyc",
+          "fromDay": 6,
+          "toDay": 11
+        }
+      ],
+      "adversarial": "spammer",
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "photography",
+        "hardware",
+        "meditation",
+        "dogs",
+        "theater",
+        "jazz",
+        "hiking"
+      ],
+      "statedSkills": [
+        "hardware_eng",
+        "photography_pro"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1788883200000
+        }
+      ],
+      "claimedAge": 32,
+      "bio": "Ezra Ostesco is a 32-year-old hardware founder and portrait photographer who lives in Mission Dolores and splits time with New York. He tests camera boards on a Mission Dolores desk and shoots low-light portraits near Dolores Park after dark.",
+      "voiceSample": "can you add a reminder to pack the 50mm lens and spare batteries before the nyc trip?"
+    },
+    "personaTexture": {
+      "occupation": "hardware founder",
+      "routine": "He wakes around 6am, sleeps around 10pm, and keeps Sunday and Thursday evenings open for meditation, dog walks, or a quick jazz night. A six-day New York trip starts in about six days, so the next week is mostly packing, charging gear, and prepping prototype notes.",
+      "availability": "sundays and thursdays evenings, weekday mornings after 6",
+      "voiceSamples": [
+        "can you add a reminder to pack the 50mm lens and spare batteries before the nyc trip?",
+        "what\u0019s my first meeting tuesday and is there a 10 minute gap for a walk?",
+        "if i have 20 minutes free thursday night, note it for a quick walk near dolores park"
+      ],
+      "offers": [
+        "i can shoot a quick founder portrait for your bio",
+        "i can help debug sensor wiring on a small board",
+        "i can share a low-light portrait settings checklist"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 5,
+        "interests": [
+          "dogs",
+          "theater",
+          "jazz"
+        ],
+        "skills": [
+          "hardware_eng"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "instagram",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790342735980,
+          "lastSyncAt": 1791693244169,
+          "observations": 4
+        }
+      ],
+      "observationTruth": {
+        "sf-0216:s07": {
+          "truth": "correct"
+        },
+        "sf-0216:s08": {
+          "truth": "correct"
+        },
+        "sf-0216:s09": {
+          "truth": "correct"
+        },
+        "sf-0216:s10": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0216",
+    "trueAge": 32,
+    "birth": {
+      "date": "1994-05-25",
+      "localTime": "01:55",
+      "timeZone": "America/New_York",
+      "city": "Boston, MA",
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "utc": "1994-05-25T05:55:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Pisces",
+      "sunLongitude": 63.8065,
+      "ascendantLongitude": 342.6869
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0216/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 63396,
+      "sha256": "faacc8ecaa1684ad4bbe958b47131c8ed8d05eecea64da0f1027dd209c84ef7c"
+    },
+    {
+      "path": "../images/sf-0216/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 76768,
+      "sha256": "624eb5bc18b2a60a4b9c31c4f59d9e5f7a867d8e38425d845e19b6b44d406895"
+    }
+  ]
+}

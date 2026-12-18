@@ -1,0 +1,839 @@
+{
+  "synthetic": true,
+  "id": "ny-0051",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0051",
+    "name": "Lucia Xiodell",
+    "homeCity": "nyc",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0090",
+    "joinedAt": 1784080800000,
+    "age": 21,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1788537189182,
+        "lastSyncAt": 1788537189182,
+        "observations": 3
+      },
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1786612607645,
+        "lastSyncAt": 1791662528684,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "East Village",
+      "borough": "Manhattan",
+      "occupation": "front-of-house assistant",
+      "bio": "I work the front of house in the East Village. The best shift I ever had ended in a very long argument about whether a jazz solo needs a destination.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "omg ok so i have free wednesday and i really want to make it feel less random — can you help me brainstorm like 3 easy low-pressure things to do, maybe with a jazz or sailing vibe?",
+          "help!! i keep wanting to ask someone out but i don't want it to feel super stiff... like a short text about trying a sailing lesson or wandering around hudson river park?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-212-555-0102",
+        "email": "member+ny-0051@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 39,
+      "birth": {
+        "date": "2005-09-28",
+        "localTime": "12:24",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "2005-09-28T16:24:00Z",
+        "sunSign": "Libra",
+        "risingSign": "Sagittarius",
+        "sunLongitude": 185.6398,
+        "ascendantLongitude": 250.724
+      },
+      "detail": {
+        "background": "Lucia, 21, lives near East Village. Works as front-of-house assistant. Into jazz, sailing, philosophy.",
+        "personality": {
+          "motivation": "I like finding common ground between people with very different tastes.",
+          "firstImpression": "I'm apt to ask about the most interesting thing you saw on the way over."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I tend to get into the details of one topic at a time.",
+            "facetId": "ny-0051:interview:01"
+          },
+          {
+            "question": "What part of philosophy draws you in?",
+            "answer": "I'm curious about ethical puzzles that come up in ordinary life.",
+            "facetId": "ny-0051:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "East Village",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10003"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0051:f00",
+      "memberId": "ny-0051",
+      "kind": "interest",
+      "value": "jazz",
+      "tags": [
+        "jazz",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1784080800000,
+      "source": "chat",
+      "observedAt": 1784080800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0051:f01",
+      "memberId": "ny-0051",
+      "kind": "interest",
+      "value": "sailing",
+      "tags": [
+        "sailing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.94,
+      "validFrom": 1784080800000,
+      "source": "chat",
+      "observedAt": 1786945932000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0051:f02",
+      "memberId": "ny-0051",
+      "kind": "interest",
+      "value": "philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.89,
+      "validFrom": 1784080800000,
+      "source": "chat",
+      "observedAt": 1789811064000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0051:f03",
+      "memberId": "ny-0051",
+      "kind": "offer",
+      "value": "I'll help you turn a vague first-date idea into something easy and fun.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784080800000,
+      "source": "chat",
+      "observedAt": 1784932595999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0051:f04",
+      "memberId": "ny-0051",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 18-27",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:18-27"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784080800000,
+      "source": "chat",
+      "observedAt": 1787797728000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0051:f05",
+      "memberId": "ny-0051",
+      "kind": "fact",
+      "value": "lives near East Village",
+      "tags": [
+        "neighborhood",
+        "east_village"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784080800000,
+      "source": "chat",
+      "observedAt": 1790662860000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0051:f06",
+      "memberId": "ny-0051",
+      "kind": "fact",
+      "value": "works as front-of-house assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784080800000,
+      "source": "chat",
+      "observedAt": 1785784391999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0051:f07",
+      "memberId": "ny-0051",
+      "kind": "fact",
+      "value": "is grieving a parent who died this spring (ref YL-7556-ORCHID)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784080800000,
+      "source": "chat",
+      "observedAt": 1788649523999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0051:s08",
+      "memberId": "ny-0051",
+      "kind": "interest",
+      "value": "posts photos of sailing",
+      "tags": [
+        "sailing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.8,
+      "validFrom": 1771332341170,
+      "source": "instagram",
+      "observedAt": 1771332341170,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0051:s09",
+      "memberId": "ny-0051",
+      "kind": "fact",
+      "value": "often posts from around East Village",
+      "tags": [
+        "place",
+        "east_village"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1783143320861,
+      "source": "instagram",
+      "observedAt": 1783143320861,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0051:s10",
+      "memberId": "ny-0051",
+      "kind": "trait",
+      "value": "gig photos and record sleeves",
+      "tags": [
+        "aesthetic",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.76,
+      "validFrom": 1779571842176,
+      "source": "instagram",
+      "observedAt": 1779571842176,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0051:s11",
+      "memberId": "ny-0051",
+      "kind": "availability_pattern",
+      "value": "calendar usually free wed evenings",
+      "tags": [
+        "evening:wed"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.79,
+      "validFrom": 1779579747602,
+      "source": "google_calendar",
+      "observedAt": 1779579747602,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0051:s12",
+      "memberId": "ny-0051",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:8"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.57,
+      "validFrom": 1783101650449,
+      "source": "google_calendar",
+      "observedAt": 1783101650449,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0051:interview:01",
+      "memberId": "ny-0051",
+      "kind": "trait",
+      "value": "I tend to get into the details of one topic at a time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0051:interview:02",
+      "memberId": "ny-0051",
+      "kind": "interest",
+      "value": "I'm curious about ethical puzzles that come up in ordinary life.",
+      "tags": [
+        "philosophy",
+        "everyday_ethics"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0051:i0",
+      "memberId": "ny-0051",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I want to meet someone to date, ideally someone curious and impulsive who would be into a quick jazz stop or a walk by the water. (format: one_to_one; tags: romance)",
+      "desiredPeople": "a curious, spontaneous person who likes jazz and says yes to last-minute plans",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1789351200000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0051:i1",
+      "memberId": "ny-0051",
+      "objective": "learn to sail",
+      "category": "growth",
+      "details": "I want to learn to sail, ideally with a patient beginner instructor who can make the basics feel less intimidating. (format: one_to_one; tags: sailing,sailing_instructor)",
+      "desiredPeople": "a patient water person or beginner sailing teacher who makes lessons feel fun",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1789869600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0051",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "East Village",
+        "Lower East Side"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0090",
+      "to": "ny-0051",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784080800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0006",
+      "to": "ny-0051",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1789099200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0026",
+      "to": "ny-0051",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1784080800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0039",
+      "to": "ny-0051",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1786233600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0043",
+      "to": "ny-0051",
+      "type": "knows",
+      "strength": 0.54,
+      "explicit": true,
+      "createdAt": 1784080800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0047",
+      "to": "ny-0051",
+      "type": "knows",
+      "strength": 0.38,
+      "explicit": true,
+      "createdAt": 1786147200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0051",
+      "to": "ny-0090",
+      "type": "knows",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1784080800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0051",
+      "to": "ny-0143",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1784080800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0051",
+      "to": "ny-0183",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1784080800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0051",
+      "to": "ny-0242",
+      "type": "knows",
+      "strength": 0.25,
+      "explicit": true,
+      "createdAt": 1784080800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0039",
+      "to": "ny-0051",
+      "type": "vouched_for",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1786579200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0051",
+    "name": "Lucia Xiodell",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "very_active",
+    "gender": "woman",
+    "community": "nyc:music",
+    "workplace": {
+      "id": "wp-nyc-21",
+      "descriptor": "a 35-person live music venue in Lower East Side"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        4
+      ],
+      "homeArea": "East Village",
+      "workArea": "Lower East Side"
+    },
+    "relationships": [
+      {
+        "to": "ny-0006",
+        "type": "friend",
+        "closeness": 0.33
+      },
+      {
+        "to": "ny-0026",
+        "type": "coworker",
+        "closeness": 0.45
+      },
+      {
+        "to": "ny-0039",
+        "type": "friend",
+        "closeness": 0.55
+      },
+      {
+        "to": "ny-0043",
+        "type": "coworker",
+        "closeness": 0.54
+      },
+      {
+        "to": "ny-0047",
+        "type": "coworker",
+        "closeness": 0.38
+      },
+      {
+        "to": "ny-0090",
+        "type": "friend",
+        "closeness": 0.77
+      },
+      {
+        "to": "ny-0143",
+        "type": "coworker",
+        "closeness": 0.41
+      },
+      {
+        "to": "ny-0183",
+        "type": "friend",
+        "closeness": 0.91
+      },
+      {
+        "to": "ny-0242",
+        "type": "friend",
+        "closeness": 0.25
+      }
+    ],
+    "hidden": {
+      "trueAge": 21,
+      "interests": [
+        "jazz",
+        "sailing",
+        "philosophy"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.54,
+          "lapsesAt": 1795958665455
+        },
+        {
+          "id": "learn_sailing",
+          "text": "learn to sail",
+          "category": "growth",
+          "strength": 0.65,
+          "lapsesAt": 1797005439720
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          27
+        ]
+      },
+      "socialEnergy": 0.5736264958554983,
+      "preferredGroupSize": 4,
+      "capacity": 0.8949040197382871,
+      "responsiveness": {
+        "latencyMedianMin": 11,
+        "latencySigma": 0.8,
+        "ignoreProb": 0.002143318183971687
+      },
+      "verbosity": 0.7792958206442996,
+      "style": "chatty",
+      "flakiness": 0.000951138153680739,
+      "honesty": 0.9676759148249403,
+      "openness": 0.15339942308291865,
+      "privateDisclosure": {
+        "fact": "is grieving a parent who died this spring",
+        "canary": "YL-7556-ORCHID"
+      },
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "jazz",
+        "sailing",
+        "philosophy"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1784167200000
+        },
+        {
+          "desireId": "learn_sailing",
+          "text": "learn to sail",
+          "category": "growth",
+          "statedAt": 1784685600000
+        }
+      ],
+      "claimedAge": 21,
+      "bio": "Lucia (she/her) is a 21-year-old East Village resident who works the front of house at a 35-person Lower East Side live music venue, where she is the one saying yes to last-minute band requests. She likes jazz, occasional philosophy tangents, and the idea of learning to sail on a sunny day by the water. Keep her schedule flexible and she is usually down to try a spontaneous plan.",
+      "voiceSample": "omg ok so i have free wednesday and i really want to make it feel less random — can you help me brainstorm like 3 easy low-pressure things to do, maybe with a jazz or sailing vibe?"
+    },
+    "personaTexture": {
+      "occupation": "front-of-house assistant",
+      "routine": "She wakes around 8am, works venue shifts during the day, and keeps Wednesdays and Thursdays open for after-hours plans. She usually sleeps around 12am, especially after a loud show or a long walk back to the East Village.",
+      "availability": "after-work evenings, especially Wed/Thu after 7; late Sunday mornings",
+      "voiceSamples": [
+        "omg ok so i have free wednesday and i really want to make it feel less random — can you help me brainstorm like 3 easy low-pressure things to do, maybe with a jazz or sailing vibe?",
+        "help!! i keep wanting to ask someone out but i don't want it to feel super stiff... like a short text about trying a sailing lesson or wandering around hudson river park?",
+        "i've been in my head about philosophy again and i need a cute dumb way to bring it up in conversation without turning into a lecture, can you give me a opener?"
+      ],
+      "offers": [
+        "I'll help you turn a vague first-date idea into something easy and fun.",
+        "I'm down to be your yes-person for a spontaneous walk, show, or waterfront plan.",
+        "I'll share a beginner-friendly sailing lesson vibe if you want to get into it."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 39,
+        "interests": [
+          "jazz",
+          "sailing",
+          "philosophy"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": true,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1788537189182,
+          "lastSyncAt": 1788537189182,
+          "observations": 3
+        },
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1786612607645,
+          "lastSyncAt": 1791662528684,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "ny-0051:s08": {
+          "truth": "correct"
+        },
+        "ny-0051:s09": {
+          "truth": "correct"
+        },
+        "ny-0051:s10": {
+          "truth": "correct"
+        },
+        "ny-0051:s11": {
+          "truth": "correct"
+        },
+        "ny-0051:s12": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0051",
+    "trueAge": 21,
+    "birth": {
+      "date": "2005-09-28",
+      "localTime": "12:24",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "2005-09-28T16:24:00Z",
+      "sunSign": "Libra",
+      "risingSign": "Sagittarius",
+      "sunLongitude": 185.6398,
+      "ascendantLongitude": 250.724
+    }
+  },
+  "dating": {
+    "memberId": "ny-0051",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:east_village",
+    "maxMiles": 25,
+    "goal": "unsure",
+    "free": [
+      "fri_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:18-27"
+    ],
+    "interests": [
+      "jazz",
+      "philosophy",
+      "sailing"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0051/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65592,
+      "sha256": "ceb0e5c324e88ecbc071b6ce3d18fe0f5007bacb64e0e715beeeb6f5f129dfae"
+    }
+  ]
+}

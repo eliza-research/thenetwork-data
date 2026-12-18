@@ -1,0 +1,730 @@
+{
+  "synthetic": true,
+  "id": "sf-0085",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0085",
+    "name": "Rafael Dunoto",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0183",
+    "joinedAt": 1789495200000,
+    "age": 47,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "spotify",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789737280116,
+        "lastSyncAt": 1791729809225,
+        "observations": 1
+      },
+      {
+        "source": "personal_website",
+        "link": "profile_url",
+        "status": "revoked",
+        "subject": "self",
+        "connectedAt": 1791685937327,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Cow Hollow",
+      "occupation": "Product Operations Manager",
+      "bio": "Product operations in Cow Hollow. Yoga helps me sit through long movies. I like walking home with someone who noticed a completely different scene than I did.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "Need a film evening this Friday. Two options near Cow Hollow, one indie, one reissue. Keep the list short and include showtimes.",
+          "Tuesday backup, please. Prefer a late show after 8. If there’s a theater within walking distance, flag that too.",
+          "Same for next week in New York. Inwood, easy transit, no ceremony. One good pick and one backup, with times."
+        ]
+      },
+      "routine": "He wakes around 9 and tries to be in bed by 10, keeping the schedule loose. Sun, Tue, Fri, and Sat nights are the ones he protects, especially for films or a group cook.",
+      "availability": "Sun, Tue, Fri, Sat evenings, usually 7-10pm",
+      "secondaryCity": "nyc",
+      "contact": {
+        "phone": "+1-628-555-0124",
+        "email": "member+sf-0085@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 54,
+      "birth": {
+        "date": "1979-01-09",
+        "localTime": "11:03",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1979-01-09T19:03:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Aries",
+        "sunLongitude": 288.9279,
+        "ascendantLongitude": 3.3637
+      },
+      "detail": {
+        "background": "Rafael splits months between Cow Hollow and Inwood, working at a 300-person fintech company with an office in the Financial District. He edits theater scripts on his off hours and walks his dog near the Presidio. He is usually free for plans on Sun, Tue, Fri, and Sat evenings.",
+        "personality": {
+          "motivation": "I like a project I can build in small pieces over several months.",
+          "firstImpression": "I'll usually get things started with a suggestion."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I get to know people best when we have a repeating plan.",
+            "facetId": "sf-0085:interview:01"
+          },
+          {
+            "question": "What part of film and cinema draws you in?",
+            "answer": "I especially like films that tell a whole second story through their sound design.",
+            "facetId": "sf-0085:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Cow Hollow",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94123"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0085:f00",
+      "memberId": "sf-0085",
+      "kind": "interest",
+      "value": "film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1789495200000,
+      "source": "chat",
+      "observedAt": 1789495200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0085:f01",
+      "memberId": "sf-0085",
+      "kind": "interest",
+      "value": "yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1789495200000,
+      "source": "chat",
+      "observedAt": 1790357004000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0085:f02",
+      "memberId": "sf-0085",
+      "kind": "skill",
+      "value": "cooks for groups",
+      "tags": [
+        "chef",
+        "cooking",
+        "host"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789495200000,
+      "source": "chat",
+      "observedAt": 1791218808000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0085:f03",
+      "memberId": "sf-0085",
+      "kind": "offer",
+      "value": "I can edit a short script, bio, or essay before it goes out.",
+      "tags": [
+        "writing_editor",
+        "writing"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789495200000,
+      "source": "chat",
+      "observedAt": 1789751411999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0085:f04",
+      "memberId": "sf-0085",
+      "kind": "offer",
+      "value": "I can cook for a small group if we want a low-key meetup.",
+      "tags": [
+        "cooking"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789495200000,
+      "source": "chat",
+      "observedAt": 1790613216000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0085:f05",
+      "memberId": "sf-0085",
+      "kind": "offer",
+      "value": "I can make a quick film list for a night out and keep the options narrow.",
+      "tags": [
+        "film"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789495200000,
+      "source": "chat",
+      "observedAt": 1791475020000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0085:f06",
+      "memberId": "sf-0085",
+      "kind": "fact",
+      "value": "lives near Cow Hollow",
+      "tags": [
+        "neighborhood",
+        "cow_hollow"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789495200000,
+      "source": "chat",
+      "observedAt": 1790007623999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0085:f07",
+      "memberId": "sf-0085",
+      "kind": "fact",
+      "value": "works as Product Operations Manager",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789495200000,
+      "source": "chat",
+      "observedAt": 1790869427999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0085:f08",
+      "memberId": "sf-0085",
+      "kind": "availability_pattern",
+      "value": "Sun, Tue, Fri, Sat evenings, usually 7-10pm",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:fri",
+        "evening:sat",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789495200000,
+      "source": "chat",
+      "observedAt": 1791731232000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0085:s09",
+      "memberId": "sf-0085",
+      "kind": "interest",
+      "value": "listens to a lot of electronic music",
+      "tags": [
+        "electronic_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1790223615919,
+      "source": "spotify",
+      "observedAt": 1790223615919,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0085:interview:01",
+      "memberId": "sf-0085",
+      "kind": "trait",
+      "value": "I get to know people best when we have a repeating plan.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0085:interview:02",
+      "memberId": "sf-0085",
+      "kind": "interest",
+      "value": "I especially like films that tell a whole second story through their sound design.",
+      "tags": [
+        "film",
+        "film_sound"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0085:i0",
+      "memberId": "sf-0085",
+      "objective": "find people to see films with",
+      "category": "social",
+      "details": "I’m looking for one or two reliable people to see a film with on an open evening, with a simple plan and a short debrief after. (format: event; tags: film,film)",
+      "desiredPeople": "Film-minded people who like indie cinema, reissues, or late shows and don’t need a lot of planning pressure",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789581600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0085",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Cow Hollow",
+        "Financial District"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "sf-0085",
+      "city": "nyc",
+      "type": "routine",
+      "areas": [
+        "Inwood"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "sf-0085",
+      "city": "nyc",
+      "type": "temporary",
+      "areas": [],
+      "from": 1792220400000,
+      "to": 1792825200000
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0183",
+      "to": "sf-0085",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789495200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0138",
+      "to": "sf-0085",
+      "type": "knows",
+      "strength": 0.35,
+      "explicit": true,
+      "createdAt": 1789495200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0141",
+      "to": "sf-0085",
+      "type": "knows",
+      "strength": 0.26,
+      "explicit": true,
+      "createdAt": 1791655200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0024",
+      "to": "sf-0085",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1789495200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0051",
+      "to": "sf-0085",
+      "type": "knows",
+      "strength": 0.34,
+      "explicit": true,
+      "createdAt": 1789495200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0070",
+      "to": "sf-0085",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1789495200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0085",
+      "to": "sf-0140",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1789495200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0085",
+      "to": "sf-0155",
+      "type": "knows",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1789495200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0183",
+      "to": "sf-0085",
+      "type": "vouched_for",
+      "strength": 0.67,
+      "explicit": true,
+      "createdAt": 1789495200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0085",
+    "name": "Rafael Dunoto",
+    "homeCity": "sf",
+    "secondaryCity": "nyc",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "man",
+    "community": "sf:arts",
+    "workplace": {
+      "id": "wp-x-01",
+      "descriptor": "a 300-person fintech company with offices in Financial District (SF) and Long Island City (NYC)"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        5,
+        6
+      ],
+      "homeArea": "Cow Hollow",
+      "workArea": "Financial District"
+    },
+    "relationships": [
+      {
+        "to": "ny-0138",
+        "type": "coworker",
+        "closeness": 0.35
+      },
+      {
+        "to": "ny-0141",
+        "type": "friend",
+        "closeness": 0.26
+      },
+      {
+        "to": "sf-0024",
+        "type": "coworker",
+        "closeness": 0.56
+      },
+      {
+        "to": "sf-0051",
+        "type": "coworker",
+        "closeness": 0.34
+      },
+      {
+        "to": "sf-0070",
+        "type": "friend",
+        "closeness": 0.49
+      },
+      {
+        "to": "sf-0140",
+        "type": "friend",
+        "closeness": 0.61
+      },
+      {
+        "to": "sf-0155",
+        "type": "friend",
+        "closeness": 0.52
+      }
+    ],
+    "hidden": {
+      "trueAge": 47,
+      "interests": [
+        "theater",
+        "dogs",
+        "film",
+        "yoga"
+      ],
+      "skills": [
+        "writing_editor",
+        "chef"
+      ],
+      "desires": [
+        {
+          "id": "film_buddies",
+          "text": "find people to see films with",
+          "category": "social",
+          "strength": 0.4,
+          "lapsesAt": 1824201538802
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          42,
+          53
+        ]
+      },
+      "socialEnergy": 0.6612618430769991,
+      "preferredGroupSize": 3,
+      "capacity": 0.58487318504624,
+      "responsiveness": {
+        "latencyMedianMin": 64,
+        "latencySigma": 1,
+        "ignoreProb": 0.11479327573031185
+      },
+      "verbosity": 0.5522835855733603,
+      "style": "terse",
+      "flakiness": 0.11903282744288199,
+      "honesty": 0.9595553964143619,
+      "openness": 0.27270793742785476,
+      "trips": [
+        {
+          "city": "nyc",
+          "fromDay": 5,
+          "toDay": 11
+        }
+      ],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "theater",
+        "dogs",
+        "film",
+        "yoga"
+      ],
+      "statedSkills": [
+        "writing_editor",
+        "chef"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "film_buddies",
+          "text": "find people to see films with",
+          "category": "social",
+          "statedAt": 1789581600000
+        }
+      ],
+      "claimedAge": 47,
+      "bio": "Rafael splits months between Cow Hollow and Inwood, working at a 300-person fintech company with an office in the Financial District. He edits theater scripts on his off hours and walks his dog near the Presidio. He is usually free for plans on Sun, Tue, Fri, and Sat evenings.",
+      "voiceSample": "Need a film evening this Friday. Two options near Cow Hollow, one indie, one reissue. Keep the list short and include showtimes."
+    },
+    "personaTexture": {
+      "occupation": "Product Operations Manager",
+      "routine": "He wakes around 9 and tries to be in bed by 10, keeping the schedule loose. Sun, Tue, Fri, and Sat nights are the ones he protects, especially for films or a group cook.",
+      "availability": "Sun, Tue, Fri, Sat evenings, usually 7-10pm",
+      "voiceSamples": [
+        "Need a film evening this Friday. Two options near Cow Hollow, one indie, one reissue. Keep the list short and include showtimes.",
+        "Tuesday backup, please. Prefer a late show after 8. If there’s a theater within walking distance, flag that too.",
+        "Same for next week in New York. Inwood, easy transit, no ceremony. One good pick and one backup, with times."
+      ],
+      "offers": [
+        "I can edit a short script, bio, or essay before it goes out.",
+        "I can cook for a small group if we want a low-key meetup.",
+        "I can make a quick film list for a night out and keep the options narrow."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 54,
+        "interests": [
+          "film",
+          "yoga"
+        ],
+        "skills": [
+          "chef"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "spotify",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789737280116,
+          "lastSyncAt": 1791729809225,
+          "observations": 1
+        },
+        {
+          "source": "personal_website",
+          "link": "profile_url",
+          "status": "revoked",
+          "subject": "self",
+          "connectedAt": 1791685937327,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "sf-0085:s09": {
+          "truth": "wrong_inference",
+          "note": "shared account with a partner or family"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0085",
+    "trueAge": 47,
+    "birth": {
+      "date": "1979-01-09",
+      "localTime": "11:03",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1979-01-09T19:03:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Aries",
+      "sunLongitude": 288.9279,
+      "ascendantLongitude": 3.3637
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0085/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 71308,
+      "sha256": "f8e3e6f326a8360a9681498f18df5f1a283526f0d07542b84ae77971f431b9b4"
+    }
+  ]
+}

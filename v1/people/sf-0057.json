@@ -1,0 +1,388 @@
+{
+  "synthetic": true,
+  "id": "sf-0057",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0057",
+    "name": "Niamh Vasaward",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0005",
+    "joinedAt": 1791144000000,
+    "age": 45,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "NoPa",
+      "bio": "I'm in NoPa and curious about people whose working day looks nothing like mine. I like asking what part of a job takes years to learn and only seconds to do.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-510-555-0123",
+        "email": "member+sf-0057@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 4,
+      "birth": {
+        "date": "1980-12-04",
+        "localTime": "21:47",
+        "timeZone": "America/New_York",
+        "city": "Newark, NJ",
+        "latitude": 40.74,
+        "longitude": -74.17,
+        "utc": "1980-12-05T02:47:00Z",
+        "sunSign": "Sagittarius",
+        "risingSign": "Leo",
+        "sunLongitude": 253.1292,
+        "ascendantLongitude": 141.8773
+      },
+      "detail": {
+        "background": "Niamh, 45, in San Francisco.",
+        "personality": {
+          "motivation": "I like a plan that leaves room for a detour.",
+          "firstImpression": "I break the ice by telling a story, preferably at my own expense."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like to agree on a time and a place before I commit.",
+            "facetId": "sf-0057:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "NoPa",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94115"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0057:interview:01",
+      "memberId": "sf-0057",
+      "kind": "trait",
+      "value": "I like to agree on a time and a place before I commit.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0057:i0",
+      "memberId": "sf-0057",
+      "objective": "grow my network a bit",
+      "category": "professional",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0057",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "NoPa",
+        "Mission Bay"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0005",
+      "to": "sf-0057",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791144000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0005",
+      "to": "sf-0057",
+      "type": "knows",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1791144000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0057",
+      "to": "sf-0093",
+      "type": "knows",
+      "strength": 0.89,
+      "explicit": true,
+      "createdAt": 1791144000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0005",
+      "to": "sf-0057",
+      "type": "vouched_for",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1791144000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0057",
+    "name": "Niamh Vasaward",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "sf:tech",
+    "routine": {
+      "wake": 8,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "homeArea": "NoPa",
+      "workArea": "Mission Bay"
+    },
+    "relationships": [
+      {
+        "to": "sf-0005",
+        "type": "friend",
+        "closeness": 0.79
+      },
+      {
+        "to": "sf-0093",
+        "type": "friend",
+        "closeness": 0.89
+      }
+    ],
+    "hidden": {
+      "trueAge": 45,
+      "interests": [
+        "gardening",
+        "live_music",
+        "tennis",
+        "climate_tech",
+        "urbanism",
+        "startups"
+      ],
+      "skills": [
+        "design",
+        "tennis_coach"
+      ],
+      "desires": [
+        {
+          "id": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "strength": 0.51,
+          "lapsesAt": 1815537583753
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1805409849179
+        }
+      ],
+      "boundaries": [
+        "nothing after 9pm on weeknights"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          39,
+          53
+        ]
+      },
+      "socialEnergy": 0.6414089159150683,
+      "preferredGroupSize": 4,
+      "capacity": 0.75749427989848,
+      "responsiveness": {
+        "latencyMedianMin": 47,
+        "latencySigma": 0.9,
+        "ignoreProb": 0
+      },
+      "verbosity": 0.30408710818073326,
+      "style": "chatty",
+      "flakiness": 0.01842173476347632,
+      "honesty": 0.927784257568419,
+      "openness": 0.40209364638930084,
+      "privateDisclosure": {
+        "fact": "is in early recovery from alcohol and avoids bars",
+        "canary": "TP-2342-MAPLE"
+      },
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "gardening",
+        "live_music",
+        "tennis",
+        "climate_tech",
+        "urbanism",
+        "startups"
+      ],
+      "statedSkills": [
+        "design",
+        "tennis_coach"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791748800000
+        }
+      ],
+      "claimedAge": 45,
+      "bio": "Niamh Vasword, 45 (she/her), recently moved to NoPa and designs product flows for climate-focused companies. She is a strong recreational tennis player who keeps a small balcony garden and is looking for a few reliable connections in the city.",
+      "voiceSample": "hey! can you find a small climate meetup this week that’s more conversation than pitching?"
+    },
+    "personaTexture": {
+      "occupation": "Climate-tech product designer",
+      "routine": "She wakes around 8, tends her balcony plants before work, and keeps Sun, Mon, Tue, and Fri evenings open for tennis, shows, or climate chats. She is asleep by 11 and uses Wed/Thu as lighter wind-down days.",
+      "availability": "Sun/Mon/Tue/Fri evenings, 6–9; Saturday mornings, 9–11",
+      "voiceSamples": [
+        "hey! can you find a small climate meetup this week that’s more conversation than pitching?",
+        "what should i bring to a casual tennis doubles invite? i want to keep it low-key",
+        "help me pick a show for Tuesday? i want something sharp but not too heavy"
+      ],
+      "offers": [
+        "I can give quick design notes on a climate product page or one-pager.",
+        "I can host a casual tennis doubles intro for a couple of new players.",
+        "I can suggest a low-pressure NoPa walking route for a first meetup."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 4,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0057",
+    "trueAge": 45,
+    "birth": {
+      "date": "1980-12-04",
+      "localTime": "21:47",
+      "timeZone": "America/New_York",
+      "city": "Newark, NJ",
+      "latitude": 40.74,
+      "longitude": -74.17,
+      "utc": "1980-12-05T02:47:00Z",
+      "sunSign": "Sagittarius",
+      "risingSign": "Leo",
+      "sunLongitude": 253.1292,
+      "ascendantLongitude": 141.8773
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0057/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 61639,
+      "sha256": "c2da3b9e846b0cca4ddb24115b6952e714e9f4ddc1521b450d47b113520d2b91"
+    },
+    {
+      "path": "../images/sf-0057/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 79234,
+      "sha256": "31861ee0020c0f1e6b7c3095fd3c91929b964f23c80e117c387d2fce6cbffcbf"
+    }
+  ]
+}

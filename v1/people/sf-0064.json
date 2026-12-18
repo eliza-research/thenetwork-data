@@ -1,0 +1,672 @@
+{
+  "synthetic": true,
+  "id": "sf-0064",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0064",
+    "name": "Anika Saviku",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0165",
+    "joinedAt": 1775052000000,
+    "age": 44,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Outer Sunset",
+      "bio": "Outer Sunset. I keep a spare pickleball paddle handy. It would be nice to trade ideas with parents who can squeeze in a few games between family errands.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": [
+          "parent meetups, Outer Sunset",
+          "suggest short hike"
+        ]
+      },
+      "routine": "She wakes around 9 and sleeps around 10, keeping Mon/Tue/Fri/Sat evenings clear for short parent meetups, mock interviews, or quick pickleball.",
+      "availability": "Mon/Tue/Fri/Sat evenings after 7",
+      "contact": {
+        "phone": "+1-628-555-0178",
+        "email": "member+sf-0064@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 32,
+      "birth": {
+        "date": "1982-08-29",
+        "localTime": "18:56",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1982-08-30T01:56:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Aquarius",
+        "sunLongitude": 156.385,
+        "ascendantLongitude": 320.402
+      },
+      "detail": {
+        "background": "Anika, 44, lives near Outer Sunset. Into pickleball, parenting.",
+        "personality": {
+          "motivation": "Small improvements I can actually see keep me going.",
+          "firstImpression": "My first contribution is usually an idea for doing things a little differently."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "It helps to try something new with another person who's still learning.",
+            "facetId": "sf-0064:interview:01"
+          },
+          {
+            "question": "What part of parenting draws you in?",
+            "answer": "I keep coming back to free local activities that work for families with kids of different ages.",
+            "facetId": "sf-0064:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Outer Sunset",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94116"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0064:f00",
+      "memberId": "sf-0064",
+      "kind": "interest",
+      "value": "pickleball",
+      "tags": [
+        "pickleball",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1775052000000,
+      "source": "chat",
+      "observedAt": 1775052000000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0064:f01",
+      "memberId": "sf-0064",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1775052000000,
+      "source": "chat",
+      "observedAt": 1781257788000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0064:f02",
+      "memberId": "sf-0064",
+      "kind": "skill",
+      "value": "does mock interviews",
+      "tags": [
+        "interview_practice",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775052000000,
+      "source": "chat",
+      "observedAt": 1787463576000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0064:f03",
+      "memberId": "sf-0064",
+      "kind": "offer",
+      "value": "I can run a short mock interview.",
+      "tags": [
+        "running",
+        "interview_practice"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775052000000,
+      "source": "chat",
+      "observedAt": 1776896963999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0064:f04",
+      "memberId": "sf-0064",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 37-53",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:37-53"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775052000000,
+      "source": "chat",
+      "observedAt": 1783102752000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0064:f05",
+      "memberId": "sf-0064",
+      "kind": "fact",
+      "value": "lives near Outer Sunset",
+      "tags": [
+        "neighborhood",
+        "outer_sunset"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775052000000,
+      "source": "chat",
+      "observedAt": 1789308540000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0064:f06",
+      "memberId": "sf-0064",
+      "kind": "availability_pattern",
+      "value": "Mon/Tue/Fri/Sat evenings after 7",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:fri",
+        "evening:sat",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775052000000,
+      "source": "chat",
+      "observedAt": 1778741927999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0064:interview:01",
+      "memberId": "sf-0064",
+      "kind": "trait",
+      "value": "It helps to try something new with another person who's still learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0064:interview:02",
+      "memberId": "sf-0064",
+      "kind": "interest",
+      "value": "I keep coming back to free local activities that work for families with kids of different ages.",
+      "tags": [
+        "parenting",
+        "family_activities"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0064:i0",
+      "memberId": "sf-0064",
+      "objective": "meet other parents nearby",
+      "category": "social",
+      "details": "I want to meet other parents in the Outer Sunset who like brief one-on-one chats or tiny-group activities. (format: small_group; tags: parenting,parents)",
+      "desiredPeople": "nearby parents who prefer low-key meetups",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790863200000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0064:i1",
+      "memberId": "sf-0064",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I want to meet someone local for clear, respectful dating conversations that can start in text. (format: one_to_one; tags: romance)",
+      "desiredPeople": "local adults open to brief, direct texting",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1789740000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0064",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Outer Sunset",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0064",
+      "to": "sf-0026",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1781017200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0064",
+      "to": "sf-0062",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775750400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0064",
+      "to": "sf-0078",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787691600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0064",
+      "to": "sf-0172",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1780329600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0165",
+      "to": "sf-0064",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775052000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0062",
+      "to": "sf-0064",
+      "type": "knows",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1775750400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0064",
+      "to": "sf-0078",
+      "type": "knows",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1787691600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0064",
+      "to": "sf-0165",
+      "type": "knows",
+      "strength": 0.5,
+      "explicit": true,
+      "createdAt": 1775052000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0064",
+      "to": "sf-0172",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1780329600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0064",
+      "to": "sf-0062",
+      "type": "vouched_for",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1776355200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0064",
+      "to": "sf-0078",
+      "type": "vouched_for",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1787691600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0064",
+      "to": "sf-0172",
+      "type": "vouched_for",
+      "strength": 0.87,
+      "explicit": true,
+      "createdAt": 1780329600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0172",
+      "to": "sf-0064",
+      "type": "vouched_for",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1780934400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0064",
+    "name": "Anika Saviku",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "sf:outdoors",
+    "routine": {
+      "wake": 9,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "homeArea": "Outer Sunset",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0062",
+        "type": "friend",
+        "closeness": 0.75
+      },
+      {
+        "to": "sf-0078",
+        "type": "friend",
+        "closeness": 0.78
+      },
+      {
+        "to": "sf-0165",
+        "type": "friend",
+        "closeness": 0.5
+      },
+      {
+        "to": "sf-0172",
+        "type": "friend",
+        "closeness": 0.49
+      }
+    ],
+    "hidden": {
+      "trueAge": 44,
+      "interests": [
+        "hiking",
+        "pickleball",
+        "parenting"
+      ],
+      "skills": [
+        "interview_practice"
+      ],
+      "desires": [
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.69,
+          "lapsesAt": 1806886316661
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.88,
+          "lapsesAt": 1791435152657
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          37,
+          53
+        ]
+      },
+      "socialEnergy": 0.17219160781669005,
+      "preferredGroupSize": 2,
+      "capacity": 0.25981927476523414,
+      "responsiveness": {
+        "latencyMedianMin": 107,
+        "latencySigma": 1,
+        "ignoreProb": 0.13693579080042168
+      },
+      "verbosity": 0.06987010079541911,
+      "style": "terse",
+      "flakiness": 0.0895026916405922,
+      "honesty": 0.8688444522791542,
+      "openness": 0.8456913818689203,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "hiking",
+        "pickleball",
+        "parenting"
+      ],
+      "statedSkills": [
+        "interview_practice"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "statedAt": 1775311200000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1776780000000
+        }
+      ],
+      "claimedAge": 44,
+      "bio": "Anika, 44, is an interview-prep consultant based in the Outer Sunset. She prefers one-on-one chats or tiny groups and often suggests a short Presidio loop or a pickleball court visit. Her texts are brief and practical.",
+      "voiceSample": "parent meetups, Outer Sunset"
+    },
+    "personaTexture": {
+      "occupation": "Interview-prep consultant",
+      "routine": "She wakes around 9 and sleeps around 10, keeping Mon/Tue/Fri/Sat evenings clear for short parent meetups, mock interviews, or quick pickleball.",
+      "availability": "Mon/Tue/Fri/Sat evenings after 7",
+      "voiceSamples": [
+        "parent meetups, Outer Sunset",
+        "suggest short hike",
+        "pickleball Friday?"
+      ],
+      "offers": [
+        "I can run a short mock interview.",
+        "I can join a tiny parent meetup.",
+        "I can pair up for a brief hike or pickleball game."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 32,
+        "interests": [
+          "pickleball",
+          "parenting"
+        ],
+        "skills": [
+          "interview_practice"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0064",
+    "trueAge": 44,
+    "birth": {
+      "date": "1982-08-29",
+      "localTime": "18:56",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1982-08-30T01:56:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Aquarius",
+      "sunLongitude": 156.385,
+      "ascendantLongitude": 320.402
+    }
+  },
+  "dating": {
+    "memberId": "sf-0064",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:outer_sunset",
+    "maxMiles": 25,
+    "goal": "casual",
+    "free": [
+      "fri_eve",
+      "mon_eve",
+      "sat_eve",
+      "tue_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:37-53"
+    ],
+    "interests": [
+      "parenting"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0064/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68463,
+      "sha256": "37cf463c3d6d3af43bfde545a0598bcb2e6f77b283c609d6a1803d492ef3bda0"
+    }
+  ]
+}

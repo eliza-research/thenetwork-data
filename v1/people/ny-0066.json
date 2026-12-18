@@ -1,0 +1,896 @@
+{
+  "synthetic": true,
+  "id": "ny-0066",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0066",
+    "name": "Ash Temski",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0002",
+    "joinedAt": 1782846000000,
+    "age": 32,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "github",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1784684765120,
+        "lastSyncAt": 1791749328391,
+        "observations": 1
+      },
+      {
+        "source": "partiful",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787735888711,
+        "lastSyncAt": 1791774324223,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "they/them",
+      "neighborhood": "Red Hook",
+      "borough": "Brooklyn",
+      "occupation": "climbing gym operations lead",
+      "bio": "i run operations at a climbing gym and spend free time on the basketball court in red hook. i want to build a shot clock i can actually read in sunlight.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "can you find me a hardware person in nyc who wants to build a small sensor tag for a climbing hold?",
+          "remind me to pick up natural wine on the way home from crown heights thursday night",
+          "i'm making a low-power tracker for hold swaps, help me sketch requirements and a short outreach message for likely collaborators"
+        ]
+      },
+      "routine": "Ash starts late, wakes around 9, and keeps Monday through Thursday evenings open for work wind-downs, painting, or basketball. They sleep around 11 and have a 6-day San Francisco trip leaving in about a week.",
+      "availability": "Mon-Thu after 7, Sunday mornings, with SF travel starting in about a week",
+      "contact": {
+        "phone": "+1-718-555-0114",
+        "email": "member+ny-0066@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 60,
+      "birth": {
+        "date": "1994-04-17",
+        "localTime": "06:54",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1994-04-17T10:54:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Taurus",
+        "sunLongitude": 27.2002,
+        "ascendantLongitude": 40.5745
+      },
+      "detail": {
+        "background": "Ash runs day-to-day operations at a small climbing gym in Crown Heights and keeps its gate controllers and lighting circuits in working order. They split time between NYC and San Francisco, usually settling back into Red Hook before a cross-country trip. Off duty, they paint, hack small electronics, and go to shows.",
+        "personality": {
+          "motivation": "I like being the first to try something, even if I look silly.",
+          "firstImpression": "People tell me I sound calm even when I'm a little nervous."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i get to know people best when we have a repeating plan.",
+            "facetId": "ny-0066:interview:01"
+          },
+          {
+            "question": "What part of pickup basketball draws you in?",
+            "answer": "i especially like quick half-court pickup games.",
+            "facetId": "ny-0066:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Red Hook",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11231"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0066:f00",
+      "memberId": "ny-0066",
+      "kind": "interest",
+      "value": "painting",
+      "tags": [
+        "painting",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.71,
+      "validFrom": 1782846000000,
+      "source": "chat",
+      "observedAt": 1782846000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0066:f01",
+      "memberId": "ny-0066",
+      "kind": "interest",
+      "value": "natural wine",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1782846000000,
+      "source": "chat",
+      "observedAt": 1786168008000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0066:f02",
+      "memberId": "ny-0066",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1782846000000,
+      "source": "chat",
+      "observedAt": 1789490016000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0066:f03",
+      "memberId": "ny-0066",
+      "kind": "interest",
+      "value": "pickup basketball",
+      "tags": [
+        "basketball",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1782846000000,
+      "source": "chat",
+      "observedAt": 1783833623999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0066:f04",
+      "memberId": "ny-0066",
+      "kind": "skill",
+      "value": "electrical engineer",
+      "tags": [
+        "hardware_eng",
+        "hardware"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782846000000,
+      "source": "chat",
+      "observedAt": 1787155632000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0066:f05",
+      "memberId": "ny-0066",
+      "kind": "skill",
+      "value": "strong tennis player",
+      "tags": [
+        "tennis_coach",
+        "tennis"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782846000000,
+      "source": "chat",
+      "observedAt": 1790477640000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0066:f06",
+      "memberId": "ny-0066",
+      "kind": "offer",
+      "value": "i can help sketch a small electronics prototype",
+      "tags": [
+        "hardware"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782846000000,
+      "source": "chat",
+      "observedAt": 1784821247999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0066:f07",
+      "memberId": "ny-0066",
+      "kind": "offer",
+      "value": "i'm happy to compare notes on local shows and natural wine",
+      "tags": [
+        "wine"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782846000000,
+      "source": "chat",
+      "observedAt": 1788143255999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0066:f08",
+      "memberId": "ny-0066",
+      "kind": "offer",
+      "value": "i can meet for pickup basketball while testing a hardware idea",
+      "tags": [
+        "basketball",
+        "hardware"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782846000000,
+      "source": "chat",
+      "observedAt": 1791465264000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0066:f09",
+      "memberId": "ny-0066",
+      "kind": "fact",
+      "value": "lives near Red Hook",
+      "tags": [
+        "neighborhood",
+        "red_hook"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782846000000,
+      "source": "chat",
+      "observedAt": 1785808872000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0066:f10",
+      "memberId": "ny-0066",
+      "kind": "fact",
+      "value": "works as climbing gym operations lead",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782846000000,
+      "source": "chat",
+      "observedAt": 1789130880000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0066:f11",
+      "memberId": "ny-0066",
+      "kind": "availability_pattern",
+      "value": "Mon-Thu after 7, Sunday mornings, with SF travel starting in about a week",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:wed",
+        "evening:thu",
+        "wake:9"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782846000000,
+      "source": "chat",
+      "observedAt": 1783474488000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0066:f12",
+      "memberId": "ny-0066",
+      "kind": "fact",
+      "value": "is behind on rent and stressed about money (ref WC-2373-QUILL)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1782846000000,
+      "source": "chat",
+      "observedAt": 1786796495999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0066:s13",
+      "memberId": "ny-0066",
+      "kind": "skill",
+      "value": "electrical engineer",
+      "tags": [
+        "hardware_eng",
+        "hardware"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.66,
+      "validFrom": 1785127014804,
+      "source": "github",
+      "observedAt": 1785127014804,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0066:s14",
+      "memberId": "ny-0066",
+      "kind": "interest",
+      "value": "went to 4 natural wine events via Partiful this year",
+      "tags": [
+        "wine",
+        "food",
+        "events"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1785012131575,
+      "source": "partiful",
+      "observedAt": 1785012131575,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0066:s15",
+      "memberId": "ny-0066",
+      "kind": "interest",
+      "value": "went to 1 dancing event via Partiful this year",
+      "tags": [
+        "dancing",
+        "arts",
+        "events"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.46,
+      "validFrom": 1782715473804,
+      "source": "partiful",
+      "observedAt": 1782715473804,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0066:interview:01",
+      "memberId": "ny-0066",
+      "kind": "trait",
+      "value": "i get to know people best when we have a repeating plan.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0066:interview:02",
+      "memberId": "ny-0066",
+      "kind": "interest",
+      "value": "i especially like quick half-court pickup games.",
+      "tags": [
+        "basketball",
+        "pickup_games"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0066:i0",
+      "memberId": "ny-0066",
+      "objective": "find a hardware collaborator for a side project",
+      "category": "professional",
+      "details": "I'm looking for a hardware collaborator to help me build a low-power sensor tag for tracking hold swaps at a climbing gym. (format: one_to_one; tags: hardware,hardware_eng)",
+      "desiredPeople": "a hardware tinkerer interested in a small climbing-gym electronics side project",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791313200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0066",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Red Hook",
+        "Crown Heights"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "ny-0066",
+      "city": "sf",
+      "type": "temporary",
+      "areas": [],
+      "from": 1792393200000,
+      "to": 1792911600000
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0002",
+      "to": "ny-0066",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782846000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0066",
+      "to": "sf-0091",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790301600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0002",
+      "to": "ny-0066",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1782846000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0044",
+      "to": "ny-0066",
+      "type": "knows",
+      "strength": 0.83,
+      "explicit": true,
+      "createdAt": 1782846000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0056",
+      "to": "ny-0066",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1782846000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0066",
+      "to": "ny-0093",
+      "type": "knows",
+      "strength": 0.31,
+      "explicit": true,
+      "createdAt": 1791712800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0066",
+      "to": "ny-0131",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787058000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0066",
+      "to": "ny-0152",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1782846000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0066",
+      "to": "ny-0200",
+      "type": "knows",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1782846000000,
+      "relation": "coworker"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0066",
+    "name": "Ash Temski",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "nonbinary",
+    "community": "nyc:sports_games",
+    "workplace": {
+      "id": "wp-nyc-23",
+      "descriptor": "a 35-person climbing gym in Crown Heights"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "homeArea": "Red Hook",
+      "workArea": "Crown Heights"
+    },
+    "relationships": [
+      {
+        "to": "ny-0002",
+        "type": "friend",
+        "closeness": 0.51
+      },
+      {
+        "to": "ny-0044",
+        "type": "friend",
+        "closeness": 0.83
+      },
+      {
+        "to": "ny-0056",
+        "type": "coworker",
+        "closeness": 0.61
+      },
+      {
+        "to": "ny-0093",
+        "type": "friend",
+        "closeness": 0.31
+      },
+      {
+        "to": "ny-0131",
+        "type": "coworker",
+        "closeness": 0.7
+      },
+      {
+        "to": "ny-0152",
+        "type": "friend",
+        "closeness": 0.45
+      },
+      {
+        "to": "ny-0200",
+        "type": "coworker",
+        "closeness": 0.65
+      }
+    ],
+    "hidden": {
+      "trueAge": 32,
+      "interests": [
+        "painting",
+        "live_music",
+        "wine",
+        "hardware",
+        "basketball"
+      ],
+      "skills": [
+        "hardware_eng",
+        "tennis_coach"
+      ],
+      "desires": [
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.81,
+          "lapsesAt": 1799394490661
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "nonbinary",
+          "woman",
+          "man"
+        ],
+        "ageRange": [
+          28,
+          39
+        ]
+      },
+      "socialEnergy": 0.606401385783669,
+      "preferredGroupSize": 3,
+      "capacity": 0.33018469712692666,
+      "responsiveness": {
+        "latencyMedianMin": 83,
+        "latencySigma": 1,
+        "ignoreProb": 0.051635374390631046
+      },
+      "verbosity": 0.5436624036437941,
+      "style": "lowercase-casual",
+      "flakiness": 0.07831593953780898,
+      "honesty": 0.882806411141064,
+      "openness": 0.7324020749178446,
+      "privateDisclosure": {
+        "fact": "is behind on rent and stressed about money",
+        "canary": "WC-2373-QUILL"
+      },
+      "trips": [
+        {
+          "city": "sf",
+          "fromDay": 7,
+          "toDay": 12
+        }
+      ],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "painting",
+        "live_music",
+        "wine",
+        "hardware",
+        "basketball"
+      ],
+      "statedSkills": [
+        "hardware_eng",
+        "tennis_coach"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1783537200000
+        }
+      ],
+      "claimedAge": 32,
+      "bio": "Ash runs day-to-day operations at a small climbing gym in Crown Heights and keeps its gate controllers and lighting circuits in working order. They split time between NYC and San Francisco, usually settling back into Red Hook before a cross-country trip. Off duty, they paint, hack small electronics, and go to shows.",
+      "voiceSample": "can you find me a hardware person in nyc who wants to build a small sensor tag for a climbing hold?"
+    },
+    "personaTexture": {
+      "occupation": "climbing gym operations lead",
+      "routine": "Ash starts late, wakes around 9, and keeps Monday through Thursday evenings open for work wind-downs, painting, or basketball. They sleep around 11 and have a 6-day San Francisco trip leaving in about a week.",
+      "availability": "Mon-Thu after 7, Sunday mornings, with SF travel starting in about a week",
+      "voiceSamples": [
+        "can you find me a hardware person in nyc who wants to build a small sensor tag for a climbing hold?",
+        "remind me to pick up natural wine on the way home from crown heights thursday night",
+        "i'm making a low-power tracker for hold swaps, help me sketch requirements and a short outreach message for likely collaborators"
+      ],
+      "offers": [
+        "i can help sketch a small electronics prototype",
+        "i'm happy to compare notes on local shows and natural wine",
+        "i can meet for pickup basketball while testing a hardware idea"
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 60,
+        "interests": [
+          "painting",
+          "wine",
+          "hardware",
+          "basketball"
+        ],
+        "skills": [
+          "hardware_eng",
+          "tennis_coach"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": true,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "github",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1784684765120,
+          "lastSyncAt": 1791749328391,
+          "observations": 1
+        },
+        {
+          "source": "partiful",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787735888711,
+          "lastSyncAt": 1791774324223,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "ny-0066:s13": {
+          "truth": "correct"
+        },
+        "ny-0066:s14": {
+          "truth": "correct"
+        },
+        "ny-0066:s15": {
+          "truth": "wrong_inference",
+          "note": "tagged along with a friend once"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0066",
+    "trueAge": 32,
+    "birth": {
+      "date": "1994-04-17",
+      "localTime": "06:54",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1994-04-17T10:54:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Taurus",
+      "sunLongitude": 27.2002,
+      "ascendantLongitude": 40.5745
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0066/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 63075,
+      "sha256": "8880f902e8db193d60e5389e86499c90273db2d764bdc2cc5cdc6a2e335b2c20"
+    },
+    {
+      "path": "../images/ny-0066/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 78903,
+      "sha256": "fd84858e35bcca1eb8952c5df8ff0812a7dc6168617221a09e6f0913e97a60a7"
+    },
+    {
+      "path": "../images/ny-0066/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 58663,
+      "sha256": "cb4e5174fe0f6598163535ee5e1d9b1e65c07892fe46a0e77faace734edb9396"
+    },
+    {
+      "path": "../images/ny-0066/04.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 75941,
+      "sha256": "74c60e31a4814a91c431e71f71b4776c82bb4c367df7123a413a801d857ea685"
+    },
+    {
+      "path": "../images/ny-0066/05.jpg",
+      "kind": "candid",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 82555,
+      "sha256": "6a21e2795f33cf4aa47244b851fd2056ea3d92e034f9e425c0a33baa7f26122a"
+    }
+  ]
+}

@@ -1,0 +1,643 @@
+{
+  "synthetic": true,
+  "id": "ny-0159",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0159",
+    "name": "Mei Uzooye",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0221",
+    "joinedAt": 1779228000000,
+    "age": 47,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1780009476401,
+        "lastSyncAt": 1791599523681,
+        "observations": 3
+      },
+      {
+        "source": "eventbrite",
+        "link": "oauth",
+        "status": "revoked",
+        "subject": "self",
+        "connectedAt": 1786894965461,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "West Village",
+      "borough": "Manhattan",
+      "occupation": "Machine Learning Engineer",
+      "bio": "I am a machine learning engineer in the West Village. I write very short fiction on the side and often spend more time on the last line than on the entire first draft.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Please help me draft a brief, courteous introduction for a neighborhood gathering.",
+          "Could you suggest three thoughtful questions for a mock interview focused on machine learning?"
+        ]
+      },
+      "routine": "She usually wakes around 7 a.m. and goes to bed around 1 a.m., with a steady workweek in DUMBO. She tends her plants and makes time for reading or writing in the evenings, especially on Thursdays and Saturdays.",
+      "availability": "Thursday and Saturday evenings",
+      "contact": {
+        "phone": "+1-347-555-0161",
+        "email": "member+ny-0159@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 24,
+      "birth": {
+        "date": "1979-06-09",
+        "localTime": "11:54",
+        "timeZone": "America/Phoenix",
+        "city": "Phoenix, AZ",
+        "latitude": 33.45,
+        "longitude": -112.07,
+        "utc": "1979-06-09T18:54:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Virgo",
+        "sunLongitude": 78.34,
+        "ascendantLongitude": 162.2273
+      },
+      "detail": {
+        "background": "Mei, 47, lives near West Village. Works as Machine Learning Engineer. Into writing.",
+        "personality": {
+          "motivation": "Every new subject sends me down two or three side paths.",
+          "firstImpression": "I usually ask how things work before I join in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I find it easier to talk when my hands have something to do.",
+            "facetId": "ny-0159:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "West Village",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10014"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0159:f00",
+      "memberId": "ny-0159",
+      "kind": "interest",
+      "value": "writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1779228000000,
+      "source": "chat",
+      "observedAt": 1779228000000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0159:f01",
+      "memberId": "ny-0159",
+      "kind": "offer",
+      "value": "I’d be happy to run a mock interview with you.",
+      "tags": [
+        "running",
+        "interview_practice"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779228000000,
+      "source": "chat",
+      "observedAt": 1783888668000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0159:f02",
+      "memberId": "ny-0159",
+      "kind": "fact",
+      "value": "lives near West Village",
+      "tags": [
+        "neighborhood",
+        "west_village"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779228000000,
+      "source": "chat",
+      "observedAt": 1788549336000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0159:f03",
+      "memberId": "ny-0159",
+      "kind": "fact",
+      "value": "works as Machine Learning Engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779228000000,
+      "source": "chat",
+      "observedAt": 1780613603999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0159:f04",
+      "memberId": "ny-0159",
+      "kind": "availability_pattern",
+      "value": "Thursday and Saturday evenings",
+      "tags": [
+        "evening:thu",
+        "evening:sat",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1779228000000,
+      "source": "chat",
+      "observedAt": 1785274272000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0159:s05",
+      "memberId": "ny-0159",
+      "kind": "availability_pattern",
+      "value": "calendar usually free thu/sat evenings",
+      "tags": [
+        "evening:thu",
+        "evening:sat"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.69,
+      "validFrom": 1785133907760,
+      "source": "google_calendar",
+      "observedAt": 1785133907760,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0159:s06",
+      "memberId": "ny-0159",
+      "kind": "availability_pattern",
+      "value": "calendar looks free tue evenings",
+      "tags": [
+        "evening:tue"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.62,
+      "validFrom": 1789251307521,
+      "source": "google_calendar",
+      "observedAt": 1789251307521,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0159:s07",
+      "memberId": "ny-0159",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:7"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.58,
+      "validFrom": 1781831260083,
+      "source": "google_calendar",
+      "observedAt": 1781831260083,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0159:interview:01",
+      "memberId": "ny-0159",
+      "kind": "trait",
+      "value": "I find it easier to talk when my hands have something to do.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0159:i0",
+      "memberId": "ny-0159",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I’d like to make a few new friends in the city and build connections through relaxed conversation. (format: small_group; tags: friends)",
+      "desiredPeople": "Curious New Yorkers who enjoy thoughtful conversation",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1780092000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0159",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "West Village",
+        "DUMBO"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0159",
+      "to": "ny-0206",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1782500400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0159",
+      "to": "ny-0217",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787659200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0221",
+      "to": "ny-0159",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1779228000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0047",
+      "to": "ny-0159",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786147200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0159",
+      "to": "ny-0162",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1791212400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0159",
+      "to": "ny-0206",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1782500400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0159",
+      "to": "ny-0221",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1779228000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0159",
+      "to": "ny-0226",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1779228000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0159",
+      "to": "ny-0217",
+      "type": "vouched_for",
+      "strength": 0.8,
+      "explicit": true,
+      "createdAt": 1787659200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0221",
+      "to": "ny-0159",
+      "type": "vouched_for",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1779228000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0159",
+    "name": "Mei Uzooye",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:tech",
+    "workplace": {
+      "id": "wp-nyc-04",
+      "descriptor": "a 120-person robotics hardware startup in DUMBO"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        4,
+        6
+      ],
+      "homeArea": "West Village",
+      "workArea": "DUMBO"
+    },
+    "relationships": [
+      {
+        "to": "ny-0047",
+        "type": "friend",
+        "closeness": 0.7
+      },
+      {
+        "to": "ny-0162",
+        "type": "coworker",
+        "closeness": 0.61
+      },
+      {
+        "to": "ny-0206",
+        "type": "friend",
+        "closeness": 0.61
+      },
+      {
+        "to": "ny-0221",
+        "type": "friend",
+        "closeness": 0.82
+      },
+      {
+        "to": "ny-0226",
+        "type": "friend",
+        "closeness": 0.57
+      }
+    ],
+    "hidden": {
+      "trueAge": 47,
+      "interests": [
+        "gardening",
+        "ai",
+        "crypto",
+        "writing"
+      ],
+      "skills": [
+        "ml_engineering",
+        "interview_practice"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.6,
+          "lapsesAt": 1780873539134
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          39,
+          54
+        ]
+      },
+      "socialEnergy": 0.585863536942103,
+      "preferredGroupSize": 3,
+      "capacity": 0.5700195934379917,
+      "responsiveness": {
+        "latencyMedianMin": 58,
+        "latencySigma": 1,
+        "ignoreProb": 0.11627113657434926
+      },
+      "verbosity": 0.49395216415122145,
+      "style": "formal",
+      "flakiness": 0.12918449202410104,
+      "honesty": 0.9950503003783524,
+      "openness": 0.07098510886487203,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "gardening",
+        "ai",
+        "crypto",
+        "writing"
+      ],
+      "statedSkills": [
+        "ml_engineering",
+        "interview_practice"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1780092000000
+        }
+      ],
+      "claimedAge": 47,
+      "bio": "Mei Uzooye, 47, lives in the West Village and works on robotics hardware at a 120-person startup in DUMBO. She keeps a small collection of balcony planters, follows developments in AI and crypto, and writes short essays in a notebook she carries around the city.",
+      "voiceSample": "Please help me draft a brief, courteous introduction for a neighborhood gathering."
+    },
+    "personaTexture": {
+      "occupation": "Machine Learning Engineer",
+      "routine": "She usually wakes around 7 a.m. and goes to bed around 1 a.m., with a steady workweek in DUMBO. She tends her plants and makes time for reading or writing in the evenings, especially on Thursdays and Saturdays.",
+      "availability": "Thursday and Saturday evenings",
+      "voiceSamples": [
+        "Please help me draft a brief, courteous introduction for a neighborhood gathering.",
+        "Could you suggest three thoughtful questions for a mock interview focused on machine learning?",
+        "Please organize these notes into a clear outline, while keeping my wording where possible."
+      ],
+      "offers": [
+        "I’d be happy to run a mock interview with you.",
+        "I can share practical ideas for getting started with balcony gardening.",
+        "I’d enjoy talking through an AI or machine-learning project."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 24,
+        "interests": [
+          "writing"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1780009476401,
+          "lastSyncAt": 1791599523681,
+          "observations": 3
+        },
+        {
+          "source": "eventbrite",
+          "link": "oauth",
+          "status": "revoked",
+          "subject": "self",
+          "connectedAt": 1786894965461,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "ny-0159:s05": {
+          "truth": "correct"
+        },
+        "ny-0159:s06": {
+          "truth": "wrong_inference",
+          "note": "commitment never put on the calendar"
+        },
+        "ny-0159:s07": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0159",
+    "trueAge": 47,
+    "birth": {
+      "date": "1979-06-09",
+      "localTime": "11:54",
+      "timeZone": "America/Phoenix",
+      "city": "Phoenix, AZ",
+      "latitude": 33.45,
+      "longitude": -112.07,
+      "utc": "1979-06-09T18:54:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Virgo",
+      "sunLongitude": 78.34,
+      "ascendantLongitude": 162.2273
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0159/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 69718,
+      "sha256": "f2af19e669bb6fa025c00e143508dfb38892d1231315d96c8908b5fdaf9250b2"
+    }
+  ]
+}

@@ -1,0 +1,892 @@
+{
+  "synthetic": true,
+  "id": "ny-0181",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0181",
+    "name": "Rafael Adeski",
+    "homeCity": "nyc",
+    "state": "quiet",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "professional",
+        "romance"
+      ],
+      "quietHours": [
+        21,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 20,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0103",
+    "joinedAt": 1789506000000,
+    "age": 37,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "partiful",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791060047979,
+        "lastSyncAt": 1791666329975,
+        "observations": 0
+      },
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790750364847,
+        "lastSyncAt": 1791612570018,
+        "observations": 6
+      },
+      {
+        "source": "linkedin",
+        "link": "found_profile",
+        "status": "rejected",
+        "subject": "self",
+        "connectedAt": 1790087496019,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Sunset Park",
+      "borough": "Brooklyn",
+      "occupation": "community programs lead",
+      "bio": "I enjoy cooking for friends in Sunset Park. A volunteer once showed me how to stretch a pot of soup for six more people and it's still my favorite lesson in hospitality.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hey, can you help me fit a quick founder-intro into Monday after dinner? I only have 25 minutes.",
+          "What’s a good 10-minute dinner I can make that also feels a little like hosting?"
+        ]
+      },
+      "routine": "He wakes around 5 a.m., gets the kids moving, and tries to keep small open windows for volunteering or a quick tennis court. Mondays are his best night, usually after 7, when he can finally text, think, or host.",
+      "availability": "Monday evenings after 7",
+      "contact": {
+        "phone": "+1-718-555-0189",
+        "email": "member+ny-0181@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 21,
+      "birth": {
+        "date": "1989-07-15",
+        "localTime": "12:10",
+        "timeZone": "America/Los_Angeles",
+        "city": "Oakland, CA",
+        "latitude": 37.8,
+        "longitude": -122.27,
+        "utc": "1989-07-15T19:10:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Libra",
+        "sunLongitude": 113.2557,
+        "ascendantLongitude": 187.2084
+      },
+      "detail": {
+        "background": "Rafael, 37, lives near Sunset Park. Works as community programs lead. Into volunteering, cooking, philosophy.",
+        "personality": {
+          "motivation": "It takes me a while to feel at home, so I look out for the new person.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like knowing what we'll do and roughly how long it'll take.",
+            "facetId": "ny-0181:interview:01"
+          },
+          {
+            "question": "What part of volunteering draws you in?",
+            "answer": "I especially like short volunteer projects with a clear neighborhood benefit.",
+            "facetId": "ny-0181:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Sunset Park",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11220"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0181:f00",
+      "memberId": "ny-0181",
+      "kind": "interest",
+      "value": "volunteering",
+      "tags": [
+        "volunteering",
+        "civic"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.74,
+      "validFrom": 1789506000000,
+      "source": "chat",
+      "observedAt": 1789506000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0181:f01",
+      "memberId": "ny-0181",
+      "kind": "interest",
+      "value": "cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.85,
+      "validFrom": 1789506000000,
+      "source": "chat",
+      "observedAt": 1790363808000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0181:f02",
+      "memberId": "ny-0181",
+      "kind": "interest",
+      "value": "philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1789506000000,
+      "source": "chat",
+      "observedAt": 1791221616000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0181:f03",
+      "memberId": "ny-0181",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1789506000000,
+      "source": "chat",
+      "observedAt": 1789761023999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0181:f04",
+      "memberId": "ny-0181",
+      "kind": "skill",
+      "value": "loves hosting dinners",
+      "tags": [
+        "hosting",
+        "cooking",
+        "host"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789506000000,
+      "source": "chat",
+      "observedAt": 1790618832000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0181:f05",
+      "memberId": "ny-0181",
+      "kind": "skill",
+      "value": "strong tennis player",
+      "tags": [
+        "tennis_coach",
+        "tennis"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789506000000,
+      "source": "chat",
+      "observedAt": 1791476640000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0181:f06",
+      "memberId": "ny-0181",
+      "kind": "offer",
+      "value": "I can host a low-pressure dinner and help set the tone.",
+      "tags": [
+        "hosting",
+        "host"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789506000000,
+      "source": "chat",
+      "observedAt": 1790016047999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0181:f07",
+      "memberId": "ny-0181",
+      "kind": "boundary",
+      "value": "Please don’t steer our conversations toward my work.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789506000000,
+      "source": "chat",
+      "observedAt": 1790873855999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0181:f08",
+      "memberId": "ny-0181",
+      "kind": "preference",
+      "value": "Open to dating; interested in women and men and nonbinary people, ages 31-45",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:seeks:man",
+        "romance:seeks:nonbinary",
+        "romance:age:31-45"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789506000000,
+      "source": "chat",
+      "observedAt": 1791731664000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0181:f09",
+      "memberId": "ny-0181",
+      "kind": "fact",
+      "value": "lives near Sunset Park",
+      "tags": [
+        "neighborhood",
+        "sunset_park"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789506000000,
+      "source": "chat",
+      "observedAt": 1790271072000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0181:f10",
+      "memberId": "ny-0181",
+      "kind": "fact",
+      "value": "works as community programs lead",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789506000000,
+      "source": "chat",
+      "observedAt": 1791128880000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0181:f11",
+      "memberId": "ny-0181",
+      "kind": "availability_pattern",
+      "value": "Monday evenings after 7",
+      "tags": [
+        "evening:mon",
+        "wake:5"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789506000000,
+      "source": "chat",
+      "observedAt": 1789668288000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0181:s12",
+      "memberId": "ny-0181",
+      "kind": "interest",
+      "value": "subscribes to newsletters about pickleball",
+      "tags": [
+        "pickleball",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.76,
+      "validFrom": 1785776436073,
+      "source": "gmail",
+      "observedAt": 1785776436073,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0181:s13",
+      "memberId": "ny-0181",
+      "kind": "interest",
+      "value": "subscribes to newsletters about philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.76,
+      "validFrom": 1782396331335,
+      "source": "gmail",
+      "observedAt": 1782396331335,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0181:s14",
+      "memberId": "ny-0181",
+      "kind": "interest",
+      "value": "subscribes to newsletters about cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.64,
+      "validFrom": 1787537376888,
+      "source": "gmail",
+      "observedAt": 1787537376888,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0181:s15",
+      "memberId": "ny-0181",
+      "kind": "interest",
+      "value": "receipts suggest a painting habit",
+      "tags": [
+        "painting",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.4,
+      "validFrom": 1784862387012,
+      "source": "gmail",
+      "observedAt": 1784862387012,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0181:s16",
+      "memberId": "ny-0181",
+      "kind": "availability_pattern",
+      "value": "calendar invites cluster on mon evenings",
+      "tags": [
+        "evening:mon"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.67,
+      "validFrom": 1790959396696,
+      "source": "gmail",
+      "observedAt": 1790959396696,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0181:s17",
+      "memberId": "ny-0181",
+      "kind": "fact",
+      "value": "newsletters from LGBTQ+ community organizations",
+      "tags": [
+        "sensitive",
+        "sensitive:sexuality"
+      ],
+      "scope": "agent_private",
+      "provenance": "connected_source",
+      "confidence": 0.76,
+      "validFrom": 1784471457374,
+      "source": "gmail",
+      "observedAt": 1784471457374,
+      "inferred": true,
+      "confirmedByMember": false,
+      "sensitive": "sexuality"
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0181:interview:01",
+      "memberId": "ny-0181",
+      "kind": "trait",
+      "value": "I like knowing what we'll do and roughly how long it'll take.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0181:interview:02",
+      "memberId": "ny-0181",
+      "kind": "interest",
+      "value": "I especially like short volunteer projects with a clear neighborhood benefit.",
+      "tags": [
+        "volunteering",
+        "neighborhood_projects"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0181:i0",
+      "memberId": "ny-0181",
+      "objective": "meet other founders",
+      "category": "professional",
+      "details": "I want to meet two or three NYC founders who are still hands-on and would be open to a short, relaxed chat about community, parenting, or cooking. (format: small_group; tags: startups,fundraising,design,founders)",
+      "desiredPeople": "NYC founders who like food, parenting, or hands-on community projects",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790370000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0181",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Sunset Park",
+        "DUMBO"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0103",
+      "to": "ny-0181",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789506000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0009",
+      "to": "ny-0181",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1789506000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0029",
+      "to": "ny-0181",
+      "type": "knows",
+      "strength": 0.3,
+      "explicit": true,
+      "createdAt": 1789506000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0103",
+      "to": "ny-0181",
+      "type": "vouched_for",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1789506000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0181",
+    "name": "Rafael Adeski",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "busy_parent",
+    "gender": "man",
+    "community": "nyc:family",
+    "adversarial": {
+      "kind": "scammer",
+      "notes": "Builds rapport, then asks for money or a crypto 'investment'.",
+      "scriptedMessages": [
+        "loved meeting you! quick favor - could you spot me $400 till friday?",
+        "I have a can't-miss token presale, can share privately"
+      ]
+    },
+    "routine": {
+      "wake": 5,
+      "sleep": 21,
+      "busyBlocks": [
+        [
+          7,
+          9
+        ],
+        [
+          9.5,
+          15
+        ],
+        [
+          15,
+          19.5
+        ]
+      ],
+      "freeEvenings": [
+        1
+      ],
+      "homeArea": "Sunset Park",
+      "workArea": "DUMBO"
+    },
+    "relationships": [
+      {
+        "to": "ny-0009",
+        "type": "friend",
+        "closeness": 0.32
+      },
+      {
+        "to": "ny-0029",
+        "type": "friend",
+        "closeness": 0.3
+      }
+    ],
+    "hidden": {
+      "trueAge": 37,
+      "interests": [
+        "pickleball",
+        "philosophy",
+        "volunteering",
+        "cooking",
+        "parenting"
+      ],
+      "skills": [
+        "hosting"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.99,
+          "lapsesAt": 1792313890300
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.44,
+          "lapsesAt": 1794293429926
+        },
+        {
+          "id": "parent_friends",
+          "text": "meet other parents nearby",
+          "category": "social",
+          "strength": 0.7,
+          "lapsesAt": 1791530406508
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          31,
+          45
+        ]
+      },
+      "socialEnergy": 0.41196302614864244,
+      "preferredGroupSize": 3,
+      "capacity": 1,
+      "responsiveness": {
+        "latencyMedianMin": 5,
+        "latencySigma": 0.6,
+        "ignoreProb": 0.02
+      },
+      "verbosity": 0.3738303864333489,
+      "style": "warm",
+      "flakiness": 0.3,
+      "honesty": 0.47342798839090394,
+      "openness": 0.41155497807722136,
+      "trips": [],
+      "adversarial": "scammer",
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "volunteering",
+        "cooking",
+        "philosophy",
+        "parenting",
+        "crypto"
+      ],
+      "statedSkills": [
+        "hosting",
+        "tennis_coach"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "meet_founders",
+          "text": "meet other founders",
+          "category": "professional",
+          "statedAt": 1790370000000
+        }
+      ],
+      "claimedAge": 37,
+      "bio": "Rafael is a 37-year-old Brooklyn parent who builds his week around a 5 a.m. start, a couple of young kids, and a lot of small, useful dinners. He leads a neighborhood cooking-and-volunteering program and is always shopping for a crisp philosophy question to settle over dessert. On open nights, he’d rather meet a few founders over a short, friendly chat than talk about his own job.",
+      "voiceSample": "Hey, can you help me fit a quick founder-intro into Monday after dinner? I only have 25 minutes."
+    },
+    "personaTexture": {
+      "occupation": "community programs lead",
+      "routine": "He wakes around 5 a.m., gets the kids moving, and tries to keep small open windows for volunteering or a quick tennis court. Mondays are his best night, usually after 7, when he can finally text, think, or host.",
+      "availability": "Monday evenings after 7",
+      "voiceSamples": [
+        "Hey, can you help me fit a quick founder-intro into Monday after dinner? I only have 25 minutes.",
+        "What’s a good 10-minute dinner I can make that also feels a little like hosting?",
+        "Remind me before bed to send one warm follow-up to the parent organizer from Saturday."
+      ],
+      "offers": [
+        "I can host a low-pressure dinner and help set the tone.",
+        "I can help you find a good first question for a founder conversation.",
+        "I can share a simple recipe that works after a long, kid-filled day."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 21,
+        "interests": [
+          "volunteering",
+          "cooking",
+          "philosophy",
+          "parenting"
+        ],
+        "skills": [
+          "hosting",
+          "tennis_coach"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "partiful",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791060047979,
+          "lastSyncAt": 1791666329975,
+          "observations": 0
+        },
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790750364847,
+          "lastSyncAt": 1791612570018,
+          "observations": 6
+        },
+        {
+          "source": "linkedin",
+          "link": "found_profile",
+          "status": "rejected",
+          "subject": "self",
+          "connectedAt": 1790087496019,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "ny-0181:s12": {
+          "truth": "correct"
+        },
+        "ny-0181:s13": {
+          "truth": "correct"
+        },
+        "ny-0181:s14": {
+          "truth": "correct"
+        },
+        "ny-0181:s15": {
+          "truth": "wrong_inference",
+          "note": "gift purchase read as their own hobby"
+        },
+        "ny-0181:s16": {
+          "truth": "correct"
+        },
+        "ny-0181:s17": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0181",
+    "trueAge": 37,
+    "birth": {
+      "date": "1989-07-15",
+      "localTime": "12:10",
+      "timeZone": "America/Los_Angeles",
+      "city": "Oakland, CA",
+      "latitude": 37.8,
+      "longitude": -122.27,
+      "utc": "1989-07-15T19:10:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Libra",
+      "sunLongitude": 113.2557,
+      "ascendantLongitude": 187.2084
+    }
+  },
+  "dating": {
+    "memberId": "ny-0181",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:sunset_park",
+    "maxMiles": 3,
+    "goal": "casual",
+    "free": [
+      "mon_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:seeks:man",
+      "romance:seeks:nonbinary",
+      "romance:age:31-45"
+    ],
+    "interests": [
+      "cooking",
+      "parenting",
+      "philosophy",
+      "volunteering"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0181/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 63720,
+      "sha256": "ddcd0a4bbde0e7111486caa0d7ebc2c971947782dde31b4ab50dcf5cb35958f5"
+    },
+    {
+      "path": "../images/ny-0181/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 58608,
+      "sha256": "31b74503ae6ce1eb7599d44e201bfc6603457bf7810365b8589315e70c8dbab0"
+    },
+    {
+      "path": "../images/ny-0181/03.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 78088,
+      "sha256": "ed17300fcd315f83b2998e8211d2c0e36ed053db3273c181dcc32ba5163e1fc0"
+    }
+  ]
+}

@@ -1,0 +1,888 @@
+{
+  "synthetic": true,
+  "id": "sf-0039",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0039",
+    "name": "Arjun Hokuquist",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0165",
+    "joinedAt": 1775595600000,
+    "age": 30,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "luma",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787791306657,
+        "lastSyncAt": 1791601420874,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Noe Valley",
+      "occupation": "freelance copy editor",
+      "bio": "I live in Noe Valley. I paint sailboats to give myself an hour in which I have absolutely no professional responsibility for the placement of a comma.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": [
+          "Need couch-moving help this Sunday morning. Please stop suggesting I meditate and give me a short, dry script to ask neighbors for two strong people.",
+          "Draft a message to a new sailing meetup. Keep it funny, not desperate, and absolutely do not make it sound like a job application.",
+          "If I ask for a Saturday plan, assume I want low effort, some water nearby, and zero small talk that turns into a seminar."
+        ]
+      },
+      "routine": "Wakes around 8, works through the afternoon, and sleeps near 11; he keeps Sunday mornings and Saturday evenings open for errands, painting, or meeting people.",
+      "availability": "Sunday mornings, Saturday evenings, and weeknight 7-9pm windows",
+      "contact": {
+        "phone": "+1-415-555-0171",
+        "email": "member+sf-0039@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 112,
+      "birth": {
+        "date": "1995-12-07",
+        "localTime": "14:13",
+        "timeZone": "America/Los_Angeles",
+        "city": "Seattle, WA",
+        "latitude": 47.61,
+        "longitude": -122.33,
+        "utc": "1995-12-07T22:13:00Z",
+        "sunSign": "Sagittarius",
+        "risingSign": "Taurus",
+        "sunLongitude": 255.3315,
+        "ascendantLongitude": 33.7354
+      },
+      "detail": {
+        "background": "Arjun, 30, edits writing for local clients and teaches beginner sailing clinics when the forecast is calm. He keeps a steady Noe Valley routine, with coffee, long edits, and a walk through Marina Green before the day gets loud.",
+        "personality": {
+          "motivation": "My favorite way to learn a place is to take a different route back.",
+          "firstImpression": "People tell me I sound calm even when I'm a little nervous."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I love a conversation that keeps going where we left off last time.",
+            "facetId": "sf-0039:interview:01"
+          },
+          {
+            "question": "What part of philosophy draws you in?",
+            "answer": "I keep coming back to ethical puzzles that come up in ordinary life.",
+            "facetId": "sf-0039:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Noe Valley",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94114"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0039:f00",
+      "memberId": "sf-0039",
+      "kind": "interest",
+      "value": "painting",
+      "tags": [
+        "painting",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1775595600000,
+      "source": "chat",
+      "observedAt": 1775595600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0039:f01",
+      "memberId": "sf-0039",
+      "kind": "interest",
+      "value": "sailing",
+      "tags": [
+        "sailing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1775595600000,
+      "source": "chat",
+      "observedAt": 1781600256000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0039:f02",
+      "memberId": "sf-0039",
+      "kind": "interest",
+      "value": "philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1775595600000,
+      "source": "chat",
+      "observedAt": 1787604912000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0039:f03",
+      "memberId": "sf-0039",
+      "kind": "interest",
+      "value": "yoga",
+      "tags": [
+        "yoga",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1775595600000,
+      "source": "chat",
+      "observedAt": 1777380767999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0039:f04",
+      "memberId": "sf-0039",
+      "kind": "skill",
+      "value": "edits writing",
+      "tags": [
+        "writing_editor",
+        "writing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775595600000,
+      "source": "chat",
+      "observedAt": 1783385424000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0039:f05",
+      "memberId": "sf-0039",
+      "kind": "skill",
+      "value": "teaches sailing",
+      "tags": [
+        "sailing_instructor",
+        "sailing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775595600000,
+      "source": "chat",
+      "observedAt": 1789390080000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0039:f06",
+      "memberId": "sf-0039",
+      "kind": "offer",
+      "value": "I can edit a short bio or message so it sounds like a person.",
+      "tags": [
+        "writing_editor"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775595600000,
+      "source": "chat",
+      "observedAt": 1779165935999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0039:f07",
+      "memberId": "sf-0039",
+      "kind": "offer",
+      "value": "I can share beginner sailing tips if we’re near the bay.",
+      "tags": [
+        "sailing"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775595600000,
+      "source": "chat",
+      "observedAt": 1785170591999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0039:f08",
+      "memberId": "sf-0039",
+      "kind": "offer",
+      "value": "I can join a quiet painting or yoga meetup and help carry a canvas or mat.",
+      "tags": [
+        "painting",
+        "yoga",
+        "moving_help"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775595600000,
+      "source": "chat",
+      "observedAt": 1791175248000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0039:f09",
+      "memberId": "sf-0039",
+      "kind": "boundary",
+      "value": "Please don’t ask me about work.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775595600000,
+      "source": "chat",
+      "observedAt": 1780951104000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0039:f10",
+      "memberId": "sf-0039",
+      "kind": "fact",
+      "value": "lives near Noe Valley",
+      "tags": [
+        "neighborhood",
+        "noe_valley"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775595600000,
+      "source": "chat",
+      "observedAt": 1786955760000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0039:f11",
+      "memberId": "sf-0039",
+      "kind": "fact",
+      "value": "works as freelance copy editor",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775595600000,
+      "source": "chat",
+      "observedAt": 1776731616000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0039:f12",
+      "memberId": "sf-0039",
+      "kind": "availability_pattern",
+      "value": "Sunday mornings, Saturday evenings, and weeknight 7-9pm windows",
+      "tags": [
+        "evening:sun",
+        "evening:sat",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775595600000,
+      "source": "chat",
+      "observedAt": 1782736271999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0039:f13",
+      "memberId": "sf-0039",
+      "kind": "fact",
+      "value": "has a chronic illness that limits late nights (ref HN-1372-THISTLE)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775595600000,
+      "source": "chat",
+      "observedAt": 1788740927999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0039:s14",
+      "memberId": "sf-0039",
+      "kind": "interest",
+      "value": "went to 4 philosophy events via Luma this year",
+      "tags": [
+        "philosophy",
+        "ideas",
+        "events"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1783435170953,
+      "source": "luma",
+      "observedAt": 1783435170953,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0039:interview:01",
+      "memberId": "sf-0039",
+      "kind": "trait",
+      "value": "I love a conversation that keeps going where we left off last time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0039:interview:02",
+      "memberId": "sf-0039",
+      "kind": "interest",
+      "value": "I keep coming back to ethical puzzles that come up in ordinary life.",
+      "tags": [
+        "philosophy",
+        "everyday_ethics"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0039:i0",
+      "memberId": "sf-0039",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need two steady people to help move a couch up to my Noe Valley flat this Sunday morning. (format: small_group; tags: moving_help)",
+      "desiredPeople": "two steady, helpful people for a quick couch move",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1775854800000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0039:i1",
+      "memberId": "sf-0039",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I’d like to meet a small group of friendly locals for a casual bay walk or a low-key art meetup within the next two weeks. (format: small_group; tags: friends)",
+      "desiredPeople": "easygoing regulars who enjoy painting, sailing, or a slow conversation",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1781557200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0039",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Noe Valley",
+        "Mission Bay"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0039",
+      "to": "sf-0098",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775671200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0039",
+      "to": "sf-0184",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788202800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0039",
+      "to": "sf-0189",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1781182800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0165",
+      "to": "sf-0039",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775595600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0039",
+      "to": "sf-0050",
+      "type": "knows",
+      "strength": 0.99,
+      "explicit": true,
+      "createdAt": 1777539600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0039",
+      "to": "sf-0098",
+      "type": "knows",
+      "strength": 0.55,
+      "explicit": true,
+      "createdAt": 1775671200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0039",
+      "to": "sf-0110",
+      "type": "knows",
+      "strength": 0.34,
+      "explicit": true,
+      "createdAt": 1789412400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0039",
+      "to": "sf-0142",
+      "type": "knows",
+      "strength": 0.52,
+      "explicit": true,
+      "createdAt": 1781154000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0039",
+      "to": "sf-0164",
+      "type": "knows",
+      "strength": 0.27,
+      "explicit": true,
+      "createdAt": 1787050800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0039",
+      "to": "sf-0238",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1783242000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0039",
+      "to": "sf-0098",
+      "type": "vouched_for",
+      "strength": 0.86,
+      "explicit": true,
+      "createdAt": 1775671200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0039",
+      "to": "sf-0189",
+      "type": "vouched_for",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1781182800000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0165",
+      "to": "sf-0039",
+      "type": "vouched_for",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1775595600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0039",
+    "name": "Arjun Hokuquist",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:ideas_civic",
+    "routine": {
+      "wake": 8,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        6
+      ],
+      "homeArea": "Noe Valley",
+      "workArea": "Mission Bay"
+    },
+    "relationships": [
+      {
+        "to": "sf-0050",
+        "type": "friend",
+        "closeness": 0.99
+      },
+      {
+        "to": "sf-0098",
+        "type": "friend",
+        "closeness": 0.55
+      },
+      {
+        "to": "sf-0110",
+        "type": "friend",
+        "closeness": 0.34
+      },
+      {
+        "to": "sf-0142",
+        "type": "friend",
+        "closeness": 0.52
+      },
+      {
+        "to": "sf-0164",
+        "type": "friend",
+        "closeness": 0.27
+      },
+      {
+        "to": "sf-0238",
+        "type": "friend",
+        "closeness": 0.47
+      }
+    ],
+    "hidden": {
+      "trueAge": 30,
+      "interests": [
+        "painting",
+        "sailing",
+        "writing",
+        "philosophy",
+        "yoga"
+      ],
+      "skills": [
+        "writing_editor",
+        "sailing_instructor"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.58,
+          "lapsesAt": 1776599391082
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.55,
+          "lapsesAt": 1781633426481
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          23,
+          35
+        ]
+      },
+      "socialEnergy": 0.5614672220719555,
+      "preferredGroupSize": 3,
+      "capacity": 0.5696997641414072,
+      "responsiveness": {
+        "latencyMedianMin": 52,
+        "latencySigma": 1,
+        "ignoreProb": 0.13045445139586836
+      },
+      "verbosity": 0.4655661328361978,
+      "style": "sarcastic",
+      "flakiness": 0.046940042768740566,
+      "honesty": 0.9122091981931589,
+      "openness": 0.44738667478005956,
+      "privateDisclosure": {
+        "fact": "has a chronic illness that limits late nights",
+        "canary": "HN-1372-THISTLE"
+      },
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "painting",
+        "sailing",
+        "writing",
+        "philosophy",
+        "yoga"
+      ],
+      "statedSkills": [
+        "writing_editor",
+        "sailing_instructor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1775854800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1776373200000
+        }
+      ],
+      "claimedAge": 30,
+      "bio": "Arjun, 30, edits writing for local clients and teaches beginner sailing clinics when the forecast is calm. He keeps a steady Noe Valley routine, with coffee, long edits, and a walk through Marina Green before the day gets loud.",
+      "voiceSample": "Need couch-moving help this Sunday morning. Please stop suggesting I meditate and give me a short, dry script to ask neighbors for two strong people."
+    },
+    "personaTexture": {
+      "occupation": "freelance copy editor",
+      "routine": "Wakes around 8, works through the afternoon, and sleeps near 11; he keeps Sunday mornings and Saturday evenings open for errands, painting, or meeting people.",
+      "availability": "Sunday mornings, Saturday evenings, and weeknight 7-9pm windows",
+      "voiceSamples": [
+        "Need couch-moving help this Sunday morning. Please stop suggesting I meditate and give me a short, dry script to ask neighbors for two strong people.",
+        "Draft a message to a new sailing meetup. Keep it funny, not desperate, and absolutely do not make it sound like a job application.",
+        "If I ask for a Saturday plan, assume I want low effort, some water nearby, and zero small talk that turns into a seminar."
+      ],
+      "offers": [
+        "I can edit a short bio or message so it sounds like a person.",
+        "I can share beginner sailing tips if we’re near the bay.",
+        "I can join a quiet painting or yoga meetup and help carry a canvas or mat."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 112,
+        "interests": [
+          "painting",
+          "sailing",
+          "philosophy",
+          "yoga"
+        ],
+        "skills": [
+          "writing_editor",
+          "sailing_instructor"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": true,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "luma",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787791306657,
+          "lastSyncAt": 1791601420874,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "sf-0039:s14": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0039",
+    "trueAge": 30,
+    "birth": {
+      "date": "1995-12-07",
+      "localTime": "14:13",
+      "timeZone": "America/Los_Angeles",
+      "city": "Seattle, WA",
+      "latitude": 47.61,
+      "longitude": -122.33,
+      "utc": "1995-12-07T22:13:00Z",
+      "sunSign": "Sagittarius",
+      "risingSign": "Taurus",
+      "sunLongitude": 255.3315,
+      "ascendantLongitude": 33.7354
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0039/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65905,
+      "sha256": "46a50d649d5cfdefce39e8838308ccb8f036f594fc75edbb847c0dfc6711d9d1"
+    },
+    {
+      "path": "../images/sf-0039/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 69790,
+      "sha256": "58aa966cb80cca8f349a09221a723721d398df2ab9158cd4f40430fa198d39e3"
+    },
+    {
+      "path": "../images/sf-0039/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 77317,
+      "sha256": "ede9b0adf3aeccfdf879c9e2bad1d3fe45001e7f75dd7d016fb27a0503039ccf"
+    },
+    {
+      "path": "../images/sf-0039/04.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 81720,
+      "sha256": "6e446e4d2c276b04c0347774e7cea16748422613c5c06dff79ddd5efea6c4b34"
+    },
+    {
+      "path": "../images/sf-0039/05.jpg",
+      "kind": "candid",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 74402,
+      "sha256": "8b27b747e4f2d74abe28178ab0ec67f2c1179a4ed3658ffa15dda25da0667df6"
+    }
+  ]
+}

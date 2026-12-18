@@ -1,0 +1,730 @@
+{
+  "synthetic": true,
+  "id": "sf-0037",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0037",
+    "name": "Yaretzi Peragarde",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance",
+        "professional"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0094",
+    "joinedAt": 1789056000000,
+    "age": 33,
+    "unansweredProactive": 1,
+    "connectedSources": [
+      {
+        "source": "x",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1790865423537,
+        "lastSyncAt": 1790865423537,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Russian Hill",
+      "bio": "i cook to jazz on russian hill. i'd love to spend an evening hearing from people who work on climate projects while we figure out what to make from the scraps.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "plan a short photo route before dinner",
+          "what quick recipe uses up herbs and stock"
+        ]
+      },
+      "routine": "wakes around 8, keeps a steady work week, and usually has mon/wed evenings open for cooking, jazz, or a walk",
+      "availability": "mon/wed evenings after 7, plus short weekday breaks",
+      "contact": {
+        "phone": "+1-628-555-0186",
+        "email": "member+sf-0037@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 28,
+      "birth": {
+        "date": "1992-12-30",
+        "localTime": "10:22",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1992-12-30T18:22:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Pisces",
+        "sunLongitude": 279.3194,
+        "ascendantLongitude": 332.0767
+      },
+      "detail": {
+        "background": "Yaretzi, 33, lives near Russian Hill. Into jazz, cooking.",
+        "personality": {
+          "motivation": "I'm happiest working toward something I won't finish for a while.",
+          "firstImpression": "I tend to notice the mood of the room before I notice the names."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i like figuring things out with someone who's also learning.",
+            "facetId": "sf-0037:interview:01"
+          },
+          {
+            "question": "What part of cooking draws you in?",
+            "answer": "i especially like using what's left in the pantry to make dinner.",
+            "facetId": "sf-0037:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Russian Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0037:f00",
+      "memberId": "sf-0037",
+      "kind": "interest",
+      "value": "jazz",
+      "tags": [
+        "jazz",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1789056000000,
+      "source": "chat",
+      "observedAt": 1789056000000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0037:f01",
+      "memberId": "sf-0037",
+      "kind": "interest",
+      "value": "cooking",
+      "tags": [
+        "cooking",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1789056000000,
+      "source": "chat",
+      "observedAt": 1790080308000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0037:f02",
+      "memberId": "sf-0037",
+      "kind": "offer",
+      "value": "i can share a simple dinner i usually make",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789056000000,
+      "source": "chat",
+      "observedAt": 1791104616000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0037:f03",
+      "memberId": "sf-0037",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 27-38",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:27-38"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789056000000,
+      "source": "chat",
+      "observedAt": 1789360523999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0037:f04",
+      "memberId": "sf-0037",
+      "kind": "fact",
+      "value": "lives near Russian Hill",
+      "tags": [
+        "neighborhood",
+        "russian_hill"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789056000000,
+      "source": "chat",
+      "observedAt": 1790384832000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0037:f05",
+      "memberId": "sf-0037",
+      "kind": "availability_pattern",
+      "value": "mon/wed evenings after 7, plus short weekday breaks",
+      "tags": [
+        "evening:mon",
+        "evening:wed",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789056000000,
+      "source": "chat",
+      "observedAt": 1791409140000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0037:s06",
+      "memberId": "sf-0037",
+      "kind": "interest",
+      "value": "posts about climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.71,
+      "validFrom": 1786888001337,
+      "source": "x",
+      "observedAt": 1786888001337,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0037:interview:01",
+      "memberId": "sf-0037",
+      "kind": "trait",
+      "value": "i like figuring things out with someone who's also learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0037:interview:02",
+      "memberId": "sf-0037",
+      "kind": "interest",
+      "value": "i especially like using what's left in the pantry to make dinner.",
+      "tags": [
+        "cooking",
+        "pantry_cooking"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0037:i0",
+      "memberId": "sf-0037",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "i want to meet someone i would like to take on a few low-key dates (format: one_to_one; tags: romance)",
+      "desiredPeople": "someone easygoing for casual dates",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1791734400000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0037:i1",
+      "memberId": "sf-0037",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "i want to make a few new friends in the city through easy food or photo walks (format: small_group; tags: friends)",
+      "desiredPeople": "resident friends into food or photos",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790611200000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0037:i2",
+      "memberId": "sf-0037",
+      "objective": "meet people working in climate",
+      "category": "professional",
+      "details": "i want to meet people working in climate tech here (format: small_group; tags: climate_tech,climate_policy,climate)",
+      "desiredPeople": "climate tech folks in s.f.",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790438400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0037",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Russian Hill",
+        "Mission Bay"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0037",
+      "to": "sf-0223",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0094",
+      "to": "sf-0037",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789056000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0037",
+      "to": "sf-0060",
+      "type": "knows",
+      "strength": 0.96,
+      "explicit": true,
+      "createdAt": 1789056000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0037",
+      "to": "sf-0063",
+      "type": "knows",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1789682400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0037",
+      "to": "sf-0073",
+      "type": "knows",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1789056000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0037",
+      "to": "sf-0080",
+      "type": "knows",
+      "strength": 0.33,
+      "explicit": true,
+      "createdAt": 1789722000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0037",
+      "to": "sf-0094",
+      "type": "knows",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1789056000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0037",
+      "to": "sf-0166",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0037",
+      "to": "sf-0183",
+      "type": "knows",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1789088400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0037",
+      "to": "sf-0223",
+      "type": "knows",
+      "strength": 0.46,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0037",
+      "to": "sf-0247",
+      "type": "knows",
+      "strength": 0.46,
+      "explicit": true,
+      "createdAt": 1789056000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0037",
+      "to": "sf-0223",
+      "type": "vouched_for",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1791262800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0037",
+    "name": "Yaretzi Peragarde",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:arts",
+    "workplace": {
+      "id": "wp-sf-08",
+      "descriptor": "a 600-person independent film production company in Mission Bay"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        3
+      ],
+      "homeArea": "Russian Hill",
+      "workArea": "Mission Bay"
+    },
+    "relationships": [
+      {
+        "to": "sf-0060",
+        "type": "friend",
+        "closeness": 0.96
+      },
+      {
+        "to": "sf-0063",
+        "type": "coworker",
+        "closeness": 0.68
+      },
+      {
+        "to": "sf-0073",
+        "type": "friend",
+        "closeness": 0.66
+      },
+      {
+        "to": "sf-0080",
+        "type": "coworker",
+        "closeness": 0.33
+      },
+      {
+        "to": "sf-0094",
+        "type": "friend",
+        "closeness": 0.78
+      },
+      {
+        "to": "sf-0166",
+        "type": "coworker",
+        "closeness": 0.56
+      },
+      {
+        "to": "sf-0183",
+        "type": "friend",
+        "closeness": 0.73
+      },
+      {
+        "to": "sf-0223",
+        "type": "friend",
+        "closeness": 0.46
+      },
+      {
+        "to": "sf-0247",
+        "type": "friend",
+        "closeness": 0.46
+      }
+    ],
+    "hidden": {
+      "trueAge": 33,
+      "interests": [
+        "photography",
+        "jazz",
+        "cooking",
+        "climate_tech"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.57,
+          "lapsesAt": 1811949468478
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.96,
+          "lapsesAt": 1838472246733
+        },
+        {
+          "id": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "strength": 0.58,
+          "lapsesAt": 1838282229474
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          27,
+          38
+        ]
+      },
+      "socialEnergy": 0.5239301774932149,
+      "preferredGroupSize": 3,
+      "capacity": 0.526968084476173,
+      "responsiveness": {
+        "latencyMedianMin": 65,
+        "latencySigma": 1,
+        "ignoreProb": 0.13384403639184692
+      },
+      "verbosity": 0.29330352519935676,
+      "style": "lowercase-casual",
+      "flakiness": 0.08860682588511815,
+      "honesty": 0.9931604517740198,
+      "openness": 0.45188814673620636,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "photography",
+        "jazz",
+        "cooking",
+        "climate_tech"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1789142400000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1790611200000
+        },
+        {
+          "desireId": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "statedAt": 1790438400000
+        }
+      ],
+      "claimedAge": 33,
+      "bio": "Yaretzi is a post-production coordinator at a 600-person independent film company in Mission Bay and lives in Russian Hill. On free evenings she likes easy cooking, jazz, and scouting photo light around Lafayette Park.",
+      "voiceSample": "plan a short photo route before dinner"
+    },
+    "personaTexture": {
+      "occupation": "post-production coordinator",
+      "routine": "wakes around 8, keeps a steady work week, and usually has mon/wed evenings open for cooking, jazz, or a walk",
+      "availability": "mon/wed evenings after 7, plus short weekday breaks",
+      "voiceSamples": [
+        "plan a short photo route before dinner",
+        "what quick recipe uses up herbs and stock",
+        "find a small climate talk near me on wed"
+      ],
+      "offers": [
+        "i can share a simple dinner i usually make",
+        "i can walk a photo-friendly block with you",
+        "i can make a short jazz playlist for a trip"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 28,
+        "interests": [
+          "jazz",
+          "cooking"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1,
+          2
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "x",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1790865423537,
+          "lastSyncAt": 1790865423537,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "sf-0037:s06": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0037",
+    "trueAge": 33,
+    "birth": {
+      "date": "1992-12-30",
+      "localTime": "10:22",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1992-12-30T18:22:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Pisces",
+      "sunLongitude": 279.3194,
+      "ascendantLongitude": 332.0767
+    }
+  },
+  "dating": {
+    "memberId": "sf-0037",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "zip:94109",
+    "maxMiles": 15,
+    "goal": "unsure",
+    "free": [
+      "mon_eve",
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:27-38"
+    ],
+    "interests": [
+      "cooking"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0037/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 50960,
+      "sha256": "bfba53276196e3e525e9cc7e895d3d3ab85c01b6725972d15ffa01ed6cd35965"
+    }
+  ]
+}

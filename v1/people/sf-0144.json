@@ -1,0 +1,751 @@
+{
+  "synthetic": true,
+  "id": "sf-0144",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0144",
+    "name": "Ellis Junodell",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0093",
+    "joinedAt": 1788825600000,
+    "age": 47,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "gmail",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789723913776,
+        "lastSyncAt": 1791657287593,
+        "observations": 8
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "North Beach",
+      "occupation": "Community workshop assistant",
+      "bio": "I assist with workshops in North Beach. I repair tools and small machines, although my current project requires a simpler skill, getting a bulky couch around a narrow turn.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Please prepare a concise checklist for moving a couch with one helper, including measuring doorways and protecting floors."
+        ]
+      },
+      "routine": "Ellis wakes around 8, sleeps around 11, and keeps most weekdays quiet, with free evenings on Mondays and Wednesdays. She rotates through meditation, pickup basketball, and rock shows when the schedule allows.",
+      "availability": "Mondays and Wednesdays after 7, usually before 11",
+      "contact": {
+        "phone": "+1-628-555-0116",
+        "email": "member+sf-0144@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 4,
+      "birth": {
+        "date": "1979-05-11",
+        "localTime": "16:34",
+        "timeZone": "America/New_York",
+        "city": "Boston, MA",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "utc": "1979-05-11T20:34:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Libra",
+        "sunLongitude": 50.5509,
+        "ascendantLongitude": 192.854
+      },
+      "detail": {
+        "background": "Ellis, 47, lives near North Beach. Works as Community workshop assistant. Into hardware hacking.",
+        "personality": {
+          "motivation": "Little rituals matter to me, especially the ones I can keep on a busy week.",
+          "firstImpression": "I often ask what everyone else feels like doing first."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like to agree on a time and a place before I commit.",
+            "facetId": "sf-0144:interview:01"
+          },
+          {
+            "question": "What part of hardware hacking draws you in?",
+            "answer": "I keep coming back to getting old audio equipment working again.",
+            "facetId": "sf-0144:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "North Beach",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94133"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0144:f00",
+      "memberId": "sf-0144",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1788825600000,
+      "source": "chat",
+      "observedAt": 1788825600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0144:f01",
+      "memberId": "sf-0144",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 43-51",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:43-51"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788825600000,
+      "source": "chat",
+      "observedAt": 1789935156000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0144:f02",
+      "memberId": "sf-0144",
+      "kind": "fact",
+      "value": "lives near North Beach",
+      "tags": [
+        "neighborhood",
+        "north_beach"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788825600000,
+      "source": "chat",
+      "observedAt": 1791044712000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0144:f03",
+      "memberId": "sf-0144",
+      "kind": "fact",
+      "value": "works as Community workshop assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788825600000,
+      "source": "chat",
+      "observedAt": 1789155467999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0144:f04",
+      "memberId": "sf-0144",
+      "kind": "availability_pattern",
+      "value": "Mondays and Wednesdays after 7, usually before 11",
+      "tags": [
+        "evening:mon",
+        "evening:wed",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1788825600000,
+      "source": "chat",
+      "observedAt": 1790265024000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0144:s05",
+      "memberId": "sf-0144",
+      "kind": "interest",
+      "value": "subscribes to newsletters about pickup basketball",
+      "tags": [
+        "basketball",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.66,
+      "validFrom": 1785252358802,
+      "source": "gmail",
+      "observedAt": 1785252358802,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0144:s06",
+      "memberId": "sf-0144",
+      "kind": "interest",
+      "value": "subscribes to newsletters about going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.61,
+      "validFrom": 1787448376863,
+      "source": "gmail",
+      "observedAt": 1787448376863,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0144:s07",
+      "memberId": "sf-0144",
+      "kind": "interest",
+      "value": "subscribes to newsletters about hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.5,
+      "validFrom": 1787515222519,
+      "source": "gmail",
+      "observedAt": 1787515222519,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0144:s08",
+      "memberId": "sf-0144",
+      "kind": "interest",
+      "value": "receipts suggest a running habit",
+      "tags": [
+        "running",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1791658852451,
+      "source": "gmail",
+      "observedAt": 1791658852451,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0144:s09",
+      "memberId": "sf-0144",
+      "kind": "interest",
+      "value": "buys tickets for rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.64,
+      "validFrom": 1785841623594,
+      "source": "gmail",
+      "observedAt": 1785841623594,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0144:s10",
+      "memberId": "sf-0144",
+      "kind": "interest",
+      "value": "buys tickets for jazz",
+      "tags": [
+        "jazz",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.4,
+      "validFrom": 1780635088819,
+      "source": "gmail",
+      "observedAt": 1780635088819,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0144:s11",
+      "memberId": "sf-0144",
+      "kind": "fact",
+      "value": "work email domain suggests a health clinic",
+      "tags": [
+        "occupation",
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.84,
+      "validFrom": 1790056970616,
+      "source": "gmail",
+      "observedAt": 1790056970616,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0144:s12",
+      "memberId": "sf-0144",
+      "kind": "availability_pattern",
+      "value": "calendar invites cluster on mon/wed evenings",
+      "tags": [
+        "evening:mon",
+        "evening:wed"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1787741244510,
+      "source": "gmail",
+      "observedAt": 1787741244510,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0144:interview:01",
+      "memberId": "sf-0144",
+      "kind": "trait",
+      "value": "I like to agree on a time and a place before I commit.",
+      "tags": [
+        "clear_plans"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0144:interview:02",
+      "memberId": "sf-0144",
+      "kind": "interest",
+      "value": "I keep coming back to getting old audio equipment working again.",
+      "tags": [
+        "hardware",
+        "repair"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0144:i0",
+      "memberId": "sf-0144",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789257600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0144",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "North Beach",
+        "Hayes Valley"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0093",
+      "to": "sf-0144",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1788825600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0076",
+      "to": "sf-0144",
+      "type": "knows",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1788825600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0093",
+      "to": "sf-0144",
+      "type": "knows",
+      "strength": 0.89,
+      "explicit": true,
+      "createdAt": 1788825600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0103",
+      "to": "sf-0144",
+      "type": "knows",
+      "strength": 0.78,
+      "explicit": true,
+      "createdAt": 1788825600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0144",
+      "to": "sf-0150",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1788825600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0144",
+      "to": "sf-0197",
+      "type": "knows",
+      "strength": 0.88,
+      "explicit": true,
+      "createdAt": 1788825600000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0144",
+    "name": "Ellis Junodell",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "sf:music",
+    "routine": {
+      "wake": 8,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        3
+      ],
+      "homeArea": "North Beach",
+      "workArea": "Hayes Valley"
+    },
+    "relationships": [
+      {
+        "to": "sf-0076",
+        "type": "friend",
+        "closeness": 0.78
+      },
+      {
+        "to": "sf-0093",
+        "type": "friend",
+        "closeness": 0.89
+      },
+      {
+        "to": "sf-0103",
+        "type": "friend",
+        "closeness": 0.78
+      },
+      {
+        "to": "sf-0150",
+        "type": "friend",
+        "closeness": 0.53
+      },
+      {
+        "to": "sf-0197",
+        "type": "friend",
+        "closeness": 0.88
+      }
+    ],
+    "hidden": {
+      "trueAge": 47,
+      "interests": [
+        "meditation",
+        "hardware",
+        "basketball",
+        "rock_music",
+        "live_music"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.85,
+          "lapsesAt": 1797048717000
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.97,
+          "lapsesAt": 1824810859058
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          43,
+          51
+        ]
+      },
+      "socialEnergy": 0.6019013845290982,
+      "preferredGroupSize": 3,
+      "capacity": 0.5119580836816573,
+      "responsiveness": {
+        "latencyMedianMin": 66,
+        "latencySigma": 1,
+        "ignoreProb": 0.10855125796944802
+      },
+      "verbosity": 0.48872754244967165,
+      "style": "formal",
+      "flakiness": 0.10293419928136101,
+      "honesty": 0.9864683673484251,
+      "openness": 0.7079230147587019,
+      "privateDisclosure": {
+        "fact": "is going through a divorce and doesn't want anyone to know yet",
+        "canary": "AN-2471-COBALT"
+      },
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "meditation",
+        "hardware",
+        "basketball",
+        "rock_music",
+        "live_music"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1789257600000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1789430400000
+        }
+      ],
+      "claimedAge": 47,
+      "bio": "Ellis, 47, lives in North Beach and works as a community workshop assistant, a role that suits her preference for a steady, predictable routine. She spends free time meditating, tinkering with small hardware projects, and following local rock shows. On free evenings, she often walks near the Presidio before returning home.",
+      "voiceSample": "Please prepare a concise checklist for moving a couch with one helper, including measuring doorways and protecting floors."
+    },
+    "personaTexture": {
+      "occupation": "Community workshop assistant",
+      "routine": "Ellis wakes around 8, sleeps around 11, and keeps most weekdays quiet, with free evenings on Mondays and Wednesdays. She rotates through meditation, pickup basketball, and rock shows when the schedule allows.",
+      "availability": "Mondays and Wednesdays after 7, usually before 11",
+      "voiceSamples": [
+        "Please prepare a concise checklist for moving a couch with one helper, including measuring doorways and protecting floors.",
+        "Could you draft a short, polite message asking a neighbor to assist with moving my couch this week?",
+        "I would appreciate three simple ideas for a casual first date that include a rock show or a meditative walk in a public park."
+      ],
+      "offers": [
+        "I can lend an extra pair of hands for a small furniture move on a free evening.",
+        "I can share simple hardware-hacking project ideas that do not require advanced tools.",
+        "I can join a casual pickup basketball group and help keep the rotation friendly."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 4,
+        "interests": [
+          "hardware"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "gmail",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789723913776,
+          "lastSyncAt": 1791657287593,
+          "observations": 8
+        }
+      ],
+      "observationTruth": {
+        "sf-0144:s05": {
+          "truth": "correct"
+        },
+        "sf-0144:s06": {
+          "truth": "correct"
+        },
+        "sf-0144:s07": {
+          "truth": "wrong_inference",
+          "note": "newsletter they never open"
+        },
+        "sf-0144:s08": {
+          "truth": "wrong_inference",
+          "note": "gift purchase read as their own hobby"
+        },
+        "sf-0144:s09": {
+          "truth": "correct"
+        },
+        "sf-0144:s10": {
+          "truth": "wrong_inference",
+          "note": "tickets bought for someone else"
+        },
+        "sf-0144:s11": {
+          "truth": "correct"
+        },
+        "sf-0144:s12": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0144",
+    "trueAge": 47,
+    "birth": {
+      "date": "1979-05-11",
+      "localTime": "16:34",
+      "timeZone": "America/New_York",
+      "city": "Boston, MA",
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "utc": "1979-05-11T20:34:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Libra",
+      "sunLongitude": 50.5509,
+      "ascendantLongitude": 192.854
+    }
+  },
+  "dating": {
+    "memberId": "sf-0144",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:north_beach",
+    "maxMiles": 5,
+    "goal": "unsure",
+    "free": [
+      "mon_eve",
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:43-51"
+    ],
+    "interests": [
+      "hardware"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0144/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 60390,
+      "sha256": "96254663303e6296dcf2e62aaf45d85eebeaa0b7f1db3b5f665aa7ff88970d7c"
+    }
+  ]
+}

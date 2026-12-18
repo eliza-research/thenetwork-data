@@ -1,0 +1,521 @@
+{
+  "synthetic": true,
+  "id": "sf-0175",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0175",
+    "name": "Haruto Vasaeiro",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0093",
+    "joinedAt": 1791018000000,
+    "age": 28,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Mission Dolores",
+      "bio": "i read around mission dolores with electronic music in my headphones. i like picking one album for each book so i can find my way back into the story in a few seconds.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey, can you pick 3 low-key jazz or fiction meets for fri evening near the mission?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-415-555-0152",
+        "email": "member+sf-0175@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 8,
+      "birth": {
+        "date": "1998-02-12",
+        "localTime": "06:54",
+        "timeZone": "America/New_York",
+        "city": "Baltimore, MD",
+        "latitude": 39.29,
+        "longitude": -76.61,
+        "utc": "1998-02-12T11:54:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Aquarius",
+        "sunLongitude": 323.5655,
+        "ascendantLongitude": 319.0238
+      },
+      "detail": {
+        "background": "Haruto, 28, lives near Mission Dolores. Into reading fiction, electronic music.",
+        "personality": {
+          "motivation": "I love comparing notes with people who solved the same problem differently.",
+          "firstImpression": "I'll often come in with a slightly odd question I've been saving up."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i enjoy being a beginner alongside somebody else.",
+            "facetId": "sf-0175:interview:01"
+          },
+          {
+            "question": "What part of electronic music draws you in?",
+            "answer": "i'm curious about electronic tracks made with sounds recorded on the street.",
+            "facetId": "sf-0175:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Mission Dolores",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0175:f00",
+      "memberId": "sf-0175",
+      "kind": "interest",
+      "value": "reading fiction",
+      "tags": [
+        "books",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1791018000000,
+      "source": "chat",
+      "observedAt": 1791018000000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0175:f01",
+      "memberId": "sf-0175",
+      "kind": "interest",
+      "value": "electronic music",
+      "tags": [
+        "electronic_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.7,
+      "validFrom": 1791018000000,
+      "source": "chat",
+      "observedAt": 1791316368000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0175:f02",
+      "memberId": "sf-0175",
+      "kind": "preference",
+      "value": "Open to dating; interested in women, ages 24-36",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:age:24-36"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791018000000,
+      "source": "chat",
+      "observedAt": 1791614736000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0175:f03",
+      "memberId": "sf-0175",
+      "kind": "fact",
+      "value": "lives near Mission Dolores",
+      "tags": [
+        "neighborhood",
+        "mission_dolores"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791018000000,
+      "source": "chat",
+      "observedAt": 1791106703999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0175:interview:01",
+      "memberId": "sf-0175",
+      "kind": "trait",
+      "value": "i enjoy being a beginner alongside somebody else.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0175:interview:02",
+      "memberId": "sf-0175",
+      "kind": "interest",
+      "value": "i'm curious about electronic tracks made with sounds recorded on the street.",
+      "tags": [
+        "electronic_music",
+        "field_recordings"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0175:i0",
+      "memberId": "sf-0175",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0175",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Mission Dolores"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0093",
+      "to": "sf-0175",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791018000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0038",
+      "to": "sf-0175",
+      "type": "knows",
+      "strength": 0.32,
+      "explicit": true,
+      "createdAt": 1791018000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0093",
+      "to": "sf-0175",
+      "type": "knows",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1791018000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0131",
+      "to": "sf-0175",
+      "type": "knows",
+      "strength": 0.79,
+      "explicit": true,
+      "createdAt": 1791018000000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0175",
+    "name": "Haruto Vasaeiro",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "man",
+    "community": "sf:music",
+    "routine": {
+      "wake": 6,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "homeArea": "Mission Dolores",
+      "workArea": "Mission Dolores"
+    },
+    "relationships": [
+      {
+        "to": "sf-0038",
+        "type": "friend",
+        "closeness": 0.32
+      },
+      {
+        "to": "sf-0067",
+        "type": "ex",
+        "closeness": 0.3
+      },
+      {
+        "to": "sf-0093",
+        "type": "friend",
+        "closeness": 0.79
+      },
+      {
+        "to": "sf-0131",
+        "type": "friend",
+        "closeness": 0.79
+      }
+    ],
+    "hidden": {
+      "trueAge": 28,
+      "interests": [
+        "dogs",
+        "jazz",
+        "books",
+        "electronic_music"
+      ],
+      "skills": [
+        "piano",
+        "writing_editor"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.89,
+          "lapsesAt": 1801213201381
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.76,
+          "lapsesAt": 1799277390109
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          24,
+          36
+        ]
+      },
+      "socialEnergy": 0.19980039514885753,
+      "preferredGroupSize": 2,
+      "capacity": 0.5756747696371485,
+      "responsiveness": {
+        "latencyMedianMin": 161,
+        "latencySigma": 1,
+        "ignoreProb": 0.21852326435472957
+      },
+      "verbosity": 0.4849384102664207,
+      "style": "lowercase-casual",
+      "flakiness": 0.10142588011338835,
+      "honesty": 0.955712335545104,
+      "openness": 0.33454351827715545,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "dogs",
+        "jazz",
+        "books",
+        "electronic_music"
+      ],
+      "statedSkills": [
+        "piano",
+        "writing_editor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791795600000
+        }
+      ],
+      "claimedAge": 28,
+      "bio": "Haruto is a 28-year-old copy editor who lives near Dolores Park and likes quiet mornings with his laptop and piano. He spends free time walking dogs, reading fiction, and listening to jazz or electronic music on short strolls through the Mission.",
+      "voiceSample": "hey, can you pick 3 low-key jazz or fiction meets for fri evening near the mission?"
+    },
+    "personaTexture": {
+      "occupation": "freelance copy editor",
+      "routine": "he usually wakes around 6am, works in quiet blocks, and aims to be asleep by 12am. his open evenings are sun, mon, wed, and fri, often near dolores park or in his small apartment.",
+      "availability": "sun, mon, wed, fri after 7",
+      "voiceSamples": [
+        "hey, can you pick 3 low-key jazz or fiction meets for fri evening near the mission?",
+        "remind me to ask sun 7pm if someone wants a small walk by dolores park",
+        "can you tighten this intro into 2 friendly sentences without sounding too formal?"
+      ],
+      "offers": [
+        "i can edit a short profile or message for someone",
+        "i can play piano at a tiny in-person meetup",
+        "i can walk a dog with someone nearby on a quiet evening"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 8,
+        "interests": [
+          "books",
+          "electronic_music"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0175",
+    "trueAge": 28,
+    "birth": {
+      "date": "1998-02-12",
+      "localTime": "06:54",
+      "timeZone": "America/New_York",
+      "city": "Baltimore, MD",
+      "latitude": 39.29,
+      "longitude": -76.61,
+      "utc": "1998-02-12T11:54:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Aquarius",
+      "sunLongitude": 323.5655,
+      "ascendantLongitude": 319.0238
+    }
+  },
+  "dating": {
+    "memberId": "sf-0175",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:mission_dolores",
+    "maxMiles": 15,
+    "goal": "casual",
+    "free": [
+      "tue_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:age:24-36"
+    ],
+    "interests": [
+      "electronic_music"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/sf-0175/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 49512,
+      "sha256": "f59618a3457879142ec01703ded311f370ceb198f9834393614ed3e659c8f084"
+    },
+    {
+      "path": "../images/sf-0175/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67487,
+      "sha256": "8f376a8869f6c15b82b53d6bd18c4de96e14819856d61eeb312c1bf0ab0adb7a"
+    },
+    {
+      "path": "../images/sf-0175/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 91202,
+      "sha256": "f4fe03dd0d863dbf1a6265ef14466cfc95705bcf145891303d65ad4b2a1e6f3b"
+    }
+  ]
+}

@@ -1,0 +1,688 @@
+{
+  "synthetic": true,
+  "id": "ny-0098",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0098",
+    "name": "Chidi Zelcroft",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0045",
+    "joinedAt": 1791723600000,
+    "age": 33,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "partiful",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791740616590,
+        "lastSyncAt": 1791635472664,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Red Hook",
+      "borough": "Brooklyn",
+      "occupation": "board game cafe shift lead",
+      "bio": "I supervise a board game café in Red Hook. Pickleball is my escape from explaining rules to people who assure me they've read the rules. I still bring spare paddles.",
+      "bioSource": "member",
+      "voice": {
+        "style": "sarcastic",
+        "samples": [
+          "If you can’t find a pickleball open court before my shift ends, I’m legally required to yell at the couch.",
+          "Suggest a Friday night date spot near Red Hook that isn’t a wine bar. I’ll be impressed. Don’t make it cringe."
+        ]
+      },
+      "routine": "He wakes around 6am, works a cafe shift most days, and protects Sunday, Monday, and Friday evenings for pickleball, walks, or reading. He aims to sleep by midnight unless the book is mid-climax.",
+      "availability": "Sunday, Monday, and Friday evenings",
+      "contact": {
+        "phone": "+1-718-555-0122",
+        "email": "member+ny-0098@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 18,
+      "birth": {
+        "date": "1993-04-08",
+        "localTime": "03:24",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1993-04-08T07:24:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Aquarius",
+        "sunLongitude": 18.4715,
+        "ascendantLongitude": 303.6724
+      },
+      "detail": {
+        "background": "Chidi, 33, lives near Red Hook. Works as board game cafe shift lead. Into pickleball.",
+        "personality": {
+          "motivation": "I like being the first to try something, even if I look silly.",
+          "firstImpression": "My first contribution is usually an idea for doing things a little differently."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like having a regular time on the calendar.",
+            "facetId": "ny-0098:interview:01"
+          },
+          {
+            "question": "What part of pickleball draws you in?",
+            "answer": "Lately I've been into casual doubles pickleball where teams rotate.",
+            "facetId": "ny-0098:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Red Hook",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11231"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0098:f00",
+      "memberId": "ny-0098",
+      "kind": "interest",
+      "value": "pickleball",
+      "tags": [
+        "pickleball",
+        "sports"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1791723600000,
+      "source": "chat",
+      "observedAt": 1791723600000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0098:f01",
+      "memberId": "ny-0098",
+      "kind": "offer",
+      "value": "I can be a casual pickleball practice partner",
+      "tags": [
+        "pickleball"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791723600000,
+      "source": "chat",
+      "observedAt": 1791760896000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0098:f02",
+      "memberId": "ny-0098",
+      "kind": "preference",
+      "value": "Open to dating; interested in women, ages 28-42",
+      "tags": [
+        "romance:is:man",
+        "romance:seeks:woman",
+        "romance:age:28-42"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791723600000,
+      "source": "chat",
+      "observedAt": 1791798192000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0098:f03",
+      "memberId": "ny-0098",
+      "kind": "fact",
+      "value": "lives near Red Hook",
+      "tags": [
+        "neighborhood",
+        "red_hook"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791723600000,
+      "source": "chat",
+      "observedAt": 1791734687999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0098:f04",
+      "memberId": "ny-0098",
+      "kind": "fact",
+      "value": "works as board game cafe shift lead",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791723600000,
+      "source": "chat",
+      "observedAt": 1791771984000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0098:f05",
+      "memberId": "ny-0098",
+      "kind": "availability_pattern",
+      "value": "Sunday, Monday, and Friday evenings",
+      "tags": [
+        "evening:sun",
+        "evening:mon",
+        "evening:fri",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791723600000,
+      "source": "chat",
+      "observedAt": 1791809280000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0098:interview:01",
+      "memberId": "ny-0098",
+      "kind": "trait",
+      "value": "I like having a regular time on the calendar.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0098:interview:02",
+      "memberId": "ny-0098",
+      "kind": "interest",
+      "value": "Lately I've been into casual doubles pickleball where teams rotate.",
+      "tags": [
+        "pickleball",
+        "doubles"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0098:i0",
+      "memberId": "ny-0098",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I want to meet someone I can start with a low-pressure coffee and turn into a real date. (format: one_to_one; tags: romance)",
+      "desiredPeople": "easygoing person who likes casual date outings",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1791820800000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0098:i1",
+      "memberId": "ny-0098",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need help carrying and moving a couch in my Red Hook place by Friday night. (format: small_group; tags: moving_help)",
+      "desiredPeople": "reliable person who can help with furniture moving",
+      "horizonDays": 60,
+      "status": "paused",
+      "createdAt": 1791820800000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0098:i2",
+      "memberId": "ny-0098",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to make a few new friends in the city, ideally for a weekend dog walk or relaxed hike. (format: small_group; tags: friends)",
+      "desiredPeople": "low-key local friends into dogs, books, or sports",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0098",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Red Hook",
+        "Riverdale"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0045",
+      "to": "ny-0098",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791723600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0034",
+      "to": "ny-0098",
+      "type": "knows",
+      "strength": 0.66,
+      "explicit": true,
+      "createdAt": 1791723600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0044",
+      "to": "ny-0098",
+      "type": "knows",
+      "strength": 0.38,
+      "explicit": true,
+      "createdAt": 1791723600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0089",
+      "to": "ny-0098",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1791723600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0093",
+      "to": "ny-0098",
+      "type": "knows",
+      "strength": 0.31,
+      "explicit": true,
+      "createdAt": 1791723600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0098",
+      "to": "ny-0233",
+      "type": "knows",
+      "strength": 0.45,
+      "explicit": true,
+      "createdAt": 1791723600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0045",
+      "to": "ny-0098",
+      "type": "vouched_for",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1791723600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0098",
+    "name": "Chidi Zelcroft",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "nyc:sports_games",
+    "workplace": {
+      "id": "wp-nyc-24",
+      "descriptor": "a 20-person board game cafe in Riverdale"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        5
+      ],
+      "homeArea": "Red Hook",
+      "workArea": "Riverdale"
+    },
+    "relationships": [
+      {
+        "to": "ny-0034",
+        "type": "coworker",
+        "closeness": 0.66
+      },
+      {
+        "to": "ny-0044",
+        "type": "coworker",
+        "closeness": 0.38
+      },
+      {
+        "to": "ny-0089",
+        "type": "coworker",
+        "closeness": 0.49
+      },
+      {
+        "to": "ny-0093",
+        "type": "coworker",
+        "closeness": 0.31
+      },
+      {
+        "to": "ny-0233",
+        "type": "coworker",
+        "closeness": 0.45
+      }
+    ],
+    "hidden": {
+      "trueAge": 33,
+      "interests": [
+        "pickleball",
+        "dogs",
+        "books",
+        "tennis",
+        "rock_music",
+        "hiking"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.82,
+          "lapsesAt": 1840284950590
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.68,
+          "lapsesAt": 1791921760476
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1803005070149
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          28,
+          42
+        ]
+      },
+      "socialEnergy": 0.7561119399624912,
+      "preferredGroupSize": 4,
+      "capacity": 0.7977253027033673,
+      "responsiveness": {
+        "latencyMedianMin": 33,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.0796418201933953
+      },
+      "verbosity": 0.47723498487663407,
+      "style": "sarcastic",
+      "flakiness": 0.08319640180644476,
+      "honesty": 0.9653271955787204,
+      "openness": 0.689937256220044,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "pickleball",
+        "dogs",
+        "books",
+        "tennis",
+        "rock_music",
+        "hiking"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 33,
+      "bio": "Chidi, 33, is a recent Red Hook arrival who works as a shift lead at a 20-person board game cafe in Riverdale. He fills evenings with pickleball, dog people, and paperback thrillers, and he’s still learning which routes feel least confusing. He’s dry, a little sarcastic, and easy to talk to if you mention dogs.",
+      "voiceSample": "If you can’t find a pickleball open court before my shift ends, I’m legally required to yell at the couch."
+    },
+    "personaTexture": {
+      "occupation": "board game cafe shift lead",
+      "routine": "He wakes around 6am, works a cafe shift most days, and protects Sunday, Monday, and Friday evenings for pickleball, walks, or reading. He aims to sleep by midnight unless the book is mid-climax.",
+      "availability": "Sunday, Monday, and Friday evenings",
+      "voiceSamples": [
+        "If you can’t find a pickleball open court before my shift ends, I’m legally required to yell at the couch.",
+        "Suggest a Friday night date spot near Red Hook that isn’t a wine bar. I’ll be impressed. Don’t make it cringe.",
+        "Give me one decent fiction recommendation and one dog-friendly park route. I’m not built for choices, apparently."
+      ],
+      "offers": [
+        "I can be a casual pickleball practice partner",
+        "I can help carry a couch or two if you need extra hands",
+        "I can suggest a dog-friendly park walk route"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 18,
+        "interests": [
+          "pickleball"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1,
+          2
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "partiful",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791740616590,
+          "lastSyncAt": 1791635472664,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0098",
+    "trueAge": 33,
+    "birth": {
+      "date": "1993-04-08",
+      "localTime": "03:24",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1993-04-08T07:24:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Aquarius",
+      "sunLongitude": 18.4715,
+      "ascendantLongitude": 303.6724
+    }
+  },
+  "dating": {
+    "memberId": "ny-0098",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:red_hook",
+    "maxMiles": 12,
+    "goal": "long_term",
+    "free": [
+      "fri_eve",
+      "mon_eve",
+      "sun_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:man",
+      "romance:seeks:woman",
+      "romance:age:28-42"
+    ],
+    "interests": [
+      "pickleball"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0098/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 61728,
+      "sha256": "a4ece57b4373fd52407f355c33a18724e694e8833b4cb0ae7fb9ea6a8cf8177b"
+    },
+    {
+      "path": "../images/ny-0098/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 94004,
+      "sha256": "bea7e8d679d723a12fb3b69c9bf522815ca7a53c25a67cfbad98105e4baaff97"
+    },
+    {
+      "path": "../images/ny-0098/03.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 67747,
+      "sha256": "96a3d2e2c962b0c967860aaff4ac6d459f8c2271f889d9aa49124ad54ef8564a"
+    },
+    {
+      "path": "../images/ny-0098/04.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59099,
+      "sha256": "fc6d0686745add8b852894915d918ed63d4f4b2358f7376b95404820dfeb8f85"
+    },
+    {
+      "path": "../images/ny-0098/05.jpg",
+      "kind": "candid",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 74475,
+      "sha256": "be05b2e62f02cded9e2f8056650cb81410fd66ef424261e3f4b70d71906a0b0d"
+    }
+  ]
+}

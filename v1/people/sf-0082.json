@@ -1,0 +1,282 @@
+{
+  "synthetic": true,
+  "id": "sf-0082",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0082",
+    "name": "Anders Quinmere",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "hobby",
+        "growth"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one"
+      ],
+      "maxTravelMinutes": 15,
+      "onlyWhenAsked": true
+    },
+    "invitedBy": "sf-0014",
+    "joinedAt": 1790992800000,
+    "age": 16,
+    "unansweredProactive": 1,
+    "segment": "minor",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Nob Hill",
+      "bio": "I'm sixteen on Nob Hill and I make elaborate study schedules that take almost as long as the homework. I actually do like the part where I get to color everything in.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-628-555-0170",
+        "email": "member+sf-0082@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 3,
+      "birth": {
+        "date": "2010-07-18",
+        "localTime": "00:11",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "2010-07-18T07:11:00Z",
+        "sunSign": "Cancer",
+        "risingSign": "Aries",
+        "sunLongitude": 115.5711,
+        "ascendantLongitude": 18.361
+      },
+      "detail": {
+        "background": "Anders, 16, in San Francisco. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "It takes me a while to feel at home, so I look out for the new person.",
+          "firstImpression": "I'll usually get things started with a suggestion."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Nob Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0082:f00",
+      "memberId": "sf-0082",
+      "kind": "preference",
+      "value": "Under 18: single-player only (no introductions, groups or events with other members)",
+      "tags": [
+        "single_player",
+        "minor"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 1,
+      "validFrom": 1790992800000,
+      "source": "chat",
+      "observedAt": 1790992800000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0082",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Nob Hill"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0014",
+      "to": "sf-0082",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790992800000,
+      "relation": "invite"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0082",
+    "name": "Anders Quinmere",
+    "homeCity": "sf",
+    "segment": "minor",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "sf:sports_games",
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          7.5,
+          15.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1
+      ],
+      "homeArea": "Nob Hill",
+      "workArea": "Nob Hill"
+    },
+    "relationships": [],
+    "hidden": {
+      "trueAge": 16,
+      "interests": [
+        "film",
+        "writing",
+        "tennis",
+        "hardware"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "strength": 0.77,
+          "lapsesAt": 1827174037399
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          16,
+          16
+        ]
+      },
+      "socialEnergy": 0.6416437210650981,
+      "preferredGroupSize": 4,
+      "capacity": 0.7536718118501108,
+      "responsiveness": {
+        "latencyMedianMin": 46,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.056029840980197046
+      },
+      "verbosity": 0.45918248873038675,
+      "style": "chatty",
+      "flakiness": 0.12141365172362796,
+      "honesty": 0.910764489416033,
+      "openness": 0.27129263159936867,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "film",
+        "writing",
+        "tennis",
+        "hardware"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "statedAt": 1791338400000
+        }
+      ],
+      "claimedAge": 16,
+      "bio": "Anders is a 16-year-old 11th grader who lives in Nob Hill and attends a public high school. He keeps a notebook full of film one-liners, practices tennis on a public rec court, and likes to take apart old electronics to see how they work.",
+      "voiceSample": "hey can you help me build a tiny writing group i can do by myself, like weekly prompts, a 100-word rule, and a way to edit my old notes?"
+    },
+    "personaTexture": {
+      "occupation": "11th grader",
+      "routine": "He wakes around 6am and aims to be asleep by 10pm. His most open time is Sunday and Monday evenings, when he can write, do tennis drills, or tinker with hardware.",
+      "availability": "Sunday and Monday evenings, usually after 7",
+      "voiceSamples": [
+        "hey can you help me build a tiny writing group i can do by myself, like weekly prompts, a 100-word rule, and a way to edit my old notes?",
+        "i want a tennis plan for mondays that doesnt need a partner, maybe footwork drills and shadow rallies i can do in a public park?",
+        "also can you make a beginner hardware hacking sheet for a broken midi controller? i want to open it safely and not lose the little screws"
+      ],
+      "offers": [
+        "keeping a film quote and soundtrack notebook",
+        "carefully disassembling and reassembling old keyboards"
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 3,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0082",
+    "trueAge": 16,
+    "birth": {
+      "date": "2010-07-18",
+      "localTime": "00:11",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "2010-07-18T07:11:00Z",
+      "sunSign": "Cancer",
+      "risingSign": "Aries",
+      "sunLongitude": 115.5711,
+      "ascendantLongitude": 18.361
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0082/01.jpg",
+      "kind": "illustration",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 73359,
+      "sha256": "2532b58d163261b6ff20d84dfd3452c865d39b5459b0ba3e6f755efed0eb8ce7"
+    }
+  ]
+}

@@ -1,0 +1,931 @@
+{
+  "synthetic": true,
+  "id": "ny-0224",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0224",
+    "name": "Dalia Dalamba",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "romance",
+        "professional",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0090",
+    "joinedAt": 1777640400000,
+    "age": 35,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1782669303620,
+        "lastSyncAt": 1782669303620,
+        "observations": 4
+      },
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1784821910367,
+        "lastSyncAt": 1791691110942,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Greenpoint",
+      "borough": "Brooklyn",
+      "occupation": "climate program assistant",
+      "bio": "I help run a climate program in Greenpoint 🌱 I love coffee, jazz and hearing what happened to a project six months after everyone packed up the launch banners.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": [
+          "hey!! 🙌 need couch-moving help in Greenpoint this weekend, can u find 2 people? 🛋️",
+          "could u plan a low-key coffee + walk date idea by the park? ☕️🌳 keep it simple",
+          "any climate-tech folks i could chat with on a Sunday evening stroll? 🌍✨"
+        ]
+      },
+      "contact": {
+        "phone": "+1-917-555-0142",
+        "email": "member+ny-0224@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 116,
+      "birth": {
+        "date": "1991-03-06",
+        "localTime": "14:13",
+        "timeZone": "America/Chicago",
+        "city": "Chicago, IL",
+        "latitude": 41.88,
+        "longitude": -87.63,
+        "utc": "1991-03-06T20:13:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Leo",
+        "sunLongitude": 345.7512,
+        "ascendantLongitude": 125.2552
+      },
+      "detail": {
+        "background": "Dalia (she/her), 35, is a settled Greenpoint resident who keeps a calm, steady routine. She works as a climate program assistant and enjoys natural wine, jazz, specialty coffee, and low-key board-game evenings near Brooklyn Bridge Park.",
+        "personality": {
+          "motivation": "I make up stories to go with things I see from the window.",
+          "firstImpression": "I can be a little theatrical when I'm trying to make someone laugh."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like having a regular time on the calendar.",
+            "facetId": "ny-0224:interview:01"
+          },
+          {
+            "question": "What part of board games draws you in?",
+            "answer": "Lately I've been into cooperative board games we can learn in a practice round.",
+            "facetId": "ny-0224:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Greenpoint",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11222"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0224:f00",
+      "memberId": "ny-0224",
+      "kind": "interest",
+      "value": "climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1777640400000,
+      "source": "chat",
+      "observedAt": 1777640400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0224:f01",
+      "memberId": "ny-0224",
+      "kind": "interest",
+      "value": "jazz",
+      "tags": [
+        "jazz",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.84,
+      "validFrom": 1777640400000,
+      "source": "chat",
+      "observedAt": 1782888480000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0224:f02",
+      "memberId": "ny-0224",
+      "kind": "interest",
+      "value": "natural wine",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.83,
+      "validFrom": 1777640400000,
+      "source": "chat",
+      "observedAt": 1788136560000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0224:f03",
+      "memberId": "ny-0224",
+      "kind": "interest",
+      "value": "specialty coffee",
+      "tags": [
+        "coffee",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1777640400000,
+      "source": "chat",
+      "observedAt": 1779200639999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0224:f04",
+      "memberId": "ny-0224",
+      "kind": "interest",
+      "value": "board games",
+      "tags": [
+        "board_games",
+        "play"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1777640400000,
+      "source": "chat",
+      "observedAt": 1784448720000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0224:f05",
+      "memberId": "ny-0224",
+      "kind": "offer",
+      "value": "I can help host a cozy board-game night 🎲",
+      "tags": [
+        "board_games",
+        "hosting",
+        "host"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777640400000,
+      "source": "chat",
+      "observedAt": 1789696800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0224:f06",
+      "memberId": "ny-0224",
+      "kind": "offer",
+      "value": "I can share easy climate-tech chat topics for a casual walk 🌿",
+      "tags": [
+        "climate_tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777640400000,
+      "source": "chat",
+      "observedAt": 1780760879999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0224:f07",
+      "memberId": "ny-0224",
+      "kind": "offer",
+      "value": "I can be a friendly listener over natural wine and a record 🎷",
+      "tags": [
+        "wine"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777640400000,
+      "source": "chat",
+      "observedAt": 1786008959999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0224:f08",
+      "memberId": "ny-0224",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 31-40",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:31-40"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777640400000,
+      "source": "chat",
+      "observedAt": 1791257040000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0224:f09",
+      "memberId": "ny-0224",
+      "kind": "fact",
+      "value": "lives near Greenpoint",
+      "tags": [
+        "neighborhood",
+        "greenpoint"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777640400000,
+      "source": "chat",
+      "observedAt": 1782321120000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0224:f10",
+      "memberId": "ny-0224",
+      "kind": "fact",
+      "value": "works as climate program assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1777640400000,
+      "source": "chat",
+      "observedAt": 1787569200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0224:s11",
+      "memberId": "ny-0224",
+      "kind": "interest",
+      "value": "posts photos of natural wine",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1780435320835,
+      "source": "instagram",
+      "observedAt": 1780435320835,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0224:s12",
+      "memberId": "ny-0224",
+      "kind": "interest",
+      "value": "posts photos of specialty coffee",
+      "tags": [
+        "coffee",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1774538791345,
+      "source": "instagram",
+      "observedAt": 1774538791345,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0224:s13",
+      "memberId": "ny-0224",
+      "kind": "fact",
+      "value": "often posts from around Greenpoint",
+      "tags": [
+        "place",
+        "greenpoint"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1768532790251,
+      "source": "instagram",
+      "observedAt": 1768532790251,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0224:s14",
+      "memberId": "ny-0224",
+      "kind": "trait",
+      "value": "desk setups and conference badges",
+      "tags": [
+        "aesthetic",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.81,
+      "validFrom": 1782254085707,
+      "source": "instagram",
+      "observedAt": 1782254085707,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0224:s15",
+      "memberId": "ny-0224",
+      "kind": "availability_pattern",
+      "value": "calendar usually free sun/fri evenings",
+      "tags": [
+        "evening:sun",
+        "evening:fri"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.75,
+      "validFrom": 1789695267839,
+      "source": "google_calendar",
+      "observedAt": 1789695267839,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0224:interview:01",
+      "memberId": "ny-0224",
+      "kind": "trait",
+      "value": "I like having a regular time on the calendar.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0224:interview:02",
+      "memberId": "ny-0224",
+      "kind": "interest",
+      "value": "Lately I've been into cooperative board games we can learn in a practice round.",
+      "tags": [
+        "board_games",
+        "cooperative_games"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0224:i0",
+      "memberId": "ny-0224",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need help moving a couch in my apartment this weekend 🛋️ (format: small_group; tags: moving_help)",
+      "desiredPeople": "someone with a dolly and steady hands",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1780232400000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0224:i1",
+      "memberId": "ny-0224",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I'd like to meet someone to date over coffee and a short walk. (format: one_to_one; tags: romance)",
+      "desiredPeople": "a friendly person who likes coffee and easy conversation",
+      "horizonDays": 90,
+      "status": "closed",
+      "createdAt": 1781787600000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0224:i2",
+      "memberId": "ny-0224",
+      "objective": "meet people working in climate",
+      "category": "professional",
+      "details": "I want to connect with people working in climate tech for low-pressure conversations. (format: small_group; tags: climate_tech,climate_policy,climate)",
+      "desiredPeople": "people in climate tech who are open to casual park chats",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790600400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0224",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Greenpoint",
+        "Flatiron"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0090",
+      "to": "ny-0224",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777640400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0224",
+      "to": "ny-0111",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789927200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0224",
+      "to": "ny-0231",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790834400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0224",
+      "to": "ny-0247",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790956800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0090",
+      "to": "ny-0224",
+      "type": "knows",
+      "strength": 0.98,
+      "explicit": true,
+      "createdAt": 1777640400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0111",
+      "to": "ny-0224",
+      "type": "knows",
+      "strength": 0.81,
+      "explicit": true,
+      "createdAt": 1789927200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0211",
+      "to": "ny-0224",
+      "type": "knows",
+      "strength": 0.28,
+      "explicit": true,
+      "createdAt": 1777640400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0221",
+      "to": "ny-0224",
+      "type": "knows",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1778342400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0224",
+      "to": "ny-0231",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1790834400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0224",
+      "to": "ny-0231",
+      "type": "vouched_for",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1790834400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0224",
+    "name": "Dalia Dalamba",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "woman",
+    "community": "nyc:food",
+    "routine": {
+      "wake": 9,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        5
+      ],
+      "homeArea": "Greenpoint",
+      "workArea": "Flatiron"
+    },
+    "relationships": [
+      {
+        "to": "ny-0090",
+        "type": "friend",
+        "closeness": 0.98
+      },
+      {
+        "to": "ny-0111",
+        "type": "friend",
+        "closeness": 0.81
+      },
+      {
+        "to": "ny-0211",
+        "type": "friend",
+        "closeness": 0.28
+      },
+      {
+        "to": "ny-0221",
+        "type": "friend",
+        "closeness": 0.75
+      },
+      {
+        "to": "ny-0231",
+        "type": "friend",
+        "closeness": 0.61
+      }
+    ],
+    "hidden": {
+      "trueAge": 35,
+      "interests": [
+        "climate_tech",
+        "jazz",
+        "wine",
+        "coffee",
+        "board_games"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.74,
+          "lapsesAt": 1781522120121
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.69,
+          "lapsesAt": 1782480463281
+        },
+        {
+          "id": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "strength": 0.91,
+          "lapsesAt": 1837689972840
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          31,
+          40
+        ]
+      },
+      "socialEnergy": 0.44266653784805887,
+      "preferredGroupSize": 3,
+      "capacity": 0.48502649420959437,
+      "responsiveness": {
+        "latencyMedianMin": 45,
+        "latencySigma": 1,
+        "ignoreProb": 0.13904205972946265
+      },
+      "verbosity": 0.5660898417308926,
+      "style": "emoji-heavy",
+      "flakiness": 0.06260984623700934,
+      "honesty": 0.9521791858016513,
+      "openness": 0.3114704605584441,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "climate_tech",
+        "jazz",
+        "wine",
+        "coffee",
+        "board_games"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1777640400000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1779195600000
+        },
+        {
+          "desireId": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "statedAt": 1777640400000
+        }
+      ],
+      "claimedAge": 35,
+      "bio": "Dalia (she/her), 35, is a settled Greenpoint resident who keeps a calm, steady routine. She works as a climate program assistant and enjoys natural wine, jazz, specialty coffee, and low-key board-game evenings near Brooklyn Bridge Park.",
+      "voiceSample": "hey!! 🙌 need couch-moving help in Greenpoint this weekend, can u find 2 people? 🛋️"
+    },
+    "personaTexture": {
+      "occupation": "climate program assistant",
+      "routine": "She wakes around 9am and sleeps around midnight, with Sunday, Monday, and Friday evenings kept mostly free. Her week usually has a coffee stop, a bit of jazz, and a board-game night before bed.",
+      "availability": "Sunday, Monday, and Friday evenings",
+      "voiceSamples": [
+        "hey!! 🙌 need couch-moving help in Greenpoint this weekend, can u find 2 people? 🛋️",
+        "could u plan a low-key coffee + walk date idea by the park? ☕️🌳 keep it simple",
+        "any climate-tech folks i could chat with on a Sunday evening stroll? 🌍✨"
+      ],
+      "offers": [
+        "I can help host a cozy board-game night 🎲",
+        "I can share easy climate-tech chat topics for a casual walk 🌿",
+        "I can be a friendly listener over natural wine and a record 🎷"
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 116,
+        "interests": [
+          "climate_tech",
+          "jazz",
+          "wine",
+          "coffee",
+          "board_games"
+        ],
+        "skills": [],
+        "intents": [
+          0,
+          1,
+          2
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1782669303620,
+          "lastSyncAt": 1782669303620,
+          "observations": 4
+        },
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1784821910367,
+          "lastSyncAt": 1791691110942,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "ny-0224:s11": {
+          "truth": "correct"
+        },
+        "ny-0224:s12": {
+          "truth": "correct"
+        },
+        "ny-0224:s13": {
+          "truth": "correct"
+        },
+        "ny-0224:s14": {
+          "truth": "correct"
+        },
+        "ny-0224:s15": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0224",
+    "trueAge": 35,
+    "birth": {
+      "date": "1991-03-06",
+      "localTime": "14:13",
+      "timeZone": "America/Chicago",
+      "city": "Chicago, IL",
+      "latitude": 41.88,
+      "longitude": -87.63,
+      "utc": "1991-03-06T20:13:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Leo",
+      "sunLongitude": 345.7512,
+      "ascendantLongitude": 125.2552
+    }
+  },
+  "dating": {
+    "memberId": "ny-0224",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:greenpoint",
+    "maxMiles": 5,
+    "goal": "long_term",
+    "free": [
+      "mon_eve",
+      "tue_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:31-40"
+    ],
+    "interests": [
+      "board_games",
+      "climate_tech",
+      "coffee",
+      "jazz",
+      "wine"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0224/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 58374,
+      "sha256": "f1457836556cfa75cbaf893d89e4b01262bdeddbcd843683c0aac9cb790085e1"
+    },
+    {
+      "path": "../images/ny-0224/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 66271,
+      "sha256": "739764fd0fe94583eda5075429e9d1da077dcb5283ae6795299b2778662d2b06"
+    },
+    {
+      "path": "../images/ny-0224/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 87902,
+      "sha256": "d3394c5aa1b94eca7eb0eda66804bd638cf53696b2b5fca082a0d78a0d932c51"
+    },
+    {
+      "path": "../images/ny-0224/04.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68087,
+      "sha256": "eb75dabae718eee0a7ab6f4b7b3dc9992733e082c64aabde4fd08c3d04107ee5"
+    }
+  ]
+}

@@ -1,0 +1,715 @@
+{
+  "synthetic": true,
+  "id": "ny-0015",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0015",
+    "name": "Leilani Harski",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0151",
+    "joinedAt": 1785682800000,
+    "age": 55,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787902061921,
+        "lastSyncAt": 1791806651437,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Flatbush",
+      "borough": "Brooklyn",
+      "occupation": "Elementary school music teacher",
+      "bio": "I teach music to elementary school students in Flatbush. I have been watching films a second time with my eyes closed for a few minutes to study the score.",
+      "bioSource": "member",
+      "voice": {
+        "style": "formal",
+        "samples": [
+          "Please suggest two quiet introductions this week."
+        ]
+      },
+      "routine": "She wakes around 6 a.m., works during the school day, and keeps Monday, Tuesday, Wednesday, and Friday evenings after 7 open. She sleeps around 12 a.m.",
+      "availability": "Mon, Tue, Wed, and Fri after 7 p.m.",
+      "contact": {
+        "phone": "+1-646-555-0171",
+        "email": "member+ny-0015@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 5,
+      "birth": {
+        "date": "1971-06-15",
+        "localTime": "13:14",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1971-06-15T17:14:00Z",
+        "sunSign": "Gemini",
+        "risingSign": "Virgo",
+        "sunLongitude": 83.9435,
+        "ascendantLongitude": 178.2699
+      },
+      "detail": {
+        "background": "Leilani, 55, lives near Flatbush. Works as Elementary school music teacher. Into film and cinema.",
+        "personality": {
+          "motivation": "I love bringing a question from one part of my life into another.",
+          "firstImpression": "I usually ask how things work before I join in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "It helps to try something new with another person who's still learning.",
+            "facetId": "ny-0015:interview:01"
+          },
+          {
+            "question": "What part of film and cinema draws you in?",
+            "answer": "I especially like films that tell a whole second story through their sound design.",
+            "facetId": "ny-0015:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Flatbush",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11203"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0015:f00",
+      "memberId": "ny-0015",
+      "kind": "interest",
+      "value": "film and cinema",
+      "tags": [
+        "film",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1785682800000,
+      "source": "chat",
+      "observedAt": 1785682800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0015:f01",
+      "memberId": "ny-0015",
+      "kind": "skill",
+      "value": "plays drums",
+      "tags": [
+        "drums",
+        "rock_music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785682800000,
+      "source": "chat",
+      "observedAt": 1787955192000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0015:f02",
+      "memberId": "ny-0015",
+      "kind": "fact",
+      "value": "lives near Flatbush",
+      "tags": [
+        "neighborhood",
+        "flatbush"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785682800000,
+      "source": "chat",
+      "observedAt": 1790227584000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0015:f03",
+      "memberId": "ny-0015",
+      "kind": "fact",
+      "value": "works as Elementary school music teacher",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785682800000,
+      "source": "chat",
+      "observedAt": 1786358375999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0015:f04",
+      "memberId": "ny-0015",
+      "kind": "availability_pattern",
+      "value": "Mon, Tue, Wed, and Fri after 7 p.m.",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:wed",
+        "evening:fri",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785682800000,
+      "source": "chat",
+      "observedAt": 1788630768000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0015:f05",
+      "memberId": "ny-0015",
+      "kind": "fact",
+      "value": "is grieving a parent who died this spring (ref XK-7663-LANTERN)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785682800000,
+      "source": "chat",
+      "observedAt": 1790903160000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0015:s06",
+      "memberId": "ny-0015",
+      "kind": "availability_pattern",
+      "value": "calendar usually free mon/tue/wed evenings",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:wed"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.68,
+      "validFrom": 1789110866638,
+      "source": "google_calendar",
+      "observedAt": 1789110866638,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0015:s07",
+      "memberId": "ny-0015",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:6"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.81,
+      "validFrom": 1785469853708,
+      "source": "google_calendar",
+      "observedAt": 1785469853708,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0015:interview:01",
+      "memberId": "ny-0015",
+      "kind": "trait",
+      "value": "It helps to try something new with another person who's still learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0015:interview:02",
+      "memberId": "ny-0015",
+      "kind": "interest",
+      "value": "I especially like films that tell a whole second story through their sound design.",
+      "tags": [
+        "film",
+        "film_sound"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0015:i0",
+      "memberId": "ny-0015",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789484400000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0015",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Flatbush",
+        "Flushing"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0015",
+      "to": "ny-0122",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791410400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0151",
+      "to": "ny-0015",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785682800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0005",
+      "to": "ny-0015",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1786582800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0009",
+      "to": "ny-0015",
+      "type": "knows",
+      "strength": 0.62,
+      "explicit": true,
+      "createdAt": 1785682800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0015",
+      "to": "ny-0018",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1785682800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0015",
+      "to": "ny-0122",
+      "type": "knows",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1791410400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0015",
+      "to": "ny-0142",
+      "type": "knows",
+      "strength": 0.46,
+      "explicit": true,
+      "createdAt": 1785682800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0015",
+      "to": "ny-0151",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1785682800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0015",
+      "to": "ny-0160",
+      "type": "knows",
+      "strength": 0.39,
+      "explicit": true,
+      "createdAt": 1786874400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0015",
+      "to": "ny-0180",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1785682800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0005",
+      "to": "ny-0015",
+      "type": "vouched_for",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1787274000000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0015",
+      "to": "ny-0122",
+      "type": "vouched_for",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1791410400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0151",
+      "to": "ny-0015",
+      "type": "vouched_for",
+      "strength": 0.82,
+      "explicit": true,
+      "createdAt": 1785682800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0015",
+    "name": "Leilani Harski",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "nyc:arts",
+    "workplace": {
+      "id": "wp-nyc-19",
+      "descriptor": "a 600-person public elementary school in Flushing"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 0,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "homeArea": "Flatbush",
+      "workArea": "Flushing"
+    },
+    "relationships": [
+      {
+        "to": "ny-0005",
+        "type": "friend",
+        "closeness": 0.74
+      },
+      {
+        "to": "ny-0009",
+        "type": "coworker",
+        "closeness": 0.62
+      },
+      {
+        "to": "ny-0018",
+        "type": "coworker",
+        "closeness": 0.64
+      },
+      {
+        "to": "ny-0122",
+        "type": "friend",
+        "closeness": 0.82
+      },
+      {
+        "to": "ny-0142",
+        "type": "coworker",
+        "closeness": 0.46
+      },
+      {
+        "to": "ny-0151",
+        "type": "friend",
+        "closeness": 0.91
+      },
+      {
+        "to": "ny-0160",
+        "type": "coworker",
+        "closeness": 0.39
+      },
+      {
+        "to": "ny-0180",
+        "type": "coworker",
+        "closeness": 0.57
+      }
+    ],
+    "hidden": {
+      "trueAge": 55,
+      "interests": [
+        "film",
+        "rock_music",
+        "board_games",
+        "theater",
+        "parenting"
+      ],
+      "skills": [
+        "drums"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.76,
+          "lapsesAt": 1811605167959
+        },
+        {
+          "id": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "strength": 0.54,
+          "lapsesAt": 1787220263202
+        }
+      ],
+      "boundaries": [
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman",
+          "man",
+          "nonbinary"
+        ],
+        "ageRange": [
+          47,
+          62
+        ]
+      },
+      "socialEnergy": 0.3797644205313326,
+      "preferredGroupSize": 2,
+      "capacity": 0.3771265804254747,
+      "responsiveness": {
+        "latencyMedianMin": 157,
+        "latencySigma": 1,
+        "ignoreProb": 0.13896096533399588
+      },
+      "verbosity": 0.12886931135806048,
+      "style": "formal",
+      "flakiness": 0.06133082342569238,
+      "honesty": 0.8601446284446865,
+      "openness": 0.4143560681665652,
+      "privateDisclosure": {
+        "fact": "is grieving a parent who died this spring",
+        "canary": "XK-7663-LANTERN"
+      },
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "film",
+        "rock_music",
+        "board_games",
+        "theater",
+        "parenting"
+      ],
+      "statedSkills": [
+        "drums"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1786892400000
+        },
+        {
+          "desireId": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "statedAt": 1786287600000
+        }
+      ],
+      "claimedAge": 55,
+      "bio": "Leilani, 55, works as a music teacher at a public elementary school in Flushing and lives in Flatbush, Brooklyn. She prefers one-on-one coffee chats or small board-game evenings near Prospect Park. She values quiet parenting talk, film, rock, and theater.",
+      "voiceSample": "Please suggest two quiet introductions this week."
+    },
+    "personaTexture": {
+      "occupation": "Elementary school music teacher",
+      "routine": "She wakes around 6 a.m., works during the school day, and keeps Monday, Tuesday, Wednesday, and Friday evenings after 7 open. She sleeps around 12 a.m.",
+      "availability": "Mon, Tue, Wed, and Fri after 7 p.m.",
+      "voiceSamples": [
+        "Please suggest two quiet introductions this week.",
+        "Please find a small rock rehearsal for Friday.",
+        "Please set a 7 p.m. reminder for film chat."
+      ],
+      "offers": [
+        "I can help organize a quiet board-game evening.",
+        "I can suggest a small film-club format.",
+        "I can keep a four-person group schedule simple."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 5,
+        "interests": [
+          "film"
+        ],
+        "skills": [
+          "drums"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": true,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787902061921,
+          "lastSyncAt": 1791806651437,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "ny-0015:s06": {
+          "truth": "correct"
+        },
+        "ny-0015:s07": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0015",
+    "trueAge": 55,
+    "birth": {
+      "date": "1971-06-15",
+      "localTime": "13:14",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1971-06-15T17:14:00Z",
+      "sunSign": "Gemini",
+      "risingSign": "Virgo",
+      "sunLongitude": 83.9435,
+      "ascendantLongitude": 178.2699
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0015/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 65173,
+      "sha256": "fb17e5220a978c20f7a8e49c1e236eea8237d3c638ffc2547b46d3194af07fd2"
+    }
+  ]
+}

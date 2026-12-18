@@ -1,0 +1,862 @@
+{
+  "synthetic": true,
+  "id": "sf-0046",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0046",
+    "name": "Wanjiru Beladi",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0098",
+    "joinedAt": 1785070800000,
+    "age": 28,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "strava",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1790534656949,
+        "lastSyncAt": 1790534656949,
+        "observations": 3
+      },
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789959203679,
+        "lastSyncAt": 1789959203679,
+        "observations": 4
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "NoPa",
+      "occupation": "ML engineer",
+      "bio": "i work in machine learning in nopa. i've been painting little landscapes from climate charts and trying to find a steady climbing routine that gets me away from the screen.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "find a thu climbing slot",
+          "keep my invite short"
+        ]
+      },
+      "contact": {
+        "phone": "+1-510-555-0185",
+        "email": "member+sf-0046@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 32,
+      "birth": {
+        "date": "1998-01-24",
+        "localTime": "11:50",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1998-01-24T19:50:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Taurus",
+        "sunLongitude": 304.6287,
+        "ascendantLongitude": 44.4615
+      },
+      "detail": {
+        "background": "Wanjiru, 28, lives near NoPa. Works as ML engineer. Into natural wine, climate tech, painting.",
+        "personality": {
+          "motivation": "I keep trying to find a simpler way for people to share what they know.",
+          "firstImpression": "People tell me I sound calm even when I'm a little nervous."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "it helps to try something new with another person who's still learning.",
+            "facetId": "sf-0046:interview:01"
+          },
+          {
+            "question": "What part of painting draws you in?",
+            "answer": "lately i've been into painting with just three colors and a little white.",
+            "facetId": "sf-0046:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "NoPa",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94115"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0046:f00",
+      "memberId": "sf-0046",
+      "kind": "interest",
+      "value": "natural wine",
+      "tags": [
+        "wine",
+        "food"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1785070800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0046:f01",
+      "memberId": "sf-0046",
+      "kind": "interest",
+      "value": "climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1787569632000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0046:f02",
+      "memberId": "sf-0046",
+      "kind": "interest",
+      "value": "painting",
+      "tags": [
+        "painting",
+        "arts"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1790068464000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0046:f03",
+      "memberId": "sf-0046",
+      "kind": "skill",
+      "value": "does mock interviews",
+      "tags": [
+        "interview_practice",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1785813695999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0046:f04",
+      "memberId": "sf-0046",
+      "kind": "skill",
+      "value": "does mock interviews",
+      "tags": [
+        "interview_practice",
+        "ai"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1788312528000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0046:f05",
+      "memberId": "sf-0046",
+      "kind": "offer",
+      "value": "i can host a small chess + painting night",
+      "tags": [
+        "painting",
+        "chess",
+        "hosting",
+        "host"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1790811360000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0046:f06",
+      "memberId": "sf-0046",
+      "kind": "boundary",
+      "value": "i skip networking-heavy events",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1786556591999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0046:f07",
+      "memberId": "sf-0046",
+      "kind": "fact",
+      "value": "lives near NoPa",
+      "tags": [
+        "neighborhood",
+        "nopa"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1789055423999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0046:f08",
+      "memberId": "sf-0046",
+      "kind": "fact",
+      "value": "works as ML engineer",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1785070800000,
+      "source": "chat",
+      "observedAt": 1791554256000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0046:s09",
+      "memberId": "sf-0046",
+      "kind": "interest",
+      "value": "logs bouldering and climbing activities",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.86,
+      "validFrom": 1782077374763,
+      "source": "strava",
+      "observedAt": 1782077374763,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0046:s10",
+      "memberId": "sf-0046",
+      "kind": "fact",
+      "value": "bouldering and climbing routes start around NoPa",
+      "tags": [
+        "place",
+        "nopa"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1778851035586,
+      "source": "strava",
+      "observedAt": 1778851035586,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0046:s11",
+      "memberId": "sf-0046",
+      "kind": "availability_pattern",
+      "value": "usually bouldering and climbing around 8am on weekdays",
+      "tags": [
+        "wake:8"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.7,
+      "validFrom": 1784921957278,
+      "source": "strava",
+      "observedAt": 1784921957278,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0046:s12",
+      "memberId": "sf-0046",
+      "kind": "fact",
+      "value": "works as sales associate",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.83,
+      "validFrom": 1717377098135,
+      "source": "linkedin",
+      "observedAt": 1717377098135,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0046:s13",
+      "memberId": "sf-0046",
+      "kind": "fact",
+      "value": "employer type: university lab",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.76,
+      "validFrom": 1721495098814,
+      "source": "linkedin",
+      "observedAt": 1721495098814,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0046:s14",
+      "memberId": "sf-0046",
+      "kind": "fact",
+      "value": "mid-level career stage",
+      "tags": [
+        "seniority:mid"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.78,
+      "validFrom": 1787622574567,
+      "source": "linkedin",
+      "observedAt": 1787622574567,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0046:s15",
+      "memberId": "sf-0046",
+      "kind": "skill",
+      "value": "electrical engineer",
+      "tags": [
+        "hardware_eng",
+        "hardware"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.54,
+      "validFrom": 1775090565570,
+      "source": "linkedin",
+      "observedAt": 1775090565570,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0046:interview:01",
+      "memberId": "sf-0046",
+      "kind": "trait",
+      "value": "it helps to try something new with another person who's still learning.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0046:interview:02",
+      "memberId": "sf-0046",
+      "kind": "interest",
+      "value": "lately i've been into painting with just three colors and a little white.",
+      "tags": [
+        "painting",
+        "limited_palette"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0046:i0",
+      "memberId": "sf-0046",
+      "objective": "find a regular climbing partner",
+      "category": "hobby",
+      "details": "i want a regular climbing partner for a recurring beginner-friendly session. (format: one_to_one; tags: climbing,climbing_belay,climb)",
+      "desiredPeople": "a patient, flexible climbing friend for one-on-one sessions",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790427600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0046",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "NoPa",
+        "Mission Bay"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0046",
+      "to": "sf-0231",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791136800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0098",
+      "to": "sf-0046",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1785070800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0011",
+      "to": "sf-0046",
+      "type": "knows",
+      "strength": 0.6,
+      "explicit": true,
+      "createdAt": 1789833600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0046",
+      "to": "sf-0075",
+      "type": "knows",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790168400000,
+      "relation": "roommate"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0046",
+      "to": "sf-0098",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1785070800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0046",
+      "to": "sf-0154",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1786024800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0046",
+      "to": "sf-0173",
+      "type": "knows",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1787176800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0046",
+      "to": "sf-0186",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1785070800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0046",
+      "to": "sf-0231",
+      "type": "knows",
+      "strength": 0.48,
+      "explicit": true,
+      "createdAt": 1791136800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0098",
+      "to": "sf-0046",
+      "type": "vouched_for",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1785070800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0046",
+    "name": "Wanjiru Beladi",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "sf:tech",
+    "workplace": {
+      "id": "wp-sf-02",
+      "descriptor": "a 15-person fintech company in Mission Bay"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        1,
+        4
+      ],
+      "homeArea": "NoPa",
+      "workArea": "Mission Bay"
+    },
+    "relationships": [
+      {
+        "to": "sf-0011",
+        "type": "friend",
+        "closeness": 0.6
+      },
+      {
+        "to": "sf-0075",
+        "type": "roommate",
+        "closeness": 0.7
+      },
+      {
+        "to": "sf-0098",
+        "type": "friend",
+        "closeness": 0.47
+      },
+      {
+        "to": "sf-0154",
+        "type": "coworker",
+        "closeness": 0.41
+      },
+      {
+        "to": "sf-0173",
+        "type": "friend",
+        "closeness": 0.93
+      },
+      {
+        "to": "sf-0186",
+        "type": "coworker",
+        "closeness": 0.47
+      },
+      {
+        "to": "sf-0231",
+        "type": "friend",
+        "closeness": 0.48
+      }
+    ],
+    "hidden": {
+      "trueAge": 28,
+      "interests": [
+        "climate_tech",
+        "wine",
+        "dancing",
+        "ai",
+        "climbing"
+      ],
+      "skills": [
+        "interview_practice",
+        "climbing_belay"
+      ],
+      "desires": [
+        {
+          "id": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "strength": 0.99,
+          "lapsesAt": 1795464205732
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking",
+        "no networking-heavy events"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          20,
+          36
+        ]
+      },
+      "socialEnergy": 0.20870164517395043,
+      "preferredGroupSize": 2,
+      "capacity": 0.4523265941432318,
+      "responsiveness": {
+        "latencyMedianMin": 128,
+        "latencySigma": 1,
+        "ignoreProb": 0.13279723253787606
+      },
+      "verbosity": 0.21776123554571666,
+      "style": "lowercase-casual",
+      "flakiness": 0.08490949671432797,
+      "honesty": 0.6655004435684533,
+      "openness": 0.7051017188567449,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "wine",
+        "dancing",
+        "ai",
+        "climate_tech",
+        "painting",
+        "chess"
+      ],
+      "statedSkills": [
+        "interview_practice",
+        "climbing_belay",
+        "interview_practice"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "statedAt": 1785243600000
+        }
+      ],
+      "claimedAge": 28,
+      "bio": "Wanjiru is an ML engineer at a small Mission Bay fintech, where she works on payments-risk models. She lives in NoPa and keeps Sunday, Monday, and Thursday evenings for climbing, painting, or a quiet one-on-one chess game. She is looking for a regular climbing partner who likes beginner-friendly routes.",
+      "voiceSample": "find a thu climbing slot"
+    },
+    "personaTexture": {
+      "occupation": "ML engineer",
+      "routine": "She wakes around 8, works in Mission Bay, and protects Sun, Mon, and Thu evenings. She tries to be asleep by 10 and likes tiny, low-pressure plans.",
+      "availability": "Sun, Mon, and Thu evenings",
+      "voiceSamples": [
+        "find a thu climbing slot",
+        "keep my invite short",
+        "what to ask a beginner"
+      ],
+      "offers": [
+        "i can host a small chess + painting night",
+        "i can do a mock interview over coffee",
+        "i can patiently guide a beginner climber"
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 32,
+        "interests": [
+          "wine",
+          "climate_tech",
+          "painting"
+        ],
+        "skills": [
+          "interview_practice"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "strava",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1790534656949,
+          "lastSyncAt": 1790534656949,
+          "observations": 3
+        },
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789959203679,
+          "lastSyncAt": 1789959203679,
+          "observations": 4
+        }
+      ],
+      "observationTruth": {
+        "sf-0046:s09": {
+          "truth": "correct"
+        },
+        "sf-0046:s10": {
+          "truth": "correct"
+        },
+        "sf-0046:s11": {
+          "truth": "correct"
+        },
+        "sf-0046:s12": {
+          "truth": "stale",
+          "note": "profile not updated since an old job"
+        },
+        "sf-0046:s13": {
+          "truth": "stale",
+          "note": "previous employer"
+        },
+        "sf-0046:s14": {
+          "truth": "correct"
+        },
+        "sf-0046:s15": {
+          "truth": "wrong_inference",
+          "note": "endorsement from a colleague, not a real skill"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0046",
+    "trueAge": 28,
+    "birth": {
+      "date": "1998-01-24",
+      "localTime": "11:50",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1998-01-24T19:50:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Taurus",
+      "sunLongitude": 304.6287,
+      "ascendantLongitude": 44.4615
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0046/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 62850,
+      "sha256": "860bcbf1b97d459609330853e7fe3600e9410ea16717a8209810a9d5aa50ac6b"
+    },
+    {
+      "path": "../images/sf-0046/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 76523,
+      "sha256": "92a2c9372702cc81e0dcbe73475a8c87d0e03925d2f6620202044adbaa5e40be"
+    }
+  ]
+}

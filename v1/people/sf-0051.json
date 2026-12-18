@@ -1,0 +1,896 @@
+{
+  "synthetic": true,
+  "id": "sf-0051",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0051",
+    "name": "Chiara Dunesco",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "professional"
+      ],
+      "quietHours": [
+        1,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0017",
+    "joinedAt": 1775710800000,
+    "age": 31,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1783263736759,
+        "lastSyncAt": 1791701777395,
+        "observations": 2
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Russian Hill",
+      "bio": "I leave Russian Hill with a rock playlist and come home from hikes with questions about the trees. I'd love to hear how people working in climate measure recovery after a dry year.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "Could you help me make a quick plan for getting a couch moved without turning it into a whole production?",
+          "I’m trying to meet a few more people around here—maybe tennis, a walk, or a low-key rock show? Help me make that sound casual."
+        ]
+      },
+      "contact": {
+        "phone": "+1-415-555-0102",
+        "email": "member+sf-0051@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 19,
+      "birth": {
+        "date": "1995-02-25",
+        "localTime": "07:34",
+        "timeZone": "America/New_York",
+        "city": "Baltimore, MD",
+        "latitude": 39.29,
+        "longitude": -76.61,
+        "utc": "1995-02-25T12:34:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Pisces",
+        "sunLongitude": 336.4303,
+        "ascendantLongitude": 354.5877
+      },
+      "detail": {
+        "background": "Chiara, 31, lives near Russian Hill. Into tennis, hiking, rock music.",
+        "personality": {
+          "motivation": "A certain sound can bring a whole day back to me.",
+          "firstImpression": "I'm a bit of a daydreamer until someone starts telling a story."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I prefer a little time to listen before I tell my own story.",
+            "facetId": "sf-0051:interview:01"
+          },
+          {
+            "question": "What part of tennis draws you in?",
+            "answer": "I'm curious about long tennis rallies where nobody keeps score.",
+            "facetId": "sf-0051:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Russian Hill",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94109"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0051:f00",
+      "memberId": "sf-0051",
+      "kind": "interest",
+      "value": "tennis",
+      "tags": [
+        "tennis",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.95,
+      "validFrom": 1775710800000,
+      "source": "chat",
+      "observedAt": 1775710800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0051:f01",
+      "memberId": "sf-0051",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1775710800000,
+      "source": "chat",
+      "observedAt": 1781672832000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0051:f02",
+      "memberId": "sf-0051",
+      "kind": "interest",
+      "value": "rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1775710800000,
+      "source": "chat",
+      "observedAt": 1787634864000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0051:f03",
+      "memberId": "sf-0051",
+      "kind": "interest",
+      "value": "climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1775710800000,
+      "source": "chat",
+      "observedAt": 1777483295999,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0051:f04",
+      "memberId": "sf-0051",
+      "kind": "skill",
+      "value": "sings",
+      "tags": [
+        "vocals",
+        "rock_music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775710800000,
+      "source": "chat",
+      "observedAt": 1783445328000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0051:f05",
+      "memberId": "sf-0051",
+      "kind": "skill",
+      "value": "plays drums",
+      "tags": [
+        "drums",
+        "rock_music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775710800000,
+      "source": "chat",
+      "observedAt": 1789407360000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0051:f06",
+      "memberId": "sf-0051",
+      "kind": "offer",
+      "value": "I’m happy to join you for a tennis hit.",
+      "tags": [
+        "tennis"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775710800000,
+      "source": "chat",
+      "observedAt": 1779255791999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0051:f07",
+      "memberId": "sf-0051",
+      "kind": "preference",
+      "value": "Not interested in crypto pitches",
+      "tags": [
+        "dealbreaker:crypto"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775710800000,
+      "source": "chat",
+      "observedAt": 1785217823999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0051:f08",
+      "memberId": "sf-0051",
+      "kind": "fact",
+      "value": "lives near Russian Hill",
+      "tags": [
+        "neighborhood",
+        "russian_hill"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1775710800000,
+      "source": "chat",
+      "observedAt": 1791179856000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0051:s09",
+      "memberId": "sf-0051",
+      "kind": "availability_pattern",
+      "value": "calendar usually free sun/tue/wed/thu evenings",
+      "tags": [
+        "evening:sun",
+        "evening:tue",
+        "evening:wed",
+        "evening:thu"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1780770467986,
+      "source": "google_calendar",
+      "observedAt": 1780770467986,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0051:s10",
+      "memberId": "sf-0051",
+      "kind": "fact",
+      "value": "weekday calendar is blocked roughly 9:30am-5:30pm",
+      "tags": [
+        "routine",
+        "wake:9"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.59,
+      "validFrom": 1789311224484,
+      "source": "google_calendar",
+      "observedAt": 1789311224484,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0051:interview:01",
+      "memberId": "sf-0051",
+      "kind": "trait",
+      "value": "I prefer a little time to listen before I tell my own story.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0051:interview:02",
+      "memberId": "sf-0051",
+      "kind": "interest",
+      "value": "I'm curious about long tennis rallies where nobody keeps score.",
+      "tags": [
+        "tennis",
+        "rallies"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0051:i0",
+      "memberId": "sf-0051",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I’d love a couple of people to help me move a couch. (format: small_group; tags: moving_help)",
+      "desiredPeople": "Nearby people who are up for lending a hand with a couch",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1776747600000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0051:i1",
+      "memberId": "sf-0051",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to make a few new friends in San Francisco for walks, tennis, or live music. (format: small_group; tags: friends)",
+      "desiredPeople": "Friendly locals who enjoy tennis, hikes, or rock music",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789362000000
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0051:i2",
+      "memberId": "sf-0051",
+      "objective": "meet people working in climate",
+      "category": "professional",
+      "details": "I’d like to meet people working in climate, especially folks exploring practical tech ideas. (format: small_group; tags: climate_tech,climate_policy,climate)",
+      "desiredPeople": "People building or exploring climate-tech ideas",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790139600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0051",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Russian Hill",
+        "Financial District"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0017",
+      "to": "sf-0051",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1775710800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0051",
+      "to": "ny-0079",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1777190400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0051",
+      "to": "sf-0122",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789869600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0051",
+      "to": "sf-0123",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1781877600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0051",
+      "to": "sf-0130",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790283600000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0051",
+      "to": "sf-0186",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783040400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0138",
+      "to": "sf-0051",
+      "type": "knows",
+      "strength": 0.3,
+      "explicit": true,
+      "createdAt": 1782367200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0172",
+      "to": "sf-0051",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1781287200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0017",
+      "to": "sf-0051",
+      "type": "knows",
+      "strength": 0.98,
+      "explicit": true,
+      "createdAt": 1775710800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0024",
+      "to": "sf-0051",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1789340400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0051",
+      "to": "sf-0085",
+      "type": "knows",
+      "strength": 0.34,
+      "explicit": true,
+      "createdAt": 1789495200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0051",
+      "to": "sf-0122",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1789869600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0051",
+      "to": "sf-0130",
+      "type": "knows",
+      "strength": 0.8,
+      "explicit": true,
+      "createdAt": 1790283600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0051",
+      "to": "sf-0186",
+      "type": "knows",
+      "strength": 0.72,
+      "explicit": true,
+      "createdAt": 1783040400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0051",
+      "to": "ny-0079",
+      "type": "vouched_for",
+      "strength": 0.87,
+      "explicit": true,
+      "createdAt": 1777190400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0051",
+      "to": "sf-0122",
+      "type": "vouched_for",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1789869600000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0051",
+      "to": "sf-0130",
+      "type": "vouched_for",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1790283600000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0051",
+    "name": "Chiara Dunesco",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "woman",
+    "community": "sf:tech",
+    "workplace": {
+      "id": "wp-x-01",
+      "descriptor": "a 300-person fintech company with offices in Financial District (SF) and Long Island City (NYC)"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "homeArea": "Russian Hill",
+      "workArea": "Financial District"
+    },
+    "relationships": [
+      {
+        "to": "ny-0138",
+        "type": "coworker",
+        "closeness": 0.3
+      },
+      {
+        "to": "ny-0172",
+        "type": "friend",
+        "closeness": 0.56
+      },
+      {
+        "to": "sf-0017",
+        "type": "friend",
+        "closeness": 0.98
+      },
+      {
+        "to": "sf-0024",
+        "type": "coworker",
+        "closeness": 0.74
+      },
+      {
+        "to": "sf-0085",
+        "type": "coworker",
+        "closeness": 0.34
+      },
+      {
+        "to": "sf-0122",
+        "type": "friend",
+        "closeness": 0.49
+      },
+      {
+        "to": "sf-0130",
+        "type": "friend",
+        "closeness": 0.8
+      },
+      {
+        "to": "sf-0186",
+        "type": "friend",
+        "closeness": 0.72
+      }
+    ],
+    "hidden": {
+      "trueAge": 31,
+      "interests": [
+        "parenting",
+        "tennis",
+        "hiking",
+        "photography",
+        "rock_music",
+        "climate_tech"
+      ],
+      "skills": [
+        "vocals",
+        "drums"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.91,
+          "lapsesAt": 1778469540171
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.89,
+          "lapsesAt": 1832045120236
+        },
+        {
+          "id": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "strength": 0.9,
+          "lapsesAt": 1790624497954
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          23,
+          36
+        ]
+      },
+      "socialEnergy": 0.49466247255991735,
+      "preferredGroupSize": 3,
+      "capacity": 0.3337658556223925,
+      "responsiveness": {
+        "latencyMedianMin": 40,
+        "latencySigma": 1,
+        "ignoreProb": 0.12659386324337238
+      },
+      "verbosity": 0.4214085636284891,
+      "style": "chatty",
+      "flakiness": 0.06432193474234774,
+      "honesty": 0.8747059709508903,
+      "openness": 0.21344559999311374,
+      "trips": [
+        {
+          "city": "nyc",
+          "fromDay": 17,
+          "toDay": 24
+        }
+      ],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "parenting",
+        "tennis",
+        "hiking",
+        "photography",
+        "rock_music",
+        "climate_tech"
+      ],
+      "statedSkills": [
+        "vocals",
+        "drums"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1776747600000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1776402000000
+        },
+        {
+          "desireId": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "statedAt": 1777179600000
+        }
+      ],
+      "claimedAge": 31,
+      "bio": "Chiara Dunesco, 31, lives in Russian Hill and splits her time between San Francisco and New York, where her 300-person fintech company has offices in the Financial District and Long Island City. She’s into tennis, hiking, rock music, and photography—often stopping to frame a shot on a hill walk—and likes swapping practical ideas about parenting and climate tech.",
+      "voiceSample": "Could you help me make a quick plan for getting a couch moved without turning it into a whole production?"
+    },
+    "personaTexture": {
+      "occupation": "Product operations lead",
+      "routine": "She usually wakes around 9am and winds down around 1am, fitting in work, tennis, or a hike when she can. Her evenings are generally free on Sunday, Tuesday, Wednesday, and Thursday.",
+      "availability": "Sunday, Tuesday, Wednesday, and Thursday evenings",
+      "voiceSamples": [
+        "Could you help me make a quick plan for getting a couch moved without turning it into a whole production?",
+        "I’m trying to meet a few more people around here—maybe tennis, a walk, or a low-key rock show? Help me make that sound casual.",
+        "I’ll be in NYC for eight days in about 17 days. Can you help me think of a couple of climate-tech folks or events to look for?"
+      ],
+      "offers": [
+        "I’m happy to join you for a tennis hit.",
+        "I can recommend a scenic San Francisco walk and bring my camera along.",
+        "I’d be glad to trade notes on climate tech or parenting."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 19,
+        "interests": [
+          "tennis",
+          "hiking",
+          "rock_music",
+          "climate_tech"
+        ],
+        "skills": [
+          "vocals",
+          "drums"
+        ],
+        "intents": [
+          0,
+          1,
+          2
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1783263736759,
+          "lastSyncAt": 1791701777395,
+          "observations": 2
+        }
+      ],
+      "observationTruth": {
+        "sf-0051:s09": {
+          "truth": "correct"
+        },
+        "sf-0051:s10": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0051",
+    "trueAge": 31,
+    "birth": {
+      "date": "1995-02-25",
+      "localTime": "07:34",
+      "timeZone": "America/New_York",
+      "city": "Baltimore, MD",
+      "latitude": 39.29,
+      "longitude": -76.61,
+      "utc": "1995-02-25T12:34:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Pisces",
+      "sunLongitude": 336.4303,
+      "ascendantLongitude": 354.5877
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0051/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 56409,
+      "sha256": "df96828bed72b3b4463902c5d736ee618d8f250254731eedf436e81fd0ae0cbe"
+    },
+    {
+      "path": "../images/sf-0051/02.jpg",
+      "kind": "candid",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 86692,
+      "sha256": "e3bfc9abe51948d67915a37b97cf8972a5e5f2d127cbc3df07204b0d17e29291"
+    },
+    {
+      "path": "../images/sf-0051/03.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 80475,
+      "sha256": "3fc111fe1878ff452d766056bee684c0fd289116d8dfbdf2b4fc305cf0e41c00"
+    },
+    {
+      "path": "../images/sf-0051/04.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 63837,
+      "sha256": "d09ba848d3d9479dcacf51a719f82144fecad6a15b3770cf83e6e613bd372eea"
+    },
+    {
+      "path": "../images/sf-0051/05.jpg",
+      "kind": "candid",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 76669,
+      "sha256": "6ab8900063662dc3cbbb6fe91e6694a5f2281824384cbb2b3e8566665192324a"
+    }
+  ]
+}

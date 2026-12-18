@@ -1,0 +1,725 @@
+{
+  "synthetic": true,
+  "id": "ny-0184",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0184",
+    "name": "Emery Nkogarde",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth",
+        "professional"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0003",
+    "joinedAt": 1789700400000,
+    "age": 41,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "x",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1790547372021,
+        "lastSyncAt": 1790547372021,
+        "observations": 0
+      },
+      {
+        "source": "partiful",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1791227053699,
+        "lastSyncAt": 1791771462777,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "St. George",
+      "borough": "Staten Island",
+      "bio": "I hike when I can and write about the dogs I pass in St. George. I'm trying to finish a story where the dog knows something the narrator has completely missed.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "can you make this group invite sound less corporate? i want small writing circle, sun/tue night, no pitching",
+          "i need a good senior-AI question for an informal chat—make it about scaling inference without turning it into a job interview"
+        ]
+      },
+      "secondaryCity": "sf",
+      "contact": {
+        "phone": "+1-917-555-0165",
+        "email": "member+ny-0184@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 19,
+      "birth": {
+        "date": "1984-11-02",
+        "localTime": "21:18",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1984-11-03T02:18:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Cancer",
+        "sunLongitude": 220.8532,
+        "ascendantLongitude": 111.366
+      },
+      "detail": {
+        "background": "Emery, 41, lives near St. George. Into dogs, writing, hiking.",
+        "personality": {
+          "motivation": "I like getting past the easy answer, even on a tiny question.",
+          "firstImpression": "I tend to offer someone a seat before I do anything else."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I enjoy being a beginner alongside somebody else.",
+            "facetId": "ny-0184:interview:01"
+          },
+          {
+            "question": "What part of hiking draws you in?",
+            "answer": "I especially like short day hikes where there's time to stop and identify trees.",
+            "facetId": "ny-0184:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Staten Island",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "St. George",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10301"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0184:f00",
+      "memberId": "ny-0184",
+      "kind": "interest",
+      "value": "dogs",
+      "tags": [
+        "dogs",
+        "family"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.86,
+      "validFrom": 1789700400000,
+      "source": "chat",
+      "observedAt": 1789700400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0184:f01",
+      "memberId": "ny-0184",
+      "kind": "interest",
+      "value": "writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.85,
+      "validFrom": 1789700400000,
+      "source": "chat",
+      "observedAt": 1790486280000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0184:f02",
+      "memberId": "ny-0184",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1789700400000,
+      "source": "chat",
+      "observedAt": 1791272160000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0184:f03",
+      "memberId": "ny-0184",
+      "kind": "interest",
+      "value": "AI and machine learning",
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1789700400000,
+      "source": "chat",
+      "observedAt": 1789934039999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0184:f04",
+      "memberId": "ny-0184",
+      "kind": "skill",
+      "value": "edits writing",
+      "tags": [
+        "writing_editor",
+        "writing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789700400000,
+      "source": "chat",
+      "observedAt": 1790719920000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0184:f05",
+      "memberId": "ny-0184",
+      "kind": "offer",
+      "value": "I can edit a draft and send structured notes by text.",
+      "tags": [
+        "writing_editor"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789700400000,
+      "source": "chat",
+      "observedAt": 1791505800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0184:f06",
+      "memberId": "ny-0184",
+      "kind": "boundary",
+      "value": "I don't want romantic setups unless someone asks me directly about it.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789700400000,
+      "source": "chat",
+      "observedAt": 1790167679999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0184:f07",
+      "memberId": "ny-0184",
+      "kind": "fact",
+      "value": "lives near St. George",
+      "tags": [
+        "neighborhood",
+        "st_george"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1789700400000,
+      "source": "chat",
+      "observedAt": 1790953559999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0184:s08",
+      "memberId": "ny-0184",
+      "kind": "interest",
+      "value": "went to 1 cooking event via Partiful this year",
+      "tags": [
+        "cooking",
+        "food",
+        "events"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.5,
+      "validFrom": 1788638200266,
+      "source": "partiful",
+      "observedAt": 1788638200266,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0184:interview:01",
+      "memberId": "ny-0184",
+      "kind": "trait",
+      "value": "I enjoy being a beginner alongside somebody else.",
+      "tags": [
+        "learning_together"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0184:interview:02",
+      "memberId": "ny-0184",
+      "kind": "interest",
+      "value": "I especially like short day hikes where there's time to stop and identify trees.",
+      "tags": [
+        "hiking",
+        "day_hikes"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0184:i0",
+      "memberId": "ny-0184",
+      "objective": "join a writing group",
+      "category": "growth",
+      "details": "I'd like to join a small writing group that meets on a Sunday or Tuesday evening and focuses on sharing drafts, not crowdwork or networking. (format: small_group; tags: writing,writing_editor,writing)",
+      "desiredPeople": "a small circle of writers who give direct, useful feedback",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790737200000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0184:i1",
+      "memberId": "ny-0184",
+      "objective": "get advice from someone senior in AI",
+      "category": "professional",
+      "details": "I'm hoping to get informal advice from someone senior in AI who can talk through production model infrastructure over text. (format: one_to_one; tags: ai,ml_engineering,interview_practice)",
+      "desiredPeople": "a senior AI engineer or technical lead open to casual mentorship",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1790218800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0184",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "St. George",
+        "Long Island City"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "ny-0184",
+      "city": "sf",
+      "type": "routine",
+      "areas": [
+        "Outer Richmond"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0003",
+      "to": "ny-0184",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789700400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0184",
+      "to": "ny-0210",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790776800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0184",
+      "to": "ny-0213",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790712000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0047",
+      "to": "ny-0184",
+      "type": "knows",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1789700400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0184",
+      "to": "ny-0205",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1789700400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0184",
+      "to": "ny-0210",
+      "type": "knows",
+      "strength": 0.95,
+      "explicit": true,
+      "createdAt": 1790776800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0184",
+      "to": "ny-0226",
+      "type": "knows",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1789700400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0184",
+      "to": "ny-0240",
+      "type": "knows",
+      "strength": 0.65,
+      "explicit": true,
+      "createdAt": 1790971200000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0184",
+    "name": "Emery Nkogarde",
+    "homeCity": "nyc",
+    "secondaryCity": "sf",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "woman",
+    "community": "nyc:tech",
+    "workplace": {
+      "id": "wp-nyc-01",
+      "descriptor": "a 600-person AI infrastructure startup in Long Island City"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "homeArea": "St. George",
+      "workArea": "Long Island City"
+    },
+    "relationships": [
+      {
+        "to": "ny-0047",
+        "type": "friend",
+        "closeness": 0.76
+      },
+      {
+        "to": "ny-0205",
+        "type": "friend",
+        "closeness": 0.44
+      },
+      {
+        "to": "ny-0210",
+        "type": "friend",
+        "closeness": 0.95
+      },
+      {
+        "to": "ny-0226",
+        "type": "friend",
+        "closeness": 0.85
+      },
+      {
+        "to": "ny-0240",
+        "type": "friend",
+        "closeness": 0.65
+      }
+    ],
+    "hidden": {
+      "trueAge": 41,
+      "interests": [
+        "crypto",
+        "dogs",
+        "writing",
+        "hiking",
+        "ai"
+      ],
+      "skills": [
+        "writing_editor"
+      ],
+      "desires": [
+        {
+          "id": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "strength": 0.98,
+          "lapsesAt": 1801308687212
+        },
+        {
+          "id": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "strength": 0.52,
+          "lapsesAt": 1798654475715
+        }
+      ],
+      "boundaries": [
+        "no networking-heavy events",
+        "no romantic setups unless asked"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          37,
+          46
+        ]
+      },
+      "socialEnergy": 0.643785365616728,
+      "preferredGroupSize": 3,
+      "capacity": 0.5105521415330178,
+      "responsiveness": {
+        "latencyMedianMin": 66,
+        "latencySigma": 1,
+        "ignoreProb": 0.11856207941453974
+      },
+      "verbosity": 0.3914214007802527,
+      "style": "chatty",
+      "flakiness": 0.10609698648401622,
+      "honesty": 0.8651286963839083,
+      "openness": 0.5440990035666287,
+      "trips": [
+        {
+          "city": "sf",
+          "fromDay": 17,
+          "toDay": 21
+        }
+      ],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "crypto",
+        "dogs",
+        "writing",
+        "hiking",
+        "ai"
+      ],
+      "statedSkills": [
+        "writing_editor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "statedAt": 1790737200000
+        },
+        {
+          "desireId": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "statedAt": 1790218800000
+        }
+      ],
+      "claimedAge": 41,
+      "bio": "Emery splits time between St. George and Outer Richmond, working from Long Island City for an AI infrastructure startup. At the 600-person company, she helps tune large model training workflows. She spends spare hours editing essays, walking her dog, and planning hikes before her 10 p.m. shutdown.",
+      "voiceSample": "can you make this group invite sound less corporate? i want small writing circle, sun/tue night, no pitching"
+    },
+    "personaTexture": {
+      "occupation": "Staff engineer, AI infrastructure",
+      "routine": "When she's in NYC, her week starts around 6 a.m. and usually ends by 10 p.m., with open evenings on Sun, Tue, Thu, and Fri. She blocks cross-country trips for the month and keeps SF nights lighter than New York ones.",
+      "availability": "Sun/Tue/Thu/Fri evenings after 7, plus Sunday mornings",
+      "voiceSamples": [
+        "can you make this group invite sound less corporate? i want small writing circle, sun/tue night, no pitching",
+        "i need a good senior-AI question for an informal chat—make it about scaling inference without turning it into a job interview",
+        "what’s a decent St. George dog walk that feels scenic but not packed, and can you keep the tone casual?"
+      ],
+      "offers": [
+        "I can edit a draft and send structured notes by text.",
+        "I can compare notes on ML systems design over async messages.",
+        "I can suggest dog-friendly hikes in Staten Island or nearby NYC parks."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 19,
+        "interests": [
+          "dogs",
+          "writing",
+          "hiking",
+          "ai"
+        ],
+        "skills": [
+          "writing_editor"
+        ],
+        "intents": [
+          0,
+          1
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [
+          1
+        ],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "x",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1790547372021,
+          "lastSyncAt": 1790547372021,
+          "observations": 0
+        },
+        {
+          "source": "partiful",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1791227053699,
+          "lastSyncAt": 1791771462777,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "ny-0184:s08": {
+          "truth": "wrong_inference",
+          "note": "tagged along with a friend once"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0184",
+    "trueAge": 41,
+    "birth": {
+      "date": "1984-11-02",
+      "localTime": "21:18",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1984-11-03T02:18:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Cancer",
+      "sunLongitude": 220.8532,
+      "ascendantLongitude": 111.366
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0184/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 66789,
+      "sha256": "18ccbcd0185faff7ffc38aaca1008f4d01c868d480b4520cb9c7c2d8ab3928c4"
+    },
+    {
+      "path": "../images/ny-0184/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 94683,
+      "sha256": "25f9741712f02c654901f98f6be19c5593cddfd77ce3d3b55d87c332db191cd1"
+    }
+  ]
+}

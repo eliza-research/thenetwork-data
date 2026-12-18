@@ -1,0 +1,943 @@
+{
+  "synthetic": true,
+  "id": "ny-0092",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0092",
+    "name": "Wei Pellvale",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "professional",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0192",
+    "joinedAt": 1781838000000,
+    "age": 28,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1784715510098,
+        "lastSyncAt": 1784715510098,
+        "observations": 4
+      },
+      {
+        "source": "personal_website",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1791231439396,
+        "lastSyncAt": 1791231439396,
+        "observations": 2
+      },
+      {
+        "source": "strava",
+        "link": "oauth",
+        "status": "revoked",
+        "subject": "self",
+        "connectedAt": 1788154946869,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "DUMBO",
+      "borough": "Brooklyn",
+      "occupation": "assistant head baker",
+      "bio": "I'm an assistant head baker in DUMBO. A good coffee break is my quiet time. I have a sketch for a timer I could actually operate with flour on my hands.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hey, can you help me word a friendly request for help moving a couch?",
+          "What are a few low-key ways to meet new friends near DUMBO this week?",
+          "Help me describe a small hardware side project I want to build with a collaborator."
+        ]
+      },
+      "routine": "He wakes around 8, works his bakery shift in Flushing, and is home by 11. He’s usually free on Mon/Wed/Fri/Sat evenings.",
+      "availability": "Mon/Wed/Fri/Sat evenings after 7",
+      "contact": {
+        "phone": "+1-347-555-0131",
+        "email": "member+ny-0092@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 75,
+      "birth": {
+        "date": "1997-10-27",
+        "localTime": "21:12",
+        "timeZone": "America/Chicago",
+        "city": "Austin, TX",
+        "latitude": 30.27,
+        "longitude": -97.74,
+        "utc": "1997-10-28T03:12:00Z",
+        "sunSign": "Scorpio",
+        "risingSign": "Cancer",
+        "sunLongitude": 214.7386,
+        "ascendantLongitude": 91.3053
+      },
+      "detail": {
+        "background": "Wei (he/him) is a 28-year-old assistant head baker at a 12-person neighborhood bakery in Flushing, where he keeps early shifts calm and the cardamom buns consistent. He lives in DUMBO and brings climate-policy experience and drum practice into a steady routine of specialty coffee, meditation, pickleball, and small hardware hacks.",
+        "personality": {
+          "motivation": "When something catches my attention I'll stick with it for months.",
+          "firstImpression": "I usually check that everyone has what they need before I settle in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like staying with one question for a good long while.",
+            "facetId": "ny-0092:interview:01"
+          },
+          {
+            "question": "What part of pickleball draws you in?",
+            "answer": "I keep coming back to casual doubles pickleball where teams rotate.",
+            "facetId": "ny-0092:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "DUMBO",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11201"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0092:f00",
+      "memberId": "ny-0092",
+      "kind": "interest",
+      "value": "specialty coffee",
+      "tags": [
+        "coffee",
+        "food"
+      ],
+      "scope": "matchable",
+      "provenance": "inferred",
+      "confidence": 0.55,
+      "validFrom": 1781838000000,
+      "source": "chat",
+      "observedAt": 1781838000000,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0092:f01",
+      "memberId": "ny-0092",
+      "kind": "interest",
+      "value": "meditation",
+      "tags": [
+        "meditation",
+        "wellness"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.76,
+      "validFrom": 1781838000000,
+      "source": "chat",
+      "observedAt": 1785532968000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0092:f02",
+      "memberId": "ny-0092",
+      "kind": "interest",
+      "value": "pickleball",
+      "tags": [
+        "pickleball",
+        "sports"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.88,
+      "validFrom": 1781838000000,
+      "source": "chat",
+      "observedAt": 1789227936000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0092:f03",
+      "memberId": "ny-0092",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1781838000000,
+      "source": "chat",
+      "observedAt": 1782936503999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0092:f04",
+      "memberId": "ny-0092",
+      "kind": "skill",
+      "value": "works in climate policy",
+      "tags": [
+        "climate_policy",
+        "climate_tech"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781838000000,
+      "source": "chat",
+      "observedAt": 1786631472000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0092:f05",
+      "memberId": "ny-0092",
+      "kind": "skill",
+      "value": "plays drums",
+      "tags": [
+        "drums",
+        "rock_music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781838000000,
+      "source": "chat",
+      "observedAt": 1790326440000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0092:f06",
+      "memberId": "ny-0092",
+      "kind": "offer",
+      "value": "I can help you sketch a simple open-hardware project plan.",
+      "tags": [
+        "hardware"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781838000000,
+      "source": "chat",
+      "observedAt": 1784035007999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0092:f07",
+      "memberId": "ny-0092",
+      "kind": "offer",
+      "value": "I can share a beginner drum practice routine.",
+      "tags": [
+        "drums"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781838000000,
+      "source": "chat",
+      "observedAt": 1787729975999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0092:f08",
+      "memberId": "ny-0092",
+      "kind": "offer",
+      "value": "I can meet for a casual coffee-and-park-walk meetup.",
+      "tags": [
+        "coffee"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781838000000,
+      "source": "chat",
+      "observedAt": 1791424944000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0092:f09",
+      "memberId": "ny-0092",
+      "kind": "fact",
+      "value": "lives near DUMBO",
+      "tags": [
+        "neighborhood",
+        "dumbo"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781838000000,
+      "source": "chat",
+      "observedAt": 1785133512000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0092:f10",
+      "memberId": "ny-0092",
+      "kind": "fact",
+      "value": "works as assistant head baker",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781838000000,
+      "source": "chat",
+      "observedAt": 1788828480000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0092:f11",
+      "memberId": "ny-0092",
+      "kind": "availability_pattern",
+      "value": "Mon/Wed/Fri/Sat evenings after 7",
+      "tags": [
+        "evening:mon",
+        "evening:wed",
+        "evening:fri",
+        "evening:sat",
+        "wake:8"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1781838000000,
+      "source": "chat",
+      "observedAt": 1782537048000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0092:s12",
+      "memberId": "ny-0092",
+      "kind": "fact",
+      "value": "works as assistant head baker",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.91,
+      "validFrom": 1781477154426,
+      "source": "linkedin",
+      "observedAt": 1781477154426,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0092:s13",
+      "memberId": "ny-0092",
+      "kind": "fact",
+      "value": "employer type: 12-person neighborhood bakery",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1768582209547,
+      "source": "linkedin",
+      "observedAt": 1768582209547,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0092:s14",
+      "memberId": "ny-0092",
+      "kind": "fact",
+      "value": "mid-level career stage",
+      "tags": [
+        "seniority:mid"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.61,
+      "validFrom": 1783620750218,
+      "source": "linkedin",
+      "observedAt": 1783620750218,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0092:s15",
+      "memberId": "ny-0092",
+      "kind": "skill",
+      "value": "works in climate policy",
+      "tags": [
+        "climate_policy",
+        "climate_tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1768159822247,
+      "source": "linkedin",
+      "observedAt": 1768159822247,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0092:s16",
+      "memberId": "ny-0092",
+      "kind": "skill",
+      "value": "works in climate policy",
+      "tags": [
+        "climate_policy",
+        "climate_tech"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.92,
+      "validFrom": 1784453110811,
+      "source": "personal_website",
+      "observedAt": 1784453110811,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0092:s17",
+      "memberId": "ny-0092",
+      "kind": "interest",
+      "value": "site features work about hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1779182818951,
+      "source": "personal_website",
+      "observedAt": 1779182818951,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0092:interview:01",
+      "memberId": "ny-0092",
+      "kind": "trait",
+      "value": "I like staying with one question for a good long while.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0092:interview:02",
+      "memberId": "ny-0092",
+      "kind": "interest",
+      "value": "I keep coming back to casual doubles pickleball where teams rotate.",
+      "tags": [
+        "pickleball",
+        "doubles"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0092:i0",
+      "memberId": "ny-0092",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I’d like help moving my couch in my DUMBO place this week. (format: small_group; tags: moving_help)",
+      "desiredPeople": "a reliable local friend for a quick couch move",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1783393200000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0092:i1",
+      "memberId": "ny-0092",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to make a few new friends in the city over easy meetups like coffee, pickleball, or a park walk. (format: small_group; tags: friends)",
+      "desiredPeople": "a few friendly locals who enjoy coffee, parks, or pickleball",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1789700400000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0092:i2",
+      "memberId": "ny-0092",
+      "objective": "find a hardware collaborator for a side project",
+      "category": "professional",
+      "details": "I’m looking for a hardware collaborator to help me build and test a small side project. (format: one_to_one; tags: hardware,hardware_eng)",
+      "desiredPeople": "an open-hardware tinkerer or electronics hobbyist",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791255600000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0092",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "DUMBO",
+        "Flushing"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0092",
+      "to": "ny-0176",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787036400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0192",
+      "to": "ny-0092",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1781838000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0052",
+      "to": "ny-0092",
+      "type": "knows",
+      "strength": 0.46,
+      "explicit": true,
+      "createdAt": 1789722000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0073",
+      "to": "ny-0092",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1781838000000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0077",
+      "to": "ny-0092",
+      "type": "knows",
+      "strength": 0.54,
+      "explicit": true,
+      "createdAt": 1790589600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0090",
+      "to": "ny-0092",
+      "type": "knows",
+      "strength": 0.99,
+      "explicit": true,
+      "createdAt": 1781838000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0092",
+      "to": "ny-0111",
+      "type": "knows",
+      "strength": 0.98,
+      "explicit": true,
+      "createdAt": 1789927200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0092",
+      "to": "ny-0176",
+      "type": "vouched_for",
+      "strength": 0.87,
+      "explicit": true,
+      "createdAt": 1787036400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0192",
+      "to": "ny-0092",
+      "type": "vouched_for",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1781838000000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0092",
+    "name": "Wei Pellvale",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "nyc:food",
+    "workplace": {
+      "id": "wp-nyc-11",
+      "descriptor": "a 12-person neighborhood bakery in Flushing"
+    },
+    "routine": {
+      "wake": 8,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "homeArea": "DUMBO",
+      "workArea": "Flushing"
+    },
+    "relationships": [
+      {
+        "to": "ny-0052",
+        "type": "coworker",
+        "closeness": 0.46
+      },
+      {
+        "to": "ny-0073",
+        "type": "coworker",
+        "closeness": 0.41
+      },
+      {
+        "to": "ny-0077",
+        "type": "coworker",
+        "closeness": 0.54
+      },
+      {
+        "to": "ny-0090",
+        "type": "friend",
+        "closeness": 0.99
+      },
+      {
+        "to": "ny-0111",
+        "type": "friend",
+        "closeness": 0.98
+      }
+    ],
+    "hidden": {
+      "trueAge": 28,
+      "interests": [
+        "coffee",
+        "meditation",
+        "pickleball",
+        "hardware"
+      ],
+      "skills": [
+        "climate_policy",
+        "drums"
+      ],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.68,
+          "lapsesAt": 1784948298501
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.58,
+          "lapsesAt": 1861707627226
+        },
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.58,
+          "lapsesAt": 1841900014882
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          22,
+          32
+        ]
+      },
+      "socialEnergy": 0.5091701661567501,
+      "preferredGroupSize": 3,
+      "capacity": 0.3767964929712379,
+      "responsiveness": {
+        "latencyMedianMin": 46,
+        "latencySigma": 1,
+        "ignoreProb": 0.14889749615816897
+      },
+      "verbosity": 0.2974813423330879,
+      "style": "warm",
+      "flakiness": 0.0977077160842781,
+      "honesty": 0.9154809269588441,
+      "openness": 0.38107721292925867,
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "coffee",
+        "meditation",
+        "pickleball",
+        "hardware"
+      ],
+      "statedSkills": [
+        "climate_policy",
+        "drums"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1783393200000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1781924400000
+        },
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1783479600000
+        }
+      ],
+      "claimedAge": 28,
+      "bio": "Wei (he/him) is a 28-year-old assistant head baker at a 12-person neighborhood bakery in Flushing, where he keeps early shifts calm and the cardamom buns consistent. He lives in DUMBO and brings climate-policy experience and drum practice into a steady routine of specialty coffee, meditation, pickleball, and small hardware hacks.",
+      "voiceSample": "Hey, can you help me word a friendly request for help moving a couch?"
+    },
+    "personaTexture": {
+      "occupation": "assistant head baker",
+      "routine": "He wakes around 8, works his bakery shift in Flushing, and is home by 11. He’s usually free on Mon/Wed/Fri/Sat evenings.",
+      "availability": "Mon/Wed/Fri/Sat evenings after 7",
+      "voiceSamples": [
+        "Hey, can you help me word a friendly request for help moving a couch?",
+        "What are a few low-key ways to meet new friends near DUMBO this week?",
+        "Help me describe a small hardware side project I want to build with a collaborator."
+      ],
+      "offers": [
+        "I can help you sketch a simple open-hardware project plan.",
+        "I can share a beginner drum practice routine.",
+        "I can meet for a casual coffee-and-park-walk meetup."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 75,
+        "interests": [
+          "coffee",
+          "meditation",
+          "pickleball",
+          "hardware"
+        ],
+        "skills": [
+          "climate_policy",
+          "drums"
+        ],
+        "intents": [
+          0,
+          1,
+          2
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1784715510098,
+          "lastSyncAt": 1784715510098,
+          "observations": 4
+        },
+        {
+          "source": "personal_website",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1791231439396,
+          "lastSyncAt": 1791231439396,
+          "observations": 2
+        },
+        {
+          "source": "strava",
+          "link": "oauth",
+          "status": "revoked",
+          "subject": "self",
+          "connectedAt": 1788154946869,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "ny-0092:s12": {
+          "truth": "correct"
+        },
+        "ny-0092:s13": {
+          "truth": "correct"
+        },
+        "ny-0092:s14": {
+          "truth": "correct"
+        },
+        "ny-0092:s15": {
+          "truth": "correct"
+        },
+        "ny-0092:s16": {
+          "truth": "correct"
+        },
+        "ny-0092:s17": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0092",
+    "trueAge": 28,
+    "birth": {
+      "date": "1997-10-27",
+      "localTime": "21:12",
+      "timeZone": "America/Chicago",
+      "city": "Austin, TX",
+      "latitude": 30.27,
+      "longitude": -97.74,
+      "utc": "1997-10-28T03:12:00Z",
+      "sunSign": "Scorpio",
+      "risingSign": "Cancer",
+      "sunLongitude": 214.7386,
+      "ascendantLongitude": 91.3053
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0092/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 71360,
+      "sha256": "4b54e19b1e8d649adfd71d2d2c734f40d1b210597b3ea0b09069f117bc2cbe23"
+    },
+    {
+      "path": "../images/ny-0092/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 83424,
+      "sha256": "d6139b78c2825aa9ec183078499bfd7c0ab81d40a91bb48216e65e1f81674c24"
+    }
+  ]
+}

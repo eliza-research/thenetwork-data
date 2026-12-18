@@ -1,0 +1,544 @@
+{
+  "synthetic": true,
+  "id": "ny-0016",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0016",
+    "name": "Alejandro Venlund",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0229",
+    "joinedAt": 1790730000000,
+    "age": 29,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "St. George",
+      "borough": "Staten Island",
+      "bio": "i bike around st. george looking for little shows i can fit into a busy week. next project is a clay dish big enough for the bike lights and all those keys.",
+      "bioSource": "member",
+      "voice": {
+        "style": "lowercase-casual",
+        "samples": [
+          "hey, can you find a beginner ceramics class that meets on saturday?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-917-555-0183",
+        "email": "member+ny-0016@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 10,
+      "birth": {
+        "date": "1997-02-15",
+        "localTime": "20:39",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1997-02-16T01:39:00Z",
+        "sunSign": "Aquarius",
+        "risingSign": "Libra",
+        "sunLongitude": 327.421,
+        "ascendantLongitude": 185.4219
+      },
+      "detail": {
+        "background": "Alejandro, 29, in New York City. Into ceramics, parenting, going to shows.",
+        "personality": {
+          "motivation": "I like putting a familiar thing to an unexpected use.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "i prefer a little time to listen before i tell my own story.",
+            "facetId": "ny-0016:interview:01"
+          },
+          {
+            "question": "What part of cycling draws you in?",
+            "answer": "i'm curious about bike routes that stay on quieter streets.",
+            "facetId": "ny-0016:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Staten Island",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "St. George",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10301"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0016:f00",
+      "memberId": "ny-0016",
+      "kind": "interest",
+      "value": "ceramics",
+      "tags": [
+        "ceramics",
+        "arts"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1790730000000,
+      "source": "chat",
+      "observedAt": 1790730000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0016:f01",
+      "memberId": "ny-0016",
+      "kind": "interest",
+      "value": "parenting",
+      "tags": [
+        "parenting",
+        "family"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1790730000000,
+      "source": "chat",
+      "observedAt": 1791134928000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0016:f02",
+      "memberId": "ny-0016",
+      "kind": "interest",
+      "value": "going to shows",
+      "tags": [
+        "live_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.92,
+      "validFrom": 1790730000000,
+      "source": "chat",
+      "observedAt": 1791539856000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0016:f03",
+      "memberId": "ny-0016",
+      "kind": "interest",
+      "value": "cycling",
+      "tags": [
+        "cycling",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.83,
+      "validFrom": 1790730000000,
+      "source": "chat",
+      "observedAt": 1790850383999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0016:f04",
+      "memberId": "ny-0016",
+      "kind": "interest",
+      "value": "hardware hacking",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1790730000000,
+      "source": "chat",
+      "observedAt": 1791255312000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0016:f05",
+      "memberId": "ny-0016",
+      "kind": "skill",
+      "value": "shoots portraits",
+      "tags": [
+        "photography_pro",
+        "photography"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1790730000000,
+      "source": "chat",
+      "observedAt": 1791660240000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0016:interview:01",
+      "memberId": "ny-0016",
+      "kind": "trait",
+      "value": "i prefer a little time to listen before i tell my own story.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0016:interview:02",
+      "memberId": "ny-0016",
+      "kind": "interest",
+      "value": "i'm curious about bike routes that stay on quieter streets.",
+      "tags": [
+        "cycling",
+        "bike_routes"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0016:i0",
+      "memberId": "ny-0016",
+      "objective": "try ceramics",
+      "category": "growth",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0016",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "St. George"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0229",
+      "to": "ny-0016",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790730000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0016",
+      "to": "ny-0021",
+      "type": "knows",
+      "strength": 0.38,
+      "explicit": true,
+      "createdAt": 1790884800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0016",
+      "to": "ny-0052",
+      "type": "knows",
+      "strength": 0.54,
+      "explicit": true,
+      "createdAt": 1790730000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0052",
+      "to": "ny-0016",
+      "type": "vouched_for",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1790902800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0016",
+    "name": "Alejandro Venlund",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "man",
+    "community": "nyc:arts",
+    "routine": {
+      "wake": 9,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        6
+      ],
+      "homeArea": "St. George",
+      "workArea": "St. George"
+    },
+    "relationships": [
+      {
+        "to": "ny-0021",
+        "type": "friend",
+        "closeness": 0.38
+      },
+      {
+        "to": "ny-0052",
+        "type": "friend",
+        "closeness": 0.54
+      }
+    ],
+    "hidden": {
+      "trueAge": 29,
+      "interests": [
+        "wine",
+        "ceramics",
+        "photography",
+        "live_music",
+        "parenting",
+        "hardware"
+      ],
+      "skills": [
+        "photography_pro"
+      ],
+      "desires": [
+        {
+          "id": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "strength": 0.91,
+          "lapsesAt": 1799504046649
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1809249512525
+        },
+        {
+          "id": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "strength": 0.88,
+          "lapsesAt": 1825738263370
+        }
+      ],
+      "boundaries": [
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          21,
+          35
+        ]
+      },
+      "socialEnergy": 0.5872407969729447,
+      "preferredGroupSize": 4,
+      "capacity": 0.6234454708274242,
+      "responsiveness": {
+        "latencyMedianMin": 34,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.010560829101976553
+      },
+      "verbosity": 0.40076804012304296,
+      "style": "lowercase-casual",
+      "flakiness": 0.0805114261110238,
+      "honesty": 0.7645502821542323,
+      "openness": 0.42324870782609836,
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "ceramics",
+        "parenting",
+        "live_music",
+        "wine",
+        "cycling",
+        "hardware"
+      ],
+      "statedSkills": [
+        "photography_pro",
+        "piano"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "ceramics_class",
+          "text": "try ceramics",
+          "category": "growth",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "hardware_collab",
+          "text": "find a hardware collaborator for a side project",
+          "category": "professional",
+          "statedAt": 1791075600000
+        }
+      ],
+      "claimedAge": 29,
+      "bio": "Alejandro is a 29-year-old iot product designer who recently moved to St. George and is still learning which bus routes change after 9. He shoots portraits, practices piano, and fills free hours with ceramics, shows, natural wine, cycling, hardware hacking, and parenting tips. He hopes to find a beginner ceramics class, a few quiet friends, and a hardware person for a small side project.",
+      "voiceSample": "hey, can you find a beginner ceramics class that meets on saturday?"
+    },
+    "personaTexture": {
+      "occupation": "iot product designer",
+      "routine": "wakes around 9, sleeps around 11, and keeps tue and sat evenings open for classes, shows, or bike rides.",
+      "availability": "tue and sat evenings, usually after 7",
+      "voiceSamples": [
+        "hey, can you find a beginner ceramics class that meets on saturday?",
+        "remind me to send the microcontroller questions after 7, and keep the subject line boring",
+        "suggest a show this week that is not too loud, maybe something at a museum?"
+      ],
+      "offers": [
+        "i can shoot relaxed portrait sessions",
+        "i can test small hardware prototypes",
+        "i can share natural wine picks"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 10,
+        "interests": [
+          "ceramics",
+          "parenting",
+          "live_music",
+          "cycling",
+          "hardware"
+        ],
+        "skills": [
+          "photography_pro"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0016",
+    "trueAge": 29,
+    "birth": {
+      "date": "1997-02-15",
+      "localTime": "20:39",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1997-02-16T01:39:00Z",
+      "sunSign": "Aquarius",
+      "risingSign": "Libra",
+      "sunLongitude": 327.421,
+      "ascendantLongitude": 185.4219
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0016/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68111,
+      "sha256": "a8e37bc9f100e94b50d1027e3e8907379f68632c6aaec8dba86d44007e00c47d"
+    },
+    {
+      "path": "../images/ny-0016/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 69742,
+      "sha256": "e88472356ef8b56f70779a043027ac780a3207a0c2fb8af5b469bb86745549eb"
+    }
+  ]
+}

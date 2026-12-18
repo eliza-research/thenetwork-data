@@ -1,0 +1,681 @@
+{
+  "synthetic": true,
+  "id": "sf-0153",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0153",
+    "name": "Arjun Belini",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0004",
+    "joinedAt": 1784422800000,
+    "age": 32,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "linkedin",
+        "link": "profile_url",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1787204224428,
+        "lastSyncAt": 1787204224428,
+        "observations": 3
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Mission",
+      "occupation": "Board game cafe community host",
+      "bio": "I like a games table in the Mission 🎲 Give me a rock playlist and a climbing problem with one really awkward corner and I'm happy for an hour.",
+      "bioSource": "member",
+      "voice": {
+        "style": "emoji-heavy",
+        "samples": [
+          "hey can you find a couch-moving helper in Mission for Mon 🛋️🙏"
+        ]
+      },
+      "contact": {
+        "phone": "+1-415-555-0167",
+        "email": "member+sf-0153@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 6,
+      "birth": {
+        "date": "1994-01-06",
+        "localTime": "17:51",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1994-01-07T01:51:00Z",
+        "sunSign": "Capricorn",
+        "risingSign": "Cancer",
+        "sunLongitude": 286.5246,
+        "ascendantLongitude": 116.8108
+      },
+      "detail": {
+        "background": "Arjun, 32, lives near Mission. Works as Board game cafe community host. Into rock music, bouldering and climbing.",
+        "personality": {
+          "motivation": "I like a project I can build in small pieces over several months.",
+          "firstImpression": "I usually check that everyone has what they need before I settle in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I need a few minutes to get comfortable around new people.",
+            "facetId": "sf-0153:interview:01"
+          },
+          {
+            "question": "What part of rock music draws you in?",
+            "answer": "I especially like comparing live rock recordings with the original studio takes.",
+            "facetId": "sf-0153:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Mission",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0153:f00",
+      "memberId": "sf-0153",
+      "kind": "interest",
+      "value": "rock music",
+      "tags": [
+        "rock_music",
+        "music"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1784422800000,
+      "source": "chat",
+      "observedAt": 1784422800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0153:f01",
+      "memberId": "sf-0153",
+      "kind": "interest",
+      "value": "bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1784422800000,
+      "source": "chat",
+      "observedAt": 1787161392000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0153:f02",
+      "memberId": "sf-0153",
+      "kind": "boundary",
+      "value": "I don't want to talk about work.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784422800000,
+      "source": "chat",
+      "observedAt": 1789899984000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0153:f03",
+      "memberId": "sf-0153",
+      "kind": "fact",
+      "value": "lives near Mission",
+      "tags": [
+        "neighborhood",
+        "mission"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784422800000,
+      "source": "chat",
+      "observedAt": 1785236975999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0153:f04",
+      "memberId": "sf-0153",
+      "kind": "fact",
+      "value": "works as Board game cafe community host",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1784422800000,
+      "source": "chat",
+      "observedAt": 1787975568000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0153:s05",
+      "memberId": "sf-0153",
+      "kind": "fact",
+      "value": "works as Board game cafe community host",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.85,
+      "validFrom": 1776472481310,
+      "source": "linkedin",
+      "observedAt": 1776472481310,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0153:s06",
+      "memberId": "sf-0153",
+      "kind": "fact",
+      "value": "employer type: 20-person board game cafe",
+      "tags": [
+        "employer_type"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.84,
+      "validFrom": 1770193186389,
+      "source": "linkedin",
+      "observedAt": 1770193186389,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0153:s07",
+      "memberId": "sf-0153",
+      "kind": "fact",
+      "value": "mid-level career stage",
+      "tags": [
+        "seniority:mid"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.65,
+      "validFrom": 1774786950392,
+      "source": "linkedin",
+      "observedAt": 1774786950392,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0153:interview:01",
+      "memberId": "sf-0153",
+      "kind": "trait",
+      "value": "I need a few minutes to get comfortable around new people.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0153:interview:02",
+      "memberId": "sf-0153",
+      "kind": "interest",
+      "value": "I especially like comparing live rock recordings with the original studio takes.",
+      "tags": [
+        "rock_music",
+        "live_recordings"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0153:i0",
+      "memberId": "sf-0153",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1785546000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0153",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Mission",
+        "SoMa"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "sf-0153",
+      "city": "nyc",
+      "type": "temporary",
+      "areas": [],
+      "from": 1792220400000,
+      "to": 1792738800000
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0004",
+      "to": "sf-0153",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1784422800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0166",
+      "to": "sf-0153",
+      "type": "knows",
+      "strength": 0.76,
+      "explicit": true,
+      "createdAt": 1786669200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0004",
+      "to": "sf-0153",
+      "type": "knows",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1784422800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0006",
+      "to": "sf-0153",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1790758800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0153",
+      "type": "knows",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1785070800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0041",
+      "to": "sf-0153",
+      "type": "knows",
+      "strength": 0.91,
+      "explicit": true,
+      "createdAt": 1790996400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0091",
+      "to": "sf-0153",
+      "type": "knows",
+      "strength": 0.88,
+      "explicit": true,
+      "createdAt": 1790301600000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0116",
+      "to": "sf-0153",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1784422800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0153",
+      "to": "sf-0206",
+      "type": "knows",
+      "strength": 0.93,
+      "explicit": true,
+      "createdAt": 1787698800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0153",
+      "to": "sf-0240",
+      "type": "knows",
+      "strength": 0.43,
+      "explicit": true,
+      "createdAt": 1786312800000,
+      "relation": "coworker"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0153",
+    "name": "Arjun Belini",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "man",
+    "community": "sf:outdoors",
+    "workplace": {
+      "id": "wp-sf-24",
+      "descriptor": "a 20-person board game cafe in SoMa"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        5
+      ],
+      "homeArea": "Mission",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "ny-0166",
+        "type": "friend",
+        "closeness": 0.76
+      },
+      {
+        "to": "sf-0004",
+        "type": "friend",
+        "closeness": 0.56
+      },
+      {
+        "to": "sf-0006",
+        "type": "coworker",
+        "closeness": 0.47
+      },
+      {
+        "to": "sf-0031",
+        "type": "friend",
+        "closeness": 0.93
+      },
+      {
+        "to": "sf-0041",
+        "type": "friend",
+        "closeness": 0.91
+      },
+      {
+        "to": "sf-0091",
+        "type": "friend",
+        "closeness": 0.88
+      },
+      {
+        "to": "sf-0116",
+        "type": "coworker",
+        "closeness": 0.47
+      },
+      {
+        "to": "sf-0206",
+        "type": "friend",
+        "closeness": 0.93
+      },
+      {
+        "to": "sf-0240",
+        "type": "coworker",
+        "closeness": 0.43
+      }
+    ],
+    "hidden": {
+      "trueAge": 32,
+      "interests": [
+        "rock_music",
+        "pickleball",
+        "climbing"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.89,
+          "lapsesAt": 1787101797654
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          27,
+          39
+        ]
+      },
+      "socialEnergy": 0.6036367464085157,
+      "preferredGroupSize": 3,
+      "capacity": 0.5926841150810409,
+      "responsiveness": {
+        "latencyMedianMin": 81,
+        "latencySigma": 1,
+        "ignoreProb": 0.08168836976714136
+      },
+      "verbosity": 0.22438593616179664,
+      "style": "emoji-heavy",
+      "flakiness": 0.1316926478407709,
+      "honesty": 0.9223074162495323,
+      "openness": 0.3401714499745704,
+      "trips": [
+        {
+          "city": "nyc",
+          "fromDay": 5,
+          "toDay": 10
+        }
+      ],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "rock_music",
+        "pickleball",
+        "climbing"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1785546000000
+        }
+      ],
+      "claimedAge": 32,
+      "bio": "Arjun is a 32-year-old he/him who splits time between his Mission apartment and a 6-day NYC trip in about 5 days. He hosts game nights at a 20-person SoMa board game cafe, but keeps work out of casual conversation. He is arranging couch-moving help with Mon/Fri evenings free.",
+      "voiceSample": "hey can you find a couch-moving helper in Mission for Mon 🛋️🙏"
+    },
+    "personaTexture": {
+      "occupation": "Board game cafe community host",
+      "routine": "He wakes around 7am and sleeps around 1am, with cafe shifts in SoMa and Mon/Fri evenings open. About 5 days from now, a 6-day NYC trip takes priority, so the week is mostly errands and packing.",
+      "availability": "Mon/Fri after 7, when in SF",
+      "voiceSamples": [
+        "hey can you find a couch-moving helper in Mission for Mon 🛋️🙏",
+        "can you make a 45-min rock playlist for my NYC train 🎸🚆",
+        "any quick Mon evening plans before my NYC trip 🏓🧗✨"
+      ],
+      "offers": [
+        "I can join a casual pickleball pickup",
+        "I can share rock recs over a walk",
+        "I can go bouldering with a beginner"
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 6,
+        "interests": [
+          "rock_music",
+          "climbing"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          0
+        ],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "linkedin",
+          "link": "profile_url",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1787204224428,
+          "lastSyncAt": 1787204224428,
+          "observations": 3
+        }
+      ],
+      "observationTruth": {
+        "sf-0153:s05": {
+          "truth": "correct"
+        },
+        "sf-0153:s06": {
+          "truth": "correct"
+        },
+        "sf-0153:s07": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0153",
+    "trueAge": 32,
+    "birth": {
+      "date": "1994-01-06",
+      "localTime": "17:51",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1994-01-07T01:51:00Z",
+      "sunSign": "Capricorn",
+      "risingSign": "Cancer",
+      "sunLongitude": 286.5246,
+      "ascendantLongitude": 116.8108
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0153/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 48989,
+      "sha256": "dcf3e29c739818c872d08fe1262a485771646d1ca617350a503392d6da1738d4"
+    },
+    {
+      "path": "../images/sf-0153/02.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 71779,
+      "sha256": "2bded4f6ec8700358640d5b866f17c57f4fe4a42a9a98e700f3f8aae3fffca46"
+    }
+  ]
+}

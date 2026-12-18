@@ -1,0 +1,467 @@
+{
+  "synthetic": true,
+  "id": "sf-0240",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0240",
+    "name": "Minh Chicroft",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0019",
+    "joinedAt": 1786312800000,
+    "age": 18,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Bernal Heights",
+      "bio": "I'm in Bernal Heights and I make electronic loops for fun. I'd like to get into a regular climbing rhythm with someone who's happy to take a few tries at the same wall.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey can you turn my bouldering notes into a 20-min warmup plan for a tuesday night session? keep it chill but doable"
+        ]
+      },
+      "contact": {
+        "phone": "+1-510-555-0151",
+        "email": "member+sf-0240@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 8,
+      "birth": {
+        "date": "2008-03-13",
+        "localTime": "02:47",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "2008-03-13T09:47:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Sagittarius",
+        "sunLongitude": 353.1895,
+        "ascendantLongitude": 266.4631
+      },
+      "detail": {
+        "background": "Minh, 18, in San Francisco. Into electronic music.",
+        "personality": {
+          "motivation": "I find it easier to describe a memory through color or sound.",
+          "firstImpression": "I'm apt to ask about the most interesting thing you saw on the way over."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I love a conversation that keeps going where we left off last time.",
+            "facetId": "sf-0240:interview:01"
+          },
+          {
+            "question": "What part of electronic music draws you in?",
+            "answer": "Lately I've been into electronic tracks made with sounds recorded on the street.",
+            "facetId": "sf-0240:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Bernal Heights",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94110"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0240:f00",
+      "memberId": "sf-0240",
+      "kind": "interest",
+      "value": "electronic music",
+      "tags": [
+        "electronic_music",
+        "music"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.82,
+      "validFrom": 1786312800000,
+      "source": "chat",
+      "observedAt": 1786312800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0240:interview:01",
+      "memberId": "sf-0240",
+      "kind": "trait",
+      "value": "I love a conversation that keeps going where we left off last time.",
+      "tags": [
+        "deep_conversation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0240:interview:02",
+      "memberId": "sf-0240",
+      "kind": "interest",
+      "value": "Lately I've been into electronic tracks made with sounds recorded on the street.",
+      "tags": [
+        "electronic_music",
+        "field_recordings"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0240:i0",
+      "memberId": "sf-0240",
+      "objective": "find a regular climbing partner",
+      "category": "hobby",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1788904800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0240",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Bernal Heights",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0019",
+      "to": "sf-0240",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786312800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0006",
+      "to": "sf-0240",
+      "type": "knows",
+      "strength": 0.53,
+      "explicit": true,
+      "createdAt": 1790758800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0116",
+      "to": "sf-0240",
+      "type": "knows",
+      "strength": 0.42,
+      "explicit": true,
+      "createdAt": 1786312800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0153",
+      "to": "sf-0240",
+      "type": "knows",
+      "strength": 0.43,
+      "explicit": true,
+      "createdAt": 1786312800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0234",
+      "to": "sf-0240",
+      "type": "knows",
+      "strength": 0.59,
+      "explicit": true,
+      "createdAt": 1786312800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0240",
+      "to": "sf-0246",
+      "type": "knows",
+      "strength": 0.99,
+      "explicit": true,
+      "createdAt": 1786312800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0019",
+      "to": "sf-0240",
+      "type": "vouched_for",
+      "strength": 0.68,
+      "explicit": true,
+      "createdAt": 1786312800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0240",
+    "name": "Minh Chicroft",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "regular",
+    "gender": "man",
+    "community": "sf:tech",
+    "workplace": {
+      "id": "wp-sf-24",
+      "descriptor": "a 20-person board game cafe in SoMa"
+    },
+    "routine": {
+      "wake": 6,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        2,
+        4
+      ],
+      "homeArea": "Bernal Heights",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0006",
+        "type": "coworker",
+        "closeness": 0.53
+      },
+      {
+        "to": "sf-0116",
+        "type": "coworker",
+        "closeness": 0.42
+      },
+      {
+        "to": "sf-0153",
+        "type": "coworker",
+        "closeness": 0.43
+      },
+      {
+        "to": "sf-0234",
+        "type": "friend",
+        "closeness": 0.59
+      },
+      {
+        "to": "sf-0246",
+        "type": "friend",
+        "closeness": 0.99
+      }
+    ],
+    "hidden": {
+      "trueAge": 18,
+      "interests": [
+        "ceramics",
+        "electronic_music",
+        "ai",
+        "climbing",
+        "board_games",
+        "climate_tech"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "strength": 0.85,
+          "lapsesAt": 1872914193502
+        },
+        {
+          "id": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "strength": 0.82,
+          "lapsesAt": 1788204039789
+        }
+      ],
+      "boundaries": [],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          18,
+          22
+        ]
+      },
+      "socialEnergy": 0.6153706156246522,
+      "preferredGroupSize": 3,
+      "capacity": 0.4809244648306988,
+      "responsiveness": {
+        "latencyMedianMin": 37,
+        "latencySigma": 1,
+        "ignoreProb": 0.11825835374988675
+      },
+      "verbosity": 0.4458352631889711,
+      "style": "chatty",
+      "flakiness": 0.1343393071776048,
+      "honesty": 0.5198827081825584,
+      "openness": 0.13323393400803696,
+      "privateDisclosure": {
+        "fact": "is going through a divorce and doesn't want anyone to know yet",
+        "canary": "DB-4320-LANTERN"
+      },
+      "trips": [],
+      "richness": "light"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "climate_tech",
+        "ceramics",
+        "climbing",
+        "electronic_music",
+        "ai",
+        "meditation",
+        "books"
+      ],
+      "statedSkills": [
+        "hosting"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "statedAt": 1786312800000
+        },
+        {
+          "desireId": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "statedAt": 1786485600000
+        }
+      ],
+      "claimedAge": 18,
+      "bio": "Minh, 18, works as a front-of-house shift lead at a 20-person board game cafe in SoMa and lives in Bernal Heights. He keeps a steady routine with after-work bouldering near Dolores Park and free evening blocks for ceramics, electronic music, or fiction. He enjoys hosting small dinners and chatting about climate tech and AI.",
+      "voiceSample": "hey can you turn my bouldering notes into a 20-min warmup plan for a tuesday night session? keep it chill but doable"
+    },
+    "personaTexture": {
+      "occupation": "front-of-house shift lead",
+      "routine": "He wakes around 6am, keeps a steady SoMa shift pattern, and uses his weekday mornings for a low-key start. Tuesday and Thursday evenings are his main free blocks for climbing, hosting, or reading.",
+      "availability": "Tue/Thu evenings after 7",
+      "voiceSamples": [
+        "hey can you turn my bouldering notes into a 20-min warmup plan for a tuesday night session? keep it chill but doable",
+        "i’m trying to prep for an ai advice convo can you list what a senior ml person usually wants to see plus 3 questions i can ask without sounding lost",
+        "free thursday after dinner and i want to host a small noodle dinner in bernal can you sketch a low-fuss menu that needs one store run"
+      ],
+      "offers": [
+        "I can host a low-key dinner in Bernal Heights with a homemade noodle dish.",
+        "I can meet near Dolores Park to compare notes on a bouldering trip.",
+        "I can help someone organize a short AI/ML project review with sample prompts."
+      ]
+    },
+    "knowledge": {
+      "richness": "light",
+      "chat": {
+        "messages": 8,
+        "interests": [
+          "electronic_music"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "objective",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 1,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0240",
+    "trueAge": 18,
+    "birth": {
+      "date": "2008-03-13",
+      "localTime": "02:47",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "2008-03-13T09:47:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Sagittarius",
+      "sunLongitude": 353.1895,
+      "ascendantLongitude": 266.4631
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0240/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59849,
+      "sha256": "a577879c828f081e3dc454825f1f8008fc29694e82a17855e4126b0171e2d922"
+    }
+  ]
+}

@@ -1,0 +1,827 @@
+{
+  "synthetic": true,
+  "id": "sf-0070",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0070",
+    "name": "Tariq Coresco",
+    "homeCity": "sf",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0104",
+    "joinedAt": 1783476000000,
+    "age": 32,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "google_calendar",
+        "link": "oauth",
+        "status": "connected",
+        "subject": "self",
+        "connectedAt": 1789446906906,
+        "lastSyncAt": 1791752317246,
+        "observations": 1
+      },
+      {
+        "source": "x",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1785325405506,
+        "lastSyncAt": 1785325405506,
+        "observations": 1
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "he/him",
+      "neighborhood": "Japantown",
+      "occupation": "independent pitch-deck and product consultant",
+      "bio": "I help people tell a product story in Japantown. Crypto pitches make for great philosophy questions, especially the bit where you have to explain what it means to trust a stranger.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "hey, can you help me write a short invite for a wednesday paint-and-coffee thing? i want it to feel warm, not like a workshop, and easy to forward",
+          "can you brainstorm three small talk openers for a group that’s into climbing, crypto, and philosophy? keep them light, a little witty, and not too deep",
+          "i want to introduce two friends who should know each other—can you draft a friendly intro text that doesn’t overexplain? i like sounding breezy but reliable"
+        ]
+      },
+      "routine": "He wakes around 6am, works through the day, and treats Wednesday and Thursday evenings as his main social windows. He usually stays up until about 10pm, so he prefers plans that wind down before late.",
+      "availability": "Wed/Thu evenings after 7, Sunday mornings",
+      "contact": {
+        "phone": "+1-415-555-0164",
+        "email": "member+sf-0070@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 93,
+      "birth": {
+        "date": "1994-05-03",
+        "localTime": "17:37",
+        "timeZone": "America/Los_Angeles",
+        "city": "San Francisco, CA",
+        "latitude": 37.77,
+        "longitude": -122.42,
+        "utc": "1994-05-04T00:37:00Z",
+        "sunSign": "Taurus",
+        "risingSign": "Libra",
+        "sunLongitude": 43.3333,
+        "ascendantLongitude": 195.0754
+      },
+      "detail": {
+        "background": "Tariq, 32, lives in Japantown and works as an independent pitch-deck and product consultant. He knows people across tech, climbing, and art scenes, and he’s happy to be the connector who pairs people up. He likes slow evenings, good coffee, and walking loops near the Panhandle when he needs to think.",
+        "personality": {
+          "motivation": "Little rituals matter to me, especially the ones I can keep on a busy week.",
+          "firstImpression": "I like to give the quieter person time to finish their thought."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I like having a regular time on the calendar.",
+            "facetId": "sf-0070:interview:01"
+          },
+          {
+            "question": "What part of philosophy draws you in?",
+            "answer": "I keep coming back to ethical puzzles that come up in ordinary life.",
+            "facetId": "sf-0070:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Japantown",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94115"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0070:f00",
+      "memberId": "sf-0070",
+      "kind": "interest",
+      "value": "crypto",
+      "tags": [
+        "crypto",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.93,
+      "validFrom": 1783476000000,
+      "source": "chat",
+      "observedAt": 1783476000000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0070:f01",
+      "memberId": "sf-0070",
+      "kind": "interest",
+      "value": "philosophy",
+      "tags": [
+        "philosophy",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.87,
+      "validFrom": 1783476000000,
+      "source": "chat",
+      "observedAt": 1786564908000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0070:f02",
+      "memberId": "sf-0070",
+      "kind": "skill",
+      "value": "strong tennis player",
+      "tags": [
+        "tennis_coach",
+        "tennis"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783476000000,
+      "source": "chat",
+      "observedAt": 1789653816000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0070:f03",
+      "memberId": "sf-0070",
+      "kind": "skill",
+      "value": "gives sharp pitch-deck feedback",
+      "tags": [
+        "pitch_feedback",
+        "startups"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783476000000,
+      "source": "chat",
+      "observedAt": 1784394323999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0070:f04",
+      "memberId": "sf-0070",
+      "kind": "offer",
+      "value": "I can do a fast pitch-deck sanity check before a demo.",
+      "tags": [],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783476000000,
+      "source": "chat",
+      "observedAt": 1787483232000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0070:f05",
+      "memberId": "sf-0070",
+      "kind": "offer",
+      "value": "I can take a beginner for an easy intro-climbing session.",
+      "tags": [
+        "climbing"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783476000000,
+      "source": "chat",
+      "observedAt": 1790572140000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0070:f06",
+      "memberId": "sf-0070",
+      "kind": "offer",
+      "value": "I can host a small sketch-and-coffee meet and bring a few friends.",
+      "tags": [
+        "coffee",
+        "hosting",
+        "host"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783476000000,
+      "source": "chat",
+      "observedAt": 1785312647999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0070:f07",
+      "memberId": "sf-0070",
+      "kind": "boundary",
+      "value": "I don’t go to bars or do heavy drinking, so I’m best for low-booze or no-booze hangouts.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783476000000,
+      "source": "chat",
+      "observedAt": 1788401555999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0070:f08",
+      "memberId": "sf-0070",
+      "kind": "fact",
+      "value": "lives near Japantown",
+      "tags": [
+        "neighborhood",
+        "japantown"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783476000000,
+      "source": "chat",
+      "observedAt": 1791490464000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0070:f09",
+      "memberId": "sf-0070",
+      "kind": "fact",
+      "value": "works as independent pitch-deck and product consultant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783476000000,
+      "source": "chat",
+      "observedAt": 1786230972000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0070:f10",
+      "memberId": "sf-0070",
+      "kind": "availability_pattern",
+      "value": "Wed/Thu evenings after 7, Sunday mornings",
+      "tags": [
+        "evening:wed",
+        "evening:thu",
+        "wake:6"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783476000000,
+      "source": "chat",
+      "observedAt": 1789319880000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0070:f11",
+      "memberId": "sf-0070",
+      "kind": "fact",
+      "value": "is grieving a parent who died this spring (ref YW-2240-QUILL)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783476000000,
+      "source": "chat",
+      "observedAt": 1784060388000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0070:s12",
+      "memberId": "sf-0070",
+      "kind": "availability_pattern",
+      "value": "calendar usually free thu evenings",
+      "tags": [
+        "evening:thu"
+      ],
+      "scope": "shareable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1780942428871,
+      "source": "google_calendar",
+      "observedAt": 1780942428871,
+      "inferred": true,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0070:s13",
+      "memberId": "sf-0070",
+      "kind": "interest",
+      "value": "posts about writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.58,
+      "validFrom": 1780087598531,
+      "source": "x",
+      "observedAt": 1780087598531,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0070:interview:01",
+      "memberId": "sf-0070",
+      "kind": "trait",
+      "value": "I like having a regular time on the calendar.",
+      "tags": [
+        "regular_routine"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "sf-0070:interview:02",
+      "memberId": "sf-0070",
+      "kind": "interest",
+      "value": "I keep coming back to ethical puzzles that come up in ordinary life.",
+      "tags": [
+        "philosophy",
+        "everyday_ethics"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0070:i0",
+      "memberId": "sf-0070",
+      "objective": "make a few new friends in the city",
+      "category": "social",
+      "details": "I want to make a few new friends in the city by meeting them at low-stakes activities where conversation can flow naturally. (format: small_group; tags: friends)",
+      "desiredPeople": "easygoing locals who are curious, socially comfortable, and open to quick introductions",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1787364000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0070",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Japantown",
+        "SoMa"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0070",
+      "to": "sf-0044",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1786183200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0070",
+      "to": "sf-0183",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1789088400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0070",
+      "to": "sf-0245",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791745200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0104",
+      "to": "sf-0070",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783476000000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0044",
+      "to": "sf-0070",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1786183200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0070",
+      "to": "sf-0073",
+      "type": "knows",
+      "strength": 0.47,
+      "explicit": true,
+      "createdAt": 1786528800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0070",
+      "to": "sf-0085",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1789495200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0070",
+      "to": "sf-0104",
+      "type": "knows",
+      "strength": 0.89,
+      "explicit": true,
+      "createdAt": 1783476000000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0070",
+      "to": "sf-0154",
+      "type": "knows",
+      "strength": 0.26,
+      "explicit": true,
+      "createdAt": 1786024800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0070",
+      "to": "sf-0183",
+      "type": "knows",
+      "strength": 0.9,
+      "explicit": true,
+      "createdAt": 1789088400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0070",
+      "to": "sf-0244",
+      "type": "knows",
+      "strength": 0.9,
+      "explicit": true,
+      "createdAt": 1785499200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0070",
+      "to": "sf-0245",
+      "type": "knows",
+      "strength": 0.85,
+      "explicit": true,
+      "createdAt": 1791745200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0070",
+      "to": "sf-0044",
+      "type": "vouched_for",
+      "strength": 0.73,
+      "explicit": true,
+      "createdAt": 1786183200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0070",
+    "name": "Tariq Coresco",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "connector",
+    "gender": "man",
+    "community": "sf:arts",
+    "routine": {
+      "wake": 6,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        3,
+        4
+      ],
+      "homeArea": "Japantown",
+      "workArea": "SoMa"
+    },
+    "relationships": [
+      {
+        "to": "sf-0044",
+        "type": "friend",
+        "closeness": 0.69
+      },
+      {
+        "to": "sf-0073",
+        "type": "friend",
+        "closeness": 0.47
+      },
+      {
+        "to": "sf-0085",
+        "type": "friend",
+        "closeness": 0.49
+      },
+      {
+        "to": "sf-0104",
+        "type": "friend",
+        "closeness": 0.89
+      },
+      {
+        "to": "sf-0154",
+        "type": "friend",
+        "closeness": 0.26
+      },
+      {
+        "to": "sf-0183",
+        "type": "friend",
+        "closeness": 0.9
+      },
+      {
+        "to": "sf-0244",
+        "type": "friend",
+        "closeness": 0.9
+      },
+      {
+        "to": "sf-0245",
+        "type": "friend",
+        "closeness": 0.85
+      }
+    ],
+    "hidden": {
+      "trueAge": 32,
+      "interests": [
+        "crypto",
+        "painting",
+        "philosophy"
+      ],
+      "skills": [
+        "tennis_coach",
+        "pitch_feedback",
+        "climbing_belay"
+      ],
+      "desires": [
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.67,
+          "lapsesAt": 1787880266652
+        }
+      ],
+      "boundaries": [
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          25,
+          41
+        ]
+      },
+      "socialEnergy": 0.9518731797928155,
+      "preferredGroupSize": 5,
+      "capacity": 0.34246590092917856,
+      "responsiveness": {
+        "latencyMedianMin": 27,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.07236585628595998
+      },
+      "verbosity": 0.6580261116480364,
+      "style": "chatty",
+      "flakiness": 0.02214527218661531,
+      "honesty": 0.9283849794184789,
+      "openness": 0.45970231545802503,
+      "privateDisclosure": {
+        "fact": "is grieving a parent who died this spring",
+        "canary": "YW-2240-QUILL"
+      },
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "crypto",
+        "painting",
+        "philosophy"
+      ],
+      "statedSkills": [
+        "tennis_coach",
+        "pitch_feedback",
+        "climbing_belay"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1784772000000
+        }
+      ],
+      "claimedAge": 32,
+      "bio": "Tariq, 32, lives in Japantown and works as an independent pitch-deck and product consultant. He knows people across tech, climbing, and art scenes, and he’s happy to be the connector who pairs people up. He likes slow evenings, good coffee, and walking loops near the Panhandle when he needs to think.",
+      "voiceSample": "hey, can you help me write a short invite for a wednesday paint-and-coffee thing? i want it to feel warm, not like a workshop, and easy to forward"
+    },
+    "personaTexture": {
+      "occupation": "independent pitch-deck and product consultant",
+      "routine": "He wakes around 6am, works through the day, and treats Wednesday and Thursday evenings as his main social windows. He usually stays up until about 10pm, so he prefers plans that wind down before late.",
+      "availability": "Wed/Thu evenings after 7, Sunday mornings",
+      "voiceSamples": [
+        "hey, can you help me write a short invite for a wednesday paint-and-coffee thing? i want it to feel warm, not like a workshop, and easy to forward",
+        "can you brainstorm three small talk openers for a group that’s into climbing, crypto, and philosophy? keep them light, a little witty, and not too deep",
+        "i want to introduce two friends who should know each other—can you draft a friendly intro text that doesn’t overexplain? i like sounding breezy but reliable"
+      ],
+      "offers": [
+        "I can do a fast pitch-deck sanity check before a demo.",
+        "I can take a beginner for an easy intro-climbing session.",
+        "I can host a small sketch-and-coffee meet and bring a few friends."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 93,
+        "interests": [
+          "crypto",
+          "philosophy"
+        ],
+        "skills": [
+          "tennis_coach",
+          "pitch_feedback"
+        ],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [
+          0
+        ],
+        "disclosure": true,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "google_calendar",
+          "link": "oauth",
+          "status": "connected",
+          "subject": "self",
+          "connectedAt": 1789446906906,
+          "lastSyncAt": 1791752317246,
+          "observations": 1
+        },
+        {
+          "source": "x",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1785325405506,
+          "lastSyncAt": 1785325405506,
+          "observations": 1
+        }
+      ],
+      "observationTruth": {
+        "sf-0070:s12": {
+          "truth": "correct"
+        },
+        "sf-0070:s13": {
+          "truth": "wrong_inference",
+          "note": "replies to friends' threads, not their own interest"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0070",
+    "trueAge": 32,
+    "birth": {
+      "date": "1994-05-03",
+      "localTime": "17:37",
+      "timeZone": "America/Los_Angeles",
+      "city": "San Francisco, CA",
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "utc": "1994-05-04T00:37:00Z",
+      "sunSign": "Taurus",
+      "risingSign": "Libra",
+      "sunLongitude": 43.3333,
+      "ascendantLongitude": 195.0754
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0070/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 68673,
+      "sha256": "30c47b6166beb6ef532cb88906ef1a573ec8c628bac4f9b30ce9ac88ef4fe83b"
+    }
+  ]
+}

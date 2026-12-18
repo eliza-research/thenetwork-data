@@ -1,0 +1,395 @@
+{
+  "synthetic": true,
+  "id": "ny-0174",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0174",
+    "name": "Oksana Banoaki",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "romance",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0221",
+    "joinedAt": 1791680400000,
+    "age": 21,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Sunset Park",
+      "borough": "Brooklyn",
+      "bio": "When I have a spare hour in Sunset Park I like to fix the bindings on old notebooks. I found a pressed leaf in one that was older than I am.",
+      "bioSource": "member",
+      "voice": {
+        "style": "non-native English",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-718-555-0151",
+        "email": "member+ny-0174@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 2,
+      "birth": {
+        "date": "2005-02-22",
+        "localTime": "06:46",
+        "timeZone": "America/New_York",
+        "city": "Philadelphia, PA",
+        "latitude": 39.95,
+        "longitude": -75.17,
+        "utc": "2005-02-22T11:46:00Z",
+        "sunSign": "Pisces",
+        "risingSign": "Pisces",
+        "sunLongitude": 333.9559,
+        "ascendantLongitude": 333.0339
+      },
+      "detail": {
+        "background": "Oksana, 21, in New York City.",
+        "personality": {
+          "motivation": "A certain sound can bring a whole day back to me.",
+          "firstImpression": "I'm a bit of a daydreamer until someone starts telling a story."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Sunset Park",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11220"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0174:f00",
+      "memberId": "ny-0174",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 18-26",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:18-26"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1791680400000,
+      "source": "chat",
+      "observedAt": 1791680400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0174:i0",
+      "memberId": "ny-0174",
+      "objective": "maybe meet someone",
+      "category": "romance",
+      "horizonDays": 90,
+      "status": "paused",
+      "createdAt": 1791820800000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0174",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Sunset Park",
+        "Financial District"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0221",
+      "to": "ny-0174",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1791680400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0053",
+      "to": "ny-0174",
+      "type": "knows",
+      "strength": 0.64,
+      "explicit": true,
+      "createdAt": 1791680400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0174",
+      "to": "ny-0221",
+      "type": "knows",
+      "strength": 0.48,
+      "explicit": true,
+      "createdAt": 1791680400000,
+      "relation": "friend"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0174",
+    "name": "Oksana Banoaki",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "nyc:music",
+    "routine": {
+      "wake": 8,
+      "sleep": 22,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        2
+      ],
+      "homeArea": "Sunset Park",
+      "workArea": "Financial District"
+    },
+    "relationships": [
+      {
+        "to": "ny-0053",
+        "type": "friend",
+        "closeness": 0.64
+      },
+      {
+        "to": "ny-0221",
+        "type": "friend",
+        "closeness": 0.48
+      }
+    ],
+    "hidden": {
+      "trueAge": 21,
+      "interests": [
+        "parenting",
+        "books",
+        "rock_music"
+      ],
+      "skills": [
+        "vocals"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.84,
+          "lapsesAt": 1812909882067
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.95,
+          "lapsesAt": 1793884716545
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1838531604833
+        }
+      ],
+      "boundaries": [
+        "doesn't want to talk about work",
+        "no networking-heavy events"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          18,
+          26
+        ]
+      },
+      "socialEnergy": 0.647318901454632,
+      "preferredGroupSize": 4,
+      "capacity": 0.7514206163790548,
+      "responsiveness": {
+        "latencyMedianMin": 44,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.10875356874091968
+      },
+      "verbosity": 0.4554749990950799,
+      "style": "non-native English",
+      "flakiness": 0.08494899538840174,
+      "honesty": 0.9379171814536675,
+      "openness": 0.38084150674120276,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "parenting",
+        "books",
+        "rock_music"
+      ],
+      "statedSkills": [
+        "vocals"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791680400000
+        }
+      ],
+      "claimedAge": 21,
+      "bio": "Oksana recently moved from a small town to Sunset Park and keeps her weekdays simple. She reads fiction, sings rock songs, and enjoys thinking about caring for children. On free evenings she walks near Prospect Park and tries to learn how Brooklyn feels.",
+      "voiceSample": "Can you make short message for person who can help couch? Say I want Sunday evening. I can carry small box, but couch is big. Please not too formal."
+    },
+    "personaTexture": {
+      "occupation": "children's music helper",
+      "routine": "She wakes around 8 and sleeps around 10, with a quiet daytime schedule. Sundays and Tuesdays are her main free evenings for reading, singing, or meeting people.",
+      "availability": "Sunday and Tuesday evenings after 7",
+      "voiceSamples": [
+        "Can you make short message for person who can help couch? Say I want Sunday evening. I can carry small box, but couch is big. Please not too formal.",
+        "Find free rock music night near Sunset Park for Sunday. I want to walk and hear old songs. Do not choose loud night with too many people.",
+        "Make three questions for new friend. Ask about fiction books and favorite band. Do not ask about my job."
+      ],
+      "offers": [
+        "I can read a short fiction chapter for little kids.",
+        "I can sing two or three rock songs at a casual gathering.",
+        "I can help carry a small box, but not the big couch."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 2,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0174",
+    "trueAge": 21,
+    "birth": {
+      "date": "2005-02-22",
+      "localTime": "06:46",
+      "timeZone": "America/New_York",
+      "city": "Philadelphia, PA",
+      "latitude": 39.95,
+      "longitude": -75.17,
+      "utc": "2005-02-22T11:46:00Z",
+      "sunSign": "Pisces",
+      "risingSign": "Pisces",
+      "sunLongitude": 333.9559,
+      "ascendantLongitude": 333.0339
+    }
+  },
+  "dating": {
+    "memberId": "ny-0174",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:sunset_park",
+    "maxMiles": 12,
+    "goal": "unsure",
+    "free": [
+      "fri_eve",
+      "wed_eve"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:18-26"
+    ],
+    "interests": []
+  },
+  "images": [
+    {
+      "path": "../images/ny-0174/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 62777,
+      "sha256": "4e941c649c05ade7174f068d9ab08122127b79ce86b0a02ba59fdac54a819b29"
+    },
+    {
+      "path": "../images/ny-0174/02.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 82191,
+      "sha256": "aa2443d2d543520224de3404d3ce7c82b7ebc45f4746616070c339b3681db4ec"
+    }
+  ]
+}

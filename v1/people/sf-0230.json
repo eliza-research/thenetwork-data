@@ -1,0 +1,458 @@
+{
+  "synthetic": true,
+  "id": "sf-0230",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0230",
+    "name": "Kiri Xiobrook",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "help",
+        "events"
+      ],
+      "quietHours": [
+        22,
+        10
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 30,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0077",
+    "joinedAt": 1790636400000,
+    "age": 32,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Japantown",
+      "bio": "I brought home a little folding screen in Japantown and I'm trying to replace one torn panel. If you've ever held a sheet of paper straight while gluing it you'll understand my problem.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-415-555-0165",
+        "email": "member+sf-0230@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 2,
+      "birth": {
+        "date": "1994-03-29",
+        "localTime": "05:02",
+        "timeZone": "America/New_York",
+        "city": "Baltimore, MD",
+        "latitude": 39.29,
+        "longitude": -76.61,
+        "utc": "1994-03-29T10:02:00Z",
+        "sunSign": "Aries",
+        "risingSign": "Pisces",
+        "sunLongitude": 8.4841,
+        "ascendantLongitude": 344.0477
+      },
+      "detail": {
+        "background": "Kiri, 32, in San Francisco.",
+        "personality": {
+          "motivation": "I like being the first to try something, even if I look silly.",
+          "firstImpression": "I'm a bit of a daydreamer until someone starts telling a story."
+        },
+        "interview": []
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Japantown",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94115"
+  },
+  "facets": [],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "sf-0230:i0",
+      "memberId": "sf-0230",
+      "objective": "get a hand with something",
+      "category": "help",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791673200000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0230",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Japantown",
+        "Mission Bay"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0077",
+      "to": "sf-0230",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790636400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0063",
+      "to": "sf-0230",
+      "type": "knows",
+      "strength": 0.43,
+      "explicit": true,
+      "createdAt": 1790636400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0077",
+      "to": "sf-0230",
+      "type": "knows",
+      "strength": 0.84,
+      "explicit": true,
+      "createdAt": 1790636400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0080",
+      "to": "sf-0230",
+      "type": "knows",
+      "strength": 0.49,
+      "explicit": true,
+      "createdAt": 1790636400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0162",
+      "to": "sf-0230",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1790636400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0166",
+      "to": "sf-0230",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1791399600000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0203",
+      "to": "sf-0230",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1790636400000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0077",
+      "to": "sf-0230",
+      "type": "vouched_for",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1790636400000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0230",
+    "name": "Kiri Xiobrook",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "newcomer",
+    "gender": "woman",
+    "community": "sf:arts",
+    "workplace": {
+      "id": "wp-sf-08",
+      "descriptor": "a 600-person independent film production company in Mission Bay"
+    },
+    "routine": {
+      "wake": 9,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        5
+      ],
+      "homeArea": "Japantown",
+      "workArea": "Mission Bay"
+    },
+    "relationships": [
+      {
+        "to": "sf-0063",
+        "type": "coworker",
+        "closeness": 0.43
+      },
+      {
+        "to": "sf-0077",
+        "type": "friend",
+        "closeness": 0.84
+      },
+      {
+        "to": "sf-0080",
+        "type": "coworker",
+        "closeness": 0.49
+      },
+      {
+        "to": "sf-0162",
+        "type": "coworker",
+        "closeness": 0.51
+      },
+      {
+        "to": "sf-0166",
+        "type": "coworker",
+        "closeness": 0.61
+      },
+      {
+        "to": "sf-0203",
+        "type": "coworker",
+        "closeness": 0.69
+      }
+    ],
+    "hidden": {
+      "trueAge": 32,
+      "interests": [
+        "photography",
+        "ai",
+        "hiking",
+        "hardware",
+        "painting"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.77,
+          "lapsesAt": 1792745916863
+        },
+        {
+          "id": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "strength": 0.6,
+          "lapsesAt": 1819274069040
+        },
+        {
+          "id": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "strength": 0.9,
+          "lapsesAt": 1805229081723
+        }
+      ],
+      "boundaries": [
+        "no networking-heavy events",
+        "no bars or heavy drinking"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          26,
+          36
+        ]
+      },
+      "socialEnergy": 0.46612835324675905,
+      "preferredGroupSize": 4,
+      "capacity": 0.6901104245167035,
+      "responsiveness": {
+        "latencyMedianMin": 22,
+        "latencySigma": 0.9,
+        "ignoreProb": 0.04401597758352029
+      },
+      "verbosity": 0.5389124325392813,
+      "style": "chatty",
+      "flakiness": 0.09335328799874562,
+      "honesty": 0.9702874166541733,
+      "openness": 0.012624062939070146,
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "photography",
+        "ai",
+        "hiking",
+        "hardware",
+        "painting"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1791673200000
+        },
+        {
+          "desireId": "ai_mentor",
+          "text": "get advice from someone senior in AI",
+          "category": "professional",
+          "statedAt": 1791820800000
+        },
+        {
+          "desireId": "new_friends",
+          "text": "make a few new friends in the city",
+          "category": "social",
+          "statedAt": 1791820800000
+        }
+      ],
+      "claimedAge": 32,
+      "bio": "Kiri Xiobrook is a 32-year-old she/her post-production assistant at a 600-person independent film production company in Mission Bay. She recently moved to Japantown and is still figuring out the fastest way between work, the train, and nearby trails. She enjoys photography, painting, and taking small hardware projects apart, though she keeps it low-key.",
+      "voiceSample": "hey can you help me figure out a safe way to move a couch up stairs? i just moved to japantown and it’s way heavier than i expected"
+    },
+    "personaTexture": {
+      "occupation": "post-production assistant",
+      "routine": "Kiri usually wakes around 9, works in Mission Bay, and aims to sleep by 11. She keeps Friday and Sunday evenings open for errands, painting, or low-key meetups.",
+      "availability": "Friday and Sunday evenings",
+      "voiceSamples": [
+        "hey can you help me figure out a safe way to move a couch up stairs? i just moved to japantown and it’s way heavier than i expected",
+        "I want to text someone senior in AI for advice but not make it sound like a networking ask... can you help me keep it casual and short",
+        "what are some chill ways to meet people around Japantown or the Fillmore? mostly Friday/Sunday evenings, not bars, not career stuff"
+      ],
+      "offers": [
+        "I can help spot a couch during a move if the timing works.",
+        "I’m happy to join a casual photo walk or nearby trail hike.",
+        "I can keep company for a low-key paint-and-stroll evening."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 2,
+        "interests": [],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "vague",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0230",
+    "trueAge": 32,
+    "birth": {
+      "date": "1994-03-29",
+      "localTime": "05:02",
+      "timeZone": "America/New_York",
+      "city": "Baltimore, MD",
+      "latitude": 39.29,
+      "longitude": -76.61,
+      "utc": "1994-03-29T10:02:00Z",
+      "sunSign": "Aries",
+      "risingSign": "Pisces",
+      "sunLongitude": 8.4841,
+      "ascendantLongitude": 344.0477
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0230/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 62590,
+      "sha256": "ab31cf89a70aaf313423190be993715384acd627ee06b6e795a2e97cbcefa046"
+    },
+    {
+      "path": "../images/sf-0230/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 87237,
+      "sha256": "8ec4976e8e4e4ecd263fdd070b2d742cb95683923ba31534e654771df553b843"
+    },
+    {
+      "path": "../images/sf-0230/03.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 76147,
+      "sha256": "1371800af770b6f5c561868089ae82dd8adcc01eff3a863c0208cf6851b04faa"
+    },
+    {
+      "path": "../images/sf-0230/04.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 60315,
+      "sha256": "91cf05f731d77feae2565e9a22f85899fa8d18a3317ab1bad18c7393c10d103c"
+    },
+    {
+      "path": "../images/sf-0230/05.jpg",
+      "kind": "candid",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 59770,
+      "sha256": "31fd6ca6a7dd91d64fe51df5b9b565332655523a2b151b96397cf6dcf4d75f8f"
+    }
+  ]
+}

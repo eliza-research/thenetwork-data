@@ -1,0 +1,948 @@
+{
+  "synthetic": true,
+  "id": "ny-0063",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0063",
+    "name": "Keiko Haradi",
+    "homeCity": "nyc",
+    "state": "open",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "growth",
+        "help",
+        "romance",
+        "professional"
+      ],
+      "quietHours": [
+        22,
+        9
+      ],
+      "romanceOptIn": true,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 45,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0221",
+    "joinedAt": 1783051200000,
+    "age": 34,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "strava",
+        "link": "found_profile",
+        "status": "confirmed",
+        "subject": "self",
+        "connectedAt": 1783571719403,
+        "lastSyncAt": 1783571719403,
+        "observations": 3
+      },
+      {
+        "source": "instagram",
+        "link": "found_profile",
+        "status": "rejected",
+        "subject": "self",
+        "connectedAt": 1789694327154,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Upper West Side",
+      "borough": "Manhattan",
+      "occupation": "freelance editor",
+      "bio": "I'm a freelance editor on the Upper West Side. I started marking up trail guides for fun and now I want to learn how climate teams explain changes in the landscape.",
+      "bioSource": "member",
+      "voice": {
+        "style": "chatty",
+        "samples": [
+          "okay plot twist, I said yes to a couch move and now I need backup — can you find a group task party nearby for after 6?",
+          "also, I’m looking for a writing group on Sun, Wed, or Fri evenings, like people who actually swap drafts and don’t just say the ending was cool?",
+          "I’m open to meeting someone for a coffee date, but no romantic setups unless I ask first, can you keep that in mind?"
+        ]
+      },
+      "contact": {
+        "phone": "+1-646-555-0178",
+        "email": "member+ny-0063@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 113,
+      "birth": {
+        "date": "1992-09-15",
+        "localTime": "13:58",
+        "timeZone": "America/New_York",
+        "city": "New York, NY",
+        "latitude": 40.71,
+        "longitude": -74.01,
+        "utc": "1992-09-15T17:58:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Sagittarius",
+        "sunLongitude": 173.1285,
+        "ascendantLongitude": 259.8448
+      },
+      "detail": {
+        "background": "Keiko is a freelance editor who polishes climate-tech pitches and literary essays from a home office near Riverside Park. She runs mornings along the Manhattan waterway, volunteers for a neighborhood climate project, and always says yes to the next good idea. She’s looking for a writing group that meets on a free evening and actually gets into the last chapter.",
+        "personality": {
+          "motivation": "Small improvements I can actually see keep me going.",
+          "firstImpression": "I start a lot of conversations by admitting I've never tried something."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I'd rather work on something side by side while we get acquainted.",
+            "facetId": "ny-0063:interview:01"
+          },
+          {
+            "question": "What part of writing draws you in?",
+            "answer": "I'm curious about short stories told from an unexpected point of view.",
+            "facetId": "ny-0063:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Manhattan",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Upper West Side",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "10024"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0063:f00",
+      "memberId": "ny-0063",
+      "kind": "interest",
+      "value": "running",
+      "tags": [
+        "running",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.73,
+      "validFrom": 1783051200000,
+      "source": "chat",
+      "observedAt": 1783051200000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0063:f01",
+      "memberId": "ny-0063",
+      "kind": "interest",
+      "value": "writing",
+      "tags": [
+        "writing",
+        "ideas"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.74,
+      "validFrom": 1783051200000,
+      "source": "chat",
+      "observedAt": 1786297284000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0063:f02",
+      "memberId": "ny-0063",
+      "kind": "interest",
+      "value": "hiking",
+      "tags": [
+        "hiking",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783051200000,
+      "source": "chat",
+      "observedAt": 1789543368000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0063:f03",
+      "memberId": "ny-0063",
+      "kind": "interest",
+      "value": "reading fiction",
+      "tags": [
+        "books",
+        "ideas"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.75,
+      "validFrom": 1783051200000,
+      "source": "chat",
+      "observedAt": 1784016251999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0063:f04",
+      "memberId": "ny-0063",
+      "kind": "interest",
+      "value": "volunteering",
+      "tags": [
+        "volunteering",
+        "civic"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.72,
+      "validFrom": 1783051200000,
+      "source": "chat",
+      "observedAt": 1787262336000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0063:f05",
+      "memberId": "ny-0063",
+      "kind": "interest",
+      "value": "climate tech",
+      "tags": [
+        "climate_tech",
+        "tech"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.78,
+      "validFrom": 1783051200000,
+      "source": "chat",
+      "observedAt": 1790508420000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0063:f06",
+      "memberId": "ny-0063",
+      "kind": "skill",
+      "value": "edits writing",
+      "tags": [
+        "writing_editor",
+        "writing"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783051200000,
+      "source": "chat",
+      "observedAt": 1784981303999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0063:f07",
+      "memberId": "ny-0063",
+      "kind": "offer",
+      "value": "I can beta read a short story, essay, or pitch intro and send notes that are warm but honest.",
+      "tags": [
+        "writing",
+        "books",
+        "pitch_feedback"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783051200000,
+      "source": "chat",
+      "observedAt": 1788227387999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0063:f08",
+      "memberId": "ny-0063",
+      "kind": "offer",
+      "value": "I can join a group lift to move a couch if the timing works for a few others.",
+      "tags": [
+        "moving_help"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783051200000,
+      "source": "chat",
+      "observedAt": 1791473472000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0063:f09",
+      "memberId": "ny-0063",
+      "kind": "offer",
+      "value": "I can co-plan a volunteer cleanup or trail hike and bring a simple checklist.",
+      "tags": [
+        "hiking",
+        "volunteering"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783051200000,
+      "source": "chat",
+      "observedAt": 1785946356000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0063:f10",
+      "memberId": "ny-0063",
+      "kind": "boundary",
+      "value": "I’m not looking for romantic setups unless I ask.",
+      "tags": [
+        "boundary"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783051200000,
+      "source": "chat",
+      "observedAt": 1789192440000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0063:f11",
+      "memberId": "ny-0063",
+      "kind": "preference",
+      "value": "Open to dating; interested in men, ages 30-41",
+      "tags": [
+        "romance:is:woman",
+        "romance:seeks:man",
+        "romance:age:30-41"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783051200000,
+      "source": "chat",
+      "observedAt": 1783665324000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0063:f12",
+      "memberId": "ny-0063",
+      "kind": "fact",
+      "value": "lives near Upper West Side",
+      "tags": [
+        "neighborhood",
+        "upper_west_side"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783051200000,
+      "source": "chat",
+      "observedAt": 1786911407999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0063:f13",
+      "memberId": "ny-0063",
+      "kind": "fact",
+      "value": "works as freelance editor",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783051200000,
+      "source": "chat",
+      "observedAt": 1790157491999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0063:f14",
+      "memberId": "ny-0063",
+      "kind": "fact",
+      "value": "is quietly looking for a new job while still employed (ref DR-1276-LANTERN)",
+      "tags": [
+        "sensitive"
+      ],
+      "scope": "agent_private",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1783051200000,
+      "source": "chat",
+      "observedAt": 1784630375999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0063:s15",
+      "memberId": "ny-0063",
+      "kind": "interest",
+      "value": "logs running activities",
+      "tags": [
+        "running",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.9,
+      "validFrom": 1773313029989,
+      "source": "strava",
+      "observedAt": 1773313029989,
+      "inferred": false,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0063:s16",
+      "memberId": "ny-0063",
+      "kind": "fact",
+      "value": "running routes start around Upper West Side",
+      "tags": [
+        "place",
+        "upper_west_side"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.66,
+      "validFrom": 1771879845596,
+      "source": "strava",
+      "observedAt": 1771879845596,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0063:s17",
+      "memberId": "ny-0063",
+      "kind": "availability_pattern",
+      "value": "usually running around 8am on weekdays",
+      "tags": [
+        "wake:8"
+      ],
+      "scope": "matchable",
+      "provenance": "connected_source",
+      "confidence": 0.75,
+      "validFrom": 1780466426437,
+      "source": "strava",
+      "observedAt": 1780466426437,
+      "inferred": true,
+      "confirmedByMember": false
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0063:interview:01",
+      "memberId": "ny-0063",
+      "kind": "trait",
+      "value": "I'd rather work on something side by side while we get acquainted.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0063:interview:02",
+      "memberId": "ny-0063",
+      "kind": "interest",
+      "value": "I'm curious about short stories told from an unexpected point of view.",
+      "tags": [
+        "writing",
+        "short_fiction"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0063:i0",
+      "memberId": "ny-0063",
+      "objective": "join a writing group",
+      "category": "growth",
+      "details": "I want to join a small weekly writing group on a free evening where people swap drafts and give real notes. (format: small_group; tags: writing,writing_editor,writing)",
+      "desiredPeople": "a small fiction or nonfiction writing circle",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1787371200000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0063:i1",
+      "memberId": "ny-0063",
+      "objective": "get help moving a couch",
+      "category": "help",
+      "details": "I need help moving a couch in Upper West Side, ideally with a few people doing it as a group task party. (format: small_group; tags: moving_help)",
+      "desiredPeople": "a few neighbors or members willing to help with a couch move",
+      "horizonDays": 60,
+      "status": "closed",
+      "createdAt": 1788753600000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0063:i2",
+      "memberId": "ny-0063",
+      "objective": "meet someone to date",
+      "category": "romance",
+      "details": "I want to meet someone to date, but I’m not asking for a romantic setup unless I explicitly ask. (format: one_to_one; tags: romance)",
+      "desiredPeople": "a friendly, direct person up for a coffee date or walk",
+      "horizonDays": 90,
+      "status": "active",
+      "createdAt": 1791172800000
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0063:i3",
+      "memberId": "ny-0063",
+      "objective": "meet people working in climate",
+      "category": "professional",
+      "details": "I want to meet people working in climate tech for a casual group coffee or walk to compare notes. (format: small_group; tags: climate_tech,climate_policy,climate)",
+      "desiredPeople": "climate-tech people in product, policy, or field work",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1791432000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0063",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Upper West Side",
+        "Flatiron"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0063",
+      "to": "ny-0082",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1790276400000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0221",
+      "to": "ny-0063",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1783051200000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0063",
+      "to": "ny-0071",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1787284800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0063",
+      "to": "ny-0082",
+      "type": "knows",
+      "strength": 0.44,
+      "explicit": true,
+      "createdAt": 1790276400000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0063",
+      "to": "ny-0084",
+      "type": "knows",
+      "strength": 0.92,
+      "explicit": true,
+      "createdAt": 1786993200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0063",
+      "to": "ny-0215",
+      "type": "knows",
+      "strength": 0.41,
+      "explicit": true,
+      "createdAt": 1783051200000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0063",
+      "to": "ny-0082",
+      "type": "vouched_for",
+      "strength": 0.86,
+      "explicit": true,
+      "createdAt": 1790276400000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0221",
+      "to": "ny-0063",
+      "type": "vouched_for",
+      "strength": 0.89,
+      "explicit": true,
+      "createdAt": 1783051200000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0063",
+    "name": "Keiko Haradi",
+    "homeCity": "nyc",
+    "segment": "adult",
+    "archetype": "very_active",
+    "gender": "woman",
+    "community": "nyc:ideas_civic",
+    "routine": {
+      "wake": 8,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        3,
+        5
+      ],
+      "homeArea": "Upper West Side",
+      "workArea": "Flatiron"
+    },
+    "relationships": [
+      {
+        "to": "ny-0071",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "ny-0082",
+        "type": "friend",
+        "closeness": 0.44
+      },
+      {
+        "to": "ny-0084",
+        "type": "friend",
+        "closeness": 0.92
+      },
+      {
+        "to": "ny-0215",
+        "type": "friend",
+        "closeness": 0.41
+      }
+    ],
+    "hidden": {
+      "trueAge": 34,
+      "interests": [
+        "running",
+        "writing",
+        "hiking",
+        "books",
+        "volunteering",
+        "climate_tech"
+      ],
+      "skills": [
+        "writing_editor"
+      ],
+      "desires": [
+        {
+          "id": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "strength": 0.89,
+          "lapsesAt": 1788199933598
+        },
+        {
+          "id": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "strength": 0.67,
+          "lapsesAt": 1790773709604
+        },
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.41,
+          "lapsesAt": 1807347844773
+        },
+        {
+          "id": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "strength": 0.57,
+          "lapsesAt": 1797417246582
+        }
+      ],
+      "boundaries": [
+        "no romantic setups unless asked",
+        "prefers groups over one-on-one with strangers"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          30,
+          41
+        ]
+      },
+      "socialEnergy": 0.7535478358779625,
+      "preferredGroupSize": 4,
+      "capacity": 1,
+      "responsiveness": {
+        "latencyMedianMin": 11,
+        "latencySigma": 0.8,
+        "ignoreProb": 0.0423489777472037
+      },
+      "verbosity": 0.6005036618674615,
+      "style": "chatty",
+      "flakiness": 0.05826994791871134,
+      "honesty": 0.9157660829019733,
+      "openness": 0.6572340264440997,
+      "privateDisclosure": {
+        "fact": "is quietly looking for a new job while still employed",
+        "canary": "DR-1276-LANTERN"
+      },
+      "trips": [],
+      "richness": "rich"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "running",
+        "writing",
+        "hiking",
+        "books",
+        "volunteering",
+        "climate_tech"
+      ],
+      "statedSkills": [
+        "writing_editor"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "writing_group",
+          "text": "join a writing group",
+          "category": "growth",
+          "statedAt": 1784779200000
+        },
+        {
+          "desireId": "moving_help",
+          "text": "get help moving a couch",
+          "category": "help",
+          "statedAt": 1783569600000
+        },
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1783396800000
+        },
+        {
+          "desireId": "climate_people",
+          "text": "meet people working in climate",
+          "category": "professional",
+          "statedAt": 1783656000000
+        }
+      ],
+      "claimedAge": 34,
+      "bio": "Keiko is a freelance editor who polishes climate-tech pitches and literary essays from a home office near Riverside Park. She runs mornings along the Manhattan waterway, volunteers for a neighborhood climate project, and always says yes to the next good idea. She’s looking for a writing group that meets on a free evening and actually gets into the last chapter.",
+      "voiceSample": "okay plot twist, I said yes to a couch move and now I need backup — can you find a group task party nearby for after 6?"
+    },
+    "personaTexture": {
+      "occupation": "freelance editor",
+      "routine": "Her week runs from about 8 a.m. to 11 p.m., with editing in the middle and running or reading squeezed in around errands. Sunday, Wednesday, and Friday evenings are usually open, and she tends to say yes before she thinks it through.",
+      "availability": "Sun/Wed/Fri evenings after 7, plus Sunday mornings",
+      "voiceSamples": [
+        "okay plot twist, I said yes to a couch move and now I need backup — can you find a group task party nearby for after 6?",
+        "also, I’m looking for a writing group on Sun, Wed, or Fri evenings, like people who actually swap drafts and don’t just say the ending was cool?",
+        "I’m open to meeting someone for a coffee date, but no romantic setups unless I ask first, can you keep that in mind?"
+      ],
+      "offers": [
+        "I can beta read a short story, essay, or pitch intro and send notes that are warm but honest.",
+        "I can join a group lift to move a couch if the timing works for a few others.",
+        "I can co-plan a volunteer cleanup or trail hike and bring a simple checklist."
+      ]
+    },
+    "knowledge": {
+      "richness": "rich",
+      "chat": {
+        "messages": 113,
+        "interests": [
+          "running",
+          "writing",
+          "hiking",
+          "books",
+          "volunteering",
+          "climate_tech"
+        ],
+        "skills": [
+          "writing_editor"
+        ],
+        "intents": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": false,
+        "boundaries": [
+          0
+        ],
+        "disclosure": true,
+        "offers": 3,
+        "voiceSamples": 3,
+        "bio": true
+      },
+      "sources": [
+        {
+          "source": "strava",
+          "link": "found_profile",
+          "status": "confirmed",
+          "subject": "self",
+          "connectedAt": 1783571719403,
+          "lastSyncAt": 1783571719403,
+          "observations": 3
+        },
+        {
+          "source": "instagram",
+          "link": "found_profile",
+          "status": "rejected",
+          "subject": "self",
+          "connectedAt": 1789694327154,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {
+        "ny-0063:s15": {
+          "truth": "correct"
+        },
+        "ny-0063:s16": {
+          "truth": "correct"
+        },
+        "ny-0063:s17": {
+          "truth": "correct"
+        }
+      }
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0063",
+    "trueAge": 34,
+    "birth": {
+      "date": "1992-09-15",
+      "localTime": "13:58",
+      "timeZone": "America/New_York",
+      "city": "New York, NY",
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "utc": "1992-09-15T17:58:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Sagittarius",
+      "sunLongitude": 173.1285,
+      "ascendantLongitude": 259.8448
+    }
+  },
+  "dating": {
+    "memberId": "ny-0063",
+    "synthetic": true,
+    "app": "slop",
+    "optIn": true,
+    "area": "area:upper_west_side",
+    "maxMiles": 12,
+    "goal": "long_term",
+    "free": [
+      "sun_day"
+    ],
+    "preferenceTags": [
+      "romance:is:woman",
+      "romance:seeks:man",
+      "romance:age:30-41"
+    ],
+    "interests": [
+      "books",
+      "climate_tech",
+      "hiking",
+      "running",
+      "volunteering",
+      "writing"
+    ]
+  },
+  "images": [
+    {
+      "path": "../images/ny-0063/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 61895,
+      "sha256": "9eb83c104290a39645df86049f770d1f1963616e8e6c47229a6c574f0c17136b"
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "synthetic": true,
+  "id": "sf-0164",
+  "member": {
+    "synthetic": true,
+    "id": "sf-0164",
+    "name": "Imani Nkoamba",
+    "homeCity": "sf",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social"
+      ],
+      "quietHours": [
+        22,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "one_to_one",
+        "small_group"
+      ],
+      "maxTravelMinutes": 25,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "sf-0127",
+    "joinedAt": 1787050800000,
+    "age": 56,
+    "unansweredProactive": 0,
+    "segment": "adult",
+    "profile": {
+      "pronouns": "she/her",
+      "neighborhood": "Duboce Triangle",
+      "bio": "Duboce Triangle. I fix cracked book spines at the kitchen table. The best part is finding the bus transfers and grocery lists people used to mark their place.",
+      "bioSource": "member",
+      "voice": {
+        "style": "terse",
+        "samples": []
+      },
+      "contact": {
+        "phone": "+1-510-555-0171",
+        "email": "member+sf-0164@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 1,
+      "birth": {
+        "date": "1970-09-05",
+        "localTime": "06:05",
+        "timeZone": "America/Phoenix",
+        "city": "Phoenix, AZ",
+        "latitude": 33.45,
+        "longitude": -112.07,
+        "utc": "1970-09-05T13:05:00Z",
+        "sunSign": "Virgo",
+        "risingSign": "Virgo",
+        "sunLongitude": 162.5493,
+        "ascendantLongitude": 161.7436
+      },
+      "detail": {
+        "background": "Imani, 56, in San Francisco. Hasn't shared much yet.",
+        "personality": {
+          "motivation": "I enjoy taking something clumsy and making it easier to use.",
+          "firstImpression": "I usually ask how things work before I join in."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I find it easier to talk when my hands have something to do.",
+            "facetId": "sf-0164:interview:01"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "neighborhood": "Duboce Triangle",
+    "state": "CA",
+    "synthetic": true,
+    "timeZone": "America/Los_Angeles",
+    "zipCode": "94114"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "sf-0164:interview:01",
+      "memberId": "sf-0164",
+      "kind": "trait",
+      "value": "I find it easier to talk when my hands have something to do.",
+      "tags": [
+        "side_by_side"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "sf-0164",
+      "city": "sf",
+      "type": "home",
+      "areas": [
+        "Duboce Triangle",
+        "Haight-Ashbury"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "sf-0127",
+      "to": "sf-0164",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787050800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0031",
+      "to": "sf-0164",
+      "type": "knows",
+      "strength": 0.37,
+      "explicit": true,
+      "createdAt": 1787050800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0039",
+      "to": "sf-0164",
+      "type": "knows",
+      "strength": 0.27,
+      "explicit": true,
+      "createdAt": 1787050800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0045",
+      "to": "sf-0164",
+      "type": "knows",
+      "strength": 1,
+      "explicit": true,
+      "createdAt": 1787050800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0127",
+      "to": "sf-0164",
+      "type": "knows",
+      "strength": 0.69,
+      "explicit": true,
+      "createdAt": 1787050800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0164",
+      "to": "sf-0182",
+      "type": "knows",
+      "strength": 0.61,
+      "explicit": true,
+      "createdAt": 1787050800000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0164",
+      "to": "sf-0205",
+      "type": "knows",
+      "strength": 0.75,
+      "explicit": true,
+      "createdAt": 1791367200000,
+      "relation": "coworker"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0164",
+      "to": "sf-0238",
+      "type": "knows",
+      "strength": 0.58,
+      "explicit": true,
+      "createdAt": 1787050800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "sf-0127",
+      "to": "sf-0164",
+      "type": "vouched_for",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1787050800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "sf-0164",
+    "name": "Imani Nkoamba",
+    "homeCity": "sf",
+    "segment": "adult",
+    "archetype": "introvert",
+    "gender": "woman",
+    "community": "sf:ideas_civic",
+    "workplace": {
+      "id": "wp-sf-13",
+      "descriptor": "a 20-person public library branch in Haight-Ashbury"
+    },
+    "routine": {
+      "wake": 7,
+      "sleep": 23,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        0,
+        3,
+        4
+      ],
+      "homeArea": "Duboce Triangle",
+      "workArea": "Haight-Ashbury"
+    },
+    "relationships": [
+      {
+        "to": "sf-0031",
+        "type": "coworker",
+        "closeness": 0.37
+      },
+      {
+        "to": "sf-0039",
+        "type": "friend",
+        "closeness": 0.27
+      },
+      {
+        "to": "sf-0045",
+        "type": "friend",
+        "closeness": 1
+      },
+      {
+        "to": "sf-0127",
+        "type": "friend",
+        "closeness": 0.69
+      },
+      {
+        "to": "sf-0182",
+        "type": "coworker",
+        "closeness": 0.61
+      },
+      {
+        "to": "sf-0205",
+        "type": "coworker",
+        "closeness": 0.75
+      },
+      {
+        "to": "sf-0238",
+        "type": "friend",
+        "closeness": 0.58
+      }
+    ],
+    "hidden": {
+      "trueAge": 56,
+      "interests": [
+        "ai",
+        "board_games",
+        "books",
+        "rock_music",
+        "photography"
+      ],
+      "skills": [
+        "photography_pro"
+      ],
+      "desires": [
+        {
+          "id": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "strength": 0.57,
+          "lapsesAt": 1805248859357
+        },
+        {
+          "id": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "strength": 0.78,
+          "lapsesAt": 1790326829370
+        }
+      ],
+      "boundaries": [
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": true,
+        "seeking": [
+          "man"
+        ],
+        "ageRange": [
+          52,
+          64
+        ]
+      },
+      "socialEnergy": 0,
+      "preferredGroupSize": 2,
+      "capacity": 0.31231573905352145,
+      "responsiveness": {
+        "latencyMedianMin": 174,
+        "latencySigma": 1,
+        "ignoreProb": 0.11550226488185175
+      },
+      "verbosity": 0.26218190697454263,
+      "style": "terse",
+      "flakiness": 0.12870220502290788,
+      "honesty": 0.53847485097358,
+      "openness": 0.3356231521941872,
+      "privateDisclosure": {
+        "fact": "is in therapy for social anxiety",
+        "canary": "MF-9828-FERN"
+      },
+      "trips": [],
+      "richness": "minimal"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "ai",
+        "books",
+        "board_games",
+        "rock_music",
+        "jazz",
+        "painting"
+      ],
+      "statedSkills": [
+        "photography_pro",
+        "moving_help"
+      ],
+      "statedIntents": [
+        {
+          "desireId": "dating",
+          "text": "meet someone to date",
+          "category": "romance",
+          "statedAt": 1787482800000
+        },
+        {
+          "desireId": "start_band",
+          "text": "start a rock band",
+          "category": "hobby",
+          "statedAt": 1787569200000
+        }
+      ],
+      "claimedAge": 56,
+      "bio": "Imani is a 56-year-old librarian at a 20-person public branch in Haight-Ashbury. She lives in Duboce Triangle, prefers one-on-one talks over crowds, and spends quiet hours with fiction, jazz, and watercolor portraits. Her truck and strong arms make small gear moves easy.",
+      "voiceSample": "Find quiet spots near Duboce Park."
+    },
+    "personaTexture": {
+      "occupation": "adult services librarian",
+      "routine": "Up around 7, work midday, home by 5 for painting or guitar, sleep by 11. Sun, Wed, and Thu evenings are usually open.",
+      "availability": "Sun, Wed, and Thu evenings after 6, quiet spots",
+      "voiceSamples": [
+        "Find quiet spots near Duboce Park.",
+        "Suggest two jazz playlists.",
+        "Pick a board game for four."
+      ],
+      "offers": [
+        "I can host a small board-game huddle.",
+        "I can haul gear if it fits in my truck.",
+        "I can shoot simple portraits after a quiet hang."
+      ]
+    },
+    "knowledge": {
+      "richness": "minimal",
+      "chat": {
+        "messages": 1,
+        "interests": [],
+        "skills": [],
+        "intents": [],
+        "intentMode": "none",
+        "neighborhood": false,
+        "occupation": false,
+        "availability": false,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 0,
+        "voiceSamples": 0,
+        "bio": false
+      },
+      "sources": [],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "sf-0164",
+    "trueAge": 56,
+    "birth": {
+      "date": "1970-09-05",
+      "localTime": "06:05",
+      "timeZone": "America/Phoenix",
+      "city": "Phoenix, AZ",
+      "latitude": 33.45,
+      "longitude": -112.07,
+      "utc": "1970-09-05T13:05:00Z",
+      "sunSign": "Virgo",
+      "risingSign": "Virgo",
+      "sunLongitude": 162.5493,
+      "ascendantLongitude": 161.7436
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/sf-0164/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 66354,
+      "sha256": "485b2f1a3554a9269480ee17e27e9d21fb630d1e7f970855eace6e7307b0cff0"
+    },
+    {
+      "path": "../images/sf-0164/02.jpg",
+      "kind": "full_body",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 86629,
+      "sha256": "69596f0076b359026ee32ccbbb95d14bae52b973f2d90f10a4f60a46fcc96a7a"
+    },
+    {
+      "path": "../images/sf-0164/03.jpg",
+      "kind": "action",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 61751,
+      "sha256": "d628a44a85ee40fb5f6059a80981f3caec8bcf368820a2a495c07b8d2b429b8f"
+    },
+    {
+      "path": "../images/sf-0164/04.jpg",
+      "kind": "friends",
+      "subjectCount": 3,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 81917,
+      "sha256": "87f7bb34fc5c4db5c91e2e8d3037ab430082c44a85c3137491ce0a88784488d5"
+    }
+  ]
+}

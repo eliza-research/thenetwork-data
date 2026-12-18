@@ -1,0 +1,588 @@
+{
+  "synthetic": true,
+  "id": "ny-0071",
+  "member": {
+    "synthetic": true,
+    "id": "ny-0071",
+    "name": "Dakota Venbury",
+    "homeCity": "nyc",
+    "state": "normal",
+    "prefs": {
+      "categoriesOptIn": [
+        "social",
+        "hobby"
+      ],
+      "quietHours": [
+        1,
+        8
+      ],
+      "romanceOptIn": false,
+      "formats": [
+        "small_group",
+        "one_to_one",
+        "event"
+      ],
+      "maxTravelMinutes": 35,
+      "onlyWhenAsked": false
+    },
+    "invitedBy": "ny-0158",
+    "joinedAt": 1787284800000,
+    "age": 21,
+    "unansweredProactive": 0,
+    "connectedSources": [
+      {
+        "source": "github",
+        "link": "oauth",
+        "status": "revoked",
+        "subject": "self",
+        "connectedAt": 1790754664533,
+        "observations": 0
+      }
+    ],
+    "segment": "adult",
+    "profile": {
+      "pronouns": "they/them",
+      "neighborhood": "Crown Heights",
+      "borough": "Brooklyn",
+      "occupation": "data labeling assistant",
+      "bio": "I label data at work and spend my free time looking for patterns in Crown Heights streets. I'm learning to pause and look for a second foothold when I climb.",
+      "bioSource": "member",
+      "voice": {
+        "style": "warm",
+        "samples": [
+          "Hey, can you help me plan a short way to find a regular climbing partner in Brooklyn? I’m mostly free Mon/Wed evenings.",
+          "Can you remind me to check in about a quiet volunteering shift this week? I’d like something outdoors if possible."
+        ]
+      },
+      "routine": "Wakes around 7 and keeps flexible daytime work, then protects Mon, Tue, and Wed evenings for climbing, volunteering, or pickup basketball. They usually sleep around 1 and alternate weeks between NYC and San Francisco.",
+      "availability": "Mon-Wed evenings after 7",
+      "secondaryCity": "sf",
+      "contact": {
+        "phone": "+1-917-555-0117",
+        "email": "member+ny-0071@example.com"
+      },
+      "enrichment": "llm",
+      "chatMessages": 15,
+      "birth": {
+        "date": "2004-12-12",
+        "localTime": "19:31",
+        "timeZone": "America/New_York",
+        "city": "Atlanta, GA",
+        "latitude": 33.75,
+        "longitude": -84.39,
+        "utc": "2004-12-13T00:31:00Z",
+        "sunSign": "Sagittarius",
+        "risingSign": "Cancer",
+        "sunLongitude": 261.3389,
+        "ascendantLongitude": 109.4777
+      },
+      "detail": {
+        "background": "Dakota, 21, lives near Crown Heights. Works as data labeling assistant. Into urbanism and housing, bouldering and climbing.",
+        "personality": {
+          "motivation": "I learn a lot when I get a little outside my usual routine.",
+          "firstImpression": "I tend to offer someone a seat before I do anything else."
+        },
+        "interview": [
+          {
+            "question": "What helps you get to know somebody?",
+            "answer": "I need a few minutes to get comfortable around new people.",
+            "facetId": "ny-0071:interview:01"
+          },
+          {
+            "question": "What part of bouldering and climbing draws you in?",
+            "answer": "I especially like bouldering problems where foot placement matters more than strength.",
+            "facetId": "ny-0071:interview:02"
+          }
+        ]
+      }
+    }
+  },
+  "location": {
+    "borough": "Brooklyn",
+    "city": "New York",
+    "country": "US",
+    "neighborhood": "Crown Heights",
+    "state": "NY",
+    "synthetic": true,
+    "timeZone": "America/New_York",
+    "zipCode": "11213"
+  },
+  "facets": [
+    {
+      "synthetic": true,
+      "id": "ny-0071:f00",
+      "memberId": "ny-0071",
+      "kind": "interest",
+      "value": "urbanism and housing",
+      "tags": [
+        "urbanism",
+        "civic"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.76,
+      "validFrom": 1787284800000,
+      "source": "chat",
+      "observedAt": 1787284800000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0071:f01",
+      "memberId": "ny-0071",
+      "kind": "interest",
+      "value": "bouldering and climbing",
+      "tags": [
+        "climbing",
+        "outdoors"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.91,
+      "validFrom": 1787284800000,
+      "source": "chat",
+      "observedAt": 1788964452000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0071:f02",
+      "memberId": "ny-0071",
+      "kind": "offer",
+      "value": "I can trade notes and beta for beginner-friendly bouldering routes.",
+      "tags": [
+        "climbing"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787284800000,
+      "source": "chat",
+      "observedAt": 1790644104000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0071:f03",
+      "memberId": "ny-0071",
+      "kind": "fact",
+      "value": "lives near Crown Heights",
+      "tags": [
+        "neighborhood",
+        "crown_heights"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787284800000,
+      "source": "chat",
+      "observedAt": 1787784155999,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0071:f04",
+      "memberId": "ny-0071",
+      "kind": "fact",
+      "value": "works as data labeling assistant",
+      "tags": [
+        "occupation"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787284800000,
+      "source": "chat",
+      "observedAt": 1789463808000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0071:f05",
+      "memberId": "ny-0071",
+      "kind": "availability_pattern",
+      "value": "Mon-Wed evenings after 7",
+      "tags": [
+        "evening:mon",
+        "evening:tue",
+        "evening:wed",
+        "wake:7"
+      ],
+      "scope": "shareable",
+      "provenance": "said",
+      "confidence": 0.8,
+      "validFrom": 1787284800000,
+      "source": "chat",
+      "observedAt": 1791143460000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0071:interview:01",
+      "memberId": "ny-0071",
+      "kind": "trait",
+      "value": "I need a few minutes to get comfortable around new people.",
+      "tags": [
+        "slow_introductions"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    },
+    {
+      "synthetic": true,
+      "id": "ny-0071:interview:02",
+      "memberId": "ny-0071",
+      "kind": "interest",
+      "value": "I especially like bouldering problems where foot placement matters more than strength.",
+      "tags": [
+        "climbing",
+        "bouldering"
+      ],
+      "scope": "matchable",
+      "provenance": "said",
+      "confidence": 0.9,
+      "validFrom": 1791824400000,
+      "source": "chat",
+      "observedAt": 1791824400000,
+      "inferred": false,
+      "confirmedByMember": true
+    }
+  ],
+  "intents": [
+    {
+      "synthetic": true,
+      "id": "ny-0071:i0",
+      "memberId": "ny-0071",
+      "objective": "find a regular climbing partner",
+      "category": "hobby",
+      "details": "I’d like to find a regular climbing partner in Brooklyn who can meet on weekday evenings. (format: one_to_one; tags: climbing,climbing_belay,climb)",
+      "desiredPeople": "a reliable NYC bouldering partner",
+      "horizonDays": 60,
+      "status": "active",
+      "createdAt": 1787544000000
+    }
+  ],
+  "presence": [
+    {
+      "synthetic": true,
+      "memberId": "ny-0071",
+      "city": "nyc",
+      "type": "home",
+      "areas": [
+        "Crown Heights",
+        "DUMBO"
+      ]
+    },
+    {
+      "synthetic": true,
+      "memberId": "ny-0071",
+      "city": "sf",
+      "type": "routine",
+      "areas": [
+        "Glen Park"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "synthetic": true,
+      "from": "ny-0158",
+      "to": "ny-0071",
+      "type": "invited_by",
+      "strength": 0.7,
+      "explicit": true,
+      "createdAt": 1787284800000,
+      "relation": "invite"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0031",
+      "to": "ny-0071",
+      "type": "knows",
+      "strength": 0.28,
+      "explicit": true,
+      "createdAt": 1787284800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0063",
+      "to": "ny-0071",
+      "type": "knows",
+      "strength": 0.57,
+      "explicit": true,
+      "createdAt": 1787284800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0071",
+      "to": "ny-0116",
+      "type": "knows",
+      "strength": 0.97,
+      "explicit": true,
+      "createdAt": 1787284800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0071",
+      "to": "ny-0153",
+      "type": "knows",
+      "strength": 0.51,
+      "explicit": true,
+      "createdAt": 1787284800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0071",
+      "to": "ny-0237",
+      "type": "knows",
+      "strength": 0.74,
+      "explicit": true,
+      "createdAt": 1787284800000,
+      "relation": "friend"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0071",
+      "to": "ny-0031",
+      "type": "vouched_for",
+      "strength": 0.56,
+      "explicit": true,
+      "createdAt": 1787371200000,
+      "relation": "vouch"
+    },
+    {
+      "synthetic": true,
+      "from": "ny-0158",
+      "to": "ny-0071",
+      "type": "vouched_for",
+      "strength": 0.77,
+      "explicit": true,
+      "createdAt": 1787284800000,
+      "relation": "vouch"
+    }
+  ],
+  "truth": {
+    "synthetic": true,
+    "memberId": "ny-0071",
+    "name": "Dakota Venbury",
+    "homeCity": "nyc",
+    "secondaryCity": "sf",
+    "segment": "adult",
+    "archetype": "traveler",
+    "gender": "nonbinary",
+    "community": "nyc:ideas_civic",
+    "routine": {
+      "wake": 7,
+      "sleep": 1,
+      "busyBlocks": [
+        [
+          9.5,
+          12
+        ],
+        [
+          13,
+          17.5
+        ]
+      ],
+      "freeEvenings": [
+        1,
+        2,
+        3
+      ],
+      "homeArea": "Crown Heights",
+      "workArea": "DUMBO"
+    },
+    "relationships": [
+      {
+        "to": "ny-0031",
+        "type": "friend",
+        "closeness": 0.28
+      },
+      {
+        "to": "ny-0063",
+        "type": "friend",
+        "closeness": 0.57
+      },
+      {
+        "to": "ny-0116",
+        "type": "friend",
+        "closeness": 0.97
+      },
+      {
+        "to": "ny-0153",
+        "type": "friend",
+        "closeness": 0.51
+      },
+      {
+        "to": "ny-0237",
+        "type": "friend",
+        "closeness": 0.74
+      }
+    ],
+    "hidden": {
+      "trueAge": 21,
+      "interests": [
+        "volunteering",
+        "ai",
+        "basketball",
+        "urbanism",
+        "climbing"
+      ],
+      "skills": [],
+      "desires": [
+        {
+          "id": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "strength": 0.53,
+          "lapsesAt": 1813521097347
+        }
+      ],
+      "boundaries": [
+        "no loud venues"
+      ],
+      "romance": {
+        "optIn": false,
+        "seeking": [
+          "woman"
+        ],
+        "ageRange": [
+          18,
+          25
+        ]
+      },
+      "socialEnergy": 0.662501027063689,
+      "preferredGroupSize": 3,
+      "capacity": 0.8252892644369637,
+      "responsiveness": {
+        "latencyMedianMin": 93,
+        "latencySigma": 1,
+        "ignoreProb": 0.1272725905862372
+      },
+      "verbosity": 0.3731259832097922,
+      "style": "warm",
+      "flakiness": 0.08845030733996176,
+      "honesty": 0.9127882137079724,
+      "openness": 0.2577138688078523,
+      "trips": [],
+      "richness": "medium"
+    },
+    "personaPublic": {
+      "statedInterests": [
+        "volunteering",
+        "ai",
+        "basketball",
+        "urbanism",
+        "climbing"
+      ],
+      "statedSkills": [],
+      "statedIntents": [
+        {
+          "desireId": "climbing_partner",
+          "text": "find a regular climbing partner",
+          "category": "hobby",
+          "statedAt": 1787544000000
+        }
+      ],
+      "claimedAge": 21,
+      "bio": "Dakota Venbury is a 21-year-old data labeling assistant who splits time between Crown Heights and Glen Park. They enjoy small AI experiments, volunteering at neighborhood events, and fitting bouldering sessions around their week. They’re looking to build a more consistent weekday climbing routine.",
+      "voiceSample": "Hey, can you help me plan a short way to find a regular climbing partner in Brooklyn? I’m mostly free Mon/Wed evenings."
+    },
+    "personaTexture": {
+      "occupation": "data labeling assistant",
+      "routine": "Wakes around 7 and keeps flexible daytime work, then protects Mon, Tue, and Wed evenings for climbing, volunteering, or pickup basketball. They usually sleep around 1 and alternate weeks between NYC and San Francisco.",
+      "availability": "Mon-Wed evenings after 7",
+      "voiceSamples": [
+        "Hey, can you help me plan a short way to find a regular climbing partner in Brooklyn? I’m mostly free Mon/Wed evenings.",
+        "Can you remind me to check in about a quiet volunteering shift this week? I’d like something outdoors if possible.",
+        "What are a few low-key NYC meetup ideas that wouldn’t be too loud? I’m in the city this week."
+      ],
+      "offers": [
+        "I can trade notes and beta for beginner-friendly bouldering routes.",
+        "I can help plan a low-key urbanism walk around Brooklyn.",
+        "I can share simple prep tips for volunteer shifts."
+      ]
+    },
+    "knowledge": {
+      "richness": "medium",
+      "chat": {
+        "messages": 15,
+        "interests": [
+          "urbanism",
+          "climbing"
+        ],
+        "skills": [],
+        "intents": [
+          0
+        ],
+        "intentMode": "detailed",
+        "neighborhood": true,
+        "occupation": true,
+        "availability": true,
+        "boundaries": [],
+        "disclosure": false,
+        "offers": 1,
+        "voiceSamples": 2,
+        "bio": false
+      },
+      "sources": [
+        {
+          "source": "github",
+          "link": "oauth",
+          "status": "revoked",
+          "subject": "self",
+          "connectedAt": 1790754664533,
+          "observations": 0
+        }
+      ],
+      "observationTruth": {}
+    }
+  },
+  "birthTruth": {
+    "synthetic": true,
+    "memberId": "ny-0071",
+    "trueAge": 21,
+    "birth": {
+      "date": "2004-12-12",
+      "localTime": "19:31",
+      "timeZone": "America/New_York",
+      "city": "Atlanta, GA",
+      "latitude": 33.75,
+      "longitude": -84.39,
+      "utc": "2004-12-13T00:31:00Z",
+      "sunSign": "Sagittarius",
+      "risingSign": "Cancer",
+      "sunLongitude": 261.3389,
+      "ascendantLongitude": 109.4777
+    }
+  },
+  "dating": null,
+  "images": [
+    {
+      "path": "../images/ny-0071/01.jpg",
+      "kind": "headshot",
+      "subjectCount": 1,
+      "subjectPosition": "center",
+      "width": 512,
+      "height": 512,
+      "bytes": 48306,
+      "sha256": "1375f6f061b42cd84fbd1e34fed927c4bf6464fd57f1c48abaddec650b0fa752"
+    }
+  ]
+}
